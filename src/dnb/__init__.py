@@ -1,11 +1,11 @@
 """The Dictionary of National Biography, as a book this engine builds.
 
 Moved out of the engine's corpora.py (wikikit step 4).  Selected with
-``BRITANNICA_CORPUS=britannica.books.dnb:DNB``, alongside its database URL.
+``WIKIKIT_CORPUS=dnb:DNB``, alongside its database URL.
 """
 from __future__ import annotations
 
-from britannica.corpora import Corpus
+from wikikit.corpora import Corpus
 
 # --- how many scanned pages each volume has ----------------------------------
 # The DNB's were measured from the DjVu files themselves through the Wikisource
