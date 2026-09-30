@@ -423,3 +423,29 @@ dinner to George Smith.  All are the book's; none is an entry.
 
 **Volume 71, the Errata,** has no span and is not walked as articles; binding
 its 3,469 corrections to entries is its own step.
+
+# Headings: the full name, the DNB's own rule (2026-09-30)
+
+**Decided (user): a biographical dictionary's title is its subject's full
+name.**  The scan shows the DNB bolds ONLY the surname — vol 49 p. 304:
+**ROTHSCHILD,** heavy, LIONEL NATHAN in ordinary capitals, *de* in small
+capitals — and Wikisource's `'''ROTHSCHILD''', LIONEL NATHAN {{sc|de}}` is
+faithful to that.  So the full name is not what the bold marks; it is what the
+book's own index lists ("Rothschild, Lionel Nathan de (1808-1879)").
+
+**Not an engine rule.**  EB1911 has the same typography — `MOUNTSTEPHEN, GEORGE
+STEPHEN,` bold, then **BARON** in plain capitals — but there the bold is the
+whole name and BARON is body.  The first attempt put a capitals continuation in
+the engine's `_title_span`; it would have moved five EB1911 ranks (BARON, BART.,
+BARON VON, DUKE DE LA TORRE …, SHEN-KING) into their titles, and was withdrawn.
+Instead the engine asks the book: `Corpus.heading_end(opening, bold_end)`.  No
+hook, and the heading is the bold run — EB1911 is untouched by construction.
+
+**The DNB's hook, `src/dnb/headings.py`:** past the bold through CAPITALS words
+and small-capitals infixes (`GORDON, {{sc|Sir}} ROBERT`), stopping at the first
+lower-case word or anything else; it counts only if it ends where a heading
+does (`(`, `[`, `,`, `.`, an author link's `]]` first).  A closing particle joined
+by a space is the name's (`LIONEL NATHAN {{sc|de}}`); a rank after a comma is
+body (`SCOTT, WALTER, {{sc|Earl of Tarras}}`, `TUFTON, SACKVILLE, ninth Earl of
+Thanet`).  Measured through the engine: completes **30,407 of 33,608**
+headings, 788 of them ending in a particle.

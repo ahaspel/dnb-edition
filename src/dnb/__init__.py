@@ -10,6 +10,7 @@ from __future__ import annotations
 from wikikit.corpora import Corpus
 
 from dnb.boundaries import article_starts
+from dnb.headings import heading_end
 
 # --- how many scanned pages each volume has ----------------------------------
 # The DNB's were measured from the DjVu files themselves through the Wikisource
@@ -103,6 +104,9 @@ DNB = Corpus(
     # (dnb/boundaries.py) — not the `<section>` runs, which do not mark them.
     article_starts=article_starts,
     article_pages=_ARTICLE_PAGES,
+    # Where a heading ends: the subject's full name, past the bold surname
+    # (dnb/headings.py).
+    heading_end=heading_end,
     # Transcription faults, corrected before anything reads the source.
     data_files=frozenset({"corrections.json"}),
     # Under this repository's root — a book of its own, so no other book's

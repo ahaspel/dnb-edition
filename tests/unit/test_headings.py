@@ -1,0 +1,69 @@
+"""A DNB heading is the subject's full name, past the bold surname
+(dnb/headings.py) — through the engine's own title producer, with this
+repository's book, the DNB, selected."""
+import pytest
+
+from dnb import DNB
+from dnb.headings import heading_end
+from wikikit.pipeline.stages.elements._title import produce_title
+
+
+def title(opening):
+    body, span = produce_title(opening)
+    return span, body
+
+
+def test_the_dnb_names_its_heading_hook():
+    assert DNB.heading_end is heading_end
+
+
+@pytest.mark.parametrize("opening, span, body_starts", [
+    ("«B»JOHNSON«/B», SAMUEL (1709–1784), lexicographer",
+     "«B»JOHNSON«/B», SAMUEL", "(1709–1784)"),
+    ("«B»ROTHSCHILD«/B», LIONEL NATHAN {{sc|de}} (1808–1879), banker",
+     "«B»ROTHSCHILD«/B», LIONEL NATHAN {{sc|de}}", "(1808–1879)"),
+    ("«B»KER,«/B» JOHN («I»d«/I». 1741), Latin poet",
+     "«B»KER,«/B» JOHN", "(«I»d«/I»"),
+    ("«B»GORDON«/B», {{sc|Sir}} ROBERT (1647–1704), man of science",
+     "«B»GORDON«/B», {{sc|Sir}} ROBERT", "(1647–1704)"),
+    ("«B»DAMPIER«/B», THOMAS, D.D. (1748–1812), bishop of Ely",
+     "«B»DAMPIER«/B», THOMAS, D.D.", "(1748–1812)"),
+    ("[[Author:Robert Abbot|«B»ABBOT«/B», ROBERT]] (1588?–1662?), divine",
+     "«B»ABBOT«/B», ROBERT", "(1588?–1662?)"),
+    ("«B»McDONNELL,«/B» {{sc|Sir}} ALEXANDER\n(1794–1875), commissioner",
+     "«B»McDONNELL,«/B» {{sc|Sir}} ALEXANDER", "(1794–1875)"),
+    ("«B»BRERELEY«/B» or «B»BRIERLEY«/B», ROGER (1586–1637), divine",
+     "«B»BRERELEY«/B» or «B»BRIERLEY«/B», ROGER", "(1586–1637)"),
+])
+def test_the_heading_is_the_full_name(opening, span, body_starts):
+    got_span, body = title(opening)
+    assert got_span == span
+    assert body.lstrip().startswith(body_starts)
+
+
+@pytest.mark.parametrize("opening, span", [
+    # a trailing rank in small capitals stays in the body
+    ("«B»ABOYNE«/B»,{{sc|Viscount}} and {{sc|Earl of.}} [See {{sc|Gordon}}.]",
+     "«B»ABOYNE«/B»"),
+    # a peerage in lower case ends the name
+    ("«B»BRYDGES«/B», JAMES, first {{sc|Duke of Chandos}} (1673–1744)",
+     "«B»BRYDGES«/B», JAMES"),
+    ("«B»TUFTON«/B», SACKVILLE, ninth {{sc|Earl of Thanet}} (1767–1825)",
+     "«B»TUFTON«/B», SACKVILLE"),
+    # a cross-reference with no forenames
+    ("«B»STRANGE«/B». [See also {{sc|L'Estrange}}.]", "«B»STRANGE«/B»"),
+    # capitals running on into prose are not a name
+    ("«B»SMITH«/B», HCNO or something else entirely", "«B»SMITH«/B»"),
+    # a lone capital is no forename
+    ("«B»ALF-«/B» [See {{sc|Ælf-}}]", "«B»ALF-«/B»"),
+])
+def test_it_stops_where_the_name_does(opening, span):
+    assert title(opening)[0] == span
+
+
+def test_a_rank_after_a_comma_stays_in_the_body():
+    """A particle joins the name (`NATHAN {{sc|de}}`); a rank after a comma does
+    not — as EB1911's BARON does not."""
+    span, body = title("«B»SCOTT«/B», WALTER, {{sc|Earl of Tarras}} (1644–1693), born")
+    assert span == "«B»SCOTT«/B», WALTER"
+    assert body.startswith("{{sc|Earl of Tarras}}")
