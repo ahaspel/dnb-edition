@@ -1,0 +1,106 @@
+{
+ "_doc": "Source corrections for the DNB's Wikisource transcription, applied per VOLUME to the joined raw source before any other processing (wikikit.corrections).  Keys are 'vol:page' — the page is where a human finds the fault.  Transcription faults only: every from-text matches exactly once in its volume.  Census of 2026-09-30, docs/dnb_project.md.",
+ "21:115": [
+  {
+   "from": "<section end=Geffrey, Robert/<noinclude>",
+   "to": "<section end=Geffrey, Robert/><noinclude>",
+   "why": "section-end tag missing its '>': the engine's section-tag pattern ran across the page break to the next '>' and the page-key check refused the volume"
+  }
+ ],
+ "44:165": [
+  {
+   "from": "<section end=Peard, John Whitehead/<noinclude>",
+   "to": "<section end=Peard, John Whitehead/><noinclude>",
+   "why": "section-end tag missing its '>': the engine's section-tag pattern ran across the page break to the next '>' and the page-key check refused the volume"
+  }
+ ],
+ "45:222": [
+  {
+   "from": "<section end=Phillips, Thomas (1635?-1693)/<noinclude>",
+   "to": "<section end=Phillips, Thomas (1635?-1693)/><noinclude>",
+   "why": "section-end tag missing its '>': the engine's section-tag pattern ran across the page break to the next '>' and the page-key check refused the volume"
+  }
+ ],
+ "1:419": [
+  {
+   "from": "<section begin=Andrews, Eusebius/>ANDREWS, EUSEBIUS",
+   "to": "<section begin=Andrews, Eusebius/>'''ANDREWS''', EUSEBIUS",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  }
+ ],
+ "18:196": [
+  {
+   "from": "<section begin=\"Faraday, Michael\" />[[Author:Michael Faraday|FARADAY. MICHAEL",
+   "to": "<section begin=\"Faraday, Michael\" />[[Author:Michael Faraday|'''FARADAY'''. MICHAEL",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  }
+ ],
+ "26:208": [
+  {
+   "from": "<section begin=\"Herbert, Henry William\"/>[[Author:Henry William Herbert|HERBERT, HENRY WILLIAM",
+   "to": "<section begin=\"Herbert, Henry William\"/>[[Author:Henry William Herbert|'''HERBERT''', HENRY WILLIAM",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  }
+ ],
+ "32:7": [
+  {
+   "from": "<section begin=\"Lambe, John (d.1628)\" />LAMBE, JOHN",
+   "to": "<section begin=\"Lambe, John (d.1628)\" />'''LAMBE''', JOHN",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  },
+  {
+   "from": "LAMBE. [See also",
+   "to": "'''LAMBE'''. [See also",
+   "why": "cross-reference headword transcribed without its bold"
+  }
+ ],
+ "34:108": [
+  {
+   "from": "<section begin=\"Long, George (1800-1879)\"/>[[Author:George Long|LONG, GEORGE",
+   "to": "<section begin=\"Long, George (1800-1879)\"/>[[Author:George Long|'''LONG''', GEORGE",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  }
+ ],
+ "48:8": [
+  {
+   "from": "<section begin=Reilly, William Edward Moyses/>REILLY, WILLIAM EDWARD MOYSES",
+   "to": "<section begin=Reilly, William Edward Moyses/>'''REILLY''', WILLIAM EDWARD MOYSES",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  }
+ ],
+ "53:80": [
+  {
+   "from": "<section begin=\"Smith, John (1618-1652)\"/>SMITH, JOHN (1618",
+   "to": "<section begin=\"Smith, John (1618-1652)\"/>'''SMITH''', JOHN (1618",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  }
+ ],
+ "53:153": [
+  {
+   "from": "<section begin=Smith, William (1730?-1819)/>SMITH, WILLIAM (1730",
+   "to": "<section begin=Smith, William (1730?-1819)/>'''SMITH''', WILLIAM (1730",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  }
+ ],
+ "70:505": [
+  {
+   "from": "<section begin=\"Ross, Martin\" />ROSS, MARTIN",
+   "to": "<section begin=\"Ross, Martin\" />'''ROSS''', MARTIN",
+   "why": "headword transcribed without its bold; every DNB headword is bold in print"
+  }
+ ],
+ "49:310": [
+  {
+   "from": "'''ROTHES'''\n\n'''ROTHES'''\n\n'''ROTHES'''\n\n'''ROTHESAY'''",
+   "to": "'''ROTHES''', {{sc|Duke of}}. [See {{sc|Leslie, John}}, 1630–1681.]\n\n'''ROTHES''', {{sc|Earls of}}. [See {{sc|Leslie, George}}, fourth earl, ''d''. 1558; {{sc|Leslie, Andrew}}, fifth earl, ''d''. 1611; {{sc|Leslie, John}}, sixth earl, 1600–1641; {{sc|Leslie, John}}, seventh earl and first duke, 1630–1681; {{sc|Leslie, John}}, eighth earl, 1679–1722; {{sc|Leslie, John}}, ninth earl, 1698?–1767.]\n\n'''ROTHES''', {{sc|Master of}}. [See {{sc|Leslie, Norman}}, ''d''. 1554.]\n\n'''ROTHESAY''', {{sc|Duke of}}. [See {{sc|Stewart, David}}, 1379–1402.]",
+   "why": "four cross-reference entries transcribed as headwords only; text supplied from the scan"
+  }
+ ],
+ "21:433": [
+  {
+   "from": "'''GLENDOWER,''' OWEN\n<section begin=\"Glendower, Owen\" />",
+   "to": "<section begin=\"Glendower, Owen\" />",
+   "why": "a stray copy of the headword above the entry's own; the page prints it once"
+  }
+ ]
+}

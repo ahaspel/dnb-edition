@@ -9,6 +9,8 @@ from __future__ import annotations
 
 from wikikit.corpora import Corpus
 
+from dnb.boundaries import article_starts
+
 # --- how many scanned pages each volume has ----------------------------------
 # The DNB's were measured from the DjVu files themselves through the Wikisource
 # API, all 71 volumes resolving, 33,824 pages in total.
@@ -29,6 +31,34 @@ _DNB_PAGES = {
 }
 
 _ROMAN = {1: "I", 2: "II", 3: "III"}
+
+
+# --- which pages hold entries (Corpus.article_pages) ------------------------
+# The walk admits only these pages, so front matter (title pages, prefatory
+# notes, lists of writers, the 1901 and 1927 supplements' memoirs) and back
+# matter (each volume's INDEX, 'END OF THE … VOLUME', advertisements) never
+# enter an entry.  Derived 2026-09-30 from the text — first page: the first
+# headword's; last page: the page where the last entry ends (its signature, or
+# its own line for a closing cross-reference) — then checked page by page
+# against what follows: blank pages, the index, back matter.  Two exceptions
+# reviewed by eye: vol 18 runs to p. 448 (FINAN is unsigned and continues onto
+# it); vol 27's p. 437 is an unproofread DUPLICATE of p. 429 bound at the back,
+# and stays out.  Vol 71, the Errata, has no span: it is apparatus, not
+# entries, and the build does not walk it as articles.
+_ARTICLE_PAGES = {
+    1: (15, 488), 2: (13, 460), 3: (7, 468), 4: (5, 468), 5: (9, 456), 6: (13, 483),
+    7: (7, 459), 8: (5, 462), 9: (7, 466), 10: (9, 464), 11: (7, 476), 12: (7, 458),
+    13: (7, 457), 14: (7, 462), 15: (7, 456), 16: (8, 425), 17: (7, 453), 18: (7, 448),
+    19: (7, 447), 20: (7, 446), 21: (7, 446), 22: (7, 450), 23: (9, 450), 24: (15, 454),
+    25: (7, 457), 26: (7, 450), 27: (7, 436), 28: (7, 444), 29: (7, 458), 30: (7, 446),
+    31: (7, 448), 32: (7, 445), 33: (7, 447), 34: (7, 450), 35: (7, 448), 36: (7, 448),
+    37: (15, 461), 38: (7, 456), 39: (7, 452), 40: (7, 452), 41: (7, 456), 42: (7, 464),
+    43: (7, 452), 44: (13, 454), 45: (9, 459), 46: (7, 456), 47: (7, 450), 48: (7, 444),
+    49: (7, 496), 50: (13, 462), 51: (9, 465), 52: (11, 419), 53: (7, 486), 54: (8, 448),
+    55: (7, 486), 56: (7, 454), 57: (7, 462), 58: (9, 465), 59: (7, 460), 60: (7, 469),
+    61: (7, 478), 62: (7, 451), 63: (25, 455), 64: (63, 488), 65: (13, 460), 66: (15, 532),
+    67: (21, 664), 68: (21, 689), 69: (11, 732), 70: (27, 626),
+}
 
 
 # --- the Dictionary of National Biography -------------------------------------
@@ -69,6 +99,12 @@ DNB = Corpus(
     scan_name=_dnb_scan,
     pages=_DNB_PAGES,
     raw_dir="dnb",
+    # Where entries start: a paragraph opening with a bold capitals headword
+    # (dnb/boundaries.py) — not the `<section>` runs, which do not mark them.
+    article_starts=article_starts,
+    article_pages=_ARTICLE_PAGES,
+    # Transcription faults, corrected before anything reads the source.
+    data_files=frozenset({"corrections.json"}),
     # Under this repository's root — a book of its own, so no other book's
     # outputs can share them.
     derived_dir="data/derived",

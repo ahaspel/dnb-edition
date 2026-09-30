@@ -40,12 +40,10 @@ def test_dnb_refuses_a_volume_it_does_not_have():
         DNB.page_title(72, 1)
 
 
-def test_the_dnb_has_no_article_detector_yet():
-    """The DNB marks articles with `<section>` runs, not typography; its
-    detector arrives in Phase 2, and until then detection refuses it."""
-    from wikikit.pipeline.stages.super_detect import detect_boundaries
-    with pytest.raises(NotImplementedError, match="names no article detector"):
-        detect_boundaries(1)
+def test_the_dnb_names_its_article_detector():
+    """Entries start at the headword (dnb/boundaries.py), not the sections."""
+    from dnb.boundaries import article_starts
+    assert DNB.article_starts is article_starts
 
 
 def test_the_dnb_has_no_domain_yet():
@@ -54,10 +52,25 @@ def test_the_dnb_has_no_domain_yet():
         DNB.need("site")
 
 
-def test_the_dnb_declares_no_data_yet():
-    """A declaration is a promise; the DNB has made none."""
-    assert not DNB.data_files
-    assert not DNB.has_data("corrections.json")
+def test_every_file_the_dnb_declares_exists():
+    """A declaration is a promise."""
+    assert DNB.data_files == {"corrections.json"}
+    for name in DNB.data_files:
+        assert DNB.data(name).is_file(), name
+
+
+def test_every_correction_is_well_formed():
+    """Each is a literal from→to with a reason, keyed 'vol:page', and changes
+    something."""
+    import json
+    fixes = json.loads(DNB.data("corrections.json").read_text(encoding="utf-8"))
+    entries = {k: v for k, v in fixes.items() if not k.startswith("_")}
+    assert entries
+    for key, items in entries.items():
+        vol, page = key.split(":")
+        assert 1 <= int(vol) <= 71 and int(page) > 0, key
+        for c in items:
+            assert c["from"] and c["from"] != c["to"] and c["why"], (key, c)
 
 
 def test_the_page_manifest_covers_every_volume():
@@ -85,3 +98,13 @@ def test_the_dnb_reads_from_its_own_directory():
 def test_the_dnb_writes_under_its_own_root():
     assert DNB.derived("articles").as_posix() == "data/derived/articles"
     assert DNB.images().as_posix() == "data/images"
+
+
+def test_the_article_span_keeps_front_and_back_matter_out():
+    """Checked page by page (2026-09-30); the two cases reviewed by eye are
+    pinned, so a regenerated table cannot silently lose them."""
+    span = DNB.article_pages
+    assert sorted(span) == list(range(1, 71))      # vol 71, the Errata: no span
+    assert span[18] == (7, 448)                    # FINAN runs onto p. 448
+    assert span[27][1] == 436                      # p. 437 duplicates p. 429
+    assert all(1 <= a < b <= DNB.pages[v] for v, (a, b) in span.items())

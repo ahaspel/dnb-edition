@@ -1,15 +1,17 @@
 # The DNB — a sister project on the same code
 
-**Status: PHASES 0 AND 1 DONE (2026-09-07).**  The seam is in and proven inert;
-the whole corpus is imported.
+**Status: PHASES 0 AND 1 DONE (2026-09-07); PHASE 2 CENSUS DONE (2026-09-30)** —
+see the last section, which REPLACES this plan's boundary-detection design.
 Everything below marked MEASURED was run against real Wikisource pages through
 the real pipeline; everything marked UNKNOWN has not been tested.  The
-2026-08-29/30 session in [`status.md`](status.md) carries the raw numbers and
-the mistakes made getting them.
+2026-08-29/30 session in britannica-edition's
+[`docs/status.md`](https://github.com/ahaspel/britannica-edition/blob/master/docs/status.md)
+carries the raw numbers and the mistakes made getting them.
 
 The framing is the user's: **a new corpus is a different BUILD, not a different
 codebase — its closest analogue is the EPUB build or the markdown build.**  One
-repository, one pipeline, a second corpus and a second site.
+engine (wikikit), one pipeline; since 2026-09-29 each book is a repository of
+its own, and this is the DNB's.
 
 ---
 
@@ -301,3 +303,123 @@ a window where 1,240 preserved corrections become dropped ones.  A refetch is
 now ~10 minutes, but it changes visible text in ~1,240 places and 3,600 pages
 have unmeasured substantive edits, so it needs a tagged diff and sign-off, not a
 shrug.  [[feedback_no_wholesale_rebaseline]]
+
+# Phase 2 census — where entries start (2026-09-30)
+
+MEASURED over volumes 1-70 through the engine's own `volume_stream` (the exact
+stream and section keys a detector is handed).  Volumes 21, 44 and 45 were
+excluded until their page-key fault is fixed (below).  Volume 71, the Errata,
+is apparatus and is counted apart.
+
+**The `<section>` runs do not mark entries.  The headword does.**  The plan
+(piece 2, "boundary detection: `<section>` runs, not typography") was wrong:
+
+| finding | count |
+|---|---:|
+| section begins (vols 1-70, less 21/44/45) | 50,778 |
+| runs, as the engine keys names | 34,514 |
+| runs after reading names as attribute values (quotes, a trailing `/`) | 30,310 |
+| — one section split by name SPELLING (`Danforth, Thomas/` vs `Danforth, Thomas`) | 4,204 |
+| — a run opening with no headword (continuations split by misspelt names: `Hunter, Jospeh`, `s1`) | 175 |
+| — a real entry whose headword lost its bold (ANDREWS, FARADAY, HERBERT, LAMBE, LONG, REILLY, SMITH ×2, ROSS) | 9 |
+| a NEW entry under the previous entry's name (`Gunthorpe, John` heading GUNTON, SIMON) | 14 |
+| paragraph-initial headwords with NO section begin of their own | 2,172 |
+| — cross-reference entries (`[See …]`) | 2,105 |
+| — full biographies (BRADY, BROOME, GOWER, MALTHUS, SMART, TICKELL, WYCHERLEY, …) | ~45 |
+
+A name-based rule merges the 14 and glues ~2,150 entries onto their
+predecessors.  So the detector is TYPOGRAPHIC, the same principle as EB1911's:
+**an entry starts where a paragraph opens with a bold capitals headword** —
+`«B»SURNAME«/B», FORENAMES`, `«B»EDWARD«/B» or «B»EADWARD«/B»`, or either
+inside `[[Author:…|…]]`.  Sections are not needed at all.  It must NOT start at:
+
+- bold SMALL capitals — `«B»{{sc|Hugford, Ferdinando Enrico}}«/B» (1696-1771),
+  elder brother of the above` is a relative treated inside another entry;
+- in-entry bold — `«B»{{sc|Bacon's Works}}«/B» may be divided …`;
+- front and back matter — title pages (`«B»New York«/B»`), the List of Writers
+  (`«B»{{sc|TO}}«/B» THE TWENTY-EIGHTH VOLUME`).
+
+Recognition stays STRICT: loosening it to unbolded capitals catches the 9 but
+also 6 continuations (`MSS. British Museum …`).  The 9 are source corrections.
+
+**Cross-reference entries are entries — DECIDED (user, 2026-09-30).**  About
+2,100: `ABOYNE, Viscount and Earl of. [See Gordon.]` is the whole of an entry,
+the Dictionary's own index spread through the alphabet.  Three shapes: a bare
+pointer; dates and a description before the pointer (`MATTHEW PARIS (d. 1259),
+historian. [See Paris, Matthew.]`, some already carrying `{{DNB lkpl}}`); and
+`[See also …]` over a same-named entry (`STRANGE. [See also L'Estrange.]`),
+which has no single target and so could not survive as an alias.  Faithful to
+the original: each is an entry, its pointer resolved to a link in Phase 3.
+
+**A page break swallowed by an unclosed tag — an engine fault the DNB found.**
+`<section end=Geffrey, Robert/` (no `>`) in vol 21; the same slip in vols 44
+(Peard) and 45 (Phillips).  The engine's section-tag pattern ran to the next
+`>`, across the page token, and `stream_with_keys` refused the volume rather
+than shift every later page key.  Two separate fixes, never one: the three tags
+are SOURCE typos (corrections); and a tag cannot span a page — Wikisource parses
+each page alone — so the pattern must not cross a page token (ENGINE, gated).
+
+**Engine changes, batched under ONE EB1911 zero-byte gate:** SUPERSEDED — see
+"Detector built" below; the section-tag change was dropped.  Originally: the section-tag
+pattern stops at a page token; `_title_span` recognises
+`«B»SURNAME«/B», FORENAMES`.  Reading section NAMES as attribute values is NOT
+in the batch — the typographic detector does not use names.
+
+**Open:** vol 49 has `«B»ROTHES«/B»` three times running — read the source.
+
+# Detector built (2026-09-30)
+
+`src/dnb/boundaries.py`, named by the profile as `article_starts`.  Dry run
+over volumes 1-70 (no database writes): **33,608 entries**; no false starts
+among the shortest (all one-line cross-references, plus CARYSFORT and DYSART,
+both real); the longest (VICTORIA 574k chars, EDWARD VII, SHAKESPEARE,
+GLADSTONE) end at their own signatures.
+
+**The rule, as refined by the run.**  A bold run opening a line (or directly
+after a section begin) whose FIRST WORD is capitals.  First word only, because
+the census missed two shapes a whole-run test rejects: lower case after the
+first word (`EDWIN or EADWINE`, `POCKRICH, POKERIDGE, or PUCKERIDGE`,
+`AYLESFORD, Earl of`) and ~75 `McARTHUR`-style names printed with a small c.
+Still rejected: small capitals (`{{sc|…}}`) and a lower-case first word
+(`New York`).  A bold line after a line ending `or` continues a WRAPPED
+headword (`BRICMORE, BRICHEMORE, or` / `BRYGEMOORE, H——`), not a new entry.
+
+**Corrections, 15, in `data/corrections.json`** — each checked to match
+exactly once in its volume (corrections apply per volume):
+- 3 unclosed `<section end=…/` tags (vols 21, 44, 45).  Corrections run BEFORE
+  the page-key check, so these alone unblock the three volumes;
+- 10 headwords transcribed without their bold (ANDREWS, FARADAY, HERBERT,
+  LAMBE ×2 — the biography and a cross-reference — LONG, REILLY, SMITH ×2,
+  ROSS);
+- vol 49 p. 310: four cross-reference entries (ROTHES ×3, ROTHESAY) that
+  Wikisource transcribed as headwords only — text supplied from the scan
+  (printed p. 304), read 2026-09-30;
+- vol 21 p. 433: a stray copy of GLENDOWER's headword above its own.
+
+**The engine section-tag change is DROPPED.**  Stopping the pattern at a page
+token would turn the next unclosed tag from a LOUD refusal (the page-key
+check) into a stray `<section end=…` rendered in an entry.  The refusal is the
+better guard; the fault is a correction.  So the only engine change Phase 2
+needs is `_title_span`'s `«B»SURNAME«/B», FORENAMES`.
+
+**The article span (`Corpus.article_pages`), volumes 1-70.**  Without it each
+volume's LAST entry swallowed the back matter — ANNE (vol 1) ended in the
+printer's colophon, WOODWARD and ZUYLESTEIN in the index, EYRE in the
+publisher's advertisements.  Derived from the text (first headword's page; the
+page where the last entry ends) and checked against every page after it: blank
+pages, then the volume INDEX (much of it unproofread OCR), and back matter.
+Reviewed by eye: vol 18 runs to p. 448 (FINAN, unsigned, continues onto it);
+vol 27's p. 437 is an unproofread duplicate of p. 429 bound at the back.
+
+**Known and accepted:** a single line of back matter sharing the last entry's
+page stays with it — `END OF THE SECOND VOLUME.` (vols 2, 7, 10, 11), an
+`ERRATUM IN VOL. XXXI.` note (vol 32).  A page span cannot cut mid-page.
+
+**Carried nowhere yet — front matter (Phase 4, `Corpus.ancillary`):** the
+prefatory notes; the 1901 supplement's memoir of George Smith (vol 64, 145k
+chars before its first entry); the 1927 supplement's memoir of Sidney Lee by
+C. H. Firth (vol 70); the lists of writers; vol 1's back-matter account of a
+dinner to George Smith.  All are the book's; none is an entry.
+
+**Volume 71, the Errata,** has no span and is not walked as articles; binding
+its 3,469 corrections to entries is its own step.
