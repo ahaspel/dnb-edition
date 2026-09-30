@@ -102,5 +102,19 @@
    "to": "<section begin=\"Glendower, Owen\" />",
    "why": "a stray copy of the headword above the entry's own; the page prints it once"
   }
+ ],
+ "9:12": [
+  {
+   "from": "{{sc}Will. Malm.}}",
+   "to": "{{sc|Will. Malm.}}",
+   "why": "template typo: '}' typed for '|' — the engine's slot parser crashed on it"
+  }
+ ],
+ "28:34": [
+  {
+   "from": "{{smaller block}[The exhaustive life of Surrey",
+   "to": "{{smaller block|[The exhaustive life of Surrey",
+   "why": "template typo: '}' typed for '|' — the engine's slot parser crashed on it"
+  }
  ]
 }

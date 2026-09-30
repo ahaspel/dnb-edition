@@ -5,20 +5,27 @@ p. 304 shows **ROTHSCHILD,** in heavy bold and LIONEL NATHAN in ordinary
 capitals — and Wikisource's `'''ROTHSCHILD''', LIONEL NATHAN {{sc|de}}` is
 faithful to that.  But a biographical dictionary's title is its subject's full
 name (decided 2026-09-30): the book's own volume indexes list "Rothschild,
-Lionel Nathan de", and a surname alone would title dozens of SMITHs alike.  So
-the heading runs on past the bold through the forenames — the markup travels
-with it, so the heading still renders as printed.
+Lionel Nathan de", and a surname alone would title dozens of SMITHs — or
+twelve ADAMs — alike.  So the heading runs on past the bold through the rest
+of the name; the markup travels with it, so it still renders as printed.
 
 This is the DNB's, not the engine's: EB1911 bolds the whole name, and what
 follows its bold (`MOUNTSTEPHEN, GEORGE STEPHEN,` **BARON**) is body.
 
-The run, after the bold: CAPITALS words (`SAMUEL`, `D'ARCY`, `D.D.`), and
-small-capitals infixes (`{{sc|Sir}}`, `{{sc|de}}`) — an infix only when a
-capitals word follows, so a trailing rank stays in the body (`ABOYNE,
-{{sc|Viscount}} and Earl of.`; `TUFTON, SACKVILLE, ninth Earl of Thanet`).  It
-counts only if it ends where a heading does: at the date or description `(`,
-a `[See …]`, a comma or a period, an author link's `]]` perhaps first.
-Measured 2026-09-30: completes 29,613 of 33,608 headings.
+THE COMMA LINE (decided 2026-09-30).  After the bold, the name runs through:
+  * CAPITALS words — forenames (`SAMUEL`, `D'ARCY`, `D.D.`);
+  * small capitals joined WITHOUT a comma — part of the name, as the index
+    gives it: `ANNE {{sc|of Bohemia}}`, `ADAM {{sc|the Carthusian}}`,
+    `LIONEL NATHAN {{sc|de}}`, `ADOLPHUS FREDERICK {{sc|Duke of Cambridge}}`;
+  * small capitals AFTER a comma only as an infix before a capitals word
+    (`GORDON, {{sc|Sir}} ROBERT`) — a trailing one is a rank, and body
+    (`SCOTT, WALTER, {{sc|Earl of Tarras}}`, `ABOYNE, {{sc|Viscount}} and …`);
+  * `or` before a capitals or small-capitals alternative
+    (`MAURICE or MORRIS`, `{{sc|Levita}} or {{sc|Diaconus}}`).
+Anything else — a lower-case word (`first Duke of Chandos`, `called Bata`),
+`(`, `[` — ends it, and the run counts only where a heading ends: at `(`, `[`,
+a comma or a period, an author link's `]]` perhaps first.  Being the DNB's own
+rule, it can be moved without touching any other book.
 """
 from __future__ import annotations
 
@@ -27,10 +34,10 @@ import re
 # Separators: spaces, one comma, or a single newline (a wrapped heading —
 # `McDONNELL, Sir ALEXANDER` / `(1794–1875)`; never a blank line).
 _SEP = re.compile(r"[ \t]*(?:,[ \t]*)?(?:\n(?![ \t]*\n)[ \t]*)?")
+_OR = re.compile(r"or[ \t]+")
 _WORD = re.compile(r"[^\s,;:(){}\[\]«»|]+")
 _SMALL_CAPS = re.compile(r"\{\{(?:sc|asc|small[\s\-]?caps?)\|[^{}|]*\}\}", re.I)
 _END = re.compile(r"\s*(?:\]\]\s*)?[(\[,.]")
-_PARTICLE = re.compile(r"(?:[ \t]+\{\{(?:sc|asc|small[\s\-]?caps?)\|[^{}|]*\}\})+", re.I)
 
 
 def _capitals(word: str) -> bool:
@@ -41,14 +48,24 @@ def _capitals(word: str) -> bool:
 
 def heading_end(opening: str, bold_end: int) -> int:
     """Where the heading whose bold run ends at `bold_end` really ends."""
-    committed = pos = bold_end
+    committed = pos = bold_end   # the end of the last CAPITALS word taken
+    closing = None               # the end of small capitals that may close the name
     while True:
-        at = _SEP.match(opening, pos).end()
+        sep = _SEP.match(opening, pos)
+        at = sep.end()
         if at == pos and pos != bold_end and not opening.startswith("{{", at):
             break                                   # tokens must be separated
+        comma = "," in sep.group(0)
+        alt = _OR.match(opening, at)
+        if alt:                                     # `MAURICE or MORRIS`
+            at = alt.end()
+            comma = False           # `, or` introduces an alternative, not a rank
         sc = _SMALL_CAPS.match(opening, at)
         if sc:
-            pos = sc.end()                          # provisional until a word follows
+            pos = sc.end()
+            # Joined without a comma, small capitals may close the name; after
+            # a comma they are an infix at most, kept only if a word follows.
+            closing = pos if not comma else None
             continue
         w = _WORD.match(opening, at)
         if not w or not _capitals(w.group(0)):
@@ -59,12 +76,9 @@ def heading_end(opening: str, bold_end: int) -> int:
         if word.endswith(".") and "." not in word[:-1]:
             word = word[:-1]
         committed = pos = at + len(word)
-    if committed == bold_end:
-        return bold_end
-    # A name's closing PARTICLE, in small capitals and joined by a space only —
-    # `LIONEL NATHAN {{sc|de}}`, as the index lists "Lionel Nathan de".  After
-    # a comma it is a rank (`WALTER, {{sc|Earl of Tarras}}`), and stays body.
-    particle = _PARTICLE.match(opening, committed)
-    if particle and _END.match(opening, particle.end()):
-        return particle.end()
-    return committed if _END.match(opening, committed) else bold_end
+        closing = None
+    if closing is not None and _END.match(opening, closing):
+        return closing
+    if committed != bold_end and _END.match(opening, committed):
+        return committed
+    return bold_end

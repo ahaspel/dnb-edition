@@ -67,3 +67,30 @@ def test_a_rank_after_a_comma_stays_in_the_body():
     span, body = title("«B»SCOTT«/B», WALTER, {{sc|Earl of Tarras}} (1644–1693), born")
     assert span == "«B»SCOTT«/B», WALTER"
     assert body.startswith("{{sc|Earl of Tarras}}")
+
+
+@pytest.mark.parametrize("opening, span", [
+    # small capitals joined WITHOUT a comma are the name (the comma line)
+    ("«B»ANNE«/B» {{sc|of Bohemia}} (1366–1394), first queen of Richard II",
+     "«B»ANNE«/B» {{sc|of Bohemia}}"),
+    ("«B»ADAM«/B» {{sc|the Carthusian}} («I»fl.«/I» 1340) is described",
+     "«B»ADAM«/B» {{sc|the Carthusian}}"),
+    ("«B»ADOLPHUS FREDERICK«/B» {{sc|Duke of Cambridge}} (1774–1850), the tenth",
+     "«B»ADOLPHUS FREDERICK«/B» {{sc|Duke of Cambridge}}"),
+    # `or` before an alternative continues it
+    ("«B»ABBOT«/B» {{sc|Sir}} MAURICE or MORRIS (1565–1642), an eminent merchant",
+     "«B»ABBOT«/B» {{sc|Sir}} MAURICE or MORRIS"),
+    ("«B»AGAS«/B» RADULPH or RALPH (1540?–1621), a land-surveyor",
+     "«B»AGAS«/B» RADULPH or RALPH"),
+    ("«B»ADALBERT«/B» {{sc|Levita}} or {{sc|Diaconus}} («I»fl.«/I» 700), an early",
+     "«B»ADALBERT«/B» {{sc|Levita}} or {{sc|Diaconus}}"),
+    # a lower-case description is body
+    ("«B»ADAM«/B» {{sc|Scotus}}, or {{sc|Anglicus}} («I»fl«/I». 1180), was",
+     "«B»ADAM«/B» {{sc|Scotus}}, or {{sc|Anglicus}}"),
+    ("«B»ÆLFRIC«/B» called {{sc|Bata}} (or the bat) («I»fl«/I». 1005), was",
+     "«B»ÆLFRIC«/B»"),
+    ("«B»ÆLFTHRYTH«/B» or in Latin ELFRIDA (945?–1000), was the daughter",
+     "«B»ÆLFTHRYTH«/B»"),
+])
+def test_the_comma_line(opening, span):
+    assert title(opening)[0] == span
