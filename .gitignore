@@ -21,3 +21,6 @@ data/images/
 Thumbs.db
 .vscode/
 .idea/
+
+# Logs — build runs (`nohup bash tools/build_all.sh > build_NAME.log`) and tools
+*.log
