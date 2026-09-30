@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Virtual env
+.venv/
+
+# Private: the database URL, with its password
+.env
+.claude/
+
+# Data — fetched and built, never committed
+data/raw/
+data/derived/
+data/images/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

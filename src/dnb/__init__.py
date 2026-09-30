@@ -1,7 +1,9 @@
 """The Dictionary of National Biography, as a book this engine builds.
 
-Moved out of the engine's corpora.py (wikikit step 4).  Selected with
-``WIKIKIT_CORPUS=dnb:DNB``, alongside its database URL.
+Moved out of the engine's corpora.py (wikikit step 4), and out of
+britannica-edition into this repository of its own.  Selected by this
+repository's ``book.env`` (``WIKIKIT_CORPUS=dnb:DNB``); the database URL is in
+its private ``.env``.
 """
 from __future__ import annotations
 
@@ -67,7 +69,8 @@ DNB = Corpus(
     scan_name=_dnb_scan,
     pages=_DNB_PAGES,
     raw_dir="dnb",
-    # Its own roots, so its outputs can never land on EB1911's.
-    derived_dir="data/dnb/derived",
-    images_dir="data/dnb/images",
+    # Under this repository's root — a book of its own, so no other book's
+    # outputs can share them.
+    derived_dir="data/derived",
+    images_dir="data/images",
 )
