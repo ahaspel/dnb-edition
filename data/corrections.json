@@ -116,5 +116,250 @@
    "to": "{{smaller block|[The exhaustive life of Surrey",
    "why": "template typo: '}' typed for '|' — the engine's slot parser crashed on it"
   }
+ ],
+ "8:171": [
+  {
+   "from": "{{sc|Ramusio}{}",
+   "to": "{{sc|Ramusio}}",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "8:298": [
+  {
+   "from": "{{sc|Raynald}.",
+   "to": "{{sc|Raynald}}.",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "12:320": [
+  {
+   "from": "{{sc|John},",
+   "to": "{{sc|John}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "14:13": [
+  {
+   "from": "{{sc|Danvers, Henry},",
+   "to": "{{sc|Danvers, Henry}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "14:249": [
+  {
+   "from": "{{sc|Strype},",
+   "to": "{{sc|Strype}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "17:65": [
+  {
+   "from": "{{sc|Knighton]},",
+   "to": "{{sc|Knighton}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "19:246": [
+  {
+   "from": "{{sc|Simeon of Durham},",
+   "to": "{{sc|Simeon of Durham}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "22:54": [
+  {
+   "from": "{{sc|John of Hexham},",
+   "to": "{{sc|John of Hexham}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "25:242": [
+  {
+   "from": "{{sc|Higden},",
+   "to": "{{sc|Higden}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "33:335": [
+  {
+   "from": "{{sc|Earls of}.",
+   "to": "{{sc|Earls of}}.",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "33:410": [
+  {
+   "from": "{{sc|Calderwood},",
+   "to": "{{sc|Calderwood}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "34:260": [
+  {
+   "from": "{{sc|Dr. Isaac Milner's} ",
+   "to": "{{sc|Dr. Isaac Milner's}} ",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "38:248": [
+  {
+   "from": "{{sc|Hayley},",
+   "to": "{{sc|Hayley}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "39:392": [
+  {
+   "from": "{{sc|Forbes},",
+   "to": "{{sc|Forbes}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "40:135": [
+  {
+   "from": "{{sc|of} ",
+   "to": "{{sc|of}} ",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "41:169": [
+  {
+   "from": "{{sc|Lord John Russell},",
+   "to": "{{sc|Lord John Russell}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "41:210": [
+  {
+   "from": "{{sc|Matt. Paris},",
+   "to": "{{sc|Matt. Paris}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "44:361": [
+  {
+   "from": "{{sc|Strype},",
+   "to": "{{sc|Strype}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "50:346": [
+  {
+   "from": "{{sc|Grattan},",
+   "to": "{{sc|Grattan}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "51:63": [
+  {
+   "from": "{{sc|Byron, George Gordon},",
+   "to": "{{sc|Byron, George Gordon}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "51:112": [
+  {
+   "from": "{{sc|Sadler, Sir Ralph}]",
+   "to": "{{sc|Sadler, Sir Ralph}}]",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "56:171": [
+  {
+   "from": "{{sc|Bale},",
+   "to": "{{sc|Bale}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "57:83": [
+  {
+   "from": "{{sc|Cobbett},",
+   "to": "{{sc|Cobbett}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "59:61": [
+  {
+   "from": "{{sc|Luttrell},",
+   "to": "{{sc|Luttrell}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "62:38": [
+  {
+   "from": "{{sc|Husband},",
+   "to": "{{sc|Husband}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "62:48": [
+  {
+   "from": "{{sc|Bacon},",
+   "to": "{{sc|Bacon}},",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "65:373": [
+  {
+   "from": "{{sc|Wakefield, Edward Gibbon}]",
+   "to": "{{sc|Wakefield, Edward Gibbon}}]",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  }
+ ],
+ "6:103": [
+  {
+   "from": "[[w:Guadalcanal|Gandalcanar}}",
+   "to": "[[w:Guadalcanal|Gandalcanar]]",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a link closed with template braces"
+  }
+ ],
+ "11:96": [
+  {
+   "from": "A.R.A. [[q. v.]",
+   "to": "A.R.A. [q. v.]",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a doubled bracket"
+  }
+ ],
+ "42:404": [
+  {
+   "from": "Gruffydd]] [[q. v.]",
+   "to": "Gruffydd]] [q. v.]",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a doubled bracket"
+  }
+ ],
+ "38:427": [
+  {
+   "from": "[[[q. v.]]]",
+   "to": "[q. v.]",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a tripled bracket"
+  }
+ ],
+ "17:247": [
+  {
+   "from": "|Sir C. W. Siemens [q. v.],",
+   "to": "|Sir C. W. Siemens]] [q. v.],",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a link missing its closing ]]"
+  }
+ ],
+ "69:622": [
+  {
+   "from": "|Frederick Richard Pickersgill [q. v. Suppl. I] and",
+   "to": "|Frederick Richard Pickersgill]] [q. v. Suppl. I] and",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a link missing its closing ]]"
+  }
+ ],
+ "16:305": [
+  {
+   "from": "[[See {{sc|Murray, William}}",
+   "to": "[See {{sc|Murray, William}}",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a doubled bracket"
+  }
+ ],
+ "26:171": [
+  {
+   "from": "[['''HERAULT''', JOHN",
+   "to": "'''HERAULT''', JOHN",
+   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a stray [[ before the headword (it also hid the entry's start)"
+  }
  ]
 }
