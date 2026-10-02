@@ -46,10 +46,17 @@ def test_the_dnb_names_its_article_detector():
     assert DNB.article_starts is article_starts
 
 
-def test_the_dnb_has_no_domain_yet():
+def test_the_dnb_lives_under_a_path_of_its_host():
+    """reference.aaronhaspel.com/dnb (user, 2026-10-02): every address the
+    engine writes for this book starts with /dnb."""
+    assert DNB.need("site") == "https://reference.aaronhaspel.com/dnb"
+    assert DNB.root == "/dnb"
+
+
+def test_the_dnb_has_no_slug_yet():
     """An absent name must fail, never print 'None' into a published file."""
     with pytest.raises(LookupError):
-        DNB.need("site")
+        DNB.need("slug")
 
 
 def test_every_file_the_dnb_declares_exists():

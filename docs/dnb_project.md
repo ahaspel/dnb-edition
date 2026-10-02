@@ -449,3 +449,34 @@ by a space is the name's (`LIONEL NATHAN {{sc|de}}`); a rank after a comma is
 body (`SCOTT, WALTER, {{sc|Earl of Tarras}}`, `TUFTON, SACKVILLE, ninth Earl of
 Thanet`).  Measured through the engine: completes **30,407 of 33,608**
 headings, 788 of them ending in a particle.
+
+# Where the DNB lives (decided 2026-10-02)
+
+**`https://reference.aaronhaspel.com/dnb`** — the site, its data and its
+search all under `/dnb/`, as part of aaronhaspel.com (already a multi-domain
+WordPress site; routing `/dnb/` to the static files is a deploy question for
+Phase 5).  This settles the plan's open decision 2, "Domain".
+
+Consequence for the engine: a site can live under a PATH, not only at a
+domain's root.  The profile's `site` is the book's absolute URL; its path
+(`/dnb`, empty for britannica11.org) prefixes every root-relative address the
+site uses — pages, scripts, exported article and image links, the search
+address — so EB1911's addresses stay exactly as they are.  Locally the DNB is
+served at `localhost:8001/dnb/`, the production URL space as on 8000 for
+EB1911.  The search index name becomes a profile value too (a shared host needs
+one index per book).
+
+Site names: "Dictionary of National Biography", edition label "1885–1900",
+monogram "DNB".
+
+Built (2026-10-02): `Corpus.root` in the engine; `@@root@@` in the engine's
+pages; `site_url` / `images_url` in the render; the server moved into the
+engine as `wikikit.site.serve`.  The book's own pages (`site/`: home,
+ancillary, download, topics, favicon) are placeholders.  Run locally from this
+repository's root:
+
+    uv run python -m wikikit.site.serve 8001      # http://localhost:8001/dnb/
+
+Still empty, and each needs its real value before a deploy: `search_key`,
+`analytics_code`, `volume_scans_url`.  Search has no `dnb` index yet, so the
+search box finds nothing locally.

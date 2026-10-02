@@ -113,4 +113,19 @@ DNB = Corpus(
     # outputs can share them.
     derived_dir="data/derived",
     images_dir="data/images",
+    # The site: under a path of the author's own host, so every address the
+    # engine writes starts with /dnb (`Corpus.root`).
+    site="https://reference.aaronhaspel.com/dnb",
+    work_name="Dictionary of National Biography",
+    edition_label="1885–1900",
+    monogram="DNB",
+    contributor_example="Lee",
+    site_dir="site",
+    search_index="dnb",
+    # Not yet: no search key, no analytics site and no volume-scan address.
+    # Empty, not absent, so the local preview assembles; each needs its real
+    # value before the DNB is deployed.
+    search_key="",
+    analytics_code="",
+    volume_scans_url="",
 )
