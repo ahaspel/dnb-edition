@@ -1,26 +1,5 @@
 {
  "_doc": "Source corrections for the DNB's Wikisource transcription, applied per VOLUME to the joined raw source before any other processing (wikikit.corrections).  Keys are 'vol:page' — the page is where a human finds the fault.  Transcription faults only: every from-text matches exactly once in its volume.  Census of 2026-09-30, docs/dnb_project.md.",
- "21:115": [
-  {
-   "from": "<section end=Geffrey, Robert/<noinclude>",
-   "to": "<section end=Geffrey, Robert/><noinclude>",
-   "why": "section-end tag missing its '>': the engine's section-tag pattern ran across the page break to the next '>' and the page-key check refused the volume"
-  }
- ],
- "44:165": [
-  {
-   "from": "<section end=Peard, John Whitehead/<noinclude>",
-   "to": "<section end=Peard, John Whitehead/><noinclude>",
-   "why": "section-end tag missing its '>': the engine's section-tag pattern ran across the page break to the next '>' and the page-key check refused the volume"
-  }
- ],
- "45:222": [
-  {
-   "from": "<section end=Phillips, Thomas (1635?-1693)/<noinclude>",
-   "to": "<section end=Phillips, Thomas (1635?-1693)/><noinclude>",
-   "why": "section-end tag missing its '>': the engine's section-tag pattern ran across the page break to the next '>' and the page-key check refused the volume"
-  }
- ],
  "1:419": [
   {
    "from": "<section begin=Andrews, Eusebius/>ANDREWS, EUSEBIUS",
