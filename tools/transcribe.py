@@ -44,6 +44,9 @@ def main() -> int:
     ap.add_argument("--wait", action="store_true")
     ap.add_argument("--columns", type=int, default=None,
                     help="how many columns the pages print, where the ink misleads the gutter finder (a list of writers: 2)")
+    ap.add_argument("--replaces", default=None, metavar="REASON",
+                    help="the fetched pages were found bad as data, proofread or not: why "
+                         "(recorded; the transcription then stands in for them)")
     a = ap.parse_args()
     todo = []
     for page in a.pages:
@@ -54,7 +57,7 @@ def main() -> int:
 
     if a.batch:
         batch.add_pages([(a.volume, p, scan_url(a.volume, p)) for p in todo], scan,
-                        n_columns=a.columns)
+                        n_columns=a.columns, replaces=a.replaces)
         if a.wait:
             batch.run_until_done(scan)
         else:
@@ -64,7 +67,7 @@ def main() -> int:
     for page in todo:
         img = scan(a.volume, page)
         payload = supplied.transcribe_page(img, a.volume, page, scan_url(a.volume, page),
-                                           n_columns=a.columns)
+                                           n_columns=a.columns, replaces=a.replaces)
         path = supplied.write(payload)
         figs = supplied.materialize_figures(payload, img)
         print(f"{report(payload, figs)} -> {path}", flush=True)

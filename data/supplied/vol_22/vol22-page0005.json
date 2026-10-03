@@ -1,0 +1,120 @@
+{
+ "volume": 22,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_22.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_22.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 793,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     261,
+     355,
+     1856,
+     648
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     261,
+     648,
+     1856,
+     785
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     261,
+     785,
+     1046,
+     1854
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     261,
+     1854,
+     1046,
+     2713
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1046,
+     785,
+     1856,
+     1853
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1046,
+     1853,
+     1856,
+     2713
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "¶\n{{c|IN THE TWENTY-SECOND VOLUME.}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nW. B-e. . . . William Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nW. G. B. . . . W. G. Black.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.",
+   "c1s2": "¶\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.\n\nJ. B-y. . . . James Burnley.\n\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nA. D. . . . Austin Dobson.",
+   "c2s1": "¶\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse.\n\nR. E. G. . . . R. E. Graves.\n\nR. P. G. . . . The Rev. R. P. Graves.\n\nJ. M. G. . . . J. M. Gray.\n\nJ. C. H. . . . J. Cuthbert Hadden.",
+   "c2s2": "¶\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H-r. . . . The Rev. Richard Hooper.\n\nT. C. H. . . . Sir Theodore C. Hope, K.C.S.I.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nH. K. . . . Colonel Knollys, R.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . Sidney Lee."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5127,
+    "output_tokens": 1634,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7014
+   }
+  },
+  "replaces": "proofread list of writers found bad as data (2026-10-03): two rows to a line with leaders missing; the list reader pairs initials with the wrong names"
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\n{{c|IN THE TWENTY-SECOND VOLUME.}}\n\nJ. G. A. . . . J. G. Alger.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nW. B-e. . . . William Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nW. G. B. . . . W. G. Black.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.\n\nJ. B-y. . . . James Burnley.\n\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nA. D. . . . Austin Dobson.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse.\n\nR. E. G. . . . R. E. Graves.\n\nR. P. G. . . . The Rev. R. P. Graves.\n\nJ. M. G. . . . J. M. Gray.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H-r. . . . The Rev. Richard Hooper.\n\nT. C. H. . . . Sir Theodore C. Hope, K.C.S.I.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nH. K. . . . Colonel Knollys, R.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . Sidney Lee.<noinclude><references/></noinclude>"
+}
