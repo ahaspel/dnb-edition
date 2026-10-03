@@ -74,6 +74,8 @@ def flatten(text: str) -> list[str]:
     """A list page as lines of "INITIALS . . NAME" — markup, cells and wrappers
     flattened the same way for every shape."""
     t = _NOINC.sub("\n", text)
+    # spacing templates are space, not text: {{gap|1em}} unwrapped would read "1em"
+    t = re.sub(r"\{\{\s*(?:gap|em|nop|nbsp|dhr|rule)\b[^{}]*\}\}", " ", t, flags=re.I)
     t = _LINK.sub(lambda m: m.group(1) if m.group(1) is not None else m.group(2), t)
     for _ in range(4):                                    # {{sc|x}}, {{left|x}} -> x
         t = _TEMPLATE.sub(lambda m: m.group(2), t)

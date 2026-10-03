@@ -90,7 +90,7 @@ def main() -> int:
         links = _LINKED.findall(raw)
         if len(links) == 1:
             author, printed = links[0]
-            table[name] = {"printed": printed.strip(), "author": author.strip(), "raw": raw}
+            table[name] = {"printed": _TAGS.sub("", printed).strip(), "author": author.strip(), "raw": raw}
         else:
             text = _TAGS.sub("", raw).strip()
             table[name] = {"printed": text, "author": None, "raw": raw}

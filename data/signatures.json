@@ -25,7 +25,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Alexander Buchan|A. B.]]</p>"
  },
  "AB-l": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. B-l.</span>",
+  "printed": "A. B-l.",
   "author": "Augustine Birrell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Augustine Birrell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. B-l.</span>]]</p>"
  },
@@ -75,7 +75,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Arthur Compton-Rickett|A. C-R.]]</p>"
  },
  "AC-k": {
-  "printed": "A. C.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">k.</span>",
+  "printed": "A. C.-k.",
   "author": "Andrew Clark",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Andrew Clark|A. C.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">k.</span>]]</p>"
  },
@@ -180,22 +180,22 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Alexander Gordon (1841-1931)|A. G.]]</p>"
  },
  "AG-N": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. G-n.</span>",
+  "printed": "A. G-n.",
   "author": "Alfred Goodwin",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Alfred Goodwin|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. G-n.</span>]]</p>"
  },
  "AG-e": {
-  "printed": "A. G.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>",
+  "printed": "A. G.-e.",
   "author": "Archibald Geikie",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Archibald Geikie|A. G.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>]]</p>"
  },
  "AG-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. G-n.</span>",
+  "printed": "A. G-n.",
   "author": "Alfred Goodwin",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Alfred Goodwin|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. G-n.</span>]]</p>"
  },
  "AG-t": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. G-t.</span>",
+  "printed": "A. G-t.",
   "author": "Anne Gilchrist",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Anne Gilchrist|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. G-t.</span>]]</p>"
  },
@@ -220,17 +220,17 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Augustus Hughes-Hughes|A. H.-H.]]</p>"
  },
  "AH-e": {
-  "printed": "A. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>",
+  "printed": "A. H.-e.",
   "author": "Albert Hartshorne",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Albert Hartshorne|A. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>]]</p>"
  },
  "AH-n": {
-  "printed": "A. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>",
+  "printed": "A. H.-n.",
   "author": "Arthur Harden",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Arthur Harden|A. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>]]</p>"
  },
  "AH-s": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. H-s</span>",
+  "printed": "A. H-s",
   "author": "Arthur Hughes",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Arthur Hughes|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. H-s</span>]]</p>"
  },
@@ -240,7 +240,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Arthur Henry Bullen|A. H. B.]]</p>"
  },
  "AHB-y": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. H. B-y</span>",
+  "printed": "A. H. B-y",
   "author": "Augustus Henry Beesly",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Augustus Henry Beesly|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. H. B-y</span>]]</p>"
  },
@@ -385,12 +385,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Arthur Miller|A. M.]]</p>"
  },
  "AM-e": {
-  "printed": "A. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>",
+  "printed": "A. M.-e.",
   "author": "Arthur Henry Mee",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Arthur Henry Mee|A. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>]]</p>"
  },
  "AM-l Agnes": {
-  "printed": "A. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l.</span>",
+  "printed": "A. M.-l.",
   "author": "Agnes Macdonell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Agnes Macdonell|A. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l.</span>]]</p>"
  },
@@ -405,7 +405,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Annie Matheson|A. M-n.]]</p>"
  },
  "AM-r": {
-  "printed": "A. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M.-r.</span>",
+  "printed": "A. M.-r.",
   "author": "Alfred Milner",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Alfred Milner|A. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M.-r.</span>]]</p>"
  },
@@ -445,7 +445,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Albert Nicholson|A. N.]]</p>"
  },
  "AN-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. N-n.</span>",
+  "printed": "A. N-n.",
   "author": "Alfred Newton",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Alfred Newton|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. N-n.</span>]]</p>"
  },
@@ -540,7 +540,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Augustus Samuel Bolton|A. S. B.]]</p>"
  },
  "ASB-l": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. S. B-l</span>",
+  "printed": "A. S. B-l",
   "author": "Algernon Sidney Bicknell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Algernon Sidney Bicknell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">A. S. B-l</span>]]</p>"
  },
@@ -575,7 +575,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Arthur Thomas Myers|A. T. M.]]</p>"
  },
  "ATM-n": {
-  "printed": "A. T. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>",
+  "printed": "A. T. M.-n.",
   "author": "Alfred Trice Martin",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Alfred Trice Martin|A. T. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>]]</p>"
  },
@@ -800,7 +800,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Campbell Dodgson|C. D.]]</p>"
  },
  "CD-n": {
-  "printed": "C. D.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n</span>.",
+  "printed": "C. D.-n.",
   "author": "Charles Dalton",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles Dalton|C. D.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n</span>.]]</p>"
  },
@@ -980,7 +980,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles Lethbridge Kingsford|C. L. K.]]</p>"
  },
  "CLlM": {
-  "printed": "C. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">Ll.</span> M.",
+  "printed": "C. Ll. M.",
   "author": "C. Lloyd Morgan",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:C. Lloyd Morgan|C. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">Ll.</span> M.]]</p>"
  },
@@ -1025,7 +1025,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles Platts|C. P.]]</p>"
  },
  "CP-h": {
-  "printed": "C. P.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">h.</span>",
+  "printed": "C. P.-h.",
   "author": "Charles Woodbyne Parish",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles Woodbyne Parish|C. P.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">h.</span>]]</p>"
  },
@@ -1100,7 +1100,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Cornelius Walford|C. W.]]</p>"
  },
  "CW Welch": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">C. W.</span>",
+  "printed": "C. W.",
   "author": "Charles Welch",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles Welch|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">C. W.</span>]]</p>"
  },
@@ -1110,12 +1110,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles Welsh|C. W.]]</p>"
  },
  "CW Whibley": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">C. W.</span>",
+  "printed": "C. W.",
   "author": "Charles Whibley",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles Whibley|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">C. W.</span>]]</p>"
  },
  "CW-h": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">C. W-h.</span>",
+  "printed": "C. W-h.",
   "author": "Charles Welch",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles Welch|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">C. W-h.</span>]]</p>"
  },
@@ -1135,7 +1135,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Charles William Sutton|C. W. S.]]</p>"
  },
  "CofK": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">C. of K.</span>",
+  "printed": "C. of K.",
   "author": "George Nathaniel Curzon",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:George Nathaniel Curzon|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">C. of K.</span>]]</p>"
  },
@@ -1185,7 +1185,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:David Hannay|D. H.]]</p>"
  },
  "DH-l": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">D. H-l.</span>",
+  "printed": "D. H-l.",
   "author": "Daniel Hipwell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Daniel Hipwell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">D. H-l.</span>]]</p>"
  },
@@ -1215,7 +1215,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Daniel Lleufer Thomas|D. L. T.]]</p>"
  },
  "DLlT": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">D. Ll. T.</span>",
+  "printed": "D. Ll. T.",
   "author": "Daniel Lleufer Thomas",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Daniel Lleufer Thomas|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">D. Ll. T.</span>]]</p>"
  },
@@ -1345,22 +1345,22 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Ernest Clarke (1856-1923)|E. C.-E.]]</p>"
  },
  "EC-N": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">E. C.-n.</span>",
+  "printed": "E. C.-n.",
   "author": "Edwin Cannan",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edwin Cannan|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">E. C.-n.</span>]]</p>"
  },
  "EC-d": {
-  "printed": "E. C.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">d.</span>",
+  "printed": "E. C.-d.",
   "author": "Edward Caird",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edward Caird|E. C.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">d.</span>]]</p>"
  },
  "EC-e": {
-  "printed": "E. C.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e</span>.",
+  "printed": "E. C.-e.",
   "author": "Ernest Clarke (1856-1923)",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Ernest Clarke (1856-1923)|E. C.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e</span>.]]</p>"
  },
  "EC-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">E. C-n.</span>",
+  "printed": "E. C-n.",
   "author": "Edwin Cannan",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edwin Cannan|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">E. C-n.</span>]]</p>"
  },
@@ -1405,7 +1405,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edmond George Fitzmaurice|E. F.]]</p>"
  },
  "EF-Y": {
-  "printed": "E. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">y</span>.",
+  "printed": "E. F.-y.",
   "author": "Edward Fry",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edward Fry|E. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">y</span>.]]</p>"
  },
@@ -1450,7 +1450,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edmund William Gosse|E. G-e.]]</p>"
  },
  "EG-m": {
-  "printed": "E. G-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">m</span>.",
+  "printed": "E. G-m.",
   "author": "Eric Graham",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Eric Graham|E. G-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">m</span>.]]</p>"
  },
@@ -1560,7 +1560,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edward Moorhouse|E. M.]]</p>"
  },
  "EM-l": {
-  "printed": "E. M-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l</span>.",
+  "printed": "E. M-l.",
   "author": "Everard Meynell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Everard Meynell|E. M-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l</span>.]]</p>"
  },
@@ -1595,7 +1595,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edward Maunde Thompson|E. M. T.]]</p>"
  },
  "EMT-d": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">E.M.T-d.</span>",
+  "printed": "E.M.T-d.",
   "author": "Elizabeth Marion Todd",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Elizabeth Marion Todd|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">E.M.T-d.</span>]]</p>"
  },
@@ -1755,7 +1755,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Frances Bushby|F. B.]]</p>"
  },
  "FB-l": {
-  "printed": "F. B.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l</span>.",
+  "printed": "F. B.-l.",
   "author": "Frederick Joseph Bramwell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Frederick Joseph Bramwell|F. B.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l</span>.]]</p>"
  },
@@ -1895,7 +1895,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Francis Lawrance Bickley|F. L. B.]]</p>"
  },
  "FLlG": {
-  "printed": "F. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">Ll</span>. G.",
+  "printed": "F. Ll. G.",
   "author": "Francis Llewellyn Griffith",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Francis Llewellyn Griffith|F. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">Ll</span>. G.]]</p>"
  },
@@ -1950,7 +1950,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Francis Sanders|F. S.]]</p>"
  },
  "FS-r": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">F. S-r.</span>",
+  "printed": "F. S-r.",
   "author": "Francis Storr",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Francis Storr|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">F. S-r.</span>]]</p>"
  },
@@ -2000,12 +2000,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Francis Watt|F. W.-T.]]</p>"
  },
  "FW-n": {
-  "printed": "F. W.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n</span>.",
+  "printed": "F. W.-n.",
   "author": "Foster Watson",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Foster Watson|F. W.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n</span>.]]</p>"
  },
  "FW-t": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">F. W-t.</span>",
+  "printed": "F. W-t.",
   "author": "Francis Watt",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Francis Watt|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">F. W-t.</span>]]</p>"
  },
@@ -2025,7 +2025,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Frederick William Gamble|F. W. G.]]</p>"
  },
  "FWG-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">F. W. G-n.</span>",
+  "printed": "F. W. G-n.",
   "author": "Frank William Gibson",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Frank William Gibson|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">F. W. G-n.</span>]]</p>"
  },
@@ -2075,7 +2075,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Grant Allen|G. A.]]</p>"
  },
  "GA-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. A-n.</span>",
+  "printed": "G. A-n.",
   "author": "George Aitchison",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:George Aitchison|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. A-n.</span>]]</p>"
  },
@@ -2290,7 +2290,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:George Knottesford Fortescue|G. K. F.]]</p>"
  },
  "GLeGN": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. Le G. N.</span>",
+  "printed": "G. Le G. N.",
   "author": "Gerald le Grys Norgate",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Gerald le Grys Norgate|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. Le G. N.</span>]]</p>"
  },
@@ -2325,7 +2325,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:George Paul Macdonell|G. P. M.]]</p>"
  },
  "GPM-y": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. P. M-y.</span>",
+  "printed": "G. P. M-y.",
   "author": "Gerald Patrick Moriarty",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Gerald Patrick Moriarty|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. P. M-y.</span>]]</p>"
  },
@@ -2350,7 +2350,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:George Smith (1833-1919)|G. S.]]</p>"
  },
  "GS-h": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. S-h.</span>",
+  "printed": "G. S-h.",
   "author": "George Stronach",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:George Stronach|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. S-h.</span>]]</p>"
  },
@@ -2500,7 +2500,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Broadbent|H. B.]]</p>"
  },
  "HB-E": {
-  "printed": "H. B.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>",
+  "printed": "H. B.-e.",
   "author": "Henry Bruce",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Bruce|H. B.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>]]</p>"
  },
@@ -2510,12 +2510,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Edward Harold Begbie|H. B-e.]]</p>"
  },
  "HB-e Beveridge": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. B-e.</span>",
+  "printed": "H. B-e.",
   "author": "Henry Beveridge (1837-1929)",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Beveridge (1837-1929)|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. B-e.</span>]]</p>"
  },
  "HB-r": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. B-r.</span>",
+  "printed": "H. B-r.",
   "author": "Horatius Bonar",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Horatius Bonar|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. B-r.</span>]]</p>"
  },
@@ -2685,7 +2685,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Hubert Hall|H. H.]]</p>"
  },
  "HH-s": {
-  "printed": "H. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">s.</span>",
+  "printed": "H. H.-s.",
   "author": "Henry Higgs",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Higgs|H. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">s.</span>]]</p>"
  },
@@ -2745,7 +2745,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Louis|H. L.]]</p>"
  },
  "HL-b": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. L-b</span>",
+  "printed": "H. L-b",
   "author": "Horace Lamb",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Horace Lamb|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. L-b</span>]]</p>"
  },
@@ -2785,7 +2785,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Morse Stephens|H. M. S.]]</p>"
  },
  "HMS-r": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. M. S-r.</span>",
+  "printed": "H. M. S-r.",
   "author": "Henry Maxwell Spooner",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Maxwell Spooner|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. M. S-r.</span>]]</p>"
  },
@@ -2830,7 +2830,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Herbert Rix|H. R.]]</p>"
  },
  "HR-l": {
-  "printed": "H. R.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l.</span>",
+  "printed": "H. R.-l.",
   "author": "Hastings Rashdall",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Hastings Rashdall|H. R.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l.</span>]]</p>"
  },
@@ -2865,7 +2865,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Herbert Sidebotham|H. S.]]</p>"
  },
  "HS Stephen": {
-  "printed": "H. S.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>",
+  "printed": "H. S.-n.",
   "author": "Herbert Stephen",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Herbert Stephen|H. S.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>]]</p>"
  },
@@ -2880,7 +2880,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Scott-Holland|H. S.-H.]]</p>"
  },
  "HS-n": {
-  "printed": "H. S.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>",
+  "printed": "H. S.-n.",
   "author": "Herbert Stephen",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Herbert Stephen|H. S.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>]]</p>"
  },
@@ -2995,7 +2995,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Herbert Wrigley Wilson|H. W. W.]]</p>"
  },
  "HleS": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. le S.</span>",
+  "printed": "H. le S.",
   "author": "Hamon le Strange",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Hamon le Strange|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H. le S.</span>]]</p>"
  },
@@ -3030,7 +3030,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Ashton|J. A.]]</p>"
  },
  "JA-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. A-n.</span>",
+  "printed": "J. A-n.",
   "author": "John Anderson",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Anderson|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. A-n.</span>]]</p>"
  },
@@ -3080,7 +3080,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Alexander Herbert|J. A. H.]]</p>"
  },
  "JAH-t": {
-  "printed": "J. A. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H-t.</span>",
+  "printed": "J. A. H-t.",
   "author": "John Alexander Herbert",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Alexander Herbert|J. A. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">H-t.</span>]]</p>"
  },
@@ -3125,12 +3125,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Burnley|J. B.-Y.]]</p>"
  },
  "JB-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. B-n.</span>",
+  "printed": "J. B-n.",
   "author": "John Brown (1830-1922)",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Brown (1830-1922)|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. B-n.</span>]]</p>"
  },
  "JB-y": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. B-y.</span>",
+  "printed": "J. B-y.",
   "author": "James Burnley",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Burnley|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. B-y.</span>]]</p>"
  },
@@ -3140,7 +3140,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Beresford Atlay|J. B. A.]]</p>"
  },
  "JBA-s": {
-  "printed": "J. B. A-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">s</span>.",
+  "printed": "J. B. A-s.",
   "author": "John Black Atkins",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Black Atkins|J. B. A-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">s</span>.]]</p>"
  },
@@ -3195,7 +3195,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Cranstoun|J. C.]]</p>"
  },
  "JC-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. C-n.</span>",
+  "printed": "J. C-n.",
   "author": "James Cranstoun",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Cranstoun|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. C-n.</span>]]</p>"
  },
@@ -3235,7 +3235,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Charles Mathew|J. C. M.]]</p>"
  },
  "JCM-l": {
-  "printed": "J. C. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l.</span>",
+  "printed": "J. C. M.-l.",
   "author": "John Cotter Macdonnell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Cotter Macdonnell|J. C. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">l.</span>]]</p>"
  },
@@ -3250,12 +3250,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Dixon|J. D.]]</p>"
  },
  "JD-e": {
-  "printed": "J. D.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>",
+  "printed": "J. D.-e.",
   "author": "James Dredge",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Dredge|J. D.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>]]</p>"
  },
  "JD-s": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. D-s.</span>",
+  "printed": "J. D-s.",
   "author": "James Dallas",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Dallas|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. D-s.</span>]]</p>"
  },
@@ -3315,12 +3315,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Fitzmaurice-Kelly|J. F-K.]]</p>"
  },
  "JF-n": {
-  "printed": "J. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>",
+  "printed": "J. F.-n.",
   "author": "John Ferguson",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Ferguson|J. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n.</span>]]</p>"
  },
  "JF-y": {
-  "printed": "J. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">y.</span>",
+  "printed": "J. F.-y.",
   "author": "John Findlay",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Findlay|J. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">y.</span>]]</p>"
  },
@@ -3350,7 +3350,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Gainsborough Fotheringham|J. G. F.]]</p>"
  },
  "JGF-h": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. G. F-h.</span>",
+  "printed": "J. G. F-h.",
   "author": "Joshua Girling Fitch",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Joshua Girling Fitch|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. G. F-h.</span>]]</p>"
  },
@@ -3385,7 +3385,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Hutchinson|J. H.]]</p>"
  },
  "JH-r": {
-  "printed": "J. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">r.</span>",
+  "printed": "J. H.-r.",
   "author": "James Hooper",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Hooper|J. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">r.</span>]]</p>"
  },
@@ -3395,7 +3395,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Hartley Ashworth|J. H. A.]]</p>"
  },
  "JHB": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">John Ossory.</span>",
+  "printed": "John Ossory.",
   "author": "John Henry Bernard",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Henry Bernard |<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">John Ossory.</span>]]</p>"
  },
@@ -3475,7 +3475,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Joseph Knight|J. K.]]</p>"
  },
  "JK-y": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. K-y.</span>",
+  "printed": "J. K-y.",
   "author": "James Kennedy (1842-1925)",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Kennedy (1842-1925)|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. K-y.</span>]]</p>"
  },
@@ -3525,7 +3525,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Leigh Strachan-Davidson|J. L. S.-D.]]</p>"
  },
  "JLlD": {
-  "printed": "J. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">Ll.</span> D.",
+  "printed": "J. Ll. D.",
   "author": "John Llewelyn Davies",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Llewelyn Davies|J. <span class=\"smallcaps\"  style=\"font-variant:small-caps;\">Ll.</span> D.]]</p>"
  },
@@ -3545,12 +3545,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Mew|J. M.]]</p>"
  },
  "JM-l": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. M-l.</span>",
+  "printed": "J. M-l.",
   "author": "John Macdonell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Macdonell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. M-l.</span>]]</p>"
  },
  "JM-n": {
-  "printed": "J. M-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n</span>.",
+  "printed": "J. M-n.",
   "author": "James Mackinnon",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Mackinnon|J. M-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n</span>.]]</p>"
  },
@@ -3560,7 +3560,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Marchant|J. M-t.]]</p>"
  },
  "JM-y": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. M-y.</span>",
+  "printed": "J. M-y.",
   "author": "John Morley",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Morley|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. M-y.</span>]]</p>"
  },
@@ -3760,17 +3760,17 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Taylor (1859-1946)|J. T.]]</p>"
  },
  "JT-T": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. T-T.</span>",
+  "printed": "J. T-T.",
   "author": "James Tait",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Tait|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. T-T.</span>]]</p>"
  },
  "JT-l": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. T-l.</span>",
+  "printed": "J. T-l.",
   "author": "John Tyndall",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Tyndall|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. T-l.</span>]]</p>"
  },
  "JT-t": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. T-t.</span>",
+  "printed": "J. T-t.",
   "author": "James Tait",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Tait|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. T-t.</span>]]</p>"
  },
@@ -3815,7 +3815,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Westby Gibson|J. W.-G.]]</p>"
  },
  "JW-s": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. W-s.</span>",
+  "printed": "J. W-s.",
   "author": "James Williams (1851-1913)",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:James Williams (1851-1913)|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. W-s.</span>]]</p>"
  },
@@ -3840,7 +3840,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Willis Clark|J. W. C.-K.]]</p>"
  },
  "JWC-k": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. W. C-k.</span>",
+  "printed": "J. W. C-k.",
   "author": "John Willis Clark",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:John Willis Clark|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">J. W. C-k.</span>]]</p>"
  },
@@ -3910,7 +3910,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Laurence Binyon|L. B.]]</p>"
  },
  "LB-e": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">L. B-e.</span>",
+  "printed": "L. B-e.",
   "author": "Lionel Smith Beale",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Lionel Smith Beale|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">L. B-e.</span>]]</p>"
  },
@@ -4005,7 +4005,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Leslie Stephen|L. S.]]</p>"
  },
  "LS-t": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">L. S-t.</span>",
+  "printed": "L. S-t.",
   "author": "Lewis Sergeant",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Lewis Sergeant|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">L. S-t.</span>]]</p>"
  },
@@ -4050,12 +4050,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Montagu Burrows|M. B.]]</p>"
  },
  "MB-l": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M. B-l.</span>",
+  "printed": "M. B-l.",
   "author": "Henry Thomas Mackenzie Bell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Henry Thomas Mackenzie Bell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M. B-l.</span>]]</p>"
  },
  "MB-s": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M. B-s.</span>",
+  "printed": "M. B-s.",
   "author": "Montagu Burrows",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Montagu Burrows|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M. B-s.</span>]]</p>"
  },
@@ -4075,7 +4075,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Myra Curtis|M. C.]]</p>"
  },
  "MC-y": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M. C-y.</span>",
+  "printed": "M. C-y.",
   "author": "Robert Miller Christy",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Robert Miller Christy|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M. C-y.</span>]]</p>"
  },
@@ -4100,7 +4100,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Michael Friedländer|M. F.]]</p>"
  },
  "MF-r": {
-  "printed": "M. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">r.</span>",
+  "printed": "M. F.-r.",
   "author": "Michael Friedländer",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Michael Friedländer|M. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">r.</span>]]</p>"
  },
@@ -4155,7 +4155,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Margaret Maria Verney|M. M. V.]]</p>"
  },
  "MMacD": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M. MacD.</span>",
+  "printed": "M. MacD.",
   "author": "Michael MacDonagh",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Michael MacDonagh|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">M. MacD.</span>]]</p>"
  },
@@ -4215,7 +4215,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Norman MacColl|N. MacC.]]</p>"
  },
  "NMcC": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">N. McC.</span>",
+  "printed": "N. McC.",
   "author": "Norman MacColl",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Norman MacColl|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">N. McC.</span>]]</p>"
  },
@@ -4245,7 +4245,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Oscar Browning|O. B.]]</p>"
  },
  "OB-t": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">O. B-t.</span>",
+  "printed": "O. B-t.",
   "author": "Octavian Blewitt",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Octavian Blewitt|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">O. B-t.</span>]]</p>"
  },
@@ -4450,7 +4450,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Robert Bridges|R. B.]]</p>"
  },
  "RB-L": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. B-l.</span>",
+  "printed": "R. B-l.",
   "author": "Richard Bagwell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Richard Bagwell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. B-l.</span>]]</p>"
  },
@@ -4460,12 +4460,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Robert Boyle (critic)|R. B.-e.]]</p>"
  },
  "RB-l": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. B-l.</span>",
+  "printed": "R. B-l.",
   "author": "Richard Bagwell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Richard Bagwell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. B-l.</span>]]</p>"
  },
  "RB-s": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. B-s.</span>",
+  "printed": "R. B-s.",
   "author": "Robert Bowes",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Robert Bowes|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. B-s.</span>]]</p>"
  },
@@ -4575,12 +4575,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Robert MacKenzie Holden|R. H.]]</p>"
  },
  "RH-r": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. H-r.</span>",
+  "printed": "R. H-r.",
   "author": "Richard Hooper",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Richard Hooper|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. H-r.</span>]]</p>"
  },
  "RH-t": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. H-t.</span>",
+  "printed": "R. H-t.",
   "author": "Robert Hunt",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Robert Hunt|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">R. H-t.</span>]]</p>"
  },
@@ -4840,7 +4840,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Sidney Colvin|S. C.]]</p>"
  },
  "SC-m": {
-  "printed": "S. C.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">m</span>",
+  "printed": "S. C.-m",
   "author": "Samuel Cheetham",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Samuel Cheetham|S. C.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">m</span>]]</p>"
  },
@@ -4985,12 +4985,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Stephen Edward Wheeler|S. W.]]</p>"
  },
  "SW-e": {
-  "printed": "S. W.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>",
+  "printed": "S. W.-e.",
   "author": "Spencer Walpole",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Spencer Walpole|S. W.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>]]</p>"
  },
  "SW-n": {
-  "printed": "S. W-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n</span>.",
+  "printed": "S. W-n.",
   "author": "Sarah Wilson",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Sarah Wilson|S. W-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">n</span>.]]</p>"
  },
@@ -5120,7 +5120,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Thomas Hamilton (1842-1926)|T. H.]]</p>"
  },
  "TH-n": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">T. H-n.</span>",
+  "printed": "T. H-n.",
   "author": "Thomas Hodgkin",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Thomas Hodgkin|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">T. H-n.</span>]]</p>"
  },
@@ -5205,7 +5205,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Thomas Sinclair|T. S.]]</p>"
  },
  "TS-d": {
-  "printed": "T. S.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">d</span>.",
+  "printed": "T. S.-d.",
   "author": "Thomas Scattergood",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Thomas Scattergood|T. S.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">d</span>.]]</p>"
  },
@@ -5215,7 +5215,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Theodore Walrond|T. W.]]</p>"
  },
  "TW-r": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">T. W-r.</span>",
+  "printed": "T. W-r.",
   "author": "Thomas Whittaker",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Thomas Whittaker|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">T. W-r.</span>]]</p>"
  },
@@ -5305,12 +5305,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Benham|W. B.]]</p>"
  },
  "WB-e": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. B-e.</span>",
+  "printed": "W. B-e.",
   "author": "William Bayne",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Bayne|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. B-e.</span>]]</p>"
  },
  "WB-t": {
-  "printed": "W. B-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">t</span>.",
+  "printed": "W. B-t.",
   "author": "William Broadfoot",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Broadfoot|W. B-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">t</span>.]]</p>"
  },
@@ -5355,12 +5355,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Cubbon|W. C.]]</p>"
  },
  "WC-e": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. C-e.</span>",
+  "printed": "W. C-e.",
   "author": "Walter Baker Clode",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Walter Baker Clode|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. C-e.</span>]]</p>"
  },
  "WC-r": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. C.-r.</span>",
+  "printed": "W. C.-r.",
   "author": "William Carr",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Carr|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. C.-r.</span>]]</p>"
  },
@@ -5470,12 +5470,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William George (1830-1900)|W. G.]]</p>"
  },
  "WG-e": {
-  "printed": "W. G.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e</span>",
+  "printed": "W. G.-e",
   "author": "William Gee",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Gee|W. G.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e</span>]]</p>"
  },
  "WG-ge": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. G.-ge.</span>",
+  "printed": "W. G.-ge.",
   "author": "William George (1830-1900)",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William George (1830-1900)|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. G.-ge.</span>]]</p>"
  },
@@ -5485,7 +5485,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Garden Blaikie|W. G. B.]]</p>"
  },
  "WGB-k": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. G. B-k.</span>",
+  "printed": "W. G. B-k.",
   "author": "William George Black",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William George Black|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. G. B-k.</span>]]</p>"
  },
@@ -5505,7 +5505,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Gowland Field|W. G. F.]]</p>"
  },
  "WGMcN": {
-  "printed": "W. G. M<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">c</span>N.",
+  "printed": "W. G. McN.",
   "author": "William Gray McNaught",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Gray McNaught|W. G. M<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">c</span>N.]]</p>"
  },
@@ -5515,12 +5515,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Hunt|W. H.]]</p>"
  },
  "WH-h": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. H-h.</span>",
+  "printed": "W. H-h.",
   "author": "Walter Hepworth",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Walter Hepworth|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. H-h.</span>]]</p>"
  },
  "WH-s": {
-  "printed": "W. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">s.</span>",
+  "printed": "W. H.-s.",
   "author": "William Haines",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Haines|W. H.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">s.</span>]]</p>"
  },
@@ -5545,7 +5545,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Walter Howard Frere|W. H. F.]]</p>"
  },
  "WHF-r": {
-  "printed": "W. H. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">r</span>.",
+  "printed": "W. H. F.-r.",
   "author": "William Henry Flower",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Henry Flower|W. H. F.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">r</span>.]]</p>"
  },
@@ -5585,7 +5585,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Jerome Harrison|W. J. H.]]</p>"
  },
  "WJH-y": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. J. H-y.</span>",
+  "printed": "W. J. H-y.",
   "author": "William John Hardy",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William John Hardy|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. J. H-y.</span>]]</p>"
  },
@@ -5640,12 +5640,12 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Napier Shaw|W. N. S.]]</p>"
  },
  "WP-h": {
-  "printed": "W. P.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">h.</span>",
+  "printed": "W. P.-h.",
   "author": "Wyatt Angelicus van Sandau Papworth",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Wyatt Angelicus van Sandau Papworth|W. P.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">h.</span>]]</p>"
  },
  "WP-s": {
-  "printed": "W. P.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">s.</span>",
+  "printed": "W. P.-s.",
   "author": "William Perkins",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Perkins|W. P.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">s.</span>]]</p>"
  },
@@ -5675,17 +5675,17 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Walter Rye|W. R.]]</p>"
  },
  "WR-L": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. R-l.</span>",
+  "printed": "W. R-l.",
   "author": "William Alexander Reynell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Alexander Reynell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. R-l.</span>]]</p>"
  },
  "WR-e": {
-  "printed": "W. R.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>",
+  "printed": "W. R.-e.",
   "author": "Walter Rye",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Walter Rye|W. R.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">e.</span>]]</p>"
  },
  "WR-l": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. R-l.</span>",
+  "printed": "W. R-l.",
   "author": "William Alexander Reynell",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Alexander Reynell|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. R-l.</span>]]</p>"
  },
@@ -5695,7 +5695,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Reynell Anson|W. R. A.]]</p>"
  },
  "WRLl": {
-  "printed": "<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. R. Ll.</span>",
+  "printed": "W. R. Ll.",
   "author": "William Raymond Lluellyn",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Raymond Lluellyn|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">W. R. Ll.</span>]]</p>"
  },
@@ -5705,7 +5705,7 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Richard Morfill|W. R. M.]]</p>"
  },
  "WRM-d": {
-  "printed": "W. R. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">d</span>.",
+  "printed": "W. R. M.-d.",
   "author": "William Rae MacDonald",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:William Rae MacDonald|W. R. M.-<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">d</span>.]]</p>"
  },
