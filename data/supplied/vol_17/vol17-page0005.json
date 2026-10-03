@@ -1,0 +1,128 @@
+{
+ "volume": 17,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_17.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_17.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 650,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     183,
+     595,
+     1829,
+     696
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     183,
+     696,
+     1829,
+     775
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     775,
+     1000,
+     1852
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     1852,
+     1000,
+     2732
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1000,
+     775,
+     1829,
+     1720
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1000,
+     1720,
+     1829,
+     2732
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "{{c|'''IN THE SEVENTEENTH VOLUME.'''}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nA. J. A. . . . Sir Alexander John Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nW. B. . . . The Rev. William Benham, B.D., F.S.A.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. O. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.",
+   "c1s2": "¶\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nM. C–y. . . . Miller Christy.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust.\n\nJ. D. . . . James Dixon, M.D.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nJ. G. . . . James Gairdner.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.",
+   "c2s1": "¶\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nJ. A. H. . . . J. A. Hamilton.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H-t. . . . The late Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.",
+   "c2s2": "¶\nH. G. K. . . . H. G. Keene, C.I.E.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.\n\nN. M. . . . Norman Moore, M.D.\n\nT. O. . . . The Rev. Thomas Olden.\n\nN. D. F. P. . . . N. D F. Pearce.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nJ. M. R. . . . J. M. Rigg."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    567,
+    587,
+    1450,
+    668
+   ],
+   [
+    654,
+    733,
+    1355,
+    778
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 4828,
+    "output_tokens": 2075,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|'''IN THE SEVENTEENTH VOLUME.'''}}\n\nJ. G. A. . . . J. G. Alger.\n\nA. J. A. . . . Sir Alexander John Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nW. B. . . . The Rev. William Benham, B.D., F.S.A.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. O. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nM. C–y. . . . Miller Christy.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust.\n\nJ. D. . . . James Dixon, M.D.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nJ. G. . . . James Gairdner.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nJ. A. H. . . . J. A. Hamilton.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H-t. . . . The late Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nH. G. K. . . . H. G. Keene, C.I.E.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.\n\nN. M. . . . Norman Moore, M.D.\n\nT. O. . . . The Rev. Thomas Olden.\n\nN. D. F. P. . . . N. D F. Pearce.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nJ. M. R. . . . J. M. Rigg.<noinclude><references/></noinclude>"
+}

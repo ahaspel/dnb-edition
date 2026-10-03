@@ -1,0 +1,152 @@
+{
+ "volume": 67,
+ "page_number": 13,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/13",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/13",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 843,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     82,
+     211,
+     1792,
+     785
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     82,
+     785,
+     1792,
+     872
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     872,
+     919,
+     1926
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     1926,
+     919,
+     2766
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     2766,
+     919,
+     3088
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     919,
+     872,
+     1792,
+     933
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     919,
+     933,
+     1792,
+     2211
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     919,
+     2211,
+     1792,
+     3088
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE FIRST VOLUME OF THE SECOND SUPPLEMENT",
+   "c1s1": "¶\nJ. P. A. . . . J. P. Anderson.\n\nW. R. A. . . . Sir William Reynell Anson, Bart., M.P., D.C.L., Warden of All Souls' College, Oxford.\n\nW. A. . . . Sir Walter Armstrong.\n\nC. A. . . . C. Atchley, C.M.G.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. E. A. B. . . . C. E. A. Bedwell.\n\nF. L. B. . . . Francis L. Bickley.\n\nL. B. . . . Laurence Binyon.\n\nW. A. B. . . . Professor W. A. Bone, F.R.S.",
+   "c1s2": "¶\nT. G. B. . . . The Rev. Professor T. G. Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nC. W. B. . . . C. W. Boyd, C.M.G.\n\nJ. C. B. . . . J. C. Bridge, D.Mus.\n\nE. M. B. . . . E. M. Brockbank, M.D.\n\nA. A. B. . . . A. A. Brodribb.\n\nF. H. B. . . . F. H. Brown.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nJ. B. . . . Professor John Burnet, LL.D.\n\nA. C-l. . . . Algernon Cecil.\n\nA. C. . . . The Rev. Andrew Clark.",
+   "c1s3": "¶\nE. C. . . . Sir Ernest Clarke, F.S.A.\n\nG. A. J. C. . . . Professor G. A. J. Cole.",
+   "c2s1": "",
+   "c2s2": "¶\nE. T. C. . . . Sir Edward T. Cook.\n\nJ. C. . . . The Rev. Professor James Cooper, D.D.\n\nF. C. . . . Professor Frederick Corder.\n\nV. C. . . . Vaughan Cornish, D.Sc.\n\nJ. S. C. . . . J. S. Cotton.\n\nC. of K. . . . The Right Hon. Earl Curzon of Kedleston, G.C.S.I., F.R.S.\n\nC. D. . . . Campbell Dodgson.\n\nS. R. D. . . . The Rev. Canon S. R. Driver, D.D.\n\nJ. D. D. . . . J. D. Duff.\n\nP. E. . . . Professor Pelham Edgar.\n\nM. E. . . . M. Epstein, Ph.D.\n\nW. G. F. . . . W. G. Field.\n\nJ. N. F. . . . The Rev. J. Neville Figgis, Litt.D.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.",
+   "c2s3": "¶\nW. H. G. F. . . . W. H. Grattan Flood, Mus. Doc.\n\nS. E. F. . . . S. E. Fryer.\n\nF. W. G. . . . Professor F. W. Gamble, F.R.S.\n\nF. W. G—n. . . . Frank W. Gibson.\n\nG. A. G. . . . G. A. Gibson, M.D.\n\nP. G. . . . Peter Giles, Litt.D., Master of Emmanuel College, Cambridge.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse, C.B., LL.D."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    481,
+    667,
+    1377,
+    754
+   ],
+   [
+    277,
+    826,
+    1586,
+    875
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6747,
+    "output_tokens": 2060,
+    "cache_creation_input_tokens": 9352,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\nIN THE FIRST VOLUME OF THE SECOND SUPPLEMENT\n\nJ. P. A. . . . J. P. Anderson.\n\nW. R. A. . . . Sir William Reynell Anson, Bart., M.P., D.C.L., Warden of All Souls' College, Oxford.\n\nW. A. . . . Sir Walter Armstrong.\n\nC. A. . . . C. Atchley, C.M.G.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. E. A. B. . . . C. E. A. Bedwell.\n\nF. L. B. . . . Francis L. Bickley.\n\nL. B. . . . Laurence Binyon.\n\nW. A. B. . . . Professor W. A. Bone, F.R.S.\n\nT. G. B. . . . The Rev. Professor T. G. Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nC. W. B. . . . C. W. Boyd, C.M.G.\n\nJ. C. B. . . . J. C. Bridge, D.Mus.\n\nE. M. B. . . . E. M. Brockbank, M.D.\n\nA. A. B. . . . A. A. Brodribb.\n\nF. H. B. . . . F. H. Brown.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nJ. B. . . . Professor John Burnet, LL.D.\n\nA. C-l. . . . Algernon Cecil.\n\nA. C. . . . The Rev. Andrew Clark.\n\nE. C. . . . Sir Ernest Clarke, F.S.A.\n\nG. A. J. C. . . . Professor G. A. J. Cole.\n\nE. T. C. . . . Sir Edward T. Cook.\n\nJ. C. . . . The Rev. Professor James Cooper, D.D.\n\nF. C. . . . Professor Frederick Corder.\n\nV. C. . . . Vaughan Cornish, D.Sc.\n\nJ. S. C. . . . J. S. Cotton.\n\nC. of K. . . . The Right Hon. Earl Curzon of Kedleston, G.C.S.I., F.R.S.\n\nC. D. . . . Campbell Dodgson.\n\nS. R. D. . . . The Rev. Canon S. R. Driver, D.D.\n\nJ. D. D. . . . J. D. Duff.\n\nP. E. . . . Professor Pelham Edgar.\n\nM. E. . . . M. Epstein, Ph.D.\n\nW. G. F. . . . W. G. Field.\n\nJ. N. F. . . . The Rev. J. Neville Figgis, Litt.D.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nW. H. G. F. . . . W. H. Grattan Flood, Mus. Doc.\n\nS. E. F. . . . S. E. Fryer.\n\nF. W. G. . . . Professor F. W. Gamble, F.R.S.\n\nF. W. G—n. . . . Frank W. Gibson.\n\nG. A. G. . . . G. A. Gibson, M.D.\n\nP. G. . . . Peter Giles, Litt.D., Master of Emmanuel College, Cambridge.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse, C.B., LL.D.<noinclude><references/></noinclude>"
+}

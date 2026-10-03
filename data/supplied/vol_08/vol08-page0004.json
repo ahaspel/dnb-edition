@@ -1,0 +1,79 @@
+{
+ "volume": 8,
+ "page_number": 4,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_08.djvu/4",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_08.djvu/4",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 591,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     127,
+     1787,
+     243
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     243,
+     988,
+     1167
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     988,
+     243,
+     1787,
+     1167
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nB. C. S. . . . B. C. Skottowe.\n\nG. B. S. . . . G. Barnett Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nJ. P. S. . . . Mrs. Leslie Stephen.",
+   "c2s1": "¶\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. M. Stephens.\n\nW. R. W. S. . . . The Rev. W. R. W. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nE. M. T. . . . E. Maunde Thompson.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nW. H. T. . . . W. H. Tregellas.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nF. W-t. . . . Francis Watt.\n\nH. T. W. . . . H. Trueman Wood.\n\nW. W. . . . Warwick Wroth."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2452,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 2545,
+    "output_tokens": 583,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>C. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nB. C. S. . . . B. C. Skottowe.\n\nG. B. S. . . . G. Barnett Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nJ. P. S. . . . Mrs. Leslie Stephen.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. M. Stephens.\n\nW. R. W. S. . . . The Rev. W. R. W. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nE. M. T. . . . E. Maunde Thompson.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nW. H. T. . . . W. H. Tregellas.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nF. W-t. . . . Francis Watt.\n\nH. T. W. . . . H. Trueman Wood.\n\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

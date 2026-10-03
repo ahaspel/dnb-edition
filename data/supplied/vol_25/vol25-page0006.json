@@ -1,0 +1,103 @@
+{
+ "volume": 25,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_25.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_25.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 546,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     17,
+     12,
+     1774,
+     310
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     17,
+     310,
+     1002,
+     1353
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     17,
+     1353,
+     1002,
+     1736
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1002,
+     310,
+     1774,
+     1403
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1002,
+     1403,
+     1774,
+     1736
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nS. P. O. . . . Capt. S. Pasfield Oliver, F.S.A.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . Reginald L. Poole.",
+   "c1s2": "¶\nB. P. . . . Miss Porter.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.",
+   "c2s1": "¶\nJ. R. . . . Professor James Rowley.\n\nW. S. . . . The Rev. Professor Sanday, D.D.\n\nL. C. S. . . . L. C. Sanders.\n\nJ. M. S. . . . J. M. Scott.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nF. St. J. T. . . . The Rev. F. St. John Thackeray.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nC. W. . . . Charles Welsh.",
+   "c2s2": "¶\nJ. W-s. . . . James Williams.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 73,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 4151,
+    "output_tokens": 834,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>C. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nS. P. O. . . . Capt. S. Pasfield Oliver, F.S.A.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . Reginald L. Poole.\n\nB. P. . . . Miss Porter.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. R. . . . Professor James Rowley.\n\nW. S. . . . The Rev. Professor Sanday, D.D.\n\nL. C. S. . . . L. C. Sanders.\n\nJ. M. S. . . . J. M. Scott.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nF. St. J. T. . . . The Rev. F. St. John Thackeray.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nC. W. . . . Charles Welsh.\n\nJ. W-s. . . . James Williams.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

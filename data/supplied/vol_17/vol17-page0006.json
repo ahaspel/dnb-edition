@@ -1,0 +1,143 @@
+{
+ "volume": 17,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_17.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_17.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.05,
+  "column_width": 540,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     27,
+     114,
+     1873,
+     221
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     27,
+     221,
+     910,
+     706
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     27,
+     706,
+     910,
+     2924
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     27,
+     2924,
+     910,
+     2969
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     910,
+     221,
+     1873,
+     710
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     910,
+     710,
+     1873,
+     1412
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     910,
+     1412,
+     1873,
+     2509
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     910,
+     2509,
+     1873,
+     2969
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nC. J. R. . . . The Rev. C. J. Robinson.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nJ. M. S. . . . J. M. Scott.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.",
+   "c1s2": "¶\nH. R. T. . . . H. R. Tedder.",
+   "c1s3": "",
+   "c2s1": "¶\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Lieut.-Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.",
+   "c2s2": "¶\nW. W. . . . Warwick Wroth.",
+   "c2s3": "",
+   "c2s4": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 89,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7204,
+    "output_tokens": 591,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 1169
+   }
+  },
+  "accepted": {
+   "c1s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)",
+   "c2s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>C. J. R. . . . The Rev. C. J. Robinson.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nJ. M. S. . . . J. M. Scott.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Lieut.-Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

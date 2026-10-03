@@ -1,0 +1,128 @@
+{
+ "volume": 63,
+ "page_number": 23,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_63.djvu/23",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_63.djvu/23",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.2,
+  "column_width": 817,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     142,
+     689,
+     1832,
+     795
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     142,
+     795,
+     1832,
+     881
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     881,
+     962,
+     1968
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     1968,
+     962,
+     2800
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     962,
+     881,
+     1832,
+     1841
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     962,
+     1841,
+     1832,
+     2800
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\n{{c|'''IN THE SIXTY-THIRD VOLUME.'''}}",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nT. B. B. . . . T. B. Browning.\n\nE. L. C. . . . E. Leveson Calverley.\n\nE. I. C. . . . E. Irving Carlyle.\n\nJ. W. C-k. . . . J. Willis Clark.",
+   "c1s2": "¶\nE. C-e. . . . Sir Ernest Clarke.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson.\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nF. G. E. . . . F. G. Edwards.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.",
+   "c2s1": "¶\nW. Y. F. . . . W. Y. Fletcher.\n\nS. R. G. . . . S. R. Gardiner, LL.D., D.C.L.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nJ. E. H. . . . J. E. Harting, F.L.S., F.Z.S.\n\nP. J. H. . . . P. J. Hartog.\n\nH. H-s. . . . Henry Higgs.\n\nT. E. H. . . . Professor T. E. Holland.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.",
+   "c2s2": "¶\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nC. H. L. . . . C. H. Lees, D.Sc.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . J. E. Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nD. S. M. . . . The Rev. Professor Margoliouth."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    526,
+    681,
+    1437,
+    764
+   ],
+   [
+    640,
+    834,
+    1323,
+    884
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 4953,
+    "output_tokens": 1707,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|'''IN THE SIXTY-THIRD VOLUME.'''}}\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nT. B. B. . . . T. B. Browning.\n\nE. L. C. . . . E. Leveson Calverley.\n\nE. I. C. . . . E. Irving Carlyle.\n\nJ. W. C-k. . . . J. Willis Clark.\n\nE. C-e. . . . Sir Ernest Clarke.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson.\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nF. G. E. . . . F. G. Edwards.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nW. Y. F. . . . W. Y. Fletcher.\n\nS. R. G. . . . S. R. Gardiner, LL.D., D.C.L.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nJ. E. H. . . . J. E. Harting, F.L.S., F.Z.S.\n\nP. J. H. . . . P. J. Hartog.\n\nH. H-s. . . . Henry Higgs.\n\nT. E. H. . . . Professor T. E. Holland.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nC. H. L. . . . C. H. Lees, D.Sc.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . J. E. Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nD. S. M. . . . The Rev. Professor Margoliouth.<noinclude><references/></noinclude>"
+}

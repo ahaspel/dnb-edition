@@ -1,0 +1,98 @@
+{
+ "volume": 9,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://archive.org/details/dictionaryofnati0009unse/page/n7",
+ "provenance": {
+  "scan": "https://archive.org/details/dictionaryofnati0009unse/page/n7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 639,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1924,
+     347
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     347,
+     1038,
+     2547
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2547,
+     1038,
+     3133
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1038,
+     347,
+     1924,
+     3133
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. F. P. . . . J. F. Payne, M.D.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. R. . . . Ernest Radford.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nE. S. S. . . . E. S. Shuckburgh.\n\nE. S. . . . Edward Smith.\n\nG. B. S. . . . G. Barnett Smith.\n\nG. S. . . . Goldwin Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.",
+   "c1s2": "",
+   "c2s1": "¶\nH. M. S. . . . H. M. Stephens.\n\nW. R. W. S. . . . The Rev. W. R. W. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nE. M. T. . . . E. Maunde Thompson.\n\nH. R. T. . . . H. R. Tedder.\n\nJ. H. T. . . . J. H. Thorpe.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W–t. . . . Francis Watt.\n\nW. W. . . . Warwick Wroth."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {
+   "c1s2": "empty"
+  },
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 8385,
+    "output_tokens": 937,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5845
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. F. P. . . . J. F. Payne, M.D.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. R. . . . Ernest Radford.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nE. S. S. . . . E. S. Shuckburgh.\n\nE. S. . . . Edward Smith.\n\nG. B. S. . . . G. Barnett Smith.\n\nG. S. . . . Goldwin Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. M. Stephens.\n\nW. R. W. S. . . . The Rev. W. R. W. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nE. M. T. . . . E. Maunde Thompson.\n\nH. R. T. . . . H. R. Tedder.\n\nJ. H. T. . . . J. H. Thorpe.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W–t. . . . Francis Watt.\n\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,128 @@
+{
+ "volume": 65,
+ "page_number": 11,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_II_(1901).djvu/11",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_II_(1901).djvu/11",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 682,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1788,
+     668
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     668,
+     1788,
+     747
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     747,
+     901,
+     2604
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2604,
+     901,
+     2650
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     901,
+     747,
+     1788,
+     1676
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     901,
+     1676,
+     1788,
+     2650
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE SECOND VOLUME OF THE SUPPLEMENT.",
+   "c1s1": "¶\nA. A. . . . The Rev. Canon Ainger.\n\nG. A-n. . . . George Aitchison, R.A.\n\nG. A. A. . . . G. A. Aitken.\n\nA. J. A. . . . Sir Alexander Arbuthnot, K.C.S.I.\n\nW. A. . . . Sir Walter Armstrong.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nF. E. B. . . . F. E. Beddard, F.R.S.\n\nH. C. B. . . . The Rev. Professor Beeching.\n\nH. B-e. . . . H. Beveridge.\n\nT. G. B. . . . The Rev. Canon Bonney, F.R.S.\n\nT. B. B. . . . T. B. Browning.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. Professor Cooper, D.D.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.",
+   "c1s2": "¶\nH. D. . . . Henry Davey.",
+   "c2s1": "¶\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. A. D. . . . J. A. Doyle.\n\nS. R. D. . . . The Rev. Canon Driver, D.D.\n\nF. G. E. . . . F. G. Edwards.\n\nHerbert Exon. . . . The Right Rev. the Bishop of Exeter.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . The Hon. J. D. Fitzgerald, K.C.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev.. Alexander Gordon.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.",
+   "c2s2": "¶\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nT. H–n. . . . Thomas Hodgkin, D.C.L.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L.\n\nJ. H–r. . . . James Hooper.\n\nC. E. H. . . . C. E. Hughes.\n\nW. H. . . . The Rev. William Hunt.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nR. P. K. . . . Professor R. P. Karkaria.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    471,
+    561,
+    1313,
+    635
+   ],
+   [
+    383,
+    707,
+    1406,
+    750
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2452,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 6368,
+    "output_tokens": 1891,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\nIN THE SECOND VOLUME OF THE SUPPLEMENT.\n\nA. A. . . . The Rev. Canon Ainger.\n\nG. A-n. . . . George Aitchison, R.A.\n\nG. A. A. . . . G. A. Aitken.\n\nA. J. A. . . . Sir Alexander Arbuthnot, K.C.S.I.\n\nW. A. . . . Sir Walter Armstrong.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nF. E. B. . . . F. E. Beddard, F.R.S.\n\nH. C. B. . . . The Rev. Professor Beeching.\n\nH. B-e. . . . H. Beveridge.\n\nT. G. B. . . . The Rev. Canon Bonney, F.R.S.\n\nT. B. B. . . . T. B. Browning.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. Professor Cooper, D.D.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. A. D. . . . J. A. Doyle.\n\nS. R. D. . . . The Rev. Canon Driver, D.D.\n\nF. G. E. . . . F. G. Edwards.\n\nHerbert Exon. . . . The Right Rev. the Bishop of Exeter.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . The Hon. J. D. Fitzgerald, K.C.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev.. Alexander Gordon.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nT. H–n. . . . Thomas Hodgkin, D.C.L.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L.\n\nJ. H–r. . . . James Hooper.\n\nC. E. H. . . . C. E. Hughes.\n\nW. H. . . . The Rev. William Hunt.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nR. P. K. . . . Professor R. P. Karkaria.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.<noinclude><references/></noinclude>"
+}

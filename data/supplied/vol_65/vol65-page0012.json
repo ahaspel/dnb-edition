@@ -1,0 +1,130 @@
+{
+ "volume": 65,
+ "page_number": 12,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_II_(1901).djvu/12",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_II_(1901).djvu/12",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 772,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     184,
+     211,
+     1920,
+     315
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     184,
+     315,
+     966,
+     1362
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     184,
+     1362,
+     966,
+     2245
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     184,
+     2245,
+     966,
+     2678
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     966,
+     315,
+     1920,
+     1402
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     966,
+     1402,
+     1920,
+     2169
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     966,
+     2169,
+     1920,
+     2678
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers to Volume II.—Supplement.|}}",
+   "c1s1": "¶\nS. J. L. . . . Sidney J. Low.\n\nE. V. L. . . . E. V. Lucas.\n\nJ. R. M. . . . J. R. Macdonald.\n\nA. A. M. . . . Professor A. A. Macdonell.\n\nE. H. M. . . . E. H. Marshall.\n\nH. E. M. . . . The Right Hon. Sir Herbert Maxwell, Bart., M.P., F.R.S.\n\nC. M. . . . The late Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nR. N. . . . Mrs. Newmarch.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nP. N. . . . Philip Norman, F.S.A.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nS. P. O. . . . Captain S. P. Oliver.\n\nA. C. O'S. . . . A. C. O'Sullivan, M.B.\n\nH. W. P. . . . Herbert Paul.",
+   "c1s2": "¶\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nG. W. P. . . . G. W. Prothero, Litt.D., LL.D.\n\nE. R. . . . Ernest Radford.\n\nF. R. . . . Fraser Rae.\n\nC. H. R. . . . C. H. Read, F.S.A.",
+   "c1s3": "",
+   "c2s1": "¶\nW. P. R. . . . The Hon. W. P. Reeves.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nH. M. S–r. . . . The Rev. Canon H. Maxwell Spooner.\n\nH. S–n. . . . Sir Herbert Stephen, Bart.\n\nG. S–h. . . . George Stronach.\n\nT. B. S. . . . The Very Rev. T. B. Strong, Dean of Christ Church, Oxford.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. R. T. . . . J. R. Tanner.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Dr. A. W. Ward, Master of Peterhouse, Cambridge.",
+   "c2s2": "¶\nP. W. . . . Paul Waterhouse.\n\nW. W. W. . . . Major W. W. Webb, M.D., F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nB. W. . . . Benjamin Williamson, F.R.S., D.C.L.\n\nB. B. W. . . . B. B. Woodward.",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2452,
+    "output_tokens": 88,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 5846,
+    "output_tokens": 1398,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "accepted": {
+   "c1s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers to Volume II.—Supplement.|}}</noinclude>S. J. L. . . . Sidney J. Low.\n\nE. V. L. . . . E. V. Lucas.\n\nJ. R. M. . . . J. R. Macdonald.\n\nA. A. M. . . . Professor A. A. Macdonell.\n\nE. H. M. . . . E. H. Marshall.\n\nH. E. M. . . . The Right Hon. Sir Herbert Maxwell, Bart., M.P., F.R.S.\n\nC. M. . . . The late Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nR. N. . . . Mrs. Newmarch.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nP. N. . . . Philip Norman, F.S.A.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nS. P. O. . . . Captain S. P. Oliver.\n\nA. C. O'S. . . . A. C. O'Sullivan, M.B.\n\nH. W. P. . . . Herbert Paul.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nG. W. P. . . . G. W. Prothero, Litt.D., LL.D.\n\nE. R. . . . Ernest Radford.\n\nF. R. . . . Fraser Rae.\n\nC. H. R. . . . C. H. Read, F.S.A.\n\nW. P. R. . . . The Hon. W. P. Reeves.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nH. M. S–r. . . . The Rev. Canon H. Maxwell Spooner.\n\nH. S–n. . . . Sir Herbert Stephen, Bart.\n\nG. S–h. . . . George Stronach.\n\nT. B. S. . . . The Very Rev. T. B. Strong, Dean of Christ Church, Oxford.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. R. T. . . . J. R. Tanner.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Dr. A. W. Ward, Master of Peterhouse, Cambridge.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. W. . . . Major W. W. Webb, M.D., F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nB. W. . . . Benjamin Williamson, F.R.S., D.C.L.\n\nB. B. W. . . . B. B. Woodward.<noinclude><references/></noinclude>"
+}

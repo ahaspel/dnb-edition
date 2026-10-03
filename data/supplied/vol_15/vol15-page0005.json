@@ -1,0 +1,152 @@
+{
+ "volume": 15,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_15.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_15.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 896,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     93,
+     648,
+     1884,
+     755
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     93,
+     755,
+     1884,
+     838
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     93,
+     838,
+     979,
+     1912
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     93,
+     1912,
+     979,
+     2969
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     93,
+     2969,
+     979,
+     3071
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     979,
+     838,
+     1884,
+     1775
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     979,
+     1775,
+     1884,
+     2728
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     979,
+     2728,
+     1884,
+     3071
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\n{{c|IN THE FIFTEENTH VOLUME.}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.",
+   "c1s2": "¶\nH. M. C. . . . H. Manners Chichester.\n\nM. C-y. . . . Miller Christy.\n\nJ. W. C-k. . . . J. W. Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nL. C. . . . Lionel Cust.\n\nJ. D. . . . James Dixon, M.D.\n\nR. W. D. . . . The Rev. Canon Dixon.\n\nA. D. . . . Austin Dobson.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.",
+   "c1s3": "",
+   "c2s1": "¶\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nG. J. G. . . . G. J. Gray.\n\nW. A. G. . . . W. A, Greenhill, M.D.",
+   "c2s2": "¶\nJ. A. H. . . . J. A. Hamilton.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . G. J. Holyoake.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H–t. . . . The late Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nT. E. K. . . . T. E. Kebbel.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.",
+   "c2s3": "¶\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    524,
+    638,
+    1475,
+    728
+   ],
+   [
+    664,
+    794,
+    1342,
+    841
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 5951,
+    "output_tokens": 1667,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE FIFTEENTH VOLUME.}}\n\nJ. G. A. . . . J. G. Alger.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.\n\nH. M. C. . . . H. Manners Chichester.\n\nM. C-y. . . . Miller Christy.\n\nJ. W. C-k. . . . J. W. Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nL. C. . . . Lionel Cust.\n\nJ. D. . . . James Dixon, M.D.\n\nR. W. D. . . . The Rev. Canon Dixon.\n\nA. D. . . . Austin Dobson.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nG. J. G. . . . G. J. Gray.\n\nW. A. G. . . . W. A, Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . G. J. Holyoake.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H–t. . . . The late Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nT. E. K. . . . T. E. Kebbel.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.<noinclude><references/></noinclude>"
+}

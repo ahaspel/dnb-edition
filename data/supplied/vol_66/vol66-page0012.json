@@ -1,0 +1,127 @@
+{
+ "volume": 66,
+ "page_number": 12,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_III_(1901).djvu/12",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_III_(1901).djvu/12",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 838,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     82,
+     98,
+     1920,
+     206
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     206,
+     914,
+     1266
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     1266,
+     914,
+     1762
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     1762,
+     914,
+     2483
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     2483,
+     914,
+     3162
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     914,
+     206,
+     1920,
+     1080
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     914,
+     1080,
+     1920,
+     3162
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers to Volume III.—Supplement.|}}",
+   "c1s1": "¶\nJ. R. M. . . . J. R. Macdonald.\n\nA. A. M. . . . Professor A. A. Macdonell.\n\nJ. W. M. . . . J. W. Mackail.\n\nA. P. M. . . . A. Patchett Martin.\n\nJ. C. M. . . . The Hon. Mr. Justice Mathew.\n\nH. E. M. . . . The Right Hon. Sir Herbert Maxwell, Bart., M.P.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . The late Cosmo Monkhouse.\n\nH. C. M. . . . H. C. Moore.\n\nN. M. . . . Norman Moore, M.D.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nE. O. . . . Miss Eliza Orme.\n\nJ. H. O. . . . The Rev. Canon Overton.",
+   "c1s2": "¶\nA. F. P. . . . A. F. Pollard.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. R. . . . Ernest Radford.\n\nF. R. . . . Fraser Rae.\n\nW. P. R. . . . The Hon. W. P. Reeves.\n\nJ. M. R. . . . J. M. Rigg.\n\nJohn Sarum . . . The Rt. Rev. the Bishop of",
+   "c1s3": "¶\n{{c|'''{{sc|Salisbury.}}'''}}",
+   "c1s4": "",
+   "c2s1": "¶\nT. S. . . . Thomas Seccombe.\n\nA. S-k. . . . Arthur Sidgwick.\n\nC. S-h. . . . Cecil Smith.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. T. S. . . . Miss Lucy Toulmin Smith.\n\nL. S. . . . Leslie Stephen.\n\nJ. H. S. . . . J. H. Stevenson.\n\nG. S-h. . . . George Stronach.\n\nB. N. S. . . . Mrs. Napier Sturt.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nH. L. T. . . . The Rev. H. L. Thompson.",
+   "c2s2": "¶\nE. B. T. . . . Professor E. B. Tylor, F.R.S.\n\nR. Y. T. . . . Professor R. Y. Tyrrell, D.C.L.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Dr. A. W. Ward, Master of Peterhouse, Cambridge.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. W. . . . Major W. W. Webb, M.D., F.S.A.\n\nW. F. R. W. . . . Professor Weldon, F.R.S.\n\nB. B. W. . . . B. B. Woodward."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7506,
+    "output_tokens": 1766,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers to Volume III.—Supplement.|}}</noinclude>J. R. M. . . . J. R. Macdonald.\n\nA. A. M. . . . Professor A. A. Macdonell.\n\nJ. W. M. . . . J. W. Mackail.\n\nA. P. M. . . . A. Patchett Martin.\n\nJ. C. M. . . . The Hon. Mr. Justice Mathew.\n\nH. E. M. . . . The Right Hon. Sir Herbert Maxwell, Bart., M.P.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . The late Cosmo Monkhouse.\n\nH. C. M. . . . H. C. Moore.\n\nN. M. . . . Norman Moore, M.D.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nE. O. . . . Miss Eliza Orme.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nA. F. P. . . . A. F. Pollard.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. R. . . . Ernest Radford.\n\nF. R. . . . Fraser Rae.\n\nW. P. R. . . . The Hon. W. P. Reeves.\n\nJ. M. R. . . . J. M. Rigg.\n\nJohn Sarum . . . The Rt. Rev. the Bishop of\n\n{{c|'''{{sc|Salisbury.}}'''}}\n\nT. S. . . . Thomas Seccombe.\n\nA. S-k. . . . Arthur Sidgwick.\n\nC. S-h. . . . Cecil Smith.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. T. S. . . . Miss Lucy Toulmin Smith.\n\nL. S. . . . Leslie Stephen.\n\nJ. H. S. . . . J. H. Stevenson.\n\nG. S-h. . . . George Stronach.\n\nB. N. S. . . . Mrs. Napier Sturt.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nH. L. T. . . . The Rev. H. L. Thompson.\n\nE. B. T. . . . Professor E. B. Tylor, F.R.S.\n\nR. Y. T. . . . Professor R. Y. Tyrrell, D.C.L.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Dr. A. W. Ward, Master of Peterhouse, Cambridge.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. W. . . . Major W. W. Webb, M.D., F.S.A.\n\nW. F. R. W. . . . Professor Weldon, F.R.S.\n\nB. B. W. . . . B. B. Woodward.<noinclude><references/></noinclude>"
+}

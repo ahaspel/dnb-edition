@@ -107,7 +107,7 @@
    "c1s4": "",
    "c2s1": "¶\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. F. T. . . . E. F. Turner.\n\nJ. A. T. . . . J. A. Twemlow.\n\nL. C. T. . . . Mrs. Tyndall.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nW. W. W. . . . Captain W. W. Webb, M.D.,",
    "c2s2": "F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.",
-   "c2s3": "This strip contains no printed text, so there is nothing to transcribe."
+   "c2s3": ""
   },
   "figure_files": {},
   "figures": [],
@@ -132,7 +132,10 @@
     "cache_creation_input_tokens": 7014,
     "cache_read_input_tokens": 2338
    }
+  },
+  "accepted": {
+   "c2s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
   }
  },
- "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>E. C. M. . . . E. C. Marchant.\n\nA. M–r. . . . Sir Alfred Milner, G.C.M.G.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. H. M. . . . G. H. Murray, C.B.\n\nR. N. . . . Mrs. Newmarch.\n\nA. N. . . . Albert Nicholson.\n\nE. T. N. . . . E. T. Nicolle.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. L. R. . . . Mrs. Radford.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. F. T. . . . E. F. Turner.\n\nJ. A. T. . . . J. A. Twemlow.\n\nL. C. T. . . . Mrs. Tyndall.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nW. W. W. . . . Captain W. W. Webb, M.D., F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A. This strip contains no printed text, so there is nothing to transcribe.<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>E. C. M. . . . E. C. Marchant.\n\nA. M–r. . . . Sir Alfred Milner, G.C.M.G.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. H. M. . . . G. H. Murray, C.B.\n\nR. N. . . . Mrs. Newmarch.\n\nA. N. . . . Albert Nicholson.\n\nE. T. N. . . . E. T. Nicolle.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. L. R. . . . Mrs. Radford.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. F. T. . . . E. F. Turner.\n\nJ. A. T. . . . J. A. Twemlow.\n\nL. C. T. . . . Mrs. Tyndall.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nW. W. W. . . . Captain W. W. Webb, M.D., F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
 }

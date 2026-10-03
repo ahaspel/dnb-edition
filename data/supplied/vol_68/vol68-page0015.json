@@ -1,0 +1,133 @@
+{
+ "volume": 68,
+ "page_number": 15,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/15",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/15",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 861,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1911,
+     110
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     110,
+     1911,
+     782
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     782,
+     906,
+     2956
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     906,
+     782,
+     1911,
+     1820
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     906,
+     1820,
+     1911,
+     2825
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     906,
+     2825,
+     1911,
+     2956
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|||}}",
+   "c0s1": "¶\n{{c|LIST OF WRITERS}}\n\n{{c|IN THE SECOND VOLUME OF THE SECOND SUPPLEMENT}}",
+   "c1s1": "¶\nA. L. A. . . . A. L. Armstrong.\n\nW. A. . . . Sir Walter Armstrong.\n\nC. A. . . . C. Atchley, C.M.G., I.S.O.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. E. A. B. . . . C. E. A. Bedwell.\n\nM. B. . . . Mackenzie Bell.\n\nF. L. B. . . . Francis L. Bickley.\n\nT. G. B. . . . The Rev. Professor T. G. Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nJ. C. B. . . . J. C. Bridge, D.Mus.\n\nE. M. B. . . . E. M. Brockbank, M.D.\n\nF. H. B. . . . F. H. Brown.\n\nP. H. B. . . . Professor P. Hume Brown, LL.D.\n\nE. G. B. . . . Professor Edward G. Browne.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nW. W. B. . . . W. W. Buckland.\n\nJ. L. C. . . . J. L. Caw, F.S.A.Scot.\n\nH. H. C. . . . Harold H. Child.\n\nH. P. C. . . . H. P. Cholmeley, M.D.\n\nA. C. . . . The Rev. Andrew Clark.\n\nE. C. . . . Sir Ernest Clarke, F.S.A.",
+   "c2s1": "¶\nG. A. J. C. . . . Professor G. A. J. Cole.\n\nJ. C. . . . The Rev. Professor James Cooper, D.D.\n\nF. C. . . . Professor Frederick Corder.\n\nV. C. . . . Vaughan Cornish, D.Sc.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. C. . . . William Cubbon.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nG. H. D. . . . Sir George H. Darwin, K.C.B., F.R.S.\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson, LL.D.\n\nC. D. . . . Campbell Dodgson.\n\nJ. D. D. . . . J. D. Duff.",
+   "c2s2": "¶\nR. D. . . . Robert Dunlop.\n\nP. E. . . . Professor Pelham Edgar.\n\nH. E. . . . The Rev. Professor Henry Ellershaw.\n\nA. R. D. E. . . . The Hon. Arthur R. D. Elliot, D.C.L.\n\nM. E. . . . M. Epstein, Ph.D.\n\nA. L. F. . . . A. L. Felkin.\n\nT. A. F. . . . The Rev. T. A. Finlay, S.J.\n\nC. H. F. . . . Professor C. H. Firth, LL.D., Litt.D.\n\nD. F. . . . His Honour Judge David Fitzgerald.\n\nJ. F-K. . . . J. Fitzmaurice-Kelly, Litt.D.",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    463,
+    587,
+    1346,
+    670
+   ],
+   [
+    266,
+    737,
+    1516,
+    785
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2398,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 7505,
+    "output_tokens": 1744,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7014
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|||}}</noinclude>{{c|LIST OF WRITERS}}\n\n{{c|IN THE SECOND VOLUME OF THE SECOND SUPPLEMENT}}\n\nA. L. A. . . . A. L. Armstrong.\n\nW. A. . . . Sir Walter Armstrong.\n\nC. A. . . . C. Atchley, C.M.G., I.S.O.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. E. A. B. . . . C. E. A. Bedwell.\n\nM. B. . . . Mackenzie Bell.\n\nF. L. B. . . . Francis L. Bickley.\n\nT. G. B. . . . The Rev. Professor T. G. Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nJ. C. B. . . . J. C. Bridge, D.Mus.\n\nE. M. B. . . . E. M. Brockbank, M.D.\n\nF. H. B. . . . F. H. Brown.\n\nP. H. B. . . . Professor P. Hume Brown, LL.D.\n\nE. G. B. . . . Professor Edward G. Browne.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nW. W. B. . . . W. W. Buckland.\n\nJ. L. C. . . . J. L. Caw, F.S.A.Scot.\n\nH. H. C. . . . Harold H. Child.\n\nH. P. C. . . . H. P. Cholmeley, M.D.\n\nA. C. . . . The Rev. Andrew Clark.\n\nE. C. . . . Sir Ernest Clarke, F.S.A.\n\nG. A. J. C. . . . Professor G. A. J. Cole.\n\nJ. C. . . . The Rev. Professor James Cooper, D.D.\n\nF. C. . . . Professor Frederick Corder.\n\nV. C. . . . Vaughan Cornish, D.Sc.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. C. . . . William Cubbon.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nG. H. D. . . . Sir George H. Darwin, K.C.B., F.R.S.\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson, LL.D.\n\nC. D. . . . Campbell Dodgson.\n\nJ. D. D. . . . J. D. Duff.\n\nR. D. . . . Robert Dunlop.\n\nP. E. . . . Professor Pelham Edgar.\n\nH. E. . . . The Rev. Professor Henry Ellershaw.\n\nA. R. D. E. . . . The Hon. Arthur R. D. Elliot, D.C.L.\n\nM. E. . . . M. Epstein, Ph.D.\n\nA. L. F. . . . A. L. Felkin.\n\nT. A. F. . . . The Rev. T. A. Finlay, S.J.\n\nC. H. F. . . . Professor C. H. Firth, LL.D., Litt.D.\n\nD. F. . . . His Honour Judge David Fitzgerald.\n\nJ. F-K. . . . J. Fitzmaurice-Kelly, Litt.D.<noinclude><references/></noinclude>"
+}

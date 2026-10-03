@@ -1,0 +1,103 @@
+{
+ "volume": 27,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_27.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_27.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.05,
+  "column_width": 727,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     250,
+     208,
+     1873,
+     305
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     250,
+     305,
+     977,
+     1363
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     250,
+     1363,
+     977,
+     2112
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     977,
+     305,
+     1873,
+     1316
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     977,
+     1316,
+     1873,
+     2112
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. . . . Sidney Lee.\n\nH. R. L. . . . The late Rev. H. R. Luard, D.D.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nA. N. . . . Albert Nicholson.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nW. G. B. P. . . . W. G. B. Page.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . Reginald L. Poole.",
+   "c1s2": "¶\nS. L.-P. . . . Stanley Lane-Poole.",
+   "c2s1": "¶\nB. P. . . . Miss Bertha Porter.\n\nE. J. R. . . . E. J. Rapson.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nJ. W-s. . . . James Williams.",
+   "c2s2": "¶\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2453,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 4164,
+    "output_tokens": 994,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. K. L. . . . Professor J. K. Laughton.\n\nS. L. . . . Sidney Lee.\n\nH. R. L. . . . The late Rev. H. R. Luard, D.D.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nA. N. . . . Albert Nicholson.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nW. G. B. P. . . . W. G. B. Page.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . Reginald L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Bertha Porter.\n\nE. J. R. . . . E. J. Rapson.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nJ. W-s. . . . James Williams.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

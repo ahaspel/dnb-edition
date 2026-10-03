@@ -1,0 +1,97 @@
+{
+ "volume": 24,
+ "page_number": 13,
+ "source": "scan",
+ "title": "https://archive.org/details/dictionaryofnati0024unse/page/n6",
+ "provenance": {
+  "scan": "https://archive.org/details/dictionaryofnati0024unse/page/n6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 1875,
+  "items": [
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1875,
+     812
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     812,
+     942,
+     3118
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     942,
+     812,
+     1875,
+     3118
+    ]
+   }
+  ],
+  "readings": {
+   "c0s1": "¶\n{{c|LIST OF WRITERS}}\n\n{{c|IN THE TWENTY-FOURTH VOLUME.}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nR. E. A. . . . R. E. Anderson.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nF. D. . . . Francis Darwin, F.R.S.\n\nR. W. D. . . . The Rev. Canon Dixon.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.",
+   "c2s1": "¶\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nW. H. . . . W. Haines.\n\nA. H. . . . A. Hall.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nD. H. . . . David Hannay.\n\nW. J. H-y . . . W. J. Hardy.\n\nA. J. C. H. . . . Augustus J. C. Hare.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H-r. . . . The Rev. Richard Hooper.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. B. J. . . . T. B. Johnstone.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nS. L. L. . . . Sidney Lee.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    501,
+    611,
+    1397,
+    701
+   ],
+   [
+    557,
+    761,
+    1328,
+    815
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 7662,
+    "output_tokens": 2341,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\n{{c|IN THE TWENTY-FOURTH VOLUME.}}\n\nJ. G. A. . . . J. G. Alger.\n\nR. E. A. . . . R. E. Anderson.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nF. D. . . . Francis Darwin, F.R.S.\n\nR. W. D. . . . The Rev. Canon Dixon.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nW. H. . . . W. Haines.\n\nA. H. . . . A. Hall.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nD. H. . . . David Hannay.\n\nW. J. H-y . . . W. J. Hardy.\n\nA. J. C. H. . . . Augustus J. C. Hare.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H-r. . . . The Rev. Richard Hooper.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. B. J. . . . T. B. Johnstone.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nS. L. L. . . . Sidney Lee.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.<noinclude><references/></noinclude>"
+}

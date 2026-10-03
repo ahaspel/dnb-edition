@@ -1,0 +1,120 @@
+{
+ "volume": 41,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_41.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_41.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.85,
+  "column_width": 788,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     190,
+     135,
+     1810,
+     197
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     190,
+     197,
+     960,
+     1271
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     190,
+     1271,
+     960,
+     2017
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     197,
+     1810,
+     640
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     640,
+     1810,
+     1688
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     1688,
+     1810,
+     2017
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. H. L. . . . The Rev. J. H. Lupton, B.D.\n\nM. MacD. . . . M. MacDonagh.\n\nJ R. M. . . . J. R. MacDonald.\n\nJ. M-n. . . . The Rev. James Mackinnon, Ph.D.\n\nE. C. M. . . . E. C. Marchant.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nP. L. N. . . . P. L. Nolan.\n\nF. N. . . . Frederick Norgate.\n\nG. Le G. N. . . . G. Le Grys Norgate.",
+   "c1s2": "¶\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nS. P. O. . . . Capt. S. P. Oliver.\n\nW. P–h. . . . The late Wyatt Papworth.\n\nK. P. . . . Kineton Parkes.\n\nH. P. . . . Henry Paton.\n\nC. P. . . . The Rev. Charles Platts.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Porter.",
+   "c2s1": "¶\nE. G. P. . . . Miss E. G. Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. H. R. . . . J. H. Round.",
+   "c2s2": "¶\nW. R-e. . . . Walter Rye.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. T. S. . . . Miss Lucy Toulmin Smith.\n\nB. H. S. . . . Basil Harrington Soulsby.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.,",
+   "c2s3": "C.B.\n\nG. W. . . . Graham Wallas.\n\nF. W-n. . . . Foster Watson.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 56,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 4223,
+    "output_tokens": 1461,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. H. L. . . . The Rev. J. H. Lupton, B.D.\n\nM. MacD. . . . M. MacDonagh.\n\nJ R. M. . . . J. R. MacDonald.\n\nJ. M-n. . . . The Rev. James Mackinnon, Ph.D.\n\nE. C. M. . . . E. C. Marchant.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nP. L. N. . . . P. L. Nolan.\n\nF. N. . . . Frederick Norgate.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nS. P. O. . . . Capt. S. P. Oliver.\n\nW. P–h. . . . The late Wyatt Papworth.\n\nK. P. . . . Kineton Parkes.\n\nH. P. . . . Henry Paton.\n\nC. P. . . . The Rev. Charles Platts.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Porter.\n\nE. G. P. . . . Miss E. G. Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nW. R-e. . . . Walter Rye.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. T. S. . . . Miss Lucy Toulmin Smith.\n\nB. H. S. . . . Basil Harrington Soulsby.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nG. W. . . . Graham Wallas.\n\nF. W-n. . . . Foster Watson.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

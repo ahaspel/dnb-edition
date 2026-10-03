@@ -95,7 +95,7 @@
    "c1s3": "xii",
    "c2s1": "¶\nC. H. W. . . . Cyril Hackett Wilkinson.\n\nB. W. . . . Arthur Frederic Basil Williams.\n\nG. P. W. . . . Griffith Price Williams.\n\nH. W. W. . . . Herbert Wrigley Wilson.\n\nB. C. A. W. . . . Bertram Coghill Alan Windle.\n\nT. J. W. . . . Thomas James Wise.\n\nA. F. R. W. . . . Alexander Frederick Richmond Wollaston.\n\nD. W. . . . Dudley Wright.\n\nE. M. W-g. . . . †Edward Murray Wrong.\n\nG. M. W. . . . George Mackinnon",
    "c2s2": "¶\n{{c|'''{{sc|Wrong.}}'''}}",
-   "c2s3": "The image appears to be blank: there is no printed text in this strip to transcribe."
+   "c2s3": ""
   },
   "figure_files": {},
   "figures": [],
@@ -125,7 +125,10 @@
     "cache_creation_input_tokens": 5845,
     "cache_read_input_tokens": 2338
    }
+  },
+  "accepted": {
+   "c2s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
   }
  },
- "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>List of Contributors\n\nT. H. W. . . . Thomas Herbert Warren.\n\nF. W. . . . Foster Watson.\n\nP. W. . . . †Philip Watts.\n\nW. T. W. . . . William Templeton Waugh.\n\nJ. R. H. W. . . . John Reginald Homer Weaver.\n\nJ. W. . . . Joseph Wells.\n\nE. A. W–r. . . . Emil Alphonse Werner.\n\nC. W. . . . Charles Whibley.\n\nF. E. W. . . . Frederick Ernest Whitton.\n\nF. W. W. . . . Frederic William Whyte. xii\n\nC. H. W. . . . Cyril Hackett Wilkinson.\n\nB. W. . . . Arthur Frederic Basil Williams.\n\nG. P. W. . . . Griffith Price Williams.\n\nH. W. W. . . . Herbert Wrigley Wilson.\n\nB. C. A. W. . . . Bertram Coghill Alan Windle.\n\nT. J. W. . . . Thomas James Wise.\n\nA. F. R. W. . . . Alexander Frederick Richmond Wollaston.\n\nD. W. . . . Dudley Wright.\n\nE. M. W-g. . . . †Edward Murray Wrong.\n\nG. M. W. . . . George Mackinnon\n\n{{c|'''{{sc|Wrong.}}'''}} The image appears to be blank: there is no printed text in this strip to transcribe.<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>List of Contributors\n\nT. H. W. . . . Thomas Herbert Warren.\n\nF. W. . . . Foster Watson.\n\nP. W. . . . †Philip Watts.\n\nW. T. W. . . . William Templeton Waugh.\n\nJ. R. H. W. . . . John Reginald Homer Weaver.\n\nJ. W. . . . Joseph Wells.\n\nE. A. W–r. . . . Emil Alphonse Werner.\n\nC. W. . . . Charles Whibley.\n\nF. E. W. . . . Frederick Ernest Whitton.\n\nF. W. W. . . . Frederic William Whyte. xii\n\nC. H. W. . . . Cyril Hackett Wilkinson.\n\nB. W. . . . Arthur Frederic Basil Williams.\n\nG. P. W. . . . Griffith Price Williams.\n\nH. W. W. . . . Herbert Wrigley Wilson.\n\nB. C. A. W. . . . Bertram Coghill Alan Windle.\n\nT. J. W. . . . Thomas James Wise.\n\nA. F. R. W. . . . Alexander Frederick Richmond Wollaston.\n\nD. W. . . . Dudley Wright.\n\nE. M. W-g. . . . †Edward Murray Wrong.\n\nG. M. W. . . . George Mackinnon\n\n{{c|'''{{sc|Wrong.}}'''}}<noinclude><references/></noinclude>"
 }

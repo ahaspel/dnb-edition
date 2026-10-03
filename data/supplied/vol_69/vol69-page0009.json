@@ -1,0 +1,110 @@
+{
+ "volume": 69,
+ "page_number": 9,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_3.djvu/9",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_3.djvu/9",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 880,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     1785,
+     303
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     303,
+     1153,
+     3122
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1153,
+     303,
+     1785,
+     1402
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1153,
+     1402,
+     1785,
+     2483
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1153,
+     2483,
+     1785,
+     3122
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||List of Writers in Volume III.—Supplement II.|ix}}",
+   "c1s1": "¶\nJ. G. S. M. . . . Professor J. G. Swift MacNeill, K.C., M.P.\n\nF. M. . . . Falconer Madan.\n\nJ. M. . . . John Masefield.\n\nD. S. M. . . . D. S. Meldrum.\n\nL. M. . . . Lewis Melville.\n\nE. M. . . . Everard Meynell.\n\nH. A. M. . . . Sir Henry Miers, F.R.S., D.Sc.\n\nA. H. M. . . . A. H. Millar.\n\nJ. D. M. . . . J. D. Milner.\n\nH. C. M. . . . H. C. Minchin.\n\nN. M. . . . Norman Moore, M.D.\n\nE. M. . . . Edward Moorhouse.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nC. B. N. . . . Captain C. B. Norman.\n\nR. B. O'B. . . . R. Barry O'Brien.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nG. W. T. O. . . . G. W. T. Omond.\n\nJohn Ossory . . . The Rt. Rev. John Henry Bernard, D.D., Bishop of Ossory.\n\nD. J. O. . . . D. J. Owen.\n\nW. B. O. . . . W. B. Owen.\n\nS. P. . . . Stephen Paget, F.R.C.S.\n\nJ. P. . . . John Parker.\n\nE. H. P. . . . The Rev. Canon E. H. Pearce.\n\nT. G. P. . . . T. G. Pinches, LL.D.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. S. R. . . . R. S. Rait.\n\nG. S. A. R. . . . Col. G. S. A. Ranking.\n\nC. H. R. . . . Sir C. Hercules Read, LL.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nW. R. . . . William Roberts.\n\nF. R. . . . Frederick Rogers.\n\nH. D. R. . . . H. D. Rolleston, M.D.",
+   "c2s1": "¶\nRobert Ross.\n\nR. J. Rowlette, M.D.\n\nSir Arthur Rücker, F.R.S.\n\nMichael E. Sadler, C.B., LL.D.\n\nThe Rev. Francis Sanders.\n\nLloyd C. Sanders.\n\nLord Sanderson, G.C.B.\n\nSir John E. Sandys, Litt.D., LL.D.\n\nJohn Sargeaunt.\n\nThomas Seccombe.\n\nMiss Edith Sichel.\n\nL. P. Sidney.",
+   "c2s2": "",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {
+   "c2s2": "the page's column cut runs through a column (held for re-cutting)",
+   "c2s3": "the page's column cut runs through a column (held for re-cutting)"
+  },
+  "rejected": {
+   "c2s2": "¶\nMiss C. Fell Smith.\n\nJ. G. Snead-Cox.\n\nW. F. Spear.\n\nThe Venerable Archdeacon Spooner, D.D.\n\nThe Rev. Professor Stanton, D.D.\n\nRobert Steele.\n\nSir Herbert Stephen, Bart.\n\nC. W. Sutton.\n\nH. Tapley-Soper.\n\nH. R. Tedder, F.S.A.\n\nD. Lleufer Thomas.\n\nF. W. Thomas.",
+   "c2s3": "¶\nProfessor D'Arcy W. Thompson.\n\nProfessor Silvanus P. Thompson, F.R.S.\n\nJ. R. Thursfield.\n\nProfessor T. F. Tout.\n\nProfessor R. Y. Tyrrell."
+  },
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2236,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 8152,
+    "output_tokens": 2914,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 2338
+   }
+  },
+  "accepted": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||List of Writers in Volume III.—Supplement II.|ix}}</noinclude>J. G. S. M. . . . Professor J. G. Swift MacNeill, K.C., M.P.\n\nF. M. . . . Falconer Madan.\n\nJ. M. . . . John Masefield.\n\nD. S. M. . . . D. S. Meldrum.\n\nL. M. . . . Lewis Melville.\n\nE. M. . . . Everard Meynell.\n\nH. A. M. . . . Sir Henry Miers, F.R.S., D.Sc.\n\nA. H. M. . . . A. H. Millar.\n\nJ. D. M. . . . J. D. Milner.\n\nH. C. M. . . . H. C. Minchin.\n\nN. M. . . . Norman Moore, M.D.\n\nE. M. . . . Edward Moorhouse.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nC. B. N. . . . Captain C. B. Norman.\n\nR. B. O'B. . . . R. Barry O'Brien.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nG. W. T. O. . . . G. W. T. Omond.\n\nJohn Ossory . . . The Rt. Rev. John Henry Bernard, D.D., Bishop of Ossory.\n\nD. J. O. . . . D. J. Owen.\n\nW. B. O. . . . W. B. Owen.\n\nS. P. . . . Stephen Paget, F.R.C.S.\n\nJ. P. . . . John Parker.\n\nE. H. P. . . . The Rev. Canon E. H. Pearce.\n\nT. G. P. . . . T. G. Pinches, LL.D.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. S. R. . . . R. S. Rait.\n\nG. S. A. R. . . . Col. G. S. A. Ranking.\n\nC. H. R. . . . Sir C. Hercules Read, LL.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nW. R. . . . William Roberts.\n\nF. R. . . . Frederick Rogers.\n\nH. D. R. . . . H. D. Rolleston, M.D.\n\nRobert Ross.\n\nR. J. Rowlette, M.D.\n\nSir Arthur Rücker, F.R.S.\n\nMichael E. Sadler, C.B., LL.D.\n\nThe Rev. Francis Sanders.\n\nLloyd C. Sanders.\n\nLord Sanderson, G.C.B.\n\nSir John E. Sandys, Litt.D., LL.D.\n\nJohn Sargeaunt.\n\nThomas Seccombe.\n\nMiss Edith Sichel.\n\nL. P. Sidney.<noinclude><references/></noinclude>"
+}

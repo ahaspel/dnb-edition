@@ -1,0 +1,115 @@
+{
+ "volume": 28,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_28.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_28.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 633,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     178,
+     147,
+     1817,
+     258
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     258,
+     961,
+     1208
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     1208,
+     961,
+     2299
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     2299,
+     961,
+     2753
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     258,
+     1817,
+     2009
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     2009,
+     1817,
+     2753
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nE. J. R. . . . E. J. Rapson.\n\nW. R–l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nW. R. . . . Walter Rye.\n\nL. C. S. . . . Lloyd C. Sanders.",
+   "c1s2": "¶\nT. S. . . . Thomas Seccombe.",
+   "c1s3": "",
+   "c2s1": "¶\nR. F. S. . . . R. Farquharson Sharp.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait, Fellow of Pembroke College, Oxford.\n\nH. R. T. . . . H. R. Tedder.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. W. W. . . . A. W. Ward, Litt.D.\n\nF. W-t. . . . Francis Watt.\n\nR. W. . . . The Rev. Prof. Robert Williams.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c2s2": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5701,
+    "output_tokens": 1057,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>N. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nE. J. R. . . . E. J. Rapson.\n\nW. R–l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nW. R. . . . Walter Rye.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait, Fellow of Pembroke College, Oxford.\n\nH. R. T. . . . H. R. Tedder.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. W. W. . . . A. W. Ward, Litt.D.\n\nF. W-t. . . . Francis Watt.\n\nR. W. . . . The Rev. Prof. Robert Williams.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

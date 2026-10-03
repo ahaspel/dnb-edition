@@ -1,0 +1,115 @@
+{
+ "volume": 68,
+ "page_number": 16,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/16",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/16",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 792,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     219,
+     1,
+     1920,
+     235
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     219,
+     235,
+     1023,
+     1320
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     219,
+     1320,
+     1023,
+     2369
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     219,
+     2369,
+     1023,
+     2869
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1023,
+     235,
+     1920,
+     1135
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1023,
+     1135,
+     1920,
+     2869
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|viii|List of Writers in Volume II.—Supplement II.|}}",
+   "c1s1": "¶\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nW. H. G. F. . . . W. H. Grattan Flood, Mus. Doc.\n\nS. E. F. . . . S. E. Fryer.\n\nF. W. G. . . . Professor F. W. Gamble,F.R.S.\n\nF. W. G-n. . . . Frank W. Gibson.\n\nG. A. G. . . . G. A. Gibson, M.D.\n\nA. T. G. . . . The Rev. A. T. Goodrick.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. F. G. . . . W. Forbes Gray.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nM. H. . . . Martin Hardie.\n\nC. A. H. . . . C. Alexander Harris, C.B., C.M.G.",
+   "c1s2": "¶\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nH. H. . . . Henry Higgs, C.B.\n\nA. P. H. . . . A. P. Hillier, M.D., M.P. [Died 24 October 1911.]\n\nA. M. H. . . . A. M. Hind.\n\nA. R. H. . . . Arthur R. Hinks.\n\nB. H. H. . . . Bernard H. Holland, C.B.\n\nH. P. H. . . . H. P. Hollis.\n\nC. H. . . . Sir Charles Holroyd, Litt.D.\n\nE. S. H-r . . . Miss Edith S. Hooper.\n\nO. J. R. H. . . . O. J. R. Howarth.\n\nA. H-s. . . . Arthur Hughes.\n\nT. C. H. . . . T. Cann Hughes, F.S.A.\n\nC. P. I. . . . Sir Courtenay P. Ilbert, G.C.B., K.C.S.I.",
+   "c1s3": "¶\nE. im T. . . . Sir Everard im Thurn, K.C.M.G.\n\nW. S. J. . . . W. S. Jackson.\n\nM. R. J. . . . Montague R. James, Litt.D., F.S.A., Provost of King's College, Cambridge.",
+   "c2s1": "¶\nT. E. J. . . . T. E. James.\n\nJ. K. . . . James Kennedy.\n\nF. G. K. . . . Sir Frederic G. Kenyon, K.C.B.\n\nD. R. K. . . . Professor D. R. Keys.\n\nC. L. K. . . . C. L. Kingsford, F.S.A.\n\nP. G. K. . . . P. G. Konody.\n\nJ. N. L. . . . Professor J. N. Langley, LL.D., F.R.S.\n\nJ. K. L. . . . Professor Sir John Knox Laughton, Litt.D.\n\nL. G. C. L. . . . L. G. Carr Laughton.\n\nW. J. L. . . . W. J. Lawrence.\n\nE. L. . . . Miss Elizabeth Lee.",
+   "c2s2": "¶\nR. W. L. . . . R. W. Lee, D.C.L.\n\nS. L. . . . Sir Sidney Lee, LL.D., D.Litt.\n\nC. H. L. . . . Professor C. H. Lees, F.R.S.\n\nW. L-W . . . Sir William Lee-Warner, G.C.S.I.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . Professor J. E. Lloyd.\n\nB. F. L. . . . B. Fossett Lock.\n\nB. S. L. . . . B. S. Long.\n\nH. L. . . . Professor Henry Louis, D.Sc.\n\nS. J. L. . . . Sidney J. Low.\n\nC. P. L. . . . Sir Charles P. Lucas, K.C.B., K.C.M.G.\n\nE. V. L. . . . E. V. Lucas.\n\nP. L. . . . Perceval Lucas.\n\nR. L. . . . Reginald Lucas.\n\nJ. R. M. . . . J. Ramsay Macdonald, M.P.\n\nA. A. M. . . . Professor A. A. Macdonell, Ph.D.\n\nC. D. M. . . . C. D. Maclean, Mus.Doc.\n\nJ. G. S. M. . . . Professor J. G. Swift MacNeill, K.C., M.P.\n\nA. M. . . . Andrew Macphail, M.D.\n\nH. E. M. . . . H. E. Malden."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2453,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 6594,
+    "output_tokens": 2088,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7014
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|viii|List of Writers in Volume II.—Supplement II.|}}</noinclude>W. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nW. H. G. F. . . . W. H. Grattan Flood, Mus. Doc.\n\nS. E. F. . . . S. E. Fryer.\n\nF. W. G. . . . Professor F. W. Gamble,F.R.S.\n\nF. W. G-n. . . . Frank W. Gibson.\n\nG. A. G. . . . G. A. Gibson, M.D.\n\nA. T. G. . . . The Rev. A. T. Goodrick.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. F. G. . . . W. Forbes Gray.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nM. H. . . . Martin Hardie.\n\nC. A. H. . . . C. Alexander Harris, C.B., C.M.G.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nH. H. . . . Henry Higgs, C.B.\n\nA. P. H. . . . A. P. Hillier, M.D., M.P. [Died 24 October 1911.]\n\nA. M. H. . . . A. M. Hind.\n\nA. R. H. . . . Arthur R. Hinks.\n\nB. H. H. . . . Bernard H. Holland, C.B.\n\nH. P. H. . . . H. P. Hollis.\n\nC. H. . . . Sir Charles Holroyd, Litt.D.\n\nE. S. H-r . . . Miss Edith S. Hooper.\n\nO. J. R. H. . . . O. J. R. Howarth.\n\nA. H-s. . . . Arthur Hughes.\n\nT. C. H. . . . T. Cann Hughes, F.S.A.\n\nC. P. I. . . . Sir Courtenay P. Ilbert, G.C.B., K.C.S.I.\n\nE. im T. . . . Sir Everard im Thurn, K.C.M.G.\n\nW. S. J. . . . W. S. Jackson.\n\nM. R. J. . . . Montague R. James, Litt.D., F.S.A., Provost of King's College, Cambridge.\n\nT. E. J. . . . T. E. James.\n\nJ. K. . . . James Kennedy.\n\nF. G. K. . . . Sir Frederic G. Kenyon, K.C.B.\n\nD. R. K. . . . Professor D. R. Keys.\n\nC. L. K. . . . C. L. Kingsford, F.S.A.\n\nP. G. K. . . . P. G. Konody.\n\nJ. N. L. . . . Professor J. N. Langley, LL.D., F.R.S.\n\nJ. K. L. . . . Professor Sir John Knox Laughton, Litt.D.\n\nL. G. C. L. . . . L. G. Carr Laughton.\n\nW. J. L. . . . W. J. Lawrence.\n\nE. L. . . . Miss Elizabeth Lee.\n\nR. W. L. . . . R. W. Lee, D.C.L.\n\nS. L. . . . Sir Sidney Lee, LL.D., D.Litt.\n\nC. H. L. . . . Professor C. H. Lees, F.R.S.\n\nW. L-W . . . Sir William Lee-Warner, G.C.S.I.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . Professor J. E. Lloyd.\n\nB. F. L. . . . B. Fossett Lock.\n\nB. S. L. . . . B. S. Long.\n\nH. L. . . . Professor Henry Louis, D.Sc.\n\nS. J. L. . . . Sidney J. Low.\n\nC. P. L. . . . Sir Charles P. Lucas, K.C.B., K.C.M.G.\n\nE. V. L. . . . E. V. Lucas.\n\nP. L. . . . Perceval Lucas.\n\nR. L. . . . Reginald Lucas.\n\nJ. R. M. . . . J. Ramsay Macdonald, M.P.\n\nA. A. M. . . . Professor A. A. Macdonell, Ph.D.\n\nC. D. M. . . . C. D. Maclean, Mus.Doc.\n\nJ. G. S. M. . . . Professor J. G. Swift MacNeill, K.C., M.P.\n\nA. M. . . . Andrew Macphail, M.D.\n\nH. E. M. . . . H. E. Malden.<noinclude><references/></noinclude>"
+}

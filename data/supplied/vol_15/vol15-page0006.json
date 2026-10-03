@@ -1,0 +1,151 @@
+{
+ "volume": 15,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_15.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_15.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 756,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     117,
+     95,
+     1848,
+     185
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     185,
+     961,
+     999
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     999,
+     961,
+     1326
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     1326,
+     961,
+     2247
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     2247,
+     961,
+     3093
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     185,
+     1848,
+     1130
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     1130,
+     1848,
+     1617
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     1617,
+     1848,
+     2670
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     2670,
+     1848,
+     3093
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nN. McC. . . . Norman Maccoll.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. N. . . . Professor Nichol.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. O. . . . John Ormsby.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nN. P. . . . The Rev. Nicholas Pocock.\n\nR. L. P. . . . R. L. Poole.",
+   "c1s2": "¶\nS. L.-P. . . . Stanley Lane-Poole.\n\nA. W. R. . . . A. Wood Renton.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.",
+   "c1s3": "",
+   "c1s4": "",
+   "c2s1": "¶\nJ. M. S. . . . J. M. Scott.\n\nE. S. S. . . . E. S. Shuckburgh.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. V. . . . Alsager Vian.\n\nJ. R. W. . . . The Rev. J. R. Washbourn.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W–t. . . . Francis Watt.",
+   "c2s2": "¶\nW. W. . . . Warwick Wroth.",
+   "c2s3": "",
+   "c2s4": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 7156,
+    "output_tokens": 1042,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 10521
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>N. McC. . . . Norman Maccoll.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. N. . . . Professor Nichol.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. O. . . . John Ormsby.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nN. P. . . . The Rev. Nicholas Pocock.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nA. W. R. . . . A. Wood Renton.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. M. S. . . . J. M. Scott.\n\nE. S. S. . . . E. S. Shuckburgh.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. V. . . . Alsager Vian.\n\nJ. R. W. . . . The Rev. J. R. Washbourn.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W–t. . . . Francis Watt.\n\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

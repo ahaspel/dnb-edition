@@ -1,0 +1,111 @@
+{
+ "volume": 9,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://archive.org/details/dictionaryofnati0009unse/page/n6",
+ "provenance": {
+  "scan": "https://archive.org/details/dictionaryofnati0009unse/page/n6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 1924,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1924,
+     291
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     291,
+     1924,
+     920
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     920,
+     886,
+     3133
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     886,
+     920,
+     1924,
+     3133
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c0s1": "¶\n{{c|LIST OF WRITERS}}\n\n{{c|IN THE NINTH VOLUME.}}",
+   "c1s1": "¶\nO. A. . . . Osmund Airy.\n\nE. H.-A. . . . Edward Heron-Allen.\n\nA. J. A. . . . Sir A. J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nJ. A. . . . John Ashton.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nJ. E. B. . . . J. E. Bailey.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nH. B. . . . Henry Bradley.\n\nR. H. B. . . . R. H. Brodie.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nR. W. D. . . . The Rev. Canon Dixon.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nS. R. G. . . . S. R. Gardiner, LL.D.",
+   "c2s1": "¶\nR. G. . . . Richard Garnett, LL.D.\n\nW. G. . . . William George.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . G. J. Holyoake.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H-t. . . . Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nC. T. M. . . . C. Trice Martin. F.S.A.\n\nA. M. . . . Arthur Miller.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. O. . . . John Ormsby.\n\nJ. H. O. . . . The Rev. Canon Overton."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    447,
+    723,
+    1339,
+    811
+   ],
+   [
+    627,
+    875,
+    1162,
+    923
+   ]
+  ],
+  "refused": [],
+  "unread": {
+   "head": "empty"
+  },
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 8840,
+    "output_tokens": 1934,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5845
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\n{{c|IN THE NINTH VOLUME.}}\n\nO. A. . . . Osmund Airy.\n\nE. H.-A. . . . Edward Heron-Allen.\n\nA. J. A. . . . Sir A. J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nJ. A. . . . John Ashton.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nJ. E. B. . . . J. E. Bailey.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nH. B. . . . Henry Bradley.\n\nR. H. B. . . . R. H. Brodie.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nR. W. D. . . . The Rev. Canon Dixon.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nW. G. . . . William George.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . G. J. Holyoake.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H-t. . . . Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nC. T. M. . . . C. Trice Martin. F.S.A.\n\nA. M. . . . Arthur Miller.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. O. . . . John Ormsby.\n\nJ. H. O. . . . The Rev. Canon Overton.<noinclude><references/></noinclude>"
+}

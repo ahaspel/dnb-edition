@@ -1,0 +1,127 @@
+{
+ "volume": 67,
+ "page_number": 14,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/14",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/14",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 773,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     182,
+     108,
+     1920,
+     256
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     256,
+     1026,
+     1352
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     1352,
+     1026,
+     2395
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     2395,
+     1026,
+     3096
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1026,
+     256,
+     1920,
+     1337
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1026,
+     1337,
+     1920,
+     1678
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1026,
+     1678,
+     1920,
+     3096
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|x|List of Writers in Volume I.—Supplement II.|}}",
+   "c1s1": "¶\nF. G. . . . Professor Francis Gotch, F.R.S.\n\nR. E. G. . . . R. E. Graves.\n\nW. F. G. . . . W. Forbes Gray.\n\nG. A. G-n. . . . Sir George Grierson, K.C.I.E.\n\nH. G. . . . Henry Guppy.\n\nL. G. . . . Leonard Guthrie, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nE. S. H. . . . Miss Elizabeth S. Haldane.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D., President of Belfast University.\n\nM. H. . . . Martin Hardie.\n\nC. A. H. . . . C. Alexander Harris, C.B., C.M.G.\n\nF. H. . . . Frederic Harrison, LL.D.\n\nP. J. H. . . . P. J. Hartog.",
+   "c1s2": "¶\nT. F. H. . . . T. F. Henderson.\n\nA. M. H. . . . A. M. Hind.\n\nR. L. H. . . . R. L. Hobson.\n\nB. H. H. . . . Bernard H. Holland, C.B.\n\nH. P. H. . . . H. P. Hollis.\n\nE. S. H-r. . . . Miss Edith S. Hooper.\n\nW. W. H. . . . W. W. How.\n\nO. J. R. H. . . . O. J. R. Howarth.\n\nW. H. . . . The Rev. William Hunt, D.Litt.\n\nW. H. H. . . . The Ven. W. H. Hutton, B.D.\n\nE. im T. . . . Sir Everard im Thurn, K.C.M.G.\n\nC. H. I. . . . The Rev. C. H. Irwin.\n\nH. J. . . . Professor Henry Jackson, O.M.",
+   "c1s3": "¶\nM. R. J. . . . Montague R. James, Litt.D., F.S.A., Provost of King's College, Cambridge.\n\nT. E. J. . . . T. E. James.\n\nA. H. J. . . . The Rev. A. H. Johnson.\n\nP. G. K. . . . P. G. Konody.\n\nH. L. . . . Professor Horace Lamb, LL.D., F.R.S.",
+   "c2s1": "¶\nD. C. L. . . . D. C. Lathbury.\n\nJ. K. L. . . . Professor Sir John Knox Laughton, Litt.D.\n\nL. G. C. L. . . . L. G. Carr Laughton.\n\nW. R. M. L. . . . The Rev. W. R. M. Leake.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sir Sidney Lee, LL.D., D.Litt.\n\nC. H. L. . . . Professor C. H. Lees, F.R.S.\n\nW. L-W. . . . Sir William Lee-Warner, G.C.S.I.\n\nJ. H. L. . . . Major J. H. Leslie.\n\nT. M. L. . . . Principal T. M. Lindsay, LL.D., D.D.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . Professor J. E. Lloyd.\n\nB. S. L. . . . B. S. Long.",
+   "c2s2": "¶\nJ. H. L. . . . Professor J. H. Longford.\n\nC. P. L. . . . Sir Charles P. Lucas, K.C.B., K.C.M.G.\n\nR. L. . . . Reginald Lucas.\n\nJ. R. M. . . . J. Ramsay Macdonald, M.P.",
+   "c2s3": "¶\nC. D. M. . . . C. D. Maclean, Mus.Doc.\n\nG. A. M. . . . George A. Macmillan, D.Litt.\n\nA. M. . . . Andrew Macphail, M.D.\n\nB. M. . . . Bernard Mallet, C.B.\n\nJ. M. . . . The Rev. James Marchant.\n\nD. S. M. . . . D. S. Meldrum.\n\nL. M. . . . Lewis Melville.\n\nA. H. M. . . . A. H. Millar.\n\nH. C. M. . . . H. C. Minchin.\n\nJ. E. G. de M. . . . J. E. G. de Montmorency.\n\nW. F. M. . . . W. F. Monypenny.\n\nE. M. . . . Edward Moorhouse.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nR. B. O'B. . . . R. Barry O'Brien.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nG. W. T. O. . . . G. W. T. Omond.\n\nJohn Ossory . . . The Right Rev. J. H. Bernard, D.D., Bishop of Ossory."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 233,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7078,
+    "output_tokens": 2143,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|x|List of Writers in Volume I.—Supplement II.|}}</noinclude>F. G. . . . Professor Francis Gotch, F.R.S.\n\nR. E. G. . . . R. E. Graves.\n\nW. F. G. . . . W. Forbes Gray.\n\nG. A. G-n. . . . Sir George Grierson, K.C.I.E.\n\nH. G. . . . Henry Guppy.\n\nL. G. . . . Leonard Guthrie, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nE. S. H. . . . Miss Elizabeth S. Haldane.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D., President of Belfast University.\n\nM. H. . . . Martin Hardie.\n\nC. A. H. . . . C. Alexander Harris, C.B., C.M.G.\n\nF. H. . . . Frederic Harrison, LL.D.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nA. M. H. . . . A. M. Hind.\n\nR. L. H. . . . R. L. Hobson.\n\nB. H. H. . . . Bernard H. Holland, C.B.\n\nH. P. H. . . . H. P. Hollis.\n\nE. S. H-r. . . . Miss Edith S. Hooper.\n\nW. W. H. . . . W. W. How.\n\nO. J. R. H. . . . O. J. R. Howarth.\n\nW. H. . . . The Rev. William Hunt, D.Litt.\n\nW. H. H. . . . The Ven. W. H. Hutton, B.D.\n\nE. im T. . . . Sir Everard im Thurn, K.C.M.G.\n\nC. H. I. . . . The Rev. C. H. Irwin.\n\nH. J. . . . Professor Henry Jackson, O.M.\n\nM. R. J. . . . Montague R. James, Litt.D., F.S.A., Provost of King's College, Cambridge.\n\nT. E. J. . . . T. E. James.\n\nA. H. J. . . . The Rev. A. H. Johnson.\n\nP. G. K. . . . P. G. Konody.\n\nH. L. . . . Professor Horace Lamb, LL.D., F.R.S.\n\nD. C. L. . . . D. C. Lathbury.\n\nJ. K. L. . . . Professor Sir John Knox Laughton, Litt.D.\n\nL. G. C. L. . . . L. G. Carr Laughton.\n\nW. R. M. L. . . . The Rev. W. R. M. Leake.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sir Sidney Lee, LL.D., D.Litt.\n\nC. H. L. . . . Professor C. H. Lees, F.R.S.\n\nW. L-W. . . . Sir William Lee-Warner, G.C.S.I.\n\nJ. H. L. . . . Major J. H. Leslie.\n\nT. M. L. . . . Principal T. M. Lindsay, LL.D., D.D.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . Professor J. E. Lloyd.\n\nB. S. L. . . . B. S. Long.\n\nJ. H. L. . . . Professor J. H. Longford.\n\nC. P. L. . . . Sir Charles P. Lucas, K.C.B., K.C.M.G.\n\nR. L. . . . Reginald Lucas.\n\nJ. R. M. . . . J. Ramsay Macdonald, M.P.\n\nC. D. M. . . . C. D. Maclean, Mus.Doc.\n\nG. A. M. . . . George A. Macmillan, D.Litt.\n\nA. M. . . . Andrew Macphail, M.D.\n\nB. M. . . . Bernard Mallet, C.B.\n\nJ. M. . . . The Rev. James Marchant.\n\nD. S. M. . . . D. S. Meldrum.\n\nL. M. . . . Lewis Melville.\n\nA. H. M. . . . A. H. Millar.\n\nH. C. M. . . . H. C. Minchin.\n\nJ. E. G. de M. . . . J. E. G. de Montmorency.\n\nW. F. M. . . . W. F. Monypenny.\n\nE. M. . . . Edward Moorhouse.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nR. B. O'B. . . . R. Barry O'Brien.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nG. W. T. O. . . . G. W. T. Omond.\n\nJohn Ossory . . . The Right Rev. J. H. Bernard, D.D., Bishop of Ossory.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,148 @@
+{
+ "volume": 69,
+ "page_number": 7,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_3.djvu/7",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_3.djvu/7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.65,
+  "column_width": 853,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1787,
+     894
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     894,
+     1787,
+     987
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     987,
+     1016,
+     3214
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3214,
+     1016,
+     3241
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1016,
+     987,
+     1787,
+     2036
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1016,
+     2036,
+     1787,
+     3121
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1016,
+     3121,
+     1787,
+     3241
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "{{c|'''IN THE THIRD VOLUME OF THE SECOND SUPPLEMENT'''}}",
+   "c1s1": "¶\nW. A. . . . Sir Walter Armstrong.\n\nC. A. . . . C. Atchley, C.M.G., I.S.O.\n\nJ. B. A–s. . . . J. B. Atkins.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. E. A. B. . . . C. E. A. Bedwell.\n\nF. L. B. . . . Francis L. Bickley.\n\nW. A. B. . . . Professor W. A. Bone, F.R.S.\n\nT. G. B. . . . The Rev. Professor T. G. Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nG. C. B. . . . Professor G. C. Bourne, D.Sc.\n\nC. W. B. . . . C. W. Boyd, C.M.G.\n\nE. M. B. . . . E. M. Brockbank, M.D.\n\nF. H. B. . . . F. H. Brown.\n\nH. W. B. . . . H. W. Bruton.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nJ. C. C. . . . J. C. Cain, D.Sc.\n\nJ. L. C. . . . J. L. Caw, F.S.A.Scot.\n\nH. P. C. . . . H. P. Cholmeley, M.D.\n\nR. F. C. . . . R. F. Cholmeley.\n\nA. C. . . . The Rev. Andrew Clark.\n\nE. C. . . . Sir Ernest Clarke, F.S.A.\n\nS. C. . . . Sir Sidney Colvin.",
+   "c1s2": "",
+   "c2s1": "¶\n. . . . The Rev. Professor James Cooper, D.D.\n\nC. . . . Percy Corder.\n\n. C. . . . J. S. Cotton.\n\nD. . . . Henry Davey.\n\n. H. D. . . . J. D. Hamilton Dickson.\n\nD. . . . Campbell Dodgson.\n\nE. D. . . . P. E. Dowson.\n\n. D. . . . The Rev. Canon S. R. Driver, D.D.\n\nB. D. . . . W. B. Duffield.\n\nD. . . . Robert Dunlop.\n\n. . . . Professor Pelham Edgar.",
+   "c2s2": "¶\n. . . E. Edwards.\n\nR. E. . . . Hugh S. R. Elliot.\n\nL. F. . . . H. A. L. Fisher.\n\nK. . . . Professor J. Fitzmaurice-Kelly, Litt.D.\n\nD. F. . . . The Rev. W. G. D. Fletcher.\n\nG. F. . . . W. H. Grattan Flood, Mus. Doc.\n\n. . . Nevill Forbes, Ph.D.\n\nF. . . . The Rev. W. H. Frere.\n\nF. . . . Douglas W. Freshfield.\n\nF. . . . S. E. Fryer.\n\nG-n. . . . Frank W. Gibson.",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    460,
+    771,
+    1401,
+    862
+   ],
+   [
+    278,
+    932,
+    1570,
+    990
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2236,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7777,
+    "output_tokens": 3182,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "accepted": {
+   "c2s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\n{{c|'''IN THE THIRD VOLUME OF THE SECOND SUPPLEMENT'''}}\n\nW. A. . . . Sir Walter Armstrong.\n\nC. A. . . . C. Atchley, C.M.G., I.S.O.\n\nJ. B. A–s. . . . J. B. Atkins.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. E. A. B. . . . C. E. A. Bedwell.\n\nF. L. B. . . . Francis L. Bickley.\n\nW. A. B. . . . Professor W. A. Bone, F.R.S.\n\nT. G. B. . . . The Rev. Professor T. G. Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nG. C. B. . . . Professor G. C. Bourne, D.Sc.\n\nC. W. B. . . . C. W. Boyd, C.M.G.\n\nE. M. B. . . . E. M. Brockbank, M.D.\n\nF. H. B. . . . F. H. Brown.\n\nH. W. B. . . . H. W. Bruton.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nJ. C. C. . . . J. C. Cain, D.Sc.\n\nJ. L. C. . . . J. L. Caw, F.S.A.Scot.\n\nH. P. C. . . . H. P. Cholmeley, M.D.\n\nR. F. C. . . . R. F. Cholmeley.\n\nA. C. . . . The Rev. Andrew Clark.\n\nE. C. . . . Sir Ernest Clarke, F.S.A.\n\nS. C. . . . Sir Sidney Colvin.\n\n. . . . The Rev. Professor James Cooper, D.D.\n\nC. . . . Percy Corder.\n\n. C. . . . J. S. Cotton.\n\nD. . . . Henry Davey.\n\n. H. D. . . . J. D. Hamilton Dickson.\n\nD. . . . Campbell Dodgson.\n\nE. D. . . . P. E. Dowson.\n\n. D. . . . The Rev. Canon S. R. Driver, D.D.\n\nB. D. . . . W. B. Duffield.\n\nD. . . . Robert Dunlop.\n\n. . . . Professor Pelham Edgar.\n\n. . . E. Edwards.\n\nR. E. . . . Hugh S. R. Elliot.\n\nL. F. . . . H. A. L. Fisher.\n\nK. . . . Professor J. Fitzmaurice-Kelly, Litt.D.\n\nD. F. . . . The Rev. W. G. D. Fletcher.\n\nG. F. . . . W. H. Grattan Flood, Mus. Doc.\n\n. . . Nevill Forbes, Ph.D.\n\nF. . . . The Rev. W. H. Frere.\n\nF. . . . Douglas W. Freshfield.\n\nF. . . . S. E. Fryer.\n\nG-n. . . . Frank W. Gibson.<noinclude><references/></noinclude>"
+}

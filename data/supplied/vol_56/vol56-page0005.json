@@ -1,0 +1,140 @@
+{
+ "volume": 56,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_56.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_56.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 610,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     146,
+     1817,
+     680
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     680,
+     1817,
+     765
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     765,
+     953,
+     1810
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1810,
+     953,
+     2800
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     953,
+     765,
+     1817,
+     1621
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     953,
+     1621,
+     1817,
+     2582
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     953,
+     2582,
+     1817,
+     2800
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE FIFTY-SIXTH VOLUME.",
+   "c1s1": "¶\nA. A. . . . The Rev. Canon Ainger.\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nP. J. A. . . . P. J. Anderson.\n\nA. J. A. . . . Sir Alexander John Arbuthnot, K.C.S.I.\n\nW. A. . . . Walter Armstrong.\n\nJ. B. B. . . . The late J. B. Bailey.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nL. B–e. . . . Lionel Beale, M.B., F.R.S.\n\nC. R. B. . . . C. Raymond Beazley.",
+   "c1s2": "¶\nC. B. . . . Professor Cecil Bendall.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . The late G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nT. B. B. . . . T. B. Browning.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nR. W. B. . . . R. W. Burnie.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C–r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nE. C–e. . . . Sir Ernest Clarke, F.S.A.",
+   "c2s1": "¶\nJ. C. C. . . . J. Churton Collins.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nC. D. . . . Campbell Dodgson.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. L. F. . . . C. Litton Falkiner.",
+   "c2s2": "¶\nC. H. F. . . . C. H. Firth.\n\nJ. G. F-h. . . . Sir Joshua Fitch.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nF. W. G. . . . F. W. Gamble, M.Sc.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nA. H-n. . . . Arthur Harden, M.Sc., Ph.D.\n\nC. A. H. . . . C. Alexander Harris.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . Professor W. A. S. Hewins.",
+   "c2s3": "¶\nG. J. H. . . . G. J. Holyoake.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    515,
+    562,
+    1445,
+    643
+   ],
+   [
+    622,
+    717,
+    1324,
+    768
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6624,
+    "output_tokens": 1834,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\nIN THE FIFTY-SIXTH VOLUME.\n\nA. A. . . . The Rev. Canon Ainger.\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nP. J. A. . . . P. J. Anderson.\n\nA. J. A. . . . Sir Alexander John Arbuthnot, K.C.S.I.\n\nW. A. . . . Walter Armstrong.\n\nJ. B. B. . . . The late J. B. Bailey.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nL. B–e. . . . Lionel Beale, M.B., F.R.S.\n\nC. R. B. . . . C. Raymond Beazley.\n\nC. B. . . . Professor Cecil Bendall.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . The late G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nT. B. B. . . . T. B. Browning.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nR. W. B. . . . R. W. Burnie.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C–r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nE. C–e. . . . Sir Ernest Clarke, F.S.A.\n\nJ. C. C. . . . J. Churton Collins.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nC. D. . . . Campbell Dodgson.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F-h. . . . Sir Joshua Fitch.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nF. W. G. . . . F. W. Gamble, M.Sc.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nA. H-n. . . . Arthur Harden, M.Sc., Ph.D.\n\nC. A. H. . . . C. Alexander Harris.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . Professor W. A. S. Hewins.\n\nG. J. H. . . . G. J. Holyoake.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.<noinclude><references/></noinclude>"
+}

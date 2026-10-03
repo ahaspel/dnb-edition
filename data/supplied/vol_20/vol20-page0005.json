@@ -1,0 +1,128 @@
+{
+ "volume": 20,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_20.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_20.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.85,
+  "column_width": 865,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     86,
+     177,
+     1834,
+     641
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     86,
+     641,
+     1834,
+     727
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     86,
+     727,
+     941,
+     1784
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     86,
+     1784,
+     941,
+     2865
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     941,
+     727,
+     1834,
+     1806
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     941,
+     1806,
+     1834,
+     2865
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "{{c|IN THE TWENTIETH VOLUME.}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nH. W. B. . . . H. W. Ball.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nW. B-e. . . . William Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.",
+   "c1s2": "¶\nW. G. B. . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . G. C. Boase.\n\nG. S. B. . . G. S. Boulger.\n\nE. T. B. . . Miss Bradley.\n\nR. M. B. . . Miss R. M. Bradley.\n\nA. R. B. . . The Rev. A. R. Buckland.\n\nA. H. B. . . A. H. Bullen.\n\nG. W. B. . . G. W. Burnett.\n\nJ. B-y. . . James Burnley.\n\nM. B. . . Professor Montagu Burrows.\n\nE. C-n. . . Edwin Cannan.\n\nH. M. C. . . H. Manners Chichester.\n\nE. M. C. . . Miss E. M. Clerke.\n\nJ. C. . . The Rev. James Cooper.\n\nT. C. . . Thompson Cooper, F.S.A.",
+   "c2s1": "¶\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nW. F. . . . The Rev. William Forsyth.\n\nG. K. F. . . . G. K. Fortescue.\n\nJ. G. F. . . . J. G. Fotheringham.",
+   "c2s2": "¶\nT. F. . . . The Rev. Thomas Fowler, President of Corpus Christi College, Oxford.\n\nH. F. . . . The Rev. Henry Furneaux.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    489,
+    520,
+    1431,
+    606
+   ],
+   [
+    604,
+    683,
+    1299,
+    730
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 6329,
+    "output_tokens": 1669,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE TWENTIETH VOLUME.}}\n\nJ. G. A. . . . J. G. Alger.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nH. W. B. . . . H. W. Ball.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nW. B-e. . . . William Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . G. C. Boase.\n\nG. S. B. . . G. S. Boulger.\n\nE. T. B. . . Miss Bradley.\n\nR. M. B. . . Miss R. M. Bradley.\n\nA. R. B. . . The Rev. A. R. Buckland.\n\nA. H. B. . . A. H. Bullen.\n\nG. W. B. . . G. W. Burnett.\n\nJ. B-y. . . James Burnley.\n\nM. B. . . Professor Montagu Burrows.\n\nE. C-n. . . Edwin Cannan.\n\nH. M. C. . . H. Manners Chichester.\n\nE. M. C. . . Miss E. M. Clerke.\n\nJ. C. . . The Rev. James Cooper.\n\nT. C. . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nW. F. . . . The Rev. William Forsyth.\n\nG. K. F. . . . G. K. Fortescue.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nT. F. . . . The Rev. Thomas Fowler, President of Corpus Christi College, Oxford.\n\nH. F. . . . The Rev. Henry Furneaux.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.<noinclude><references/></noinclude>"
+}

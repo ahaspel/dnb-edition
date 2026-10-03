@@ -1,0 +1,155 @@
+{
+ "volume": 47,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_47.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_47.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 640,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     142,
+     326,
+     1792,
+     688
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     142,
+     688,
+     1792,
+     767
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     767,
+     949,
+     1815
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     1815,
+     949,
+     2900
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     2900,
+     949,
+     2985
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     949,
+     767,
+     1792,
+     1859
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     949,
+     1859,
+     1792,
+     2861
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     949,
+     2861,
+     1792,
+     2985
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "IN THE FORTY-SEVENTH VOLUME.",
+   "c1s1": "¶\nG. A–n. . . . George Aitchison, A.R.A.\n\nG. A. A. . . . G. A. Aitken.\n\nP. J. A. . . . P. J. Anderson.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nR. B–l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nT. B. . . . Thomas Bayne.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney,",
+   "c1s2": "F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nE. C. . . . Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson.\n\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.",
+   "c1s3": "",
+   "c2s1": "¶\nJ. A. D. . . . J. A. Doyle.\n\nG. T. D. . . . G. Thorn Drury.\n\nE. G. D. . . . E. Gordon Duff.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nR. S. F. . . . Chancellor Ferguson, F.S.A.\n\nC. H. F. . . . C. H. Firth.\n\nT. F. . . . The Rev. the President of Corpus Christi College, Oxford.\n\nS. R. G. . . . S. R. Gardiner, D.C.L., LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.",
+   "c2s2": "¶\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. W. H. . . . Professor J. W. Hales.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nE. G. H. . . . E. G. Hawke.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nR. A. J. . . . The Rev. R. A. Johnson.\n\nJ. O. J. . . . The Rev. J. O. Johnston.\n\nR. J. J. . . . The Rev. Jenkin Jones.\n\nC. K. . . . Charles Kent.",
+   "c2s3": "."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    518,
+    579,
+    1410,
+    660
+   ],
+   [
+    583,
+    723,
+    1339,
+    770
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 5978,
+    "output_tokens": 1951,
+    "cache_creation_input_tokens": 9352,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "accepted": {
+   "c1s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\nIN THE FORTY-SEVENTH VOLUME.\n\nG. A–n. . . . George Aitchison, A.R.A.\n\nG. A. A. . . . G. A. Aitken.\n\nP. J. A. . . . P. J. Anderson.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nR. B–l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nT. B. . . . Thomas Bayne.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nE. C. . . . Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson.\n\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. A. D. . . . J. A. Doyle.\n\nG. T. D. . . . G. Thorn Drury.\n\nE. G. D. . . . E. Gordon Duff.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nR. S. F. . . . Chancellor Ferguson, F.S.A.\n\nC. H. F. . . . C. H. Firth.\n\nT. F. . . . The Rev. the President of Corpus Christi College, Oxford.\n\nS. R. G. . . . S. R. Gardiner, D.C.L., LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. W. H. . . . Professor J. W. Hales.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nE. G. H. . . . E. G. Hawke.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nR. A. J. . . . The Rev. R. A. Johnson.\n\nJ. O. J. . . . The Rev. J. O. Johnston.\n\nR. J. J. . . . The Rev. Jenkin Jones.\n\nC. K. . . . Charles Kent. .<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,103 @@
+{
+ "volume": 67,
+ "page_number": 15,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/15",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/15",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 632,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1781,
+     270
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     270,
+     1147,
+     3095
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1147,
+     270,
+     1781,
+     1368
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1147,
+     1368,
+     1781,
+     2433
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1147,
+     2433,
+     1781,
+     3095
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||List of Writers in Volume I.—Supplement II.|xi}}",
+   "c1s1": "¶\nD. J. O. . . . D. J. Owen.\n\nW. B. O. . . . W. B. Owen.\n\nJ. P. . . . John Parker.\n\nD. P. . . . David Patrick, LL.D.\n\nE. H. P. . . . The Rev. Canon E. H. Pearce.\n\nP. . . . The Right Hon. Lord Pentland.\n\nC. P. . . . The Rev. Charles Plummer.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nG. W. P. . . . G.W. Prothero, Litt.D., LL.D.\n\nD. P–n. . . . Col. Sir David Prain, F.R.S.\n\nA. Q.-C. . . . Sir Arthur Quiller-Couch.\n\nW. R. . . . W. Roberts.\n\nL. R. . . . Lionel Robinson.\n\nH. D. R. . . . H. D. Rolleston, M.D.\n\nT. K. R. . . . T. Kirke Rose, D.Sc.\n\nR. J. R. . . . R. J. Rowlette, M.D.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nS. . . . Lord Sanderson, G.C.B.\n\nJ. S. . . . John Sargeaunt.\n\nT. S. . . . Thomas Seccombe.\n\nW. N. S. . . . W. N. Shaw, Sc.D., F.R.S.\n\nC. S. S. . . . Professor C. S. Sherrington, M.D., F.R.S.\n\nE. S. . . . Miss Edith Sichel.\n\nL. P. S. . . . L. P. Sidney.\n\nA. F. S. . . . A. Forbes Sieveking, F.S.A.\n\nF. S. S. . . . F. Sheehy Skeffington.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nW. R. S. . . . Professor W. R. Sorley, Litt.D., LL.D.\n\nW. F. S. . . . W. F. Spear.",
+   "c2s1": "¶\n. M. H. Spielmann, F.S.A.\n\n. The Rev. Professor V. H. Stanton, D.D.\n\n. Robert Steele.\n\n. J. L. Strachan-Davidson, LL.D., Master of Balliol College, Oxford.\n\n. C. W. Sutton.\n\n. S. H. Swinny.\n\n. H. Tapley-Soper.\n\n. H. R. Tedder, F.S.A.\n\n. D. Lleufer Thomas.\n\n. F. W. Thomas, Ph.D.\n\n. Basil Thomson.\n\n. T. H. Thornton, C.S.I., D.C.L.\n\n. J. R. Thursfield.",
+   "c2s2": "¶\n. Professor T. F. Tout.\n\n. The Rev. W. W. Tulloch, D.D.\n\n. Colonel R. H. Vetch, R.E., C.B.\n\n. Colonel H. M. Vibart.\n\n. W. Stewart Wallace.\n\n. Paul Waterhouse.\n\n. Charles Welch, F.S.A.\n\n. Mrs. Blanco White.\n\n. Sir William H. White, K.C.B., F.R.S.\n\n. Sir Henry Trueman Wood.\n\n. G. S. Woods.\n\n. H. B. Woodward, F.R.S.\n\n. Warwick Wroth, F.S.A. [Died",
+   "c2s3": "'''26 September 1911.]'''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 96,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 6635,
+    "output_tokens": 2221,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||List of Writers in Volume I.—Supplement II.|xi}}</noinclude>D. J. O. . . . D. J. Owen.\n\nW. B. O. . . . W. B. Owen.\n\nJ. P. . . . John Parker.\n\nD. P. . . . David Patrick, LL.D.\n\nE. H. P. . . . The Rev. Canon E. H. Pearce.\n\nP. . . . The Right Hon. Lord Pentland.\n\nC. P. . . . The Rev. Charles Plummer.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nG. W. P. . . . G.W. Prothero, Litt.D., LL.D.\n\nD. P–n. . . . Col. Sir David Prain, F.R.S.\n\nA. Q.-C. . . . Sir Arthur Quiller-Couch.\n\nW. R. . . . W. Roberts.\n\nL. R. . . . Lionel Robinson.\n\nH. D. R. . . . H. D. Rolleston, M.D.\n\nT. K. R. . . . T. Kirke Rose, D.Sc.\n\nR. J. R. . . . R. J. Rowlette, M.D.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nS. . . . Lord Sanderson, G.C.B.\n\nJ. S. . . . John Sargeaunt.\n\nT. S. . . . Thomas Seccombe.\n\nW. N. S. . . . W. N. Shaw, Sc.D., F.R.S.\n\nC. S. S. . . . Professor C. S. Sherrington, M.D., F.R.S.\n\nE. S. . . . Miss Edith Sichel.\n\nL. P. S. . . . L. P. Sidney.\n\nA. F. S. . . . A. Forbes Sieveking, F.S.A.\n\nF. S. S. . . . F. Sheehy Skeffington.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nW. R. S. . . . Professor W. R. Sorley, Litt.D., LL.D.\n\nW. F. S. . . . W. F. Spear.\n\n. M. H. Spielmann, F.S.A.\n\n. The Rev. Professor V. H. Stanton, D.D.\n\n. Robert Steele.\n\n. J. L. Strachan-Davidson, LL.D., Master of Balliol College, Oxford.\n\n. C. W. Sutton.\n\n. S. H. Swinny.\n\n. H. Tapley-Soper.\n\n. H. R. Tedder, F.S.A.\n\n. D. Lleufer Thomas.\n\n. F. W. Thomas, Ph.D.\n\n. Basil Thomson.\n\n. T. H. Thornton, C.S.I., D.C.L.\n\n. J. R. Thursfield.\n\n. Professor T. F. Tout.\n\n. The Rev. W. W. Tulloch, D.D.\n\n. Colonel R. H. Vetch, R.E., C.B.\n\n. Colonel H. M. Vibart.\n\n. W. Stewart Wallace.\n\n. Paul Waterhouse.\n\n. Charles Welch, F.S.A.\n\n. Mrs. Blanco White.\n\n. Sir William H. White, K.C.B., F.R.S.\n\n. Sir Henry Trueman Wood.\n\n. G. S. Woods.\n\n. H. B. Woodward, F.R.S.\n\n. Warwick Wroth, F.S.A. [Died '''26 September 1911.]'''<noinclude><references/></noinclude>"
+}

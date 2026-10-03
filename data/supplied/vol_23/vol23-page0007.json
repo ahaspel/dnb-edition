@@ -1,0 +1,128 @@
+{
+ "volume": 23,
+ "page_number": 7,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_23.djvu/7",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_23.djvu/7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 849,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     109,
+     213,
+     1791,
+     826
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     109,
+     826,
+     1791,
+     906
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     109,
+     906,
+     941,
+     1992
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     109,
+     1992,
+     941,
+     2893
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     941,
+     906,
+     1791,
+     969
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     941,
+     969,
+     1791,
+     2893
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "{{c|IN THE TWENTY-THIRD VOLUME.}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nR. E. A. . . . R. E. Anderson.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nW. B-e. . . . William Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.",
+   "c1s2": "¶\nE. T. B. . . . Miss Bradley.\n\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.\n\nJ. B-y. . . . James Burnley.\n\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust, F.S.A.",
+   "c2s1": "",
+   "c2s2": "¶\nR. W. D. . . The Rev. Canon Dixon.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nW. G. . . . William Galloway.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . R. E. Graves.\n\nG. J. G. . . G. J. Gray.\n\nJ. M. G. . . J. M. Gray.\n\nW. A. G. . . W. A. Greenhill, M.D.\n\nT. G. . . . The Rev. Thomas Greer.\n\nF. H. G. . . F. H. Groome.\n\nC. J. G. . . C. J. Guthrie.\n\nJ. A. H. . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nW. J. H. . . Professor W. Jerome Harrison.\n\nT. F. H. . . T. F. Henderson.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . B. D. Jackson.\n\nR. J. J. . . The Rev. R. Jenkin Jones.\n\nC. L. K. . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    498,
+    712,
+    1407,
+    795
+   ],
+   [
+    575,
+    861,
+    1320,
+    909
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 6072,
+    "output_tokens": 1691,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\n{{c|IN THE TWENTY-THIRD VOLUME.}}\n\nJ. G. A. . . . J. G. Alger.\n\nR. E. A. . . . R. E. Anderson.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nW. B-e. . . . William Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.\n\nJ. B-y. . . . James Burnley.\n\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nR. W. D. . . The Rev. Canon Dixon.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nW. G. . . . William Galloway.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . R. E. Graves.\n\nG. J. G. . . G. J. Gray.\n\nJ. M. G. . . J. M. Gray.\n\nW. A. G. . . W. A. Greenhill, M.D.\n\nT. G. . . . The Rev. Thomas Greer.\n\nF. H. G. . . F. H. Groome.\n\nC. J. G. . . C. J. Guthrie.\n\nJ. A. H. . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nW. J. H. . . Professor W. Jerome Harrison.\n\nT. F. H. . . T. F. Henderson.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . B. D. Jackson.\n\nR. J. J. . . The Rev. R. Jenkin Jones.\n\nC. L. K. . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.<noinclude><references/></noinclude>"
+}

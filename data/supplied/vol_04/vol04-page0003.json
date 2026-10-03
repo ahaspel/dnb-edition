@@ -1,0 +1,145 @@
+{
+ "volume": 4,
+ "page_number": 3,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_04.djvu/3",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_04.djvu/3",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 847,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     139,
+     319,
+     1868,
+     801
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     139,
+     801,
+     1868,
+     884
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     139,
+     884,
+     986,
+     1974
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     139,
+     1974,
+     986,
+     2989
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     986,
+     884,
+     1868,
+     1753
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     986,
+     1753,
+     1868,
+     2770
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     986,
+     2770,
+     1868,
+     2989
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "{{c|IN THE FOURTH VOLUME.}}",
+   "c1s1": "¶\nO. A. . . . Osmund Airy.\n\nA. J. A. . . . Sir Alexander John Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nP. B. A. . . . P. Bruce Austin, LL.D.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nG. V. B. . . . G. Vere Benson.\n\nG. T. B. . . . G. T. Bettany.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nA. S. B. . . . Lieutenant-colonel Bolton.\n\nH. B. . . . Henry Bradley.\n\nA. A. B. . . . A. A. Brodribb.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nA. H. B. . . . A. H. Bullen.",
+   "c1s2": "¶\nG. W. B. . . . G. W. Burnett.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . The Rev. Professor Creighton.\n\nA. D. . . . Austin Dobson.\n\nT. F. T. D. . . . The Rev. T. F. Thiselton Dyer\n\nJ. W. E. . . . The Rev. J. W. Ebsworth F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . John Westby-Gibson, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.",
+   "c2s1": "¶\nA. G-t. . . . Mrs. Anne Gilchrist.\n\nA. G-n. . . . Alfred Goodwin.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse.\n\nA. H. G. . . . A. H. Grant.\n\nR. E. G. . . . R. E. Graves.\n\nA. B. G. . . . The Rev. A. B. Grosart, LL.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L.",
+   "c2s2": "¶\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H-t. . . . Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nE. I. . . . Miss Ingall.\n\nB. D. J. . . . B. D. Jackson.\n\nR. C. J. . . . Professor R. C. Jebb, LL.D.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nP. W. J. . . . P. W. Joyce, LL.D.\n\nC. F. K. . . . C. F. Keary.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nM. M‘A. . . . Miss Margaret MacArthur.\n\nG. P. M. . . . G. P. Macdonell.\n\nJ. M-l. . . . John Macdonell.\n\nC. T. M. . . . C. T. Martin.",
+   "c2s3": "¶\nF. T. M. . . . F. T. Marzials.\n\nJ. M. . . . James Mew.\n\nA. M. . . . Arthur Miller.\n\nC. M. . . . W. Cosmo Monkhouse."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    536,
+    686,
+    1466,
+    771
+   ],
+   [
+    703,
+    842,
+    1294,
+    887
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2236,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6302,
+    "output_tokens": 2195,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE FOURTH VOLUME.}}\n\nO. A. . . . Osmund Airy.\n\nA. J. A. . . . Sir Alexander John Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nP. B. A. . . . P. Bruce Austin, LL.D.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nG. V. B. . . . G. Vere Benson.\n\nG. T. B. . . . G. T. Bettany.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nA. S. B. . . . Lieutenant-colonel Bolton.\n\nH. B. . . . Henry Bradley.\n\nA. A. B. . . . A. A. Brodribb.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . The Rev. Professor Creighton.\n\nA. D. . . . Austin Dobson.\n\nT. F. T. D. . . . The Rev. T. F. Thiselton Dyer\n\nJ. W. E. . . . The Rev. J. W. Ebsworth F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . John Westby-Gibson, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nA. G-t. . . . Mrs. Anne Gilchrist.\n\nA. G-n. . . . Alfred Goodwin.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse.\n\nA. H. G. . . . A. H. Grant.\n\nR. E. G. . . . R. E. Graves.\n\nA. B. G. . . . The Rev. A. B. Grosart, LL.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H-t. . . . Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nE. I. . . . Miss Ingall.\n\nB. D. J. . . . B. D. Jackson.\n\nR. C. J. . . . Professor R. C. Jebb, LL.D.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nP. W. J. . . . P. W. Joyce, LL.D.\n\nC. F. K. . . . C. F. Keary.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nM. M‘A. . . . Miss Margaret MacArthur.\n\nG. P. M. . . . G. P. Macdonell.\n\nJ. M-l. . . . John Macdonell.\n\nC. T. M. . . . C. T. Martin.\n\nF. T. M. . . . F. T. Marzials.\n\nJ. M. . . . James Mew.\n\nA. M. . . . Arthur Miller.\n\nC. M. . . . W. Cosmo Monkhouse.<noinclude><references/></noinclude>"
+}

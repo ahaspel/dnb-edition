@@ -1,0 +1,140 @@
+{
+ "volume": 19,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_19.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_19.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.05,
+  "column_width": 574,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     664,
+     1794,
+     768
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     768,
+     1794,
+     848
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     848,
+     972,
+     1370
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1370,
+     972,
+     2678
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2678,
+     972,
+     2812
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     972,
+     848,
+     1794,
+     1712
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     972,
+     1712,
+     1794,
+     2812
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\n{{c|IN THE NINETEENTH VOLUME.}}",
+   "c1s1": "¶\nO. A. . . . Osmund Airy.\n\nJ. G. A. . . . J. G. Alger.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nW. B-e. . . . William Bayne.",
+   "c1s2": "¶\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nE. T. B. . . . Miss Bradley.\n\nJ. B-n. . . . The Rev. John Brown.\n\nA. H. B. . . . A. H. Bullen.\n\nJ. B-y. . . . James Burnley.\n\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nW. C-e. . . . Walter Clode.\n\nS. C. . . . Sidney Colvin.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.",
+   "c1s3": "¶\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.",
+   "c2s1": "¶\nC. H. D. . . . C. H. Derby.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nA. R. M. F. . . . The Rev. A. R. M. Finlayson.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D .\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.",
+   "c2s2": "¶\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H-r. . . . The Rev. Richard Hooper.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. E. K. . . . T. E. Kebbel.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nG. P. M. . . . G. P. Macdonell.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    549,
+    655,
+    1433,
+    743
+   ],
+   [
+    655,
+    801,
+    1321,
+    851
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2398,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 5250,
+    "output_tokens": 1667,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE NINETEENTH VOLUME.}}\n\nO. A. . . . Osmund Airy.\n\nJ. G. A. . . . J. G. Alger.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nW. B-e. . . . William Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nE. T. B. . . . Miss Bradley.\n\nJ. B-n. . . . The Rev. John Brown.\n\nA. H. B. . . . A. H. Bullen.\n\nJ. B-y. . . . James Burnley.\n\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nW. C-e. . . . Walter Clode.\n\nS. C. . . . Sidney Colvin.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nC. H. D. . . . C. H. Derby.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nA. R. M. F. . . . The Rev. A. R. M. Finlayson.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D .\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H-r. . . . The Rev. Richard Hooper.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. E. K. . . . T. E. Kebbel.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nG. P. M. . . . G. P. Macdonell.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.<noinclude><references/></noinclude>"
+}

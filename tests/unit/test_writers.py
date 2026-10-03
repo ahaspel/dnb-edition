@@ -17,6 +17,15 @@ from dnb.writers import agrees, parse_line, rows_of
     # OCR ran the page's two columns into one line
     ("G. A. A. . . G. A. Aitken. L. D. . . Major Leonard Darwin, R.E.",
      [("G. A. A.", "G. A. Aitken"), ("L. D.", "Major Leonard Darwin, R.E")]),
+    # a name's particle is printed among the initials, without a stop
+    ("G. Le G. N. . . . G. Le Grys Norgate.", [("G. Le G. N.", "G. Le Grys Norgate")]),
+    ("J. E. G. de M. . . . J. E. G. de Montmorency.", [("J. E. G. de M.", "J. E. G. de Montmorency")]),
+    ("E. im T. . . . E. im Thurn.", [("E. im T.", "E. im Thurn")]),
+    # a ligature capital is an initial
+    ("Æ. M. . . Æneas Mackay, LL.D.", [("Æ. M.", "Æneas Mackay, LL.D")]),
+    # a Mac printed with a turned comma
+    ("M. M‘A. . . . Miss Margaret MacArthur.", [("M. M'A.", "Miss Margaret MacArthur")]),
+    ("H. M‘L. I. . . . H. M‘Leod Innes.", [("H. M'L. I.", "H. M‘Leod Innes")]),
 ])
 def test_a_line_reads_as_its_entries(line, rows):
     assert parse_line(line) == rows
@@ -29,6 +38,8 @@ def test_a_table_and_a_page_read_by_columns_read_the_same():
     columns = "J. G. A. .\nJ. A-N\nW. A. J, A.\nJ. G. ALGER.\nTHE REV. JOHN ANDERSON.\nW. A. J. ARCHBOLD."
     assert rows_of(columns) == [("J. G. A.", "J. G. ALGER"), ("J. A-N.", "THE REV. JOHN ANDERSON"),
                                 ("W. A. J. A.", "W. A. J. ARCHBOLD")]
+    # a hard space written as an entity is a space
+    assert rows_of("W.&nbsp;B.&nbsp;O. . . W. B. Owen.") == [("W. B. O.", "W. B. Owen")]
 
 
 @pytest.mark.parametrize("initials, name, verdict", [
@@ -42,6 +53,9 @@ def test_a_table_and_a_page_read_by_columns_read_the_same():
     ("G. G. P.", "The Rev. Canon Perry", "surname"),           # no forenames printed
     ("B. K. D.", "R. K. Douglas", "no"),                       # an OCR fault the book exposes
     ("T. F.", "The Rev. the President of Corpus Christi College, Oxford", "no"),   # printed so
+    ("G. Le G. N.", "G. Le Grys Norgate", "full"),             # a particle is a letter
+    ("J. E. G. de M.", "J. E. G. de Montmorency", "full"),
+    ("Æ. M.", "Æneas Mackay, LL.D", "full"),                   # a ligature capital
 ])
 def test_the_initials_are_made_from_the_name(initials, name, verdict):
     assert agrees(initials, name) == verdict

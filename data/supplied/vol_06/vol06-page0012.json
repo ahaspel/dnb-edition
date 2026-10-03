@@ -1,0 +1,103 @@
+{
+ "volume": 6,
+ "page_number": 12,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_06.djvu/12",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_06.djvu/12",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 717,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     159,
+     143,
+     1910,
+     262
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     159,
+     262,
+     978,
+     1292
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     159,
+     1292,
+     978,
+     1629
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     978,
+     262,
+     1910,
+     1307
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     978,
+     1307,
+     1910,
+     1629
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nF. W. M. . . . F. W. Maitland.\n\nW. M. . . . Westland Marston.\n\nC. T. M. . . . C. Trice Martin.\n\nJ. M. . . . James Mew.\n\nA. M. . . . Arthur Miller.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nH. F. M. . . . H. Forster Morley, D.Sc.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. R. . . . Ernest Radford.",
+   "c1s2": "¶\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nJ. M. S. . . . J. M. Scott.\n\nE. S. S. . . . E. S. Shuckburgh.",
+   "c2s1": "¶\nB. C. S. . . . B. C. Skottowe.\n\nE. S. . . . Edward Smith.\n\nG. B. S. . . . G. Barnett Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. M. Stephens.\n\nW. R. W. S. . . . The Rev. W. R. W. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nR. E. T. . . . R. E. Thompson, M.D.\n\nJ. H. T. . . . J. H. Thorpe.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nC. W. . . . The late Cornelius Walford.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.",
+   "c2s2": "¶\nF. W-t. . . . Francis Watt.\n\n¶\nT. W-r. . . . Thomas Whittaker.\n\n¶\nH. T. W. . . . H. Trueman Wood.\n\n¶\nW. W. . . . Warwick Wroth."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 60,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 3645,
+    "output_tokens": 830,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5845
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>W. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nF. W. M. . . . F. W. Maitland.\n\nW. M. . . . Westland Marston.\n\nC. T. M. . . . C. Trice Martin.\n\nJ. M. . . . James Mew.\n\nA. M. . . . Arthur Miller.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nH. F. M. . . . H. Forster Morley, D.Sc.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. R. . . . Ernest Radford.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nJ. M. S. . . . J. M. Scott.\n\nE. S. S. . . . E. S. Shuckburgh.\n\nB. C. S. . . . B. C. Skottowe.\n\nE. S. . . . Edward Smith.\n\nG. B. S. . . . G. Barnett Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. M. Stephens.\n\nW. R. W. S. . . . The Rev. W. R. W. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nR. E. T. . . . R. E. Thompson, M.D.\n\nJ. H. T. . . . J. H. Thorpe.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nC. W. . . . The late Cornelius Walford.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\n¶\nT. W-r. . . . Thomas Whittaker.\n\n¶\nH. T. W. . . . H. Trueman Wood.\n\n¶\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

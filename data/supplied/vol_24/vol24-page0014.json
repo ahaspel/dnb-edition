@@ -1,0 +1,79 @@
+{
+ "volume": 24,
+ "page_number": 14,
+ "source": "scan",
+ "title": "https://archive.org/details/dictionaryofnati0024unse/page/n7",
+ "provenance": {
+  "scan": "https://archive.org/details/dictionaryofnati0024unse/page/n7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 889,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1875,
+     359
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     359,
+     903,
+     3118
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     903,
+     359,
+     1875,
+     3118
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nN. M. . . . Norman Moore, M.D.\n\nA. N. . . . Albert Nicholson.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . Reginald L. Poole.\n\nB. P. . . . Miss Porter.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nG. B. S. . . . G. Barnett Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.",
+   "c2s1": "¶\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nJ. R. W. . . . The Rev. J. R. Washbourn.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 6839,
+    "output_tokens": 800,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>N. M. . . . Norman Moore, M.D.\n\nA. N. . . . Albert Nicholson.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . Reginald L. Poole.\n\nB. P. . . . Miss Porter.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nG. B. S. . . . G. Barnett Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nJ. R. W. . . . The Rev. J. R. Washbourn.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,149 @@
+{
+ "volume": 10,
+ "page_number": 7,
+ "source": "scan",
+ "title": "https://archive.org/details/dictionaryofnati0010lesl_s7k3/page/n10",
+ "provenance": {
+  "scan": "https://archive.org/details/dictionaryofnati0010lesl_s7k3/page/n10",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.2,
+  "column_width": 778,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1915,
+     301
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     301,
+     1915,
+     858
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     858,
+     948,
+     1935
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1935,
+     948,
+     2964
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     948,
+     858,
+     1915,
+     922
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     948,
+     922,
+     1915,
+     2155
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     948,
+     2155,
+     1915,
+     2964
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c0s1": "",
+   "c1s1": "¶\nA. J. A. . . . Sir A. J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nW. B. . . . The Rev. William Benham.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D\n\nG. C. B. . . . G. C. Boase.\n\nH. B. . . . Henry Bradley.\n\nR. H. B. . . . R. H. Brodie.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nR. C. C. . . . R. C. Christie.",
+   "c1s2": "¶\nJ. W. C. . . . J. W. Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nT. W. R. D. . . . T. W. Rhys Davids.\n\nA. D. . . . Austin Dobson.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nA. C. E. . . . A. C. Ewald, F.S.A.",
+   "c2s1": "",
+   "c2s2": "¶\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. W. H. . . . Professor J. W. Hales.\n\nJ. A. H. . . . J. A. Hamilton.\n\nW. J. H. . . . Professor W. Jerome Harrison\n\nT. F. H. . . . T. F. Henderson.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H-t. . . . Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.",
+   "c2s3": "¶\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nN. McC. . . . Norman Maccoll.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nT. M. . . . Sir Theodore Martin, K.C.B.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    506,
+    662,
+    1410,
+    743
+   ],
+   [
+    687,
+    810,
+    1235,
+    854
+   ]
+  ],
+  "refused": [],
+  "unread": {
+   "c0s1": "too short for its ink (37 characters for 3 printed lines)"
+  },
+  "rejected": {
+   "c0s1": "¶\n{{c|LIST OF WRITERS}}\n\n{{c|IN THE TENTH VOLUME.}}"
+  },
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 9003,
+    "output_tokens": 2206,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9352
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>A. J. A. . . . Sir A. J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nW. B. . . . The Rev. William Benham.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D\n\nG. C. B. . . . G. C. Boase.\n\nH. B. . . . Henry Bradley.\n\nR. H. B. . . . R. H. Brodie.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nR. C. C. . . . R. C. Christie.\n\nJ. W. C. . . . J. W. Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nT. W. R. D. . . . T. W. Rhys Davids.\n\nA. D. . . . Austin Dobson.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nA. C. E. . . . A. C. Ewald, F.S.A.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. W. H. . . . Professor J. W. Hales.\n\nJ. A. H. . . . J. A. Hamilton.\n\nW. J. H. . . . Professor W. Jerome Harrison\n\nT. F. H. . . . T. F. Henderson.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H-t. . . . Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nN. McC. . . . Norman Maccoll.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nT. M. . . . Sir Theodore Martin, K.C.B.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.<noinclude><references/></noinclude>"
+}

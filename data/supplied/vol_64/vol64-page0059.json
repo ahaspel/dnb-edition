@@ -1,0 +1,128 @@
+{
+ "volume": 64,
+ "page_number": 59,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_I_(1901).djvu/59",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_I_(1901).djvu/59",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 860,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     1693,
+     783
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     783,
+     1693,
+     860
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     860,
+     855,
+     1917
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1917,
+     855,
+     3010
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     855,
+     860,
+     1693,
+     920
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     855,
+     920,
+     1693,
+     3010
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE FIRST VOLUME OF THE SUPPLEMENT.",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nA. J. A. . . . Sir Alexander Arbuthnot, K.C.S.I.\n\nW. A. . . . Sir Walter Armstrong.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nF. E. B. . . . F. E. Beddard, F.R.S.\n\nC. B. . . . Professor Cecil Bendall.\n\nH. B–e. . . . H. Beveridge.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nT. G. B. . . . The Rev. Canon Bonney, F.R.S.",
+   "c1s2": "¶\nG. S. B. . . . G. S. Boulger.\n\nT. B. B. . . . T. B. Browning.\n\nA. R. B. . . . The Rev. A. R. Buckland\n\nE. A. W. B. . . . E. A. Wallis Budge, Litt.D. F.S.A.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.",
+   "c2s1": "",
+   "c2s2": "¶\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. D–e. . . . James Dredge, C.M.G.\n\nM. G. D. . . . The Right Hon. Sir Mountstuart Grant Duff, G.C.S.I.\n\nF. G. E. . . . F. G. Edwards.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nW. Y. F. . . . W. Y. Fletcher.\n\nA. R. F. . . . Professor A. R. Forsyth, F.R.S.\n\nD. W. F. . . . Douglas Freshfield.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G–e. . . . Sir Archibald Geikie, F.R.S.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse, LL.D.\n\nH. P. G. . . . The Rev. H. P. Gurney, D.C.L.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nA. H–n. . . . Arthur Harden, Ph.D.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nP. J. H. . . . P. J. Hartog.\n\nC. E. H. . . . C. E. Hughes.\n\nW. H. . . . The Rev. William Hunt.\n\nF. V. J. . . . F. V. James.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law, LL.D."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    438,
+    673,
+    1303,
+    755
+   ],
+   [
+    381,
+    821,
+    1363,
+    863
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 6804,
+    "output_tokens": 2157,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\nIN THE FIRST VOLUME OF THE SUPPLEMENT.\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nA. J. A. . . . Sir Alexander Arbuthnot, K.C.S.I.\n\nW. A. . . . Sir Walter Armstrong.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nF. E. B. . . . F. E. Beddard, F.R.S.\n\nC. B. . . . Professor Cecil Bendall.\n\nH. B–e. . . . H. Beveridge.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nT. G. B. . . . The Rev. Canon Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nT. B. B. . . . T. B. Browning.\n\nA. R. B. . . . The Rev. A. R. Buckland\n\nE. A. W. B. . . . E. A. Wallis Budge, Litt.D. F.S.A.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. D–e. . . . James Dredge, C.M.G.\n\nM. G. D. . . . The Right Hon. Sir Mountstuart Grant Duff, G.C.S.I.\n\nF. G. E. . . . F. G. Edwards.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nW. Y. F. . . . W. Y. Fletcher.\n\nA. R. F. . . . Professor A. R. Forsyth, F.R.S.\n\nD. W. F. . . . Douglas Freshfield.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G–e. . . . Sir Archibald Geikie, F.R.S.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse, LL.D.\n\nH. P. G. . . . The Rev. H. P. Gurney, D.C.L.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nA. H–n. . . . Arthur Harden, Ph.D.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nP. J. H. . . . P. J. Hartog.\n\nC. E. H. . . . C. E. Hughes.\n\nW. H. . . . The Rev. William Hunt.\n\nF. V. J. . . . F. V. James.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law, LL.D.<noinclude><references/></noinclude>"
+}

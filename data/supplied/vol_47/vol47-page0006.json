@@ -1,0 +1,139 @@
+{
+ "volume": 47,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_47.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_47.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 808,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     129,
+     123,
+     1786,
+     232
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     232,
+     931,
+     1279
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     1279,
+     931,
+     2257
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     2257,
+     931,
+     2996
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     232,
+     1786,
+     1297
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     1297,
+     1786,
+     1820
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     1820,
+     1786,
+     2661
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     2661,
+     1786,
+     2996
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . Robin H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . John Edward Lloyd.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nE. C. M. . . . E. C. Marchant.",
+   "c1s2": "¶\nD. S. M. . . . Professor Margoliouth.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.\n\nR. N. . . . Mrs. Newmarch.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nA. F. P. . . . A. F. Pollard.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. G. P. . . . Miss E. G. Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.",
+   "c1s3": "¶\nR. B. P. . . . R. B. Prosser.",
+   "c2s1": "¶\nE. L. R. . . . Mrs. Radford.\n\nH. R-l. . . . The Rev. Hastings Rashdall.\n\nA. E. R. . . . A. E. Reade.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. R. . . . Herbert Rix.\n\nJ. H. R. . . . J. Horace Round.\n\nT. S. . . . Thomas Seccombe.\n\nW. F. S. . . . W. F. Sedgwick.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nB. H. S. . . . B. H. Soulsby.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nF. S-r. . . . Francis Storr.\n\nG. S-h. . . . George Stronach.",
+   "c2s2": "¶\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Principal A. W. Ward, LL.D.\n\nP. W. . . . Paul Waterhouse.\n\nM. G. W. . . . The Rev. M. G. Watkins.",
+   "c2s3": "¶\nF. W-n. . . . Foster Watson.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. H. W. . . . W. H. Wesley.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c2s4": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 73,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6476,
+    "output_tokens": 1613,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>C. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . Robin H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . John Edward Lloyd.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nE. C. M. . . . E. C. Marchant.\n\nD. S. M. . . . Professor Margoliouth.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.\n\nR. N. . . . Mrs. Newmarch.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nA. F. P. . . . A. F. Pollard.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. G. P. . . . Miss E. G. Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. B. P. . . . R. B. Prosser.\n\nE. L. R. . . . Mrs. Radford.\n\nH. R-l. . . . The Rev. Hastings Rashdall.\n\nA. E. R. . . . A. E. Reade.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. R. . . . Herbert Rix.\n\nJ. H. R. . . . J. Horace Round.\n\nT. S. . . . Thomas Seccombe.\n\nW. F. S. . . . W. F. Sedgwick.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nB. H. S. . . . B. H. Soulsby.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nF. S-r. . . . Francis Storr.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Principal A. W. Ward, LL.D.\n\nP. W. . . . Paul Waterhouse.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-n. . . . Foster Watson.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. H. W. . . . W. H. Wesley.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

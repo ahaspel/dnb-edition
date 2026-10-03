@@ -1,0 +1,136 @@
+{
+ "volume": 66,
+ "page_number": 11,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_III_(1901).djvu/11",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography._Sup._Vol_III_(1901).djvu/11",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 652,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     1845,
+     715
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     715,
+     1845,
+     800
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     800,
+     922,
+     3162
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     922,
+     800,
+     1845,
+     912
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     922,
+     912,
+     1845,
+     3107
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     922,
+     3107,
+     1845,
+     3162
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "{{c|IN THE THIRD VOLUME OF THE SUPPLEMENT.}}",
+   "c1s1": "¶\nE. A. . . . The Late Evelyn Abbott, LL.D\n\nA. J. A. . . . Sir Alexander Arbuthnot K.C.S.I.\n\nW. A. . . . Sir Walter Armstrong.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nC. B. . . . Professor Cecil Bendall.\n\nH. B-e. . . . H. Beveridge.\n\nA. B-l. . . . Augustine Birrell, K.C.\n\nT. G. B. . . . The Rev. Canon Bonney, F.R.S\n\nT. B. B. . . . T. B. Browning.\n\nE. I. C. . . . E. Irving Carlyle.\n\nJ. L. C. . . . J. L. Caw.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nS. C. . . . Sidney Colvin.\n\nE. T. C. . . . E. T. Cook.\n\nJ. C. . . . The Rev. Professor Coope D.D.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nJ. Ll. D. . . . The Rev. J. Llewelyn Davi\n\nA. D. . . . Austin Dobson.",
+   "c2s1": "",
+   "c2s2": "¶\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nF. G. E. . . . F. G. Edwards.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nF. W. G. . . . F. W. Gamble.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nH. R. H. . . . H. R. Hall.\n\nA. H–n. . . . Arthur Harden, Ph.D.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nT. F. H. . . . T. F. Henderson.\n\nW. H. . . . The Rev. William Hunt.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nL. W. K. . . . L. W. King.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nW. J. L. . . . W. J. Lawrence.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nC. H. L. . . . C. H. Lees, D.Sc.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nS. J. L. . . . Sidney J. Low.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nR. L. . . . Richard Lydekker, F.R.S.",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    497,
+    599,
+    1416,
+    679
+   ],
+   [
+    409,
+    755,
+    1520,
+    803
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    2,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 7745,
+    "output_tokens": 2239,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "accepted": {
+   "c2s1": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE THIRD VOLUME OF THE SUPPLEMENT.}}\n\nE. A. . . . The Late Evelyn Abbott, LL.D\n\nA. J. A. . . . Sir Alexander Arbuthnot K.C.S.I.\n\nW. A. . . . Sir Walter Armstrong.\n\nJ. B. A. . . . J. B. Atlay.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nC. B. . . . Professor Cecil Bendall.\n\nH. B-e. . . . H. Beveridge.\n\nA. B-l. . . . Augustine Birrell, K.C.\n\nT. G. B. . . . The Rev. Canon Bonney, F.R.S\n\nT. B. B. . . . T. B. Browning.\n\nE. I. C. . . . E. Irving Carlyle.\n\nJ. L. C. . . . J. L. Caw.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nS. C. . . . Sidney Colvin.\n\nE. T. C. . . . E. T. Cook.\n\nJ. C. . . . The Rev. Professor Coope D.D.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nJ. Ll. D. . . . The Rev. J. Llewelyn Davi\n\nA. D. . . . Austin Dobson.\n\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nF. G. E. . . . F. G. Edwards.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nF. W. G. . . . F. W. Gamble.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nH. R. H. . . . H. R. Hall.\n\nA. H–n. . . . Arthur Harden, Ph.D.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nT. F. H. . . . T. F. Henderson.\n\nW. H. . . . The Rev. William Hunt.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nL. W. K. . . . L. W. King.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nW. J. L. . . . W. J. Lawrence.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nC. H. L. . . . C. H. Lees, D.Sc.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nS. J. L. . . . Sidney J. Low.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nR. L. . . . Richard Lydekker, F.R.S.<noinclude><references/></noinclude>"
+}

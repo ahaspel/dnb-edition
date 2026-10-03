@@ -1,0 +1,140 @@
+{
+ "volume": 28,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_28.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_28.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 621,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     1818,
+     353
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     353,
+     1818,
+     807
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     807,
+     986,
+     1889
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1889,
+     986,
+     2846
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     986,
+     807,
+     1818,
+     866
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     986,
+     866,
+     1818,
+     2169
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     986,
+     2169,
+     1818,
+     2846
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|||}}",
+   "c0s1": "¶\n{{c|LIST OF WRITERS}}\n\n{{c|IN THE TWENTY-EIGHTH VOLUME.}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nR. E. A. . . . R. E. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The late Rev. B. H. Blacker.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nA. H. B. . . . A. H. Bullen.",
+   "c1s2": "¶\nH. M. C. . . . H. Manners Chichester.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Bishop of Peterborough.\n\nG. S. C. . . . G. Stockley Cunyer.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nR. D. . . . Robert Dunlop.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.",
+   "c2s1": "",
+   "c2s2": "¶\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nF. H. G. . . . F. H. Groome.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nW. J. H-y. . . . W. J. Hardy.\n\nT. F. H. . . . T. F. Henderson.\n\nT. H-n. . . . Thomas Hodgkin, D.C.L.\n\nA. M. H. . . . Miss Humphry.\n\nW. H. . . . The Rev. William Hunt.\n\nA. H. H. . . . A. H. Huth.\n\nH. I. . . . Holcombe Ingleby.\n\nA. I. . . . Alexander Ireland.\n\nB. D. J. . . . B. D. Jackson.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nH. G. K. . . . H. G. Keene, C.I.E.",
+   "c2s3": "¶\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. . . . Sidney Lee.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    540,
+    609,
+    1439,
+    694
+   ],
+   [
+    605,
+    759,
+    1374,
+    810
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7044,
+    "output_tokens": 1782,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8183
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|||}}</noinclude>{{c|LIST OF WRITERS}}\n\n{{c|IN THE TWENTY-EIGHTH VOLUME.}}\n\nJ. G. A. . . . J. G. Alger.\n\nR. E. A. . . . R. E. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The late Rev. B. H. Blacker.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Bishop of Peterborough.\n\nG. S. C. . . . G. Stockley Cunyer.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nR. D. . . . Robert Dunlop.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nF. H. G. . . . F. H. Groome.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nW. J. H-y. . . . W. J. Hardy.\n\nT. F. H. . . . T. F. Henderson.\n\nT. H-n. . . . Thomas Hodgkin, D.C.L.\n\nA. M. H. . . . Miss Humphry.\n\nW. H. . . . The Rev. William Hunt.\n\nA. H. H. . . . A. H. Huth.\n\nH. I. . . . Holcombe Ingleby.\n\nA. I. . . . Alexander Ireland.\n\nB. D. J. . . . B. D. Jackson.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nH. G. K. . . . H. G. Keene, C.I.E.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. . . . Sidney Lee.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.<noinclude><references/></noinclude>"
+}

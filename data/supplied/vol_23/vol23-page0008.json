@@ -1,0 +1,142 @@
+{
+ "volume": 23,
+ "page_number": 8,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_23.djvu/8",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_23.djvu/8",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 776,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     232,
+     24,
+     1920,
+     350
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     232,
+     350,
+     1019,
+     1395
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     232,
+     1395,
+     1019,
+     2232
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     232,
+     2232,
+     1019,
+     3141
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1019,
+     350,
+     1920,
+     1058
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1019,
+     1058,
+     1920,
+     1904
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1019,
+     1904,
+     1920,
+     2539
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1019,
+     2539,
+     1920,
+     3141
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . Sidney Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nE. H. M. . . . E. H. Marshall.\n\nL. M. M. . . . Miss Middleton.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nN. D. F. P. . . . N. D. F. Pearce.",
+   "c1s2": "¶\nG. G. P. . . . The Rev. Canon Perry.\n\nN. P. . . . The Rev. Nicholas Pocock.\n\nR. L. P. . . . Reginald L. Poole.\n\nB. P. . . . Miss Porter.",
+   "c1s3": "",
+   "c2s1": "¶\nE. J. R. . . . E. J. Rapson.\n\nJ. M. R. . . . J. M. Rigg.\n\nG. C. R. . . . Professor G. Croom Robertson.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nJ. M. S. . . . J. M. Scott.\n\nW. F. W. S. . . . W. F. Wentworth Shields.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.",
+   "c2s2": "¶\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c2s3": "",
+   "c2s4": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 89,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7232,
+    "output_tokens": 1129,
+    "cache_creation_input_tokens": 9352,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "accepted": {
+   "c2s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . Sidney Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nE. H. M. . . . E. H. Marshall.\n\nL. M. M. . . . Miss Middleton.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nN. P. . . . The Rev. Nicholas Pocock.\n\nR. L. P. . . . Reginald L. Poole.\n\nB. P. . . . Miss Porter.\n\nE. J. R. . . . E. J. Rapson.\n\nJ. M. R. . . . J. M. Rigg.\n\nG. C. R. . . . Professor G. Croom Robertson.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nJ. M. S. . . . J. M. Scott.\n\nW. F. W. S. . . . W. F. Wentworth Shields.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,139 @@
+{
+ "volume": 69,
+ "page_number": 8,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_3.djvu/8",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_3.djvu/8",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 702,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     161,
+     160,
+     1920,
+     278
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     278,
+     1023,
+     1350
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     1350,
+     1023,
+     1842
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     1842,
+     1023,
+     2921
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     2921,
+     1023,
+     3225
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1023,
+     278,
+     1920,
+     1369
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1023,
+     1369,
+     1920,
+     2418
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1023,
+     2418,
+     1920,
+     3225
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|viii|List of Writers in Volume III.—Supplement II.|}}",
+   "c1s1": "¶\nP. G. . . . Peter Giles, Litt.D., Master of Emmanuel College, Cambridge.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse, C.B., LL.D.\n\nE. G–m. . . . E. Graham.\n\nC. L. G. . . . C. L. Graves.\n\nR. E. G. . . . R. E. Graves.\n\nW. F. G. . . . W. Forbes Gray.\n\nF. Ll. G. . . . F. Ll. Griffith.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nE. S. H. . . . Miss Elizabeth S. Haldane.\n\nT. H.. . . . The Rev. Thomas Hamilton, D.D., President of Bel-",
+   "c1s2": "fast University.\n\nD. H. . . . David Hannay.\n\nM. H. . . . Martin Hardie.\n\nC. A. H. . . . C. Alexander Harris, C.B., C.M.G.\n\nF. J. H. . . . Professor F. J. Haverfield.\n\nT. F. H. . . . T. F. Henderson.",
+   "c1s3": "¶\nJ. A. H. . . . J. A. Herbert.\n\nA. M. H. . . . A. M. Hind.\n\nA. R. H. . . . Arthur R. Hinks.\n\nD. G. H. . . . D. G. Hogarth.\n\nF. C. H. . . . F. C. Holland.\n\nH. P. H. . . . H. P. Hollis.\n\nE. S. H–r. . . . Miss Edith S. Hooper.\n\nJ. H. . . . James Hooper.\n\nO. J. R. H. . . . O. J. R. Howarth.\n\nT. C. H. . . . T. Cann Hughes, F.S.A.\n\nW. H. . . . The Rev. William Hunt, D.Litt.\n\nC. P. I. . . . Sir Courtenay P. Ilbert, G.C.B., K.C.S.I.",
+   "c1s4": "",
+   "c2s1": "¶\nE. im T. . . . Sir Everard im Thurn, K.C.M.G., C.B.\n\nR. I. . . . Roger Ingpen.\n\nH. M‘L. I. . . . H. M‘Leod Innes.\n\nC. H. I. . . . The Rev. C. H. Irwin.\n\nA. V. W. J. . . . Professor A. V. Williams Jackson.\n\nW. S. J. . . . W. S. Jackson.\n\nT. E. J. . . . T. E. James.\n\nR. J. . . . Richard Jennings.\n\nC. J. . . . Claude Johnson.\n\nF. G. K. . . . Sir Frederic G. Kenyon, K.C.B.\n\nD. R. K. . . . Professor D. R. Keys.\n\nP. G. K. . . . P. G. Konody",
+   "c2s2": "¶\nJ. L. . . . Sir Joseph Larmor, F.R.S., M.P.\n\nJ. K. L. . . . Professor Sir John Knox Laughton, Litt.D.\n\nL. G. C. L. . . . L. G. Carr Laughton.\n\nW. J. L. . . . W. J. Lawrence.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sir Sidney Lee, LL.D., D.Litt.\n\nW. L-W. . . . Sir William Lee-Warner, G.C.S.I.\n\nR. C. L. . . . R. C. Lehmann.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . Professor J. E. Lloyd.\n\nB. S. L. . . . B. S. Long.",
+   "c2s3": "¶\nS. J. L. . . . Sidney J. Low.\n\nC. P. L. . . . Sir Charles P. Lucas, K.C.B., K.C.M.G.\n\nP. L. . . . Perceval Lucas.\n\nR. L. . . . Reginald Lucas.\n\nJ. R. M. . . . J. Ramsay Macdonald, M.P.\n\nG. W. M. . . . G. W. McNaught, Mus.Doc."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2236,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7335,
+    "output_tokens": 2167,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9352
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|viii|List of Writers in Volume III.—Supplement II.|}}</noinclude>P. G. . . . Peter Giles, Litt.D., Master of Emmanuel College, Cambridge.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse, C.B., LL.D.\n\nE. G–m. . . . E. Graham.\n\nC. L. G. . . . C. L. Graves.\n\nR. E. G. . . . R. E. Graves.\n\nW. F. G. . . . W. Forbes Gray.\n\nF. Ll. G. . . . F. Ll. Griffith.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nE. S. H. . . . Miss Elizabeth S. Haldane.\n\nT. H.. . . . The Rev. Thomas Hamilton, D.D., President of Belfast University.\n\nD. H. . . . David Hannay.\n\nM. H. . . . Martin Hardie.\n\nC. A. H. . . . C. Alexander Harris, C.B., C.M.G.\n\nF. J. H. . . . Professor F. J. Haverfield.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. A. H. . . . J. A. Herbert.\n\nA. M. H. . . . A. M. Hind.\n\nA. R. H. . . . Arthur R. Hinks.\n\nD. G. H. . . . D. G. Hogarth.\n\nF. C. H. . . . F. C. Holland.\n\nH. P. H. . . . H. P. Hollis.\n\nE. S. H–r. . . . Miss Edith S. Hooper.\n\nJ. H. . . . James Hooper.\n\nO. J. R. H. . . . O. J. R. Howarth.\n\nT. C. H. . . . T. Cann Hughes, F.S.A.\n\nW. H. . . . The Rev. William Hunt, D.Litt.\n\nC. P. I. . . . Sir Courtenay P. Ilbert, G.C.B., K.C.S.I.\n\nE. im T. . . . Sir Everard im Thurn, K.C.M.G., C.B.\n\nR. I. . . . Roger Ingpen.\n\nH. M‘L. I. . . . H. M‘Leod Innes.\n\nC. H. I. . . . The Rev. C. H. Irwin.\n\nA. V. W. J. . . . Professor A. V. Williams Jackson.\n\nW. S. J. . . . W. S. Jackson.\n\nT. E. J. . . . T. E. James.\n\nR. J. . . . Richard Jennings.\n\nC. J. . . . Claude Johnson.\n\nF. G. K. . . . Sir Frederic G. Kenyon, K.C.B.\n\nD. R. K. . . . Professor D. R. Keys.\n\nP. G. K. . . . P. G. Konody\n\nJ. L. . . . Sir Joseph Larmor, F.R.S., M.P.\n\nJ. K. L. . . . Professor Sir John Knox Laughton, Litt.D.\n\nL. G. C. L. . . . L. G. Carr Laughton.\n\nW. J. L. . . . W. J. Lawrence.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sir Sidney Lee, LL.D., D.Litt.\n\nW. L-W. . . . Sir William Lee-Warner, G.C.S.I.\n\nR. C. L. . . . R. C. Lehmann.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . Professor J. E. Lloyd.\n\nB. S. L. . . . B. S. Long.\n\nS. J. L. . . . Sidney J. Low.\n\nC. P. L. . . . Sir Charles P. Lucas, K.C.B., K.C.M.G.\n\nP. L. . . . Perceval Lucas.\n\nR. L. . . . Reginald Lucas.\n\nJ. R. M. . . . J. Ramsay Macdonald, M.P.\n\nG. W. M. . . . G. W. McNaught, Mus.Doc.<noinclude><references/></noinclude>"
+}

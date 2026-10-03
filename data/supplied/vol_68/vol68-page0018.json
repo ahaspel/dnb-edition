@@ -1,0 +1,130 @@
+{
+ "volume": 68,
+ "page_number": 18,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/18",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/18",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 781,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     209,
+     0,
+     1920,
+     219
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     209,
+     219,
+     1004,
+     516
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     209,
+     516,
+     1004,
+     2834
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     209,
+     2834,
+     1004,
+     2867
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1004,
+     219,
+     1920,
+     1035
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1004,
+     1035,
+     1920,
+     1538
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1004,
+     1538,
+     1920,
+     2867
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|x|List of Writers in Volume II.—Supplement II.|}}",
+   "c1s1": "¶\nF. W. . . . Professor Foster Watson.\n\nC. W. . . . Charles Welch, F.S.A.\n\nH. B. W. . . . H. B. Wheatley, F.S.A.\n\nA. B. W. . . . Mrs. Blanco White.",
+   "c1s2": "¶\nE. T. W. . . . E. T. Whittaker, F.R.S., Sc.D.",
+   "c1s3": "",
+   "c2s1": "¶\nH. T. W. . . . Sir Henry Trueman Wood.\n\nG. S. W. . . . G. S. Woods.\n\nH. B. W. . . . H. B. Woodward, F.R.S.\n\nW. W. . . . Warwick Wroth, F.S.A. [Died 26 September 1911.]",
+   "c2s2": "",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2453,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6628,
+    "output_tokens": 514,
+    "cache_creation_input_tokens": 8183,
+    "cache_read_input_tokens": 0
+   }
+  },
+  "accepted": {
+   "c1s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|x|List of Writers in Volume II.—Supplement II.|}}</noinclude>F. W. . . . Professor Foster Watson.\n\nC. W. . . . Charles Welch, F.S.A.\n\nH. B. W. . . . H. B. Wheatley, F.S.A.\n\nA. B. W. . . . Mrs. Blanco White.\n\nE. T. W. . . . E. T. Whittaker, F.R.S., Sc.D.\n\nH. T. W. . . . Sir Henry Trueman Wood.\n\nG. S. W. . . . G. S. Woods.\n\nH. B. W. . . . H. B. Woodward, F.R.S.\n\nW. W. . . . Warwick Wroth, F.S.A. [Died 26 September 1911.]<noinclude><references/></noinclude>"
+}

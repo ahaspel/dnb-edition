@@ -1,0 +1,112 @@
+{
+ "volume": 58,
+ "page_number": 8,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_58.djvu/8",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_58.djvu/8",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.9,
+  "column_width": 778,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     234,
+     136,
+     1815,
+     199
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     234,
+     199,
+     1004,
+     1240
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     234,
+     1240,
+     1004,
+     1966
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1004,
+     199,
+     1815,
+     1265
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1004,
+     1265,
+     1815,
+     1966
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . J. E. Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nW. D. M. . . . The Rev. W. D. Macray, B.D., F.S.A.\n\nE. C. M. . . . E. C. Marchant.\n\nD. S. M. . . . Professor D. S. Margoliouth.\n\nH. E. M. . . . The Right Hon. Sir Herbert Maxwell, Bart., M.P., F.R.S.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.",
+   "c1s2": "¶\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nH. W. P. . . . Major Hugh Pearse.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nF. Y. P. . . . Professor York Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. L. R. . . . Mrs. Radford.\n\nW. E. R. . . . W. E. Rhodes.",
+   "c2s1": "¶\nJ. M. R. . . . J. M. Rigg.\n\nH. J. R. . . . H. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nH. S–n. . . . Sir Herbert Stephen, Bart.\n\nG. S–h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T–t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nW. U. . . . The Rev. William Urwick.\n\nC. E. V. . . . Professor C. E. Vaughan.",
+   "c2s2": "¶\nJ. V. . . . John Venn, F.R.S., F.S.A.\n\nM. M. V. . . . Lady Verney.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nR. A. W. . . . Robert A. Ward.\n\nP. W. . . . Paul Waterhouse.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nR. M. W. . . . R. M. Wenley.\n\nW. R. W. . . . W. R. Williams.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 52,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 3978,
+    "output_tokens": 1399,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>E. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . J. E. Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nW. D. M. . . . The Rev. W. D. Macray, B.D., F.S.A.\n\nE. C. M. . . . E. C. Marchant.\n\nD. S. M. . . . Professor D. S. Margoliouth.\n\nH. E. M. . . . The Right Hon. Sir Herbert Maxwell, Bart., M.P., F.R.S.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nH. W. P. . . . Major Hugh Pearse.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nF. Y. P. . . . Professor York Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. L. R. . . . Mrs. Radford.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. J. R. . . . H. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nH. S–n. . . . Sir Herbert Stephen, Bart.\n\nG. S–h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T–t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nW. U. . . . The Rev. William Urwick.\n\nC. E. V. . . . Professor C. E. Vaughan.\n\nJ. V. . . . John Venn, F.R.S., F.S.A.\n\nM. M. V. . . . Lady Verney.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nR. A. W. . . . Robert A. Ward.\n\nP. W. . . . Paul Waterhouse.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nR. M. W. . . . R. M. Wenley.\n\nW. R. W. . . . W. R. Williams.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

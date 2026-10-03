@@ -1,0 +1,112 @@
+{
+ "volume": 3,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://archive.org/details/dictionaryofnati03stepuoft/page/n13",
+ "provenance": {
+  "scan": "https://archive.org/details/dictionaryofnati03stepuoft/page/n13",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.5,
+  "column_width": 792,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     5,
+     0,
+     2407,
+     363
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     363,
+     1343,
+     1438
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     1438,
+     1343,
+     2145
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1343,
+     363,
+     2407,
+     1442
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1343,
+     1442,
+     2407,
+     2145
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nT. E. K. . . . T. E. Kebbel.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . J. K. Laughton.\n\nH. v. L. . . . Henri van Laun.\n\nS. L. L. . . . S. L. Lee.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin.\n\nJ. M. . . . James Mew.",
+   "c1s2": "¶\nC. M. . . . W. Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. R. . . . Ernest Radford.",
+   "c2s1": "¶\nJ. M. R. . . . J. M. Rigg.\n\nJ. H. R. . . . J. H. Round.\n\nJ. M. S. . . . J. M. Scott.\n\nT. S. . . . Thomas Sinclair.\n\nG. B. S. . . . G. Barnett Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. M. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nR. E. T. . . . R. E. Thompson, M.D.",
+   "c2s2": "¶\nH. A. T. . . H. A. Tipping.\n\nT. F. T. . . Professor T. F. Tout.\n\nW. H. T. . . W. H. Tregellas.\n\nE. V. . . . The Rev. Canon Venables.\n\nC. W. . . . Cornelius Walford, F.S.A.\n\nA. W. W. . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . The Rev. M. G. Watkins.\n\nF. W. . . . Frederick Wedmore."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 102,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 10242,
+    "output_tokens": 1330,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8183
+   }
+  },
+  "accepted": {
+   "c2s1": "rejected by the guard as 'too short for its ink (341 characters for 12 printed lines)', which measured ink in pixels; passes the resolution-free guard (2026-10-03)",
+   "c1s1": "rejected by the guard as 'too short for its ink (339 characters for 12 printed lines)', which measured ink in pixels; passes the resolution-free guard (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>T. E. K. . . . T. E. Kebbel.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . J. K. Laughton.\n\nH. v. L. . . . Henri van Laun.\n\nS. L. L. . . . S. L. Lee.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin.\n\nJ. M. . . . James Mew.\n\nC. M. . . . W. Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. R. . . . Ernest Radford.\n\nJ. M. R. . . . J. M. Rigg.\n\nJ. H. R. . . . J. H. Round.\n\nJ. M. S. . . . J. M. Scott.\n\nT. S. . . . Thomas Sinclair.\n\nG. B. S. . . . G. Barnett Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. M. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nR. E. T. . . . R. E. Thompson, M.D.\n\nH. A. T. . . H. A. Tipping.\n\nT. F. T. . . Professor T. F. Tout.\n\nW. H. T. . . W. H. Tregellas.\n\nE. V. . . . The Rev. Canon Venables.\n\nC. W. . . . Cornelius Walford, F.S.A.\n\nA. W. W. . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . The Rev. M. G. Watkins.\n\nF. W. . . . Frederick Wedmore.<noinclude><references/></noinclude>"
+}

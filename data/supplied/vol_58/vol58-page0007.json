@@ -1,0 +1,143 @@
+{
+ "volume": 58,
+ "page_number": 7,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_58.djvu/7",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_58.djvu/7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 602,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1772,
+     724
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     724,
+     1772,
+     804
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     804,
+     960,
+     2082
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2082,
+     960,
+     3014
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     804,
+     1772,
+     1891
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     1891,
+     1772,
+     2878
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     2878,
+     1772,
+     3014
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "{{c|IN THE FIFTY-EIGHTH VOLUME.}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nP. J. A. . . . P. J. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. C. B. . . . The late G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nH. B. . . . Henry Bradley.\n\nA. A. B. . . . A. A. Brodribb.\n\nT. B. B. . . . T. B. Browning.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C–r. . . . William Carr.\n\nR. C. C. . . . R. C. Christie.\n\nE. C–e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.",
+   "c1s2": "¶\n\nA. M. C–e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nC. D-n. . . . Charles Dalton.\n\nH. D. . . . Henry Davey.\n\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. A. D. . . . John A. Doyle.\n\nR. D. . . . Robert Dunlop.",
+   "c2s1": "¶\nF. G. E. . . . F. G. Edwards.\n\n¶\nC. L. F. . . . C. Litton Falkiner.\n\n¶\nJ. F-n. . . . Professor J. Ferguson, LL.D. F.S.A.\n\n¶\nC. H. F. . . . C. H. Firth.\n\n¶\nJ. L. F. . . . The Rev. J. L. Fish.\n\n¶\nE. F. . . . Lord Edmond Fitzmaurice, M.P.\n\n¶\nW. H. F. . . . The Very Rev. the Dean of Ripon.\n\n¶\nS. R. G. . . . S. R. Gardiner, D.C.L., LL.D.\n\n¶\nR. G. . . . Richard Garnett, LL.D., C.B.\n\n¶\nA. G. . . . The Rev. Alexander Gordon.\n\n¶\nJ. A. H. . . . J. A. Hamilton.\n\n¶\nC. A. H. . . . C. Alexander Harris.\n\n¶\nP. J. H. . . . P. J. Hartog.",
+   "c2s2": "¶\nT. F. H. . . . T. F. Henderson.\n\nJ. A. H–t. . . . J. A. Herbert.\n\nR. H. . . . Lieutenant-Colonel R. Holden, F.S.A.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L., LL.D.\n\nW. H. . . . The Rev. William Hunt.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    520,
+    615,
+    1396,
+    694
+   ],
+   [
+    617,
+    760,
+    1311,
+    807
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7156,
+    "output_tokens": 2247,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8183
+   }
+  },
+  "accepted": {
+   "c2s3": "the model described a strip with nothing printed in it; the empty reading it stands for (2026-10-03)"
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE FIFTY-EIGHTH VOLUME.}}\n\nJ. G. A. . . . J. G. Alger.\n\nP. J. A. . . . P. J. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. C. B. . . . The late G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nH. B. . . . Henry Bradley.\n\nA. A. B. . . . A. A. Brodribb.\n\nT. B. B. . . . T. B. Browning.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C–r. . . . William Carr.\n\nR. C. C. . . . R. C. Christie.\n\nE. C–e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C–e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nC. D-n. . . . Charles Dalton.\n\nH. D. . . . Henry Davey.\n\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. A. D. . . . John A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nF. G. E. . . . F. G. Edwards.\n\n¶\nC. L. F. . . . C. Litton Falkiner.\n\n¶\nJ. F-n. . . . Professor J. Ferguson, LL.D. F.S.A.\n\n¶\nC. H. F. . . . C. H. Firth.\n\n¶\nJ. L. F. . . . The Rev. J. L. Fish.\n\n¶\nE. F. . . . Lord Edmond Fitzmaurice, M.P.\n\n¶\nW. H. F. . . . The Very Rev. the Dean of Ripon.\n\n¶\nS. R. G. . . . S. R. Gardiner, D.C.L., LL.D.\n\n¶\nR. G. . . . Richard Garnett, LL.D., C.B.\n\n¶\nA. G. . . . The Rev. Alexander Gordon.\n\n¶\nJ. A. H. . . . J. A. Hamilton.\n\n¶\nC. A. H. . . . C. Alexander Harris.\n\n¶\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. A. H–t. . . . J. A. Herbert.\n\nR. H. . . . Lieutenant-Colonel R. Holden, F.S.A.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L., LL.D.\n\nW. H. . . . The Rev. William Hunt.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.<noinclude><references/></noinclude>"
+}

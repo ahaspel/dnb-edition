@@ -14,6 +14,7 @@ without any other source.
 """
 from __future__ import annotations
 
+import html
 import re
 from dataclasses import dataclass
 
@@ -28,12 +29,16 @@ _TAG = re.compile(r"<[^>]+>")
 
 #: One initial: a capital and a full stop, or the book's distinguishing forms
 #: "B-e.", "C.-r.", "D'A.", "McC.", "M-T." — and OCR's "B."-for-"R." errors alike.
-_INITIAL = r"(?:(?:Mc|M['’])?[A-Z][a-z]?['’]?[A-Z]?\.?-?[A-Za-z]{0,3}\.)"
+_INITIAL = r"(?:(?:Mc|M['’‘])?[A-ZÆŒ][a-z]?['’‘]?[A-Z]?\.?-?[A-Za-z]{0,3}\.)"
+#: A name's particle, printed among the initials as in the name, without a
+#: stop: "G. Le G. N." (G. Le Grys Norgate), "J. E. G. de M.", "E. im T.".
+_PARTICLE = r"(?:[Ll]e|[Dd]e|[Dd]u|[Ll]a|im|[Vv]an|[Vv]on)"
+_INI_TOKEN = rf"(?:{_INITIAL}|{_PARTICLE}(?=\s))"
 _LEADERS = re.compile(r"\s*(?:\.\s*){2,}|\s*…+\s*")
 _LEAD = " ⟫ "
 #: An entry with its leaders: initials, then ⟫, then the name up to the next one.
-_ENTRY = re.compile(rf"(?P<ini>(?:{_INITIAL}\s*){{1,5}})⟫\s*(?P<name>.*?)(?=\s*(?:{_INITIAL}\s*){{1,5}}⟫|$)")
-_TOKEN_INITIAL = re.compile(rf"^{_INITIAL}$|^(?:Mc|M['’])?[A-Z][a-z]?$")
+_ENTRY = re.compile(rf"(?P<ini>(?:{_INI_TOKEN}\s*){{1,6}})⟫\s*(?P<name>.*?)(?=\s*(?:{_INI_TOKEN}\s*){{1,6}}⟫|$)")
+_TOKEN_INITIAL = re.compile(rf"^{_INITIAL}$|^{_PARTICLE}$|^(?:Mc|M['’‘])?[A-ZÆŒ][a-z]?$")
 
 TITLES = {"the", "rev", "rev.", "late", "miss", "mrs", "mr", "sir", "professor", "canon", "colonel",
           "major", "captain", "dr", "lord", "lady", "right", "hon", "hon.", "bishop", "dean",
@@ -74,6 +79,8 @@ def flatten(text: str) -> list[str]:
     """A list page as lines of "INITIALS . . NAME" — markup, cells and wrappers
     flattened the same way for every shape."""
     t = _NOINC.sub("\n", text)
+    t = html.unescape(t).replace("\xa0", " ")          # "W.&nbsp;B.&nbsp;O." is "W. B. O."
+    t = t.replace("–", "-")                        # a tail's dash, however set: "W–t." is "W-t."
     # spacing templates are space, not text: {{gap|1em}} unwrapped would read "1em"
     t = re.sub(r"\{\{\s*(?:gap|em|nop|nbsp|dhr|rule)\b[^{}]*\}\}", " ", t, flags=re.I)
     t = _LINK.sub(lambda m: m.group(1) if m.group(1) is not None else m.group(2), t)
@@ -102,7 +109,7 @@ def flatten(text: str) -> list[str]:
 
 
 def _norm_initials(s: str) -> str:
-    s = re.sub(r"\s+", " ", s.replace("’", "'")).strip()
+    s = re.sub(r"\s+", " ", s.replace("’", "'").replace("‘", "'")).strip()
     return re.sub(r"\.(?=[A-Z])", ". ", s)
 
 
@@ -159,7 +166,7 @@ def parse_line(line: str) -> list[tuple[str, str]]:
 
 #: A line holding only initials (OCR read the column of initials apart from
 #: the column of names): tokens like "J.", "A-N", "W. A. J, A.", "E. I. 0..".
-_LOOSE_INITIAL = r"(?:(?:Mc|M['’])?[A-Z0-9](?:[a-z]{1,2}|['’][A-Z]|-[A-Za-z]{1,3})?[.,]?)"
+_LOOSE_INITIAL = r"(?:(?:Mc|M['’‘])?[A-Z0-9](?:[a-z]{1,2}|['’‘][A-Z]|-[A-Za-z]{1,3})?[.,]?)"
 _INITIALS_ONLY = re.compile(rf"^(?:{_LOOSE_INITIAL}\s*){{1,6}}[\s.,<>;:]*$")
 _HEADING = re.compile(r"LIST OF|IN THE .*VOLUME|^\s*VI?\s*$|^\s*[ivx]+\s*$", re.I)
 
@@ -213,10 +220,14 @@ def agrees(initials: str, name: str) -> str:
     # The initials' letters: one per initial, the book's distinguishing tail
     # ("B-e.", "W-t.") dropped; a Mac surname is its two capitals ("McC." = M C).
     letters = []
-    for tok in re.findall(r"(?:Mc|M['’])?[A-Z][^\s]*", initials):
+    # A particle ("de", "Le") is a letter here, as it is a word of the name.
+    for tok in re.findall(rf"(?:Mc|M['’‘])?[A-ZÆŒ][^\s]*|(?<!\S){_PARTICLE}(?!\S)", initials):
+        if re.fullmatch(_PARTICLE, tok):
+            letters.append(tok[0].upper())
+            continue
         tok = re.split(r"-(?=[a-z])", tok)[0]
-        m = re.match(r"(?:Mc|M['’])([A-Z])", tok)
-        letters += ["M", m.group(1)] if m else [c for c in re.findall(r"[A-Z]", tok)][:2 if "-" in tok else 1]
+        m = re.match(r"(?:Mc|M['’‘])([A-Z])", tok)
+        letters += ["M", m.group(1)] if m else [c for c in re.findall(r"[A-ZÆŒ]", tok)][:2 if "-" in tok else 1]
     # credentials ("F.R.S", "LL.D", "K.C.B") come off whole before splitting:
     # split first, "F.R.S" would be three one-letter name words
     bare = re.sub(r"(?<!\S)(?:[A-Z][A-Za-z]?\.){2,}[A-Z]?\.?(?!\S)", " ", re.split(r",", name)[0])
@@ -228,7 +239,7 @@ def agrees(initials: str, name: str) -> str:
         return "no"
     heads = []
     for w in words:
-        mac = re.match(r"(?:Mac|Mc|M['’])(\w)", w)
+        mac = re.match(r"(?:Mac|Mc|M['’‘])(\w)", w)
         heads += ["M", mac.group(1).upper()] if mac else [w[0].upper()]
     if heads[-len(letters):] == letters:
         return "full"
@@ -241,7 +252,7 @@ def agrees(initials: str, name: str) -> str:
     # the other initials, in order.  Printed forenames that contradict the
     # initials ("B. K. D." against "R. K. Douglas") are a "no".
     surname = words[-1]
-    mac = re.match(r"(?:Mac|Mc|M['’])(\w)", surname)
+    mac = re.match(r"(?:Mac|Mc|M['’‘])(\w)", surname)
     if not ((mac and letters[-1] == mac.group(1).upper()) or surname[0].upper() == letters[-1]):
         return "no"
     forenames, pool = [w[0].upper() for w in words[:-1]], iter(letters[:-1])

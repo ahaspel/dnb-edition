@@ -1,0 +1,128 @@
+{
+ "volume": 52,
+ "page_number": 9,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_52.djvu/9",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_52.djvu/9",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 653,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     130,
+     652,
+     1862,
+     756
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     130,
+     756,
+     1862,
+     834
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     834,
+     942,
+     1919
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     1919,
+     942,
+     2803
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     942,
+     834,
+     1862,
+     1714
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     942,
+     1714,
+     1862,
+     2803
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "{{c|IN THE FIFTY-SECOND VOLUME.}}",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nJ. A-n. . . . The Rev. John Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nJ. A. A. . . . The Rev. Canon Atkinson.\n\nR. B-l. . . . Richard Bagwell.\n\nH. F. B. . . . H. F. Baker.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nG. C. B. . . . G. C. Boase.",
+   "c1s2": "¶\nG. S. B. . . . G. S. Boulger.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nE. I. C. . . . E. Irving Carlyle.\n\nE. C–e. . . . Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nJ. C. D. . . . J. C. Dibdin.\n\nR. L. D. . . . The Rev. R. Langton Douglas\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.",
+   "c2s1": "¶\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nD. B. H. . . . D. Berry Hart, M.D.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.",
+   "c2s2": "¶\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nG. S. L. . . . G. S. Layard.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . R. H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . John Edward Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nM. MacD. . . . M. MacDonagh.\n\nJ. R. M. . . . J. R. Macdonald."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    521,
+    641,
+    1416,
+    725
+   ],
+   [
+    610,
+    795,
+    1316,
+    837
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 4991,
+    "output_tokens": 1932,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE FIFTY-SECOND VOLUME.}}\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nJ. A-n. . . . The Rev. John Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nJ. A. A. . . . The Rev. Canon Atkinson.\n\nR. B-l. . . . Richard Bagwell.\n\nH. F. B. . . . H. F. Baker.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nE. I. C. . . . E. Irving Carlyle.\n\nE. C–e. . . . Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nJ. C. D. . . . J. C. Dibdin.\n\nR. L. D. . . . The Rev. R. Langton Douglas\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nD. B. H. . . . D. Berry Hart, M.D.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nG. S. L. . . . G. S. Layard.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . R. H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . John Edward Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nM. MacD. . . . M. MacDonagh.\n\nJ. R. M. . . . J. R. Macdonald.<noinclude><references/></noinclude>"
+}

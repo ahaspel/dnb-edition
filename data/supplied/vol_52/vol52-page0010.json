@@ -1,0 +1,103 @@
+{
+ "volume": 52,
+ "page_number": 10,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_52.djvu/10",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_52.djvu/10",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 806,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     130,
+     146,
+     1782,
+     254
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     254,
+     932,
+     1300
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     1300,
+     932,
+     1681
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     932,
+     254,
+     1782,
+     1298
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     932,
+     1298,
+     1782,
+     1681
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nÆ. M. . . . Sheriff Mackay, Q.C.\n\nE. C. M. . . . E. C. Marchant.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nH. C. M. . . . H. C. Moore.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nF. Y. P. . . . Professor F. York Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.",
+   "c1s2": "¶\nF. R. . . . Fraser Rae.\n\nF. S. . . . The Rev. Francis Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw.\n\nH. F. S. . . . The Rev. H. Fleetwood Sheppard.",
+   "c2s1": "¶\nJ. W. S. . . . J. W. Sherer, C.S.I.\n\nE. B. S. . . . Miss Eva Blantyre Simpson.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Principal A. W. Ward, LL.D.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W-h. . . . Charles Welch, F.S.A.",
+   "c2s2": "¶\nS. W. . . . Stephen Wheeler.\n\nW. R. W. . . . W. R. Williams.\n\nH. T. W. . . . Sir Henry Trueman Wood.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 3486,
+    "output_tokens": 888,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>Æ. M. . . . Sheriff Mackay, Q.C.\n\nE. C. M. . . . E. C. Marchant.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nH. C. M. . . . H. C. Moore.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nF. Y. P. . . . Professor F. York Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nF. S. . . . The Rev. Francis Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw.\n\nH. F. S. . . . The Rev. H. Fleetwood Sheppard.\n\nJ. W. S. . . . J. W. Sherer, C.S.I.\n\nE. B. S. . . . Miss Eva Blantyre Simpson.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Principal A. W. Ward, LL.D.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nW. R. W. . . . W. R. Williams.\n\nH. T. W. . . . Sir Henry Trueman Wood.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

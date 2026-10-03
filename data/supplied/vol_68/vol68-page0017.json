@@ -1,0 +1,108 @@
+{
+ "volume": 68,
+ "page_number": 17,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/17",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/17",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.15,
+  "column_width": 743,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1920,
+     124
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     124,
+     960,
+     2867
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     124,
+     1920,
+     1219
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     1219,
+     1920,
+     2286
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     2286,
+     1920,
+     2867
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|||}}",
+   "c1s1": "¶\nList of Writers in Volun\n\nA. M-n. . . . Miss Annie Matheson.\n\nD. S. M. . . . D. S. Meldrum.\n\nL. M. . . . Lewis Melville.\n\nA. H. M. . . . A. H. Millar.\n\nM. . . . Viscount Milner, G.C.B., G.C.M.G.\n\nJ. D. M. . . . J. D. Milner.\n\nJ. E. G. de M. . . . J. E. G. de Montmorency.\n\nN. M. . . . Norman Moore, M.D.\n\nE. M. . . . Edward Moorhouse.\n\nS. M. . . . Miss S. Morrison.\n\nA. L. M. . . . A. L. Mumm.\n\nR. H. M. . . . Robert H. Murray.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nC. B. N. . . . Captain C. B. Norman.\n\nP. N. . . . Philip Norman, LL.D., F.S.A.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nG. W. T. O. . . . G. W. T. Omond.\n\nW. B. O. . . . W. B. Owen.\n\nT. E. P. . . . T. E. Page.\n\nJ. P. . . . John Parker.\n\nE. A. P. . . . His Honour Judge E. A. Parry.\n\nD. P. . . . David Patrick, LL.D.\n\nE. H. P. . . . The Rev. Canon E. H. Pearce.\n\nL. R. P. . . . The Rev. L. R. Phelps.\n\nA. W. P. . . . A. W. Pollard.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nG. W. P. . . . G. W. Prothero, Litt.D., LL.D.\n\nD. P-n. . . . Colonel Sir David Prain, F.R.S.\n\nJ. R. . . . John Rae, LL.D.\n\nR. S. R. . . . R. S. Rait.\n\nV. R. . . . Vernon Rendall.\n\nW. R. . . . William Roberts.\n\nL. R. . . . Lionel Robinson.",
+   "c2s1": "ne II.—Supplement II. ix\n\nH. D. R. . . . H. D. Rolleston, M.D.\n\nR. J. R. . . . R. J. Rowlette, M.D.\n\nG. W. E. R. . . . The Right Hon. G. W. E. Russell, LL.D.\n\nM. E. S. . . . Michael E. Sadler, C.B., LL.D.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nS. . . . Lord Sanderson, G.C.B.\n\nJ. E. S. . . . Sir John E. Sandys, Litt.D., LL.D.\n\nT. S. . . . Thomas Seccombe.\n\nL. P. S. . . . L. P. Sidney.\n\nA. F. S. . . . A. Forbes Sieveking, F.S.A.\n\nA. H. S. . . . A. H. Smith, F.S.A.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. S. . . . George Smith, C.I.E., LL.D.",
+   "c2s2": "¶\nG. G. S. . . . Professor G. Gregory Smith.\n\nW. F. S. . . . W. F. Spear.\n\nR. S. . . . Robert Steele.\n\nH. S. . . . Sir Herbert Stephen, Bart.\n\nJ. A. S. . . . Professor J. A. Stewart, LL.D.\n\nC. W. S. . . . C. W. Sutton.\n\nH. T-S. . . . H. Tapley-Soper.\n\nJ. T. . . . James Taylor, M.D.\n\nW. T. T-D. . . . Sir William T. Thiselton-Dyer, K.C.M.G., F.R.S.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nJ. R. T. . . . J. R. Thursfield.\n\nJ. V. . . . John Venn, Sc.D., F.R.S.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.",
+   "c2s3": "¶\nH. M. V. . . . Colonel H. M. Vibart.\n\nE. W. . . . Ernest Walker, Mus.D.\n\nR. W. . . . Professor Robert Wallace.\n\nA. W. W. . . . A. W. Ward, Litt.D., LL.D., Master of Peterhouse, Cambridge.\n\nP. W. . . . Paul Waterhouse."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2453,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 7011,
+    "output_tokens": 2423,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|||}}</noinclude>List of Writers in Volun\n\nA. M-n. . . . Miss Annie Matheson.\n\nD. S. M. . . . D. S. Meldrum.\n\nL. M. . . . Lewis Melville.\n\nA. H. M. . . . A. H. Millar.\n\nM. . . . Viscount Milner, G.C.B., G.C.M.G.\n\nJ. D. M. . . . J. D. Milner.\n\nJ. E. G. de M. . . . J. E. G. de Montmorency.\n\nN. M. . . . Norman Moore, M.D.\n\nE. M. . . . Edward Moorhouse.\n\nS. M. . . . Miss S. Morrison.\n\nA. L. M. . . . A. L. Mumm.\n\nR. H. M. . . . Robert H. Murray.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nC. B. N. . . . Captain C. B. Norman.\n\nP. N. . . . Philip Norman, LL.D., F.S.A.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nG. W. T. O. . . . G. W. T. Omond.\n\nW. B. O. . . . W. B. Owen.\n\nT. E. P. . . . T. E. Page.\n\nJ. P. . . . John Parker.\n\nE. A. P. . . . His Honour Judge E. A. Parry.\n\nD. P. . . . David Patrick, LL.D.\n\nE. H. P. . . . The Rev. Canon E. H. Pearce.\n\nL. R. P. . . . The Rev. L. R. Phelps.\n\nA. W. P. . . . A. W. Pollard.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nG. W. P. . . . G. W. Prothero, Litt.D., LL.D.\n\nD. P-n. . . . Colonel Sir David Prain, F.R.S.\n\nJ. R. . . . John Rae, LL.D.\n\nR. S. R. . . . R. S. Rait.\n\nV. R. . . . Vernon Rendall.\n\nW. R. . . . William Roberts.\n\nL. R. . . . Lionel Robinson. ne II.—Supplement II. ix\n\nH. D. R. . . . H. D. Rolleston, M.D.\n\nR. J. R. . . . R. J. Rowlette, M.D.\n\nG. W. E. R. . . . The Right Hon. G. W. E. Russell, LL.D.\n\nM. E. S. . . . Michael E. Sadler, C.B., LL.D.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nS. . . . Lord Sanderson, G.C.B.\n\nJ. E. S. . . . Sir John E. Sandys, Litt.D., LL.D.\n\nT. S. . . . Thomas Seccombe.\n\nL. P. S. . . . L. P. Sidney.\n\nA. F. S. . . . A. Forbes Sieveking, F.S.A.\n\nA. H. S. . . . A. H. Smith, F.S.A.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. S. . . . George Smith, C.I.E., LL.D.\n\nG. G. S. . . . Professor G. Gregory Smith.\n\nW. F. S. . . . W. F. Spear.\n\nR. S. . . . Robert Steele.\n\nH. S. . . . Sir Herbert Stephen, Bart.\n\nJ. A. S. . . . Professor J. A. Stewart, LL.D.\n\nC. W. S. . . . C. W. Sutton.\n\nH. T-S. . . . H. Tapley-Soper.\n\nJ. T. . . . James Taylor, M.D.\n\nW. T. T-D. . . . Sir William T. Thiselton-Dyer, K.C.M.G., F.R.S.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nJ. R. T. . . . J. R. Thursfield.\n\nJ. V. . . . John Venn, Sc.D., F.R.S.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nH. M. V. . . . Colonel H. M. Vibart.\n\nE. W. . . . Ernest Walker, Mus.D.\n\nR. W. . . . Professor Robert Wallace.\n\nA. W. W. . . . A. W. Ward, Litt.D., LL.D., Master of Peterhouse, Cambridge.\n\nP. W. . . . Paul Waterhouse.<noinclude><references/></noinclude>"
+}

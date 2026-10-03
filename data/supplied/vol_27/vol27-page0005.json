@@ -1,0 +1,163 @@
+{
+ "volume": 27,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_27.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_27.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 779,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     172,
+     2,
+     1918,
+     804
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     172,
+     804,
+     1918,
+     876
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     876,
+     896,
+     1963
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     1963,
+     896,
+     2706
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     896,
+     876,
+     1918,
+     929
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     896,
+     929,
+     1918,
+     2017
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     896,
+     2017,
+     1918,
+     2706
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     172,
+     2706,
+     1918,
+     2775
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "¶\nIN THE TWENTY-SEVENTH VOLUME.",
+   "c1s1": "¶\nG. A-n. . . George Aitchison, A.R.A.\n\nJ. G. A. . . J. G. Alger.\n\nR. E. A. . . R. E. Anderson.\n\nW. A. J. A. W. A. J. Archbold.\n\nG. F. R. B. G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . G. T. Bettany.\n\nA. C. B. . . A. C. Bickley.\n\nB. H. B. . . The late Rev. B. H. Blacker.\n\nH. E. D. B. The Rev. H. E. D. Blakiston.\n\nG. C. B. . . G. C. Boase.\n\nG. S. B. . . G. S. Boulger.\n\nE. T. B. . . Miss Bradley.\n\nA. R. B. . . The Rev. A. R. Buckland.\n\nA. H. B. . . A. H. Bullen.",
+   "c1s2": "¶\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nG. C. . . . George Clinch.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Bishop of Peterborough.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nA. D. . . . Austin Dobson.\n\nW. E. D. . . . W. E. Doubleday.",
+   "c2s1": "",
+   "c2s2": "¶\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nF. J. F. . . . F. J. Furnivall, Ph.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nG. J. G. . . . G. J. Gray.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nW. J. H-y. . . . W. J. Hardy.\n\nT. F. H. . . . T. F. Henderson.",
+   "c2s3": "¶\nT. H-n. . . . Thomas Hodgkin, D.C.L.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. E. J. . . . T. Evan Jacob.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nH. G. K. . . . H. G. Keene, C.I.E.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.",
+   "c0s2": "350275"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    522,
+    707,
+    1317,
+    776
+   ],
+   [
+    568,
+    835,
+    1271,
+    879
+   ],
+   [
+    795,
+    2703,
+    1100,
+    2780
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2453,
+    "output_tokens": 70,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6568,
+    "output_tokens": 2001,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\nIN THE TWENTY-SEVENTH VOLUME.\n\nG. A-n. . . George Aitchison, A.R.A.\n\nJ. G. A. . . J. G. Alger.\n\nR. E. A. . . R. E. Anderson.\n\nW. A. J. A. W. A. J. Archbold.\n\nG. F. R. B. G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . G. T. Bettany.\n\nA. C. B. . . A. C. Bickley.\n\nB. H. B. . . The late Rev. B. H. Blacker.\n\nH. E. D. B. The Rev. H. E. D. Blakiston.\n\nG. C. B. . . G. C. Boase.\n\nG. S. B. . . G. S. Boulger.\n\nE. T. B. . . Miss Bradley.\n\nA. R. B. . . The Rev. A. R. Buckland.\n\nA. H. B. . . A. H. Bullen.\n\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nG. C. . . . George Clinch.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Bishop of Peterborough.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nA. D. . . . Austin Dobson.\n\nW. E. D. . . . W. E. Doubleday.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nF. J. F. . . . F. J. Furnivall, Ph.D.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nE. C. K. G. . . . E. C. K. Gonner.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nG. J. G. . . . G. J. Gray.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nW. J. H-y. . . . W. J. Hardy.\n\nT. F. H. . . . T. F. Henderson.\n\nT. H-n. . . . Thomas Hodgkin, D.C.L.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. E. J. . . . T. Evan Jacob.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nH. G. K. . . . H. G. Keene, C.I.E.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\n350275<noinclude><references/></noinclude>"
+}

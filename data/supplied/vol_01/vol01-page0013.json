@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "page_number": 13,
+ "source": "scan",
+ "title": "https://archive.org/details/dictionaryofnati0001lesl_w6e9/page/n10",
+ "provenance": {
+  "scan": "https://archive.org/details/dictionaryofnati0001lesl_w6e9/page/n10",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 836,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     90,
+     312,
+     1758,
+     610
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     90,
+     610,
+     1758,
+     857
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     90,
+     857,
+     920,
+     1933
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     90,
+     1933,
+     920,
+     2908
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     920,
+     857,
+     1758,
+     1929
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     920,
+     1929,
+     1758,
+     2908
+    ]
+   }
+  ],
+  "readings": {
+   "head": "920.042 31359\n\nD554\n\nMills College Library WITHDRAWN\n\nV.1",
+   "c0s1": "¶\n{{c|LIST OF WRITERS}}\n\n{{c|IN THE FIRST VOLUME.}}",
+   "c1s1": "¶\nR. A. . . . Professor Adamson.\n\nS. A. . . . Sheldon Amos.\n\nA. J. A. . . . Sir Alexander John Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nJ. E. B. . . . J. E. Bailey, F.S.A.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nE. I. B. . . . E. Ingress Bell.\n\nG. V. B. . . . G. Vere Benson.\n\nG. T. B. . . . G. T. Bettany.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nJ. B. . . . James Britten.",
+   "c1s2": "¶\nA. A. B. . . . Arthur Aikin Brodribb.\n\nR. C. B. . . . R. C. Browne.\n\nA. H. B. . . . A. H. Bullen.\n\nT. H. C. . . . T. Hall Caine.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nE. M. C. . . . Miss E. M. Clerke.\n\nD. C. . . . The late Dutton Cook.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . The Rev. Professor Creighton.\n\nR. K. D. . . . Professor R. K. Douglas.",
+   "c2s1": "¶\nT. F. T. D. . . . The Rev. T. F. Thiselton Dyer.\n\nF. E. . . . Francis Espinasse.\n\nA. C. E. . . . A. C. Ewald.\n\nW. H. F. . . . The Hon. and Rev. Canon Fremantle.\n\nE. A. F. . . . Professor E. A. Freeman, D.C.L.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. W. G. . . . E. W. Gosse.\n\nA. H. G. . . . A. H. Grant.\n\nR. E. G. . . . R. E. Graves.",
+   "c2s2": "¶\nA. B. G. . . . The Rev. A. B. Grosart, LL.D.\n\nR. H. . . . Robert Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . George Jacob Holyoake.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. J. . . . Thomas Johnstone.\n\nC. F. K. . . . C. F. Keary.\n\nT. E. K. . . . T. E. Kebbel.\n\nJ. S. K. . . . J. S. Keltie.\n\nJ. K. L. . . . J. K. Laughton.\n\nH. v. L. . . . Henri van Laun.\n\nS. L. L. . . . S. L. Lee."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    485,
+    659,
+    1391,
+    743
+   ],
+   [
+    678,
+    816,
+    1205,
+    860
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2398,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5795,
+    "output_tokens": 1676,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7014
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>920.042 31359\n\nD554\n\nMills College Library WITHDRAWN\n\nV.1\n\n{{c|LIST OF WRITERS}}\n\n{{c|IN THE FIRST VOLUME.}}\n\nR. A. . . . Professor Adamson.\n\nS. A. . . . Sheldon Amos.\n\nA. J. A. . . . Sir Alexander John Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nJ. E. B. . . . J. E. Bailey, F.S.A.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nE. I. B. . . . E. Ingress Bell.\n\nG. V. B. . . . G. Vere Benson.\n\nG. T. B. . . . G. T. Bettany.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nJ. B. . . . James Britten.\n\nA. A. B. . . . Arthur Aikin Brodribb.\n\nR. C. B. . . . R. C. Browne.\n\nA. H. B. . . . A. H. Bullen.\n\nT. H. C. . . . T. Hall Caine.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nE. M. C. . . . Miss E. M. Clerke.\n\nD. C. . . . The late Dutton Cook.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . The Rev. Professor Creighton.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nT. F. T. D. . . . The Rev. T. F. Thiselton Dyer.\n\nF. E. . . . Francis Espinasse.\n\nA. C. E. . . . A. C. Ewald.\n\nW. H. F. . . . The Hon. and Rev. Canon Fremantle.\n\nE. A. F. . . . Professor E. A. Freeman, D.C.L.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. W. G. . . . E. W. Gosse.\n\nA. H. G. . . . A. H. Grant.\n\nR. E. G. . . . R. E. Graves.\n\nA. B. G. . . . The Rev. A. B. Grosart, LL.D.\n\nR. H. . . . Robert Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . George Jacob Holyoake.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. J. . . . Thomas Johnstone.\n\nC. F. K. . . . C. F. Keary.\n\nT. E. K. . . . T. E. Kebbel.\n\nJ. S. K. . . . J. S. Keltie.\n\nJ. K. L. . . . J. K. Laughton.\n\nH. v. L. . . . Henri van Laun.\n\nS. L. L. . . . S. L. Lee.<noinclude><references/></noinclude>"
+}

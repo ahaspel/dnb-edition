@@ -1,0 +1,158 @@
+{
+ "volume": 69,
+ "page_number": 10,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_3.djvu/10",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_3.djvu/10",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 667,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     23,
+     173,
+     1920,
+     287
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     287,
+     1021,
+     1142
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     1142,
+     1021,
+     1789
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     1789,
+     1021,
+     2589
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     2589,
+     1021,
+     3257
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1021,
+     287,
+     1920,
+     1206
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1021,
+     1206,
+     1920,
+     2116
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1021,
+     2116,
+     1920,
+     3178
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1021,
+     3178,
+     1920,
+     3257
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|x|List of Writers in Volume III.—Supplement II.|}}",
+   "c1s1": "¶\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nH. M. V. . . . Colonel H. M. Vibart.\n\nP. W. W. . . . Percy W. Wallace.\n\nR. W. . . . Professor Robert Wallace.\n\nP. W. . . . Paul Waterhouse.\n\nE. W. W. . . . The Rev. Canon Watson.\n\nJ. C. W. . . . Josiah C. Wedgwood, M.P.",
+   "c1s2": "",
+   "c1s3": "",
+   "c1s4": "",
+   "c2s1": "¶\nC. W. . . . Charles Welch, F.S.A.\n\nA. B. W. . . . Mrs. Blanco White.\n\nA. W. . . . Sir Arthur Naylor Wollaston, K.C.I.E.\n\nG. S. W. . . . G. S. Woods.\n\nH. B. W. . . . H. B. Woodward, F.R.S.\n\nW. W. . . . Warwick Wroth, F.S.A. [Died 26 September 1911.]",
+   "c2s2": "",
+   "c2s3": "",
+   "c2s4": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {
+   "c1s4": "empty"
+  },
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2236,
+    "output_tokens": 89,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 8878,
+    "output_tokens": 1152,
+    "cache_creation_input_tokens": 10521,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|x|List of Writers in Volume III.—Supplement II.|}}</noinclude>R. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nH. M. V. . . . Colonel H. M. Vibart.\n\nP. W. W. . . . Percy W. Wallace.\n\nR. W. . . . Professor Robert Wallace.\n\nP. W. . . . Paul Waterhouse.\n\nE. W. W. . . . The Rev. Canon Watson.\n\nJ. C. W. . . . Josiah C. Wedgwood, M.P.\n\nC. W. . . . Charles Welch, F.S.A.\n\nA. B. W. . . . Mrs. Blanco White.\n\nA. W. . . . Sir Arthur Naylor Wollaston, K.C.I.E.\n\nG. S. W. . . . G. S. Woods.\n\nH. B. W. . . . H. B. Woodward, F.R.S.\n\nW. W. . . . Warwick Wroth, F.S.A. [Died 26 September 1911.]<noinclude><references/></noinclude>"
+}

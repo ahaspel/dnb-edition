@@ -1,0 +1,128 @@
+{
+ "volume": 44,
+ "page_number": 11,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_44.djvu/11",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_44.djvu/11",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 624,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     19,
+     0,
+     1856,
+     878
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     19,
+     878,
+     1856,
+     958
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     958,
+     1026,
+     2012
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     2012,
+     1026,
+     2855
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1026,
+     958,
+     1856,
+     2044
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1026,
+     2044,
+     1856,
+     2855
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE FORTY-FOURTH VOLUME.",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. R. Beazley.\n\nL. B. . . . Laurence Binyon.\n\nW. G. B-k. . . . W. G. Black.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney,",
+   "c1s2": "F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nW. B–t. . . . Major Broadfoot.\n\nJ. P. B. . . . J. P. Brodhurst.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nA. C. . . . Arthur Cates.\n\nH. M. C. . . . The late H. Manners Chichester.\n\nR C. C. . . . Richard Copley Christie.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C–e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.",
+   "c2s1": "¶\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . H. Davey.\n\nG. T. D. . . . G. Thorn Drury.\n\nE. G. D. . . . E. Gordon Duff.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nT. F. . . . The Rev. Thomas Fowler, President of Corpus Christi College, Oxford.\n\nW. H. F. . . . The Very Rev. W. H. Fremantle, Dean of Ripon.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.",
+   "c2s2": "¶\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. W. H. . . . Professor J. W. Hales.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . W. A. S. Hewins."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    604,
+    763,
+    1483,
+    839
+   ],
+   [
+    685,
+    914,
+    1400,
+    961
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 6989,
+    "output_tokens": 1872,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\nIN THE FORTY-FOURTH VOLUME.\n\nG. A. A. . . . G. A. Aitken.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. R. Beazley.\n\nL. B. . . . Laurence Binyon.\n\nW. G. B-k. . . . W. G. Black.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nW. B–t. . . . Major Broadfoot.\n\nJ. P. B. . . . J. P. Brodhurst.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nA. C. . . . Arthur Cates.\n\nH. M. C. . . . The late H. Manners Chichester.\n\nR C. C. . . . Richard Copley Christie.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C–e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . H. Davey.\n\nG. T. D. . . . G. Thorn Drury.\n\nE. G. D. . . . E. Gordon Duff.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nT. F. . . . The Rev. Thomas Fowler, President of Corpus Christi College, Oxford.\n\nW. H. F. . . . The Very Rev. W. H. Fremantle, Dean of Ripon.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. W. H. . . . Professor J. W. Hales.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . W. A. S. Hewins.<noinclude><references/></noinclude>"
+}

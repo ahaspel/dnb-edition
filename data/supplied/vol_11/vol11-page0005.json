@@ -1,0 +1,128 @@
+{
+ "volume": 11,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_11.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_11.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.85,
+  "column_width": 719,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     128,
+     187,
+     1796,
+     659
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     128,
+     659,
+     1796,
+     740
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     128,
+     740,
+     912,
+     1801
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     128,
+     1801,
+     912,
+     2743
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     912,
+     740,
+     1796,
+     799
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     912,
+     799,
+     1796,
+     2743
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE ELEVENTH VOLUME.",
+   "c1s1": "¶\nO. A. . . . Osmund Airy.\n\nE. H.-A. . . . Edward Heron-Allen.\n\nA. J. A. . . . Sir A. J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nW. B. . . . The Rev. William Benham, B.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nJ. T. B. . . . J. T. Black.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.",
+   "c1s2": "¶\nH. B. . . . Henry Bradley.\n\nR. H. B. . . . R. H. Brodie.\n\nA. A. B. . . . A. A. Brodribb.\n\nH. M. C. . . . H. Manners Chichester.\n\nJ. W. C. . . . J. W. Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nG. E. C. . . . G. E. Cokayne, F.S.A.\n\nE. C. . . . Miss Edith Coleridge.\n\nW. C. . . . Wilkie Collins.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nG. W. C. . . . The Right Rev. Sir G. W. Cox Bart.\n\nC. C. . . . Charles Creighton, M.D.",
+   "c2s1": "",
+   "c2s2": "¶\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nA. D. . . . Austin Dobson.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H–t. . . . Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nT. M. . . . Sir Theodore Martin, K.C.B.\n\nN. M. . . . Norman Moore, M.D."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    554,
+    540,
+    1434,
+    631
+   ],
+   [
+    665,
+    691,
+    1289,
+    743
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2398,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5707,
+    "output_tokens": 1882,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\nIN THE ELEVENTH VOLUME.\n\nO. A. . . . Osmund Airy.\n\nE. H.-A. . . . Edward Heron-Allen.\n\nA. J. A. . . . Sir A. J. Arbuthnot, K.C.S.I.\n\nT. A. A. . . . T. A. Archer.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nW. B. . . . The Rev. William Benham, B.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nJ. T. B. . . . J. T. Black.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nH. B. . . . Henry Bradley.\n\nR. H. B. . . . R. H. Brodie.\n\nA. A. B. . . . A. A. Brodribb.\n\nH. M. C. . . . H. Manners Chichester.\n\nJ. W. C. . . . J. W. Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nG. E. C. . . . G. E. Cokayne, F.S.A.\n\nE. C. . . . Miss Edith Coleridge.\n\nW. C. . . . Wilkie Collins.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nG. W. C. . . . The Right Rev. Sir G. W. Cox Bart.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Rev. Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nA. D. . . . Austin Dobson.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H–t. . . . Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nT. M. . . . Sir Theodore Martin, K.C.B.\n\nN. M. . . . Norman Moore, M.D.<noinclude><references/></noinclude>"
+}

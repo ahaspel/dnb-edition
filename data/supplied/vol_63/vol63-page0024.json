@@ -1,0 +1,91 @@
+{
+ "volume": 63,
+ "page_number": 24,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_63.djvu/24",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_63.djvu/24",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 636,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     115,
+     102,
+     1789,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     213,
+     931,
+     1280
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     1280,
+     931,
+     1398
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     213,
+     1789,
+     1398
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|xxiv|List of Writers.|}}",
+   "c1s1": "¶\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nF. C. P. . . . F. C. Penrose, Litt.D., D.C.L., F.R.S.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. L. R. . . . Mrs. Radford.",
+   "c1s2": "¶\nH. R-l. . . . The Rev. Hastings Rashdall, B.D.",
+   "c2s1": "¶\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. R. . . . Herbert Rix.\n\nJohn Sarum . . . The Bishop of Salisbury.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nC. T. . . . Coutts Trotter.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 2998,
+    "output_tokens": 859,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|xxiv|List of Writers.|}}</noinclude>A. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nF. C. P. . . . F. C. Penrose, Litt.D., D.C.L., F.R.S.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. L. R. . . . Mrs. Radford.\n\nH. R-l. . . . The Rev. Hastings Rashdall, B.D.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. R. . . . Herbert Rix.\n\nJohn Sarum . . . The Bishop of Salisbury.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nC. T. . . . Coutts Trotter.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}
