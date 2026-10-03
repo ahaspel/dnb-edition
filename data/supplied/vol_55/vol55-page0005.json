@@ -1,0 +1,126 @@
+{
+ "volume": 55,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_55.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_55.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 561,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     718,
+     1741,
+     815
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     815,
+     1741,
+     943
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     943,
+     929,
+     1987
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1987,
+     929,
+     2839
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     929,
+     943,
+     1741,
+     1186
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     929,
+     1186,
+     1741,
+     2672
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     929,
+     2672,
+     1741,
+     2839
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE FIFTY-FIFTH VOLUME.",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. . . . Walter Armstrong.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nG. C. B. . . . The late G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nE. I. C. . . . E. Irving Carlyle.",
+   "c1s2": "¶\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nS. C-m. . . . The Venerable Archdeacon Cheetham, D.D.\n\nM. C-y. . . . Miller Christy.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nG. M. G. C. . . . G. Milner-Gibson-Cullum, F.S.A.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nC. D. . . . Campbell Dodgson.",
+   "c2s1": "¶\nR. D. . . . Robert Dunlop.\n\nF. G. E. . . . F. G. Edwards.\n\nE. B. E. . . . Professor E. B. Elliott,",
+   "c2s2": "F.R.S.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F–h. . . . Sir Joshua Fitch.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nW. H. F. . . . The Very Rev. W. H. Fremantle, Dean of Ripon.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nW. G–e. . . . William Gee.\n\nW. G–ge. . . . William George.\n\nI. G. . . . Israel Gollancz.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nF. H. G. . . . F. Hindes Groome.\n\nH. H. . . . Hubert Hall, F.S.A.\n\nA. H–n. . . . Arthur Harden, D.Sc.\n\nC. A. H. . . . C. Alexander Harris.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . Professor W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nC. K. . . . Charles Kent.",
+   "c2s3": "¶\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 5094,
+    "output_tokens": 1614,
+    "cache_creation_input_tokens": 2338,
+    "cache_read_input_tokens": 5845
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}} IN THE FIFTY-FIFTH VOLUME.\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. . . . Walter Armstrong.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nG. C. B. . . . The late G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nS. C-m. . . . The Venerable Archdeacon Cheetham, D.D.\n\nM. C-y. . . . Miller Christy.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nG. M. G. C. . . . G. Milner-Gibson-Cullum, F.S.A.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nC. D. . . . Campbell Dodgson.\n\nR. D. . . . Robert Dunlop.\n\nF. G. E. . . . F. G. Edwards.\n\nE. B. E. . . . Professor E. B. Elliott, F.R.S.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F–h. . . . Sir Joshua Fitch.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nW. H. F. . . . The Very Rev. W. H. Fremantle, Dean of Ripon.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nW. G–e. . . . William Gee.\n\nW. G–ge. . . . William George.\n\nI. G. . . . Israel Gollancz.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nF. H. G. . . . F. Hindes Groome.\n\nH. H. . . . Hubert Hall, F.S.A.\n\nA. H–n. . . . Arthur Harden, D.Sc.\n\nC. A. H. . . . C. Alexander Harris.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . Professor W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.<noinclude><references/></noinclude>"
+}

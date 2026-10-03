@@ -1,0 +1,114 @@
+{
+ "volume": 62,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_62.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_62.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 671,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     155,
+     632,
+     1830,
+     750
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     155,
+     750,
+     1830,
+     892
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     155,
+     892,
+     985,
+     1981
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     155,
+     1981,
+     985,
+     2985
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     985,
+     892,
+     1830,
+     1967
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     985,
+     1967,
+     1830,
+     2985
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\n{{c|IN THE SIXTY-SECOND VOLUME.}}",
+   "c1s1": "¶\nP. J. A. . . . P. J. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nJ. A. A. . . . The Rev. Canon Atkinson.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nT. B. B. . . . T. B. Browning.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C–r. . . . William Carr.\n\nJ. L. C . . . J. L. Caw.\n\nA. C–k. . . . The Rev. Andrew Clark.",
+   "c1s2": "¶\nJ. W. C–k. . . . J. Willis Clark.\n\nE. C–e. . . . Sir Ernest Clarke.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C–e. . . . Miss A. M. Cooke.\n\nJ. C. . . . The Rev. Professor Cooper, D.D.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nC. D–n. . . . Charles Dalton.\n\nC. D. . . . Campbell Dodgson.",
+   "c2s1": "¶\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. A. D. . . . J. A. Doyle.\n\nE. G. D. . . . E. Gordon Duff.\n\nR. D. . . . Robert Dunlop.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nW. F. . . . William Foster.\n\nT. F. . . . The Rev. Thomas Fowler, D.D., President of Corpus Christi College, Oxford.\n\nJ. G. . . . James Gairdner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.",
+   "c2s2": "¶\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nM. H. . . . Professor Marcus Hartog.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. K. H. . . . The Rev. J. King Hewison.\n\nW. H. . . . The Rev. William Hunt.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nA. L. . . . Andrew Lang.\n\nJ. K. L. . . . Professor J. K. Laughton."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5421,
+    "output_tokens": 2316,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE SIXTY-SECOND VOLUME.}}\n\nP. J. A. . . . P. J. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nJ. A. A. . . . The Rev. Canon Atkinson.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nT. B. B. . . . T. B. Browning.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C–r. . . . William Carr.\n\nJ. L. C . . . J. L. Caw.\n\nA. C–k. . . . The Rev. Andrew Clark.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nE. C–e. . . . Sir Ernest Clarke.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C–e. . . . Miss A. M. Cooke.\n\nJ. C. . . . The Rev. Professor Cooper, D.D.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nC. D–n. . . . Charles Dalton.\n\nC. D. . . . Campbell Dodgson.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nJ. A. D. . . . J. A. Doyle.\n\nE. G. D. . . . E. Gordon Duff.\n\nR. D. . . . Robert Dunlop.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nW. F. . . . William Foster.\n\nT. F. . . . The Rev. Thomas Fowler, D.D., President of Corpus Christi College, Oxford.\n\nJ. G. . . . James Gairdner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris, C.M.G.\n\nM. H. . . . Professor Marcus Hartog.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. K. H. . . . The Rev. J. King Hewison.\n\nW. H. . . . The Rev. William Hunt.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nA. L. . . . Andrew Lang.\n\nJ. K. L. . . . Professor J. K. Laughton.<noinclude><references/></noinclude>"
+}

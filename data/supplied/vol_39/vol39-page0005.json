@@ -1,0 +1,126 @@
+{
+ "volume": 39,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_39.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_39.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 615,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     206,
+     1785,
+     715
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     715,
+     1785,
+     853
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     853,
+     952,
+     1591
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1591,
+     952,
+     2665
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2665,
+     952,
+     2783
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     853,
+     1785,
+     885
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     885,
+     1785,
+     2783
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\n{{c|IN THE THIRTY-NINTH VOLUME.}}",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nE. H.-A. . . . Edward Heron-Allen.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nT. B. . . . Thomas Bayne.",
+   "c1s2": "¶\nC. B. . . . Professor Cecil Bendall.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nW. C–r. . . . William Carr.\n\nH. M. C. . . . The late H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nG. T. D. . . . G. Thorn Drury.\n\nJ. D. D. . . . J. D. Duff.",
+   "c1s3": "¶\nR. D. . . . Robert Dunlop.\n\nJ. F-y. . . . John Findlay.",
+   "c2s1": "The strip is blank: there is no printed text to transcribe.",
+   "c2s2": "¶\nC. H. F. . . . C. H. Firth.\n\nT. F. . . . The Rev. Thomas Fowler, D.D., President of Corpus Christi College, Oxford.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nA. L. H. . . . A. L. Hardy.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D\n\nJ. A. J. . . . The Rev. J. A. Jenkins.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . Thomas Graves Law.\n\nS. L. . . . Sidney Lee."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2232,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6230,
+    "output_tokens": 2032,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE THIRTY-NINTH VOLUME.}}\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nE. H.-A. . . . Edward Heron-Allen.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nT. B. . . . Thomas Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nW. C–r. . . . William Carr.\n\nH. M. C. . . . The late H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nG. T. D. . . . G. Thorn Drury.\n\nJ. D. D. . . . J. D. Duff.\n\nR. D. . . . Robert Dunlop.\n\nJ. F-y. . . . John Findlay. The strip is blank: there is no printed text to transcribe.\n\nC. H. F. . . . C. H. Firth.\n\nT. F. . . . The Rev. Thomas Fowler, D.D., President of Corpus Christi College, Oxford.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nA. L. H. . . . A. L. Hardy.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D\n\nJ. A. J. . . . The Rev. J. A. Jenkins.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . Thomas Graves Law.\n\nS. L. . . . Sidney Lee.<noinclude><references/></noinclude>"
+}

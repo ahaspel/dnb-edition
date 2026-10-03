@@ -1,0 +1,78 @@
+{
+ "volume": 12,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_12.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_12.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.2,
+  "column_width": 678,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     186,
+     93,
+     1912,
+     202
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     186,
+     202,
+     934,
+     742
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     934,
+     202,
+     1912,
+     742
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nJ. M. R. . . . J. M. Rigg.\n\nJ. H. R. . . . J. H. Round.\n\nJ. M. S. . . . J. M. Scott.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.",
+   "c2s1": "¶\nH. M. S. . . . H. M. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nC. W-h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 1568,
+    "output_tokens": 786,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>G. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nJ. M. R. . . . J. M. Rigg.\n\nJ. H. R. . . . J. H. Round.\n\nJ. M. S. . . . J. M. Scott.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. M. Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nC. W-h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

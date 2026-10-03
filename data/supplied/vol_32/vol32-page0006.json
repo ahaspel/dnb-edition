@@ -1,0 +1,78 @@
+{
+ "volume": 32,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_32.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_32.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.05,
+  "column_width": 616,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     115,
+     266,
+     1781,
+     363
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     363,
+     956,
+     1348
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     956,
+     363,
+     1781,
+     1348
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nC. N. . . . Conolly Norman, F.R.C.P.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nS. P. O. . . . Captain S. Pasfield Oliver.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Porter.\n\nE. L. R. . . . Mrs. Radford.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. B. S. . . . T. Bailey Saunders.\n\nT. S. . . . Thomas Seccombe.",
+   "c2s1": "¶\nR. F. S. . . . R. Farquharson Sharp.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T–t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nE. W. . . . Edward Walford.\n\nJ. R. W. . . . The Rev. J. R. Washbourn.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nC. W–h. . . . Charles Welch, F.S.A.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 2516,
+    "output_tokens": 856,
+    "cache_creation_input_tokens": 1169,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>N. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nC. N. . . . Conolly Norman, F.R.C.P.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nS. P. O. . . . Captain S. Pasfield Oliver.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Porter.\n\nE. L. R. . . . Mrs. Radford.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. B. S. . . . T. Bailey Saunders.\n\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T–t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nE. W. . . . Edward Walford.\n\nJ. R. W. . . . The Rev. J. R. Washbourn.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nC. W–h. . . . Charles Welch, F.S.A.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,102 @@
+{
+ "volume": 21,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_21.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_21.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 778,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     132,
+     131,
+     1898,
+     241
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     241,
+     927,
+     1290
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     1290,
+     927,
+     2268
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     927,
+     241,
+     1898,
+     1645
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     927,
+     1645,
+     1898,
+     2268
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . Sidney L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nF. W. M. . . . Professor F. W. Maitland.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nT. O. . . . The Rev. Thomas Olden.\n\nH. P. . . . Henry Paton.\n\nG. G. P. . . . The Rev. Canon Perry.",
+   "c1s2": "¶\nR. L. P. . . . R. L. Poole.\n\nE. J. R. . . . E. J. Rapson.\n\nF. N. R. . . . F. Nevile Reid.\n\nJ. M. R. . . . J. M. Rigg.",
+   "c2s1": "¶\nJ. H. R. . . . J. Horace Round.\n\nJ. M. S. . . . J. M. Scott.\n\nW. F. W. S. . . . W. F. Wentworth Shields.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. T. S. . . . Miss Toulmin Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nE. M. T. . . . E. Maunde Thompson.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . Professor A. W. Ward, Litt.D.\n\nF. W–t. . . . Francis Watt.\n\nC. W–h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c2s2": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2124,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 5093,
+    "output_tokens": 1063,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . Sidney L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nF. W. M. . . . Professor F. W. Maitland.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nT. O. . . . The Rev. Thomas Olden.\n\nH. P. . . . Henry Paton.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . R. L. Poole.\n\nE. J. R. . . . E. J. Rapson.\n\nF. N. R. . . . F. Nevile Reid.\n\nJ. M. R. . . . J. M. Rigg.\n\nJ. H. R. . . . J. Horace Round.\n\nJ. M. S. . . . J. M. Scott.\n\nW. F. W. S. . . . W. F. Wentworth Shields.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. T. S. . . . Miss Toulmin Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nE. M. T. . . . E. Maunde Thompson.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . Professor A. W. Ward, Litt.D.\n\nF. W–t. . . . Francis Watt.\n\nC. W–h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

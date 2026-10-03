@@ -1,0 +1,102 @@
+{
+ "volume": 29,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_29.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_29.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 590,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     16,
+     114,
+     1828,
+     224
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     16,
+     224,
+     1828,
+     432
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     16,
+     432,
+     914,
+     1057
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     914,
+     432,
+     1828,
+     1057
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     16,
+     1057,
+     1828,
+     1248
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c0s1": "¶\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nC. W. S. . . . C. W. Sutton.\n\nW. C. S. . . . W. C. Sydney.\n\nJ. T. . . . James Tait, of Oxford.",
+   "c1s1": "¶\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nR. L. P. . . . R. L. Poole.\n\nB. P. . . . Miss Porter.\n\nR. B. P. . . . R. B. Prosser.\n\nE. J. R. . . . E. J. Rapson.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.",
+   "c2s1": "¶\nH. R. T. . . . H. R. Tedder.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nE. M. T. . . . E. Maunde Thompson, D.C.L., F.S.A.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nA. W. W. . . . A. W. Ward, Litt.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.",
+   "c0s2": "¶\nR. F. S. . . . R. Farquharson Sharp.\n\nW. A. S. . . . W. A. Shaw.\n\nL. S. . . . Leslie Stephen.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 2883,
+    "output_tokens": 890,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>N. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nC. W. S. . . . C. W. Sutton.\n\nW. C. S. . . . W. C. Sydney.\n\nJ. T. . . . James Tait, of Oxford.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nR. L. P. . . . R. L. Poole.\n\nB. P. . . . Miss Porter.\n\nR. B. P. . . . R. B. Prosser.\n\nE. J. R. . . . E. J. Rapson.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nH. R. T. . . . H. R. Tedder.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nE. M. T. . . . E. Maunde Thompson, D.C.L., F.S.A.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nA. W. W. . . . A. W. Ward, Litt.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nW. A. S. . . . W. A. Shaw.\n\nL. S. . . . Leslie Stephen.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

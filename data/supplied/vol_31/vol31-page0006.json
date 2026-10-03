@@ -1,0 +1,138 @@
+{
+ "volume": 31,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_31.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_31.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 753,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     245,
+     67,
+     1920,
+     269
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     245,
+     269,
+     1920,
+     518
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     245,
+     518,
+     961,
+     1500
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     245,
+     1500,
+     961,
+     2542
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     245,
+     2542,
+     961,
+     2752
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     518,
+     1920,
+     1383
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     1383,
+     1920,
+     2412
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     2412,
+     1920,
+     2752
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c0s1": "¶\nA. G. L. . . . A. G. Little.\n\nH. R. L. . . . The late Rev. H. R. Luard, D.D.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, B.D.,\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. B. S. . . . T. Bailey Saunders.\n\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp.",
+   "c1s1": "F.S.A.\n\n¶\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nP. L. N. . . . P. L. Nolan.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nS. P. O. . . . Captain S. Pasfield Oliver.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Porter.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.",
+   "c1s2": "",
+   "c1s3": "",
+   "c2s1": "¶\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss Fell Smith.\n\nL. T. S. . . . Miss Toulmin Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nJ. S. V. . . . J. Savill Vaizey.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nA. W. W. . . . A. W. Ward, Litt.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.",
+   "c2s2": "¶\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2286,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6192,
+    "output_tokens": 1484,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9352
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>A. G. L. . . . A. G. Little.\n\nH. R. L. . . . The late Rev. H. R. Luard, D.D.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, B.D.,\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. B. S. . . . T. Bailey Saunders.\n\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp. F.S.A.\n\n¶\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nP. L. N. . . . P. L. Nolan.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nS. P. O. . . . Captain S. Pasfield Oliver.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Porter.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss Fell Smith.\n\nL. T. S. . . . Miss Toulmin Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nJ. S. V. . . . J. Savill Vaizey.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nA. W. W. . . . A. W. Ward, Litt.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

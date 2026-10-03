@@ -1,0 +1,78 @@
+{
+ "volume": 22,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_22.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_22.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 627,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     105,
+     153,
+     1717,
+     261
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     105,
+     261,
+     813,
+     1329
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     813,
+     261,
+     1717,
+     1329
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nN. McC. . . . Norman Maccoll.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.\n\nC. G. M. . . . Claude G. Montefiore.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nT. O. . . . The Rev. Thomas Olden.\n\nH. P. . . . Henry Paton.\n\nR. L. P. . . . R. L. Poole.\n\nB. P. . . . Miss Porter.\n\nE. J. R. . . . E. J. Rapson.\n\nJ. M. R. . . . J. M. Rigg.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nJ. M. S. . . . J. M. Scott.",
+   "c2s1": "¶\nW. F. W. S. . . . W. F. Wentworth Shields.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nJ. V. . . . John Venn, Sc.D.\n\nR. H. V. . . . Colonel Veitch, R.E.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nL. W. . . . Lucien Wolf.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 2613,
+    "output_tokens": 851,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>N. McC. . . . Norman Maccoll.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.\n\nC. G. M. . . . Claude G. Montefiore.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nT. O. . . . The Rev. Thomas Olden.\n\nH. P. . . . Henry Paton.\n\nR. L. P. . . . R. L. Poole.\n\nB. P. . . . Miss Porter.\n\nE. J. R. . . . E. J. Rapson.\n\nJ. M. R. . . . J. M. Rigg.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nJ. M. S. . . . J. M. Scott.\n\nW. F. W. S. . . . W. F. Wentworth Shields.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nJ. V. . . . John Venn, Sc.D.\n\nR. H. V. . . . Colonel Veitch, R.E.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nL. W. . . . Lucien Wolf.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

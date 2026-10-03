@@ -1,0 +1,102 @@
+{
+ "volume": 18,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_18.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_18.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 601,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     46,
+     124,
+     1769,
+     229
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     46,
+     229,
+     946,
+     1312
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     46,
+     1312,
+     946,
+     1429
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     946,
+     229,
+     1769,
+     978
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     946,
+     978,
+     1769,
+     1429
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. R. M. . . . Clements R. Markham, C.B., F.R.S.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nA. T. M. . . . Arthur T. Myers, M.D.\n\nA. N. . . . Albert Nicholson.\n\nT. O. . . . The Rev. Thomas Olden.\n\nT. P. . . . The Rev. Thomas Parkinson.",
+   "c1s2": "¶\nJ. F. P. . . . J. F. Payne, M.D.\n\nG. G. P. . . . The Rev. Canon Perry.",
+   "c2s1": "¶\n\nR. L. P. . . . R. L. Poole.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. H. R. . . . J. Horace Round.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nJ. T-l. . . . John Tyndall, F.R.S.",
+   "c2s2": "¶\nE. V. . . . The Rev. Canon Venables.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nW. W. . . . Warwick Wroth."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 3150,
+    "output_tokens": 857,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nW. B. L. . . . The Rev. W. B. Lowther.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. R. M. . . . Clements R. Markham, C.B., F.R.S.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nA. T. M. . . . Arthur T. Myers, M.D.\n\nA. N. . . . Albert Nicholson.\n\nT. O. . . . The Rev. Thomas Olden.\n\nT. P. . . . The Rev. Thomas Parkinson.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . R. L. Poole.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. H. R. . . . J. Horace Round.\n\nG. B. S. . . . G. Barnett Smith.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nJ. T-l. . . . John Tyndall, F.R.S.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . Professor A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

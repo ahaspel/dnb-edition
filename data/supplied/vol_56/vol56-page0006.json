@@ -1,0 +1,102 @@
+{
+ "volume": 56,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_56.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_56.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 761,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     222,
+     128,
+     1920,
+     233
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     222,
+     233,
+     998,
+     1316
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     222,
+     1316,
+     998,
+     1956
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     222,
+     1956,
+     998,
+     2876
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     998,
+     233,
+     1920,
+     2876
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . R. H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . J. E. Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nJ. R. M. . . . J. R. Macdonald.\n\nW. E. M. . . . W. E. Manners.\n\nE. C. M. . . . E. C. Marchant.\n\nL. M. M. . . . Miss Middleton.\n\nN. M. . . . Norman Moore, M.D.",
+   "c1s2": "¶\nJ. B. M. . . . J. Bass Mullinger.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nT. O. . . . The Rev. Thomas Olden.\n\nA. F. P. . . . A. F. Pollard.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Bertha Porter.",
+   "c1s3": "",
+   "c2s1": "¶\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. J. R. . . . H. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nH. S. S. . . . H. S. Salt.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nE. M. T-d. . . . Miss Todd.\n\nT. F. T. . . . Professor T. F. Tout.\n\nG. J. T. . . . G. J. Turner.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nH. A. W. . . . H. A. Webster.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 6070,
+    "output_tokens": 1205,
+    "cache_creation_input_tokens": 2338,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>R. J. J. . . . The Rev. R. Jenkin Jones.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . R. H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. E. L. . . . J. E. Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nJ. R. M. . . . J. R. Macdonald.\n\nW. E. M. . . . W. E. Manners.\n\nE. C. M. . . . E. C. Marchant.\n\nL. M. M. . . . Miss Middleton.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nT. O. . . . The Rev. Thomas Olden.\n\nA. F. P. . . . A. F. Pollard.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. J. R. . . . H. J. Robinson.\n\nJ. H. R. . . . J. H. Round.\n\nH. S. S. . . . H. S. Salt.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nE. M. T-d. . . . Miss Todd.\n\nT. F. T. . . . Professor T. F. Tout.\n\nG. J. T. . . . G. J. Turner.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nH. A. W. . . . H. A. Webster.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward.<noinclude><references/></noinclude>"
+}

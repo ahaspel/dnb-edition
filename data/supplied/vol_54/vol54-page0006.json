@@ -1,0 +1,114 @@
+{
+ "volume": 54,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_54.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_54.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 644,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     159,
+     51,
+     1807,
+     680
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     159,
+     680,
+     1807,
+     819
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     159,
+     819,
+     975,
+     1900
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     159,
+     1900,
+     975,
+     2732
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     975,
+     819,
+     1807,
+     1863
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     975,
+     1863,
+     1807,
+     2732
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\nIN THE FIFTY-FOURTH VOLUME.",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nJ. A-n. . . . The Rev. John Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . The late G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nH. B. . . . Henry Bradley.\n\nA. B. . . . Alexander Buchan, M.D.\n\nE. I. C. . . . E. Irving Carlyle.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.",
+   "c1s2": "¶\nA. M. C. . . . Miss A. M. Clerke.\n\nS. C. . . . Sidney Colvin.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson.\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nC. L. F. . . . C. Litton Falkiner.",
+   "c2s1": "¶\nC. H. F. . . . C. H. Firth.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nW. F. . . . The Rev. William Forsyth, D.D.\n\nT. F. . . . The Rev. Thomas Fowler, D.D., President of Corpus Christi College, Oxford.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris.",
+   "c2s2": "¶\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nF. C. H.-R. . . . The Rev. Prebendary Hingeston-Randolph.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5977,
+    "output_tokens": 1257,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\nIN THE FIFTY-FOURTH VOLUME.\n\nJ. G. A. . . . J. G. Alger.\n\nJ. A-n. . . . The Rev. John Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nT. H. B. . . . Professor T. Hudson Beare.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . The late G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nH. B. . . . Henry Bradley.\n\nA. B. . . . Alexander Buchan, M.D.\n\nE. I. C. . . . E. Irving Carlyle.\n\nE. C-e. . . . Sir Ernest Clarke, F.S.A.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nS. C. . . . Sidney Colvin.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson.\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nW. F. . . . The Rev. William Forsyth, D.D.\n\nT. F. . . . The Rev. Thomas Fowler, D.D., President of Corpus Christi College, Oxford.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nF. C. H.-R. . . . The Rev. Prebendary Hingeston-Randolph.\n\nT. E. H. . . . Professor T. E. Holland, D.C.L.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.<noinclude><references/></noinclude>"
+}

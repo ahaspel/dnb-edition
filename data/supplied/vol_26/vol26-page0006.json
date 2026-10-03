@@ -1,0 +1,78 @@
+{
+ "volume": 26,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_26.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_26.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 632,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     225,
+     187,
+     1882,
+     286
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     225,
+     286,
+     945,
+     1151
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     945,
+     286,
+     1882,
+     1151
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nA. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . Reginald L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. R. . . . Professor James Rowley.\n\nG. B.-S. . . . Mrs. Burdon-Sanderson.",
+   "c2s1": "¶\nJ. M. S. . . . J. M. Scott.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nW. C. S. . . . W. C. Sydney.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . A. W. Ward, Litt.D.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nJ. W-s. . . . James Williams.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 2180,
+    "output_tokens": 956,
+    "cache_creation_input_tokens": 1169,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>A. N. . . . Albert Nicholson.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . Reginald L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nC. J. R. . . . The Rev. C. J. Robinson.\n\nJ. R. . . . Professor James Rowley.\n\nG. B.-S. . . . Mrs. Burdon-Sanderson.\n\nJ. M. S. . . . J. M. Scott.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nW. C. S. . . . W. C. Sydney.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . A. W. Ward, Litt.D.\n\nF. W-t. . . . Francis Watt.\n\nC. W-h. . . . Charles Welch.\n\nJ. W-s. . . . James Williams.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

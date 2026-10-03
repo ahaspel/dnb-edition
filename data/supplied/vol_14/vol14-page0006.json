@@ -1,0 +1,126 @@
+{
+ "volume": 14,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_14.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_14.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 586,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     79,
+     109,
+     1824,
+     217
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     79,
+     217,
+     1007,
+     1262
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     79,
+     1262,
+     1007,
+     1957
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     79,
+     1957,
+     1007,
+     2833
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1007,
+     217,
+     1824,
+     1519
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1007,
+     1519,
+     1824,
+     2430
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1007,
+     2430,
+     1824,
+     2833
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|v|List of Writers.|}}",
+   "c1s1": "¶\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nF. T. M. . . . F. T. Marzials.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nW. R. N. . . . The Rev. W. Robertson Nicoll.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. R. . . . Ernest Radford.\n\nA. W. R. . . . A. Wood Renton.\n\nJ. M. R. . . . J. M. Rigg.",
+   "c1s2": "¶\nW. R. . . . William Roberts.\n\nC. J. R. . . . Rev. C. J. Robinson.",
+   "c1s3": "",
+   "c2s1": "¶\nJ. H. R. . . . J. Horace Round.\n\nE. S. S. . . . E. S. Shuckburgh.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nE. M. T. . . . E. Maunde Thompson.\n\nS. T. . . . Samuel Timmins.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W. . . . Charles Welsh.\n\nW. W. . . . Warwick Wroth.",
+   "c2s2": "",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6512,
+    "output_tokens": 952,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|v|List of Writers.|}}</noinclude>W. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nF. T. M. . . . F. T. Marzials.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nW. R. N. . . . The Rev. W. Robertson Nicoll.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nE. R. . . . Ernest Radford.\n\nA. W. R. . . . A. Wood Renton.\n\nJ. M. R. . . . J. M. Rigg.\n\nW. R. . . . William Roberts.\n\nC. J. R. . . . Rev. C. J. Robinson.\n\nJ. H. R. . . . J. Horace Round.\n\nE. S. S. . . . E. S. Shuckburgh.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nE. M. T. . . . E. Maunde Thompson.\n\nS. T. . . . Samuel Timmins.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W-t. . . . Francis Watt.\n\nC. W. . . . Charles Welsh.\n\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

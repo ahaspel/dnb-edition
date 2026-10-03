@@ -8,7 +8,7 @@
   "model": "claude-opus-5-5",
   "transcribed": "2026-10-03",
   "angle": -0.45,
-  "column_width": 585,
+  "column_width": 720,
   "items": [
    {
     "name": "head",
@@ -18,7 +18,18 @@
      232,
      271,
      1709,
-     393
+     744
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     232,
+     744,
+     1709,
+     868
     ]
    },
    {
@@ -27,9 +38,9 @@
     "column": 1,
     "box": [
      232,
-     393,
-     1709,
-     1454
+     868,
+     953,
+     1934
     ]
    },
    {
@@ -38,37 +49,63 @@
     "column": 1,
     "box": [
      232,
-     1454,
-     1709,
-     2491
+     1934,
+     953,
+     2489
     ]
    },
    {
-    "name": "c1s3",
+    "name": "c2s1",
     "kind": "text",
-    "column": 1,
+    "column": 2,
+    "box": [
+     953,
+     868,
+     1709,
+     896
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     953,
+     896,
+     1709,
+     2489
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
     "box": [
      232,
-     2491,
+     2489,
      1709,
      2695
     ]
    }
   ],
   "readings": {
-   "head": "{{RunningHeader|||}}",
-   "c1s1": "¶\n{{c|LIST OF WRITERS}}\n\n{{c|IN THE FORTY-SECOND VOLUME.}}\n\nG. A. A. . . . G. A. Aitken.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. R. Beazley.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nT. F. . . . The Rev. the President of Corpus Christi College, Oxford.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nI. G. . . . Israel Gollancz.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.",
-   "c1s2": "G. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nW. C-r. . . . William Carr.\n\nH. M. C. . . . The late H. Manners Chichester.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nW. H. C. . . . Professor W. H. Cummings.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nW. J. F. . . . W. J. Fitzpatrick, F.S.A.\n\nW. H. F-r. . . . Sir William H. Flower, K.C.B.,\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . The late W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. J. H. . . . J. J. Hornby.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nW. W. K. . . . Colonel W. W. Knollys.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.",
-   "c1s3": "F.R.S.\n\nR. H. L. . . . Robin H. Legge."
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE FORTY-SECOND VOLUME.",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. R. Beazley.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nW. C-r. . . . William Carr.\n\nH. M. C. . . . The late H. Manners Chichester.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.",
+   "c1s2": "¶\nW. P. C. . . . W. P. Courtney.\n\nW. H. C. . . . Professor W. H. Cummings.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nW. J. F. . . . W. J. Fitzpatrick, F.S.A.\n\nW. H. F-r. . . . Sir William H. Flower, K.C.B.,",
+   "c2s1": "",
+   "c2s2": "¶\nT. F. . . . The Rev. the President of Corpus Christi College, Oxford.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nI. G. . . . Israel Gollancz.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . The late W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. J. H. . . . J. J. Hornby.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nW. W. K. . . . Colonel W. W. Knollys.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.",
+   "c0s2": "F.R.S.\n\nR. H. L. . . . Robin H. Legge.\n\n350290"
   },
   "figure_files": {},
   "figures": [],
   "refused": [],
   "unread": {},
+  "rejected": {},
   "disagreements": {},
   "usage": {
    "figures": {
-    "model": "claude-opus-5-5",
+    "batch": true,
     "calls": 1,
     "input_tokens": 2287,
     "output_tokens": 9,
@@ -76,14 +113,14 @@
     "cache_read_input_tokens": 0
    },
    "text": {
-    "model": "claude-opus-5-5",
-    "calls": 4,
-    "input_tokens": 4822,
-    "output_tokens": 2506,
-    "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 4356
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 4870,
+    "output_tokens": 1954,
+    "cache_creation_input_tokens": 1169,
+    "cache_read_input_tokens": 7014
    }
   }
  },
- "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|||}}</noinclude>{{c|LIST OF WRITERS}}\n\n{{c|IN THE FORTY-SECOND VOLUME.}}\n\nG. A. A. . . . G. A. Aitken.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. R. Beazley.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nT. F. . . . The Rev. the President of Corpus Christi College, Oxford.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nI. G. . . . Israel Gollancz.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon. G. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nW. C-r. . . . William Carr.\n\nH. M. C. . . . The late H. Manners Chichester.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nW. H. C. . . . Professor W. H. Cummings.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nW. J. F. . . . W. J. Fitzpatrick, F.S.A.\n\nW. H. F-r. . . . Sir William H. Flower, K.C.B.,\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . The late W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. J. H. . . . J. J. Hornby.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nW. W. K. . . . Colonel W. W. Knollys.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee. F.R.S.\n\nR. H. L. . . . Robin H. Legge.<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}} IN THE FORTY-SECOND VOLUME.\n\nG. A. A. . . . G. A. Aitken.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. R. Beazley.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nW. C-r. . . . William Carr.\n\nH. M. C. . . . The late H. Manners Chichester.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nW. H. C. . . . Professor W. H. Cummings.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nJ. A. D. . . . J. A. Doyle.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nW. J. F. . . . W. J. Fitzpatrick, F.S.A.\n\nW. H. F-r. . . . Sir William H. Flower, K.C.B.,\n\nT. F. . . . The Rev. the President of Corpus Christi College, Oxford.\n\nS. R. G. . . . S. R. Gardiner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nI. G. . . . Israel Gollancz.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . The late W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. F. H. . . . T. F. Henderson.\n\nJ. J. H. . . . J. J. Hornby.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nW. W. K. . . . Colonel W. W. Knollys.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee. F.R.S.\n\nR. H. L. . . . Robin H. Legge.\n\n350290<noinclude><references/></noinclude>"
 }

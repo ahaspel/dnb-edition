@@ -1,0 +1,126 @@
+{
+ "volume": 59,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_59.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_59.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 820,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     121,
+     643,
+     1782,
+     749
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     121,
+     749,
+     1782,
+     890
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     890,
+     942,
+     1960
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     1960,
+     942,
+     2798
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     942,
+     890,
+     1782,
+     1582
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     942,
+     1582,
+     1782,
+     2671
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     942,
+     2671,
+     1782,
+     2798
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "{{c|'''IN THE FIFTY-NINTH VOLUME.'''}}",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nR. B–l. . . . Richard Bagwell.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. Raymond Beazley.\n\nG. C. B. . . . The late G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nE. C–d. . . . The Master of Balliol College, Oxford.",
+   "c1s2": "¶\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson.\n\nC. D. . . . Campbell Dodgson.\n\nG. T. D. . . . G. Thorn Drury.\n\nR. D. . . . Robert Dunlop.",
+   "c2s1": "¶\nF. G. E. . . . F. G. Edwards.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nH. R. G. . . . H. R. Grenfell.\n\nF. H. G. . . . F. Hindes Groome.\n\nJ. A. H. . . . J. A. Hamilton.",
+   "c2s2": "¶\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H. . . . Lieutenant-Colonel R. Holden, F.S.A.\n\nW. H. . . . The Rev. William Hunt.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nE. L-W. . . . Edward Lee-Warner.\n\nR. H. L. . . . Robin H. Legge.",
+   "c2s3": "¶\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nM. MacD. . . . Michael MacDonagh."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 4920,
+    "output_tokens": 1793,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS {{c|'''IN THE FIFTY-NINTH VOLUME.'''}}\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nR. B–l. . . . Richard Bagwell.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. Raymond Beazley.\n\nG. C. B. . . . The late G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nE. C–d. . . . The Master of Balliol College, Oxford.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S\n\nH. D. . . . Henry Davey.\n\nA. D. . . . Austin Dobson.\n\nC. D. . . . Campbell Dodgson.\n\nG. T. D. . . . G. Thorn Drury.\n\nR. D. . . . Robert Dunlop.\n\nF. G. E. . . . F. G. Edwards.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner, LL.D.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nH. R. G. . . . H. R. Grenfell.\n\nF. H. G. . . . F. Hindes Groome.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H. . . . Lieutenant-Colonel R. Holden, F.S.A.\n\nW. H. . . . The Rev. William Hunt.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nC. K. . . . Charles Kent.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nE. L-W. . . . Edward Lee-Warner.\n\nR. H. L. . . . Robin H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nM. MacD. . . . Michael MacDonagh.<noinclude><references/></noinclude>"
+}

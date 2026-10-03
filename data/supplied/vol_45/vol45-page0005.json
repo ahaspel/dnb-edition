@@ -1,0 +1,126 @@
+{
+ "volume": 45,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_45.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_45.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.4,
+  "column_width": 599,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1711,
+     735
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     735,
+     1711,
+     863
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     863,
+     883,
+     1957
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1957,
+     883,
+     2999
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     883,
+     863,
+     1711,
+     1323
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     883,
+     1323,
+     1711,
+     2367
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     883,
+     2367,
+     1711,
+     2999
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE FORTY-FIFTH VOLUME.",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nP. J. A. . . . P. J. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. R. Beazley.\n\nL. B. . . . Laurence Binyon.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Prof. Bonney, F.R.\n\nG. S. B. . . . G. S. Boulger.",
+   "c1s2": "¶\n\nW. B-t. . . . Major Broadfoot.\n\nR. H. B. . . . R. H. Brodie.\n\nR. C. B. . . . R. C. Browne.\n\nW. C-r. . . . William Carr.\n\nJ. W. C-k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nJ. A. D. . . . J. A. Doyle.",
+   "c2s1": "¶\nG. T. D. . . . G. Thorn Drury.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nE. F. . . . Lord Edmond Fitzmaurice.\n\nJ. G. . . . James Gairdner.\n\nW. G. . . . William Galloway.",
+   "c2s2": "¶\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse.\n\nR. E. G. . . . R. E. Graves.\n\nJ. M. G. . . . The late J. M. Gray.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nE. G. H. . . . E. G. Hawke.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nC. L. K. . . . C. L. Kingsford.",
+   "c2s3": "¶\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . Robin H. Legge.\n\nJ. E. L. . . . John Edward Lloyd."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2232,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7000,
+    "output_tokens": 2028,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8183
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}} IN THE FORTY-FIFTH VOLUME.\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nP. J. A. . . . P. J. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nW. A. . . . Walter Armstrong.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. R. B. . . . C. R. Beazley.\n\nL. B. . . . Laurence Binyon.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Prof. Bonney, F.R.\n\nG. S. B. . . . G. S. Boulger.\n\nW. B-t. . . . Major Broadfoot.\n\nR. H. B. . . . R. H. Brodie.\n\nR. C. B. . . . R. C. Browne.\n\nW. C-r. . . . William Carr.\n\nJ. W. C-k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nC. H. C. . . . C. H. Coote.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nJ. A. D. . . . J. A. Doyle.\n\nG. T. D. . . . G. Thorn Drury.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nE. F. . . . Lord Edmond Fitzmaurice.\n\nJ. G. . . . James Gairdner.\n\nW. G. . . . William Galloway.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nE. G. . . . Edmund Gosse.\n\nR. E. G. . . . R. E. Graves.\n\nJ. M. G. . . . The late J. M. Gray.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nE. G. H. . . . E. G. Hawke.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . Robin H. Legge.\n\nJ. E. L. . . . John Edward Lloyd.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,102 @@
+{
+ "volume": 35,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_35.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_35.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 705,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     249,
+     180,
+     1908,
+     280
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     249,
+     280,
+     963,
+     1342
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     249,
+     1342,
+     963,
+     1909
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     963,
+     280,
+     1908,
+     777
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     963,
+     777,
+     1908,
+     1909
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nA. M-l. . . . Mrs. John Macdonell.\n\nJ. C. M-l. . . . The Rev. Canon Macdonnell.\n\nÆ. M. . . . Sheriff Mackay, LL.D.\n\nF. M. . . . Falconer Madan.\n\nF. W. M. . . . Professor F. W. Maitland.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nB. M. . . . Bernard Mallet.\n\nC. E. M. . . . C. E. Mallet.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nP. L. N. . . . P. L. Nolan.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nE. O'C. . . . Captain O'Callaghan.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.",
+   "c1s2": "¶\nT. O. . . . The Rev. Thomas Olden.\n\nS. P. O. . . . Captain S. P. Oliver.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nC. P. . . . The Rev. Charles Platts.",
+   "c2s1": "¶\nA. F. P. . . . A. F. Pollard.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nE. S. R. . . . E. S. Robertson.\n\nF. S. . . . The Rev. Francis Sanders.\n\nT. B. S. . . . T. Bailey Saunders.\n\nE. J. L. S. . . . E. J. L. Scott.",
+   "c2s2": "¶\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. G. S. . . . G. Gregory Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nF. W. W. . . . F. W. Whyte.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 3910,
+    "output_tokens": 929,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>A. M-l. . . . Mrs. John Macdonell.\n\nJ. C. M-l. . . . The Rev. Canon Macdonnell.\n\nÆ. M. . . . Sheriff Mackay, LL.D.\n\nF. M. . . . Falconer Madan.\n\nF. W. M. . . . Professor F. W. Maitland.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nB. M. . . . Bernard Mallet.\n\nC. E. M. . . . C. E. Mallet.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nP. L. N. . . . P. L. Nolan.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nE. O'C. . . . Captain O'Callaghan.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nT. O. . . . The Rev. Thomas Olden.\n\nS. P. O. . . . Captain S. P. Oliver.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nC. P. . . . The Rev. Charles Platts.\n\nA. F. P. . . . A. F. Pollard.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nE. S. R. . . . E. S. Robertson.\n\nF. S. . . . The Rev. Francis Sanders.\n\nT. B. S. . . . T. Bailey Saunders.\n\nE. J. L. S. . . . E. J. L. Scott.\n\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. G. S. . . . G. Gregory Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nF. W. W. . . . F. W. Whyte.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

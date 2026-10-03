@@ -1,0 +1,114 @@
+{
+ "volume": 34,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_34.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_34.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.15,
+  "column_width": 853,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     80,
+     480,
+     1772,
+     536
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     80,
+     536,
+     1772,
+     908
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     80,
+     908,
+     934,
+     1996
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     80,
+     1996,
+     934,
+     2797
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     934,
+     908,
+     1772,
+     1994
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     934,
+     1994,
+     1772,
+     2797
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|||}}",
+   "c0s1": "¶\nLIST OF WRITERS\n\nIN THE THIRTY-FOURTH VOLUME.",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . The late G. T. Bettany.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nH. M. C. . . . H. Manners Chichester.\n\nJ. W. C-k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nG. A. J. C. . . . Professor Grenville A. J. Cole.\n\nT. C. . . . Thompson Cooper, F.S.A.",
+   "c1s2": "¶\nW. P. C. . . . W. P. Courtney.\n\nJ. A. C. . . . J. A. Cramb.\n\nW. H. C. . . . Professor W. H. Cummings, F.S.A.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nG. T. D. . . . G. Thorn Drury.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.",
+   "c2s1": "¶\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nJ. M. G. . . . J. M. Gray.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nH. A. H. . . . The Rev. H. A. Holden, LL.D.\n\nA. H.-H. . . . A. Hughes-Hughes.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp,",
+   "c2s2": "D.D.\n\n¶\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. . . . Sidney Lee.\n\nH. W. L. . . . Col. H. W. Lumsden.\n\nJ. H. L. . . . The Rev. J. H. Lupton.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay, LL.D.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5279,
+    "output_tokens": 1246,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|||}}</noinclude>LIST OF WRITERS\n\nIN THE THIRTY-FOURTH VOLUME.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . The late G. T. Bettany.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nH. M. C. . . . H. Manners Chichester.\n\nJ. W. C-k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nG. A. J. C. . . . Professor Grenville A. J. Cole.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nJ. A. C. . . . J. A. Cramb.\n\nW. H. C. . . . Professor W. H. Cummings, F.S.A.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nG. T. D. . . . G. Thorn Drury.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. L. F. . . . C. Litton Falkiner.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nJ. M. G. . . . J. M. Gray.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nH. A. H. . . . The Rev. H. A. Holden, LL.D.\n\nA. H.-H. . . . A. Hughes-Hughes.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\n¶\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. . . . Sidney Lee.\n\nH. W. L. . . . Col. H. W. Lumsden.\n\nJ. H. L. . . . The Rev. J. H. Lupton.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay, LL.D.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.<noinclude><references/></noinclude>"
+}

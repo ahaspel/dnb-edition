@@ -1,0 +1,119 @@
+{
+ "volume": 50,
+ "page_number": 12,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_50.djvu/12",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_50.djvu/12",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 702,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     218,
+     122,
+     1787,
+     225
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     225,
+     969,
+     1283
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     1283,
+     969,
+     2095
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     969,
+     225,
+     1787,
+     1280
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     969,
+     1280,
+     1787,
+     2095
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     218,
+     2095,
+     1787,
+     2656
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. R. M. . . . J. R. Macdonald.\n\nE. C. M. . . . E. C. Marchant.\n\nF. T. M. . . . F. T. Marzials.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nA. F. P. . . . A. F. Pollard.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.",
+   "c1s2": "¶\nF. R. . . . Fraser Rae.\n\nJ. M. R. . . . J. M. Rigg.\n\nM. E. S. . . . Michael E. Sadler.\n\nT. S-d. . . . T. Scattergood.\n\nT. S. . . . Thomas Seccombe.",
+   "c2s1": "¶\nW. F. S. . . . W. F. Sedgwick.\n\nW. A. S. . . . W. A. Shaw.\n\nG. R. S. . . . Sir George R. Sitwell, Bart.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nS. T. . . . Samuel Timmins, F.S.A.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Principal A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.",
+   "c2s2": "¶\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. R. W. . . . W. R. Williams.\n\nS. W-n. . . . Mrs. Sarah Wilson.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c0s1": "¶\n'''⁂ In vol. xlix. p. 10, col. 1, ll. 14 and 13 from bottom, for ''The Melbourne ministry consequently broke up'', read ''The Grey ministry subsequently broke up''.'''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2232,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5429,
+    "output_tokens": 1579,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 7014
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. R. M. . . . J. R. Macdonald.\n\nE. C. M. . . . E. C. Marchant.\n\nF. T. M. . . . F. T. Marzials.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nA. F. P. . . . A. F. Pollard.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nJ. M. R. . . . J. M. Rigg.\n\nM. E. S. . . . Michael E. Sadler.\n\nT. S-d. . . . T. Scattergood.\n\nT. S. . . . Thomas Seccombe.\n\nW. F. S. . . . W. F. Sedgwick.\n\nW. A. S. . . . W. A. Shaw.\n\nG. R. S. . . . Sir George R. Sitwell, Bart.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nS. T. . . . Samuel Timmins, F.S.A.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Principal A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. R. W. . . . W. R. Williams.\n\nS. W-n. . . . Mrs. Sarah Wilson.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.\n\n'''⁂ In vol. xlix. p. 10, col. 1, ll. 14 and 13 from bottom, for ''The Melbourne ministry consequently broke up'', read ''The Grey ministry subsequently broke up''.'''<noinclude><references/></noinclude>"
+}

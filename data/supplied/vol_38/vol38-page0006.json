@@ -1,0 +1,126 @@
+{
+ "volume": 38,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_38.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_38.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 716,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     2,
+     0,
+     1920,
+     232
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     232,
+     926,
+     1278
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1278,
+     926,
+     1985
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1985,
+     926,
+     2928
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     926,
+     232,
+     1920,
+     991
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     926,
+     991,
+     1920,
+     2081
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     926,
+     2081,
+     1920,
+     2928
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nA. M. . . . Alexander Mackie.\n\nL. M. M. . . . Miss Middleton.\n\nH. W. M. . . . H. W. Monckton.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nA. J. M. M. . . . A. J. M. Morison.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nE. O'C. . . . Captain O'Callaghan, F.S.A.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.",
+   "c1s2": "¶\nJ. F. P. . . . J. F. Payne, M.D.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Porter.\n\nR. B. P. . . . R. B. Prosser.",
+   "c1s3": "",
+   "c2s1": "¶\nJ. M. R. . . . J. M. Rigg.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. B. S. . . . T. Bailey Saunders.\n\nL. M. M. S. . . . Miss Scott.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. G. S. . . . G. Gregory Smith.\n\nE. T. S. . . . Mrs. A. Murray Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S–h. . . . George Stronach.",
+   "c2s2": "¶\nC. W. S. . . . C. W. Sutton.\n\nW. C. S. . . . W. C. Sydney.\n\nJ. T-t. . . . James Tait.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c2s3": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2286,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7563,
+    "output_tokens": 1444,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>A. M. . . . Alexander Mackie.\n\nL. M. M. . . . Miss Middleton.\n\nH. W. M. . . . H. W. Monckton.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nA. J. M. M. . . . A. J. M. Morison.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nE. O'C. . . . Captain O'Callaghan, F.S.A.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Porter.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. B. S. . . . T. Bailey Saunders.\n\nL. M. M. S. . . . Miss Scott.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. G. S. . . . G. Gregory Smith.\n\nE. T. S. . . . Mrs. A. Murray Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S–h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nW. C. S. . . . W. C. Sydney.\n\nJ. T-t. . . . James Tait.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

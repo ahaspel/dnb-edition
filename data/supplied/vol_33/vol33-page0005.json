@@ -1,0 +1,138 @@
+{
+ "volume": 33,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_33.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_33.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.3,
+  "column_width": 763,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     80,
+     0,
+     1918,
+     737
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     80,
+     737,
+     1918,
+     862
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     80,
+     862,
+     934,
+     1961
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     80,
+     1961,
+     934,
+     2659
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     934,
+     862,
+     1918,
+     890
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     934,
+     890,
+     1918,
+     2223
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     934,
+     2223,
+     1918,
+     2659
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     80,
+     2659,
+     1918,
+     2793
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\n{{c|'''IN THE THIRTY-THIRD VOLUME.'''}}",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.",
+   "c1s2": "¶\nL. C. . . . Lionel Cust, F.S.A.\n\nG. B. D. . . . G. B. Dibblee.\n\nR. D. . . . Robert Dunlop.\n\nJ. P. E. . . . J. P. Earwaker, F.S.A.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nF. H. G. . . . F. Hindes Groome.",
+   "c2s1": "The strip appears to be blank: there is no printed text in it to transcribe.",
+   "c2s2": "¶\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nH. F. H. . . . H. F. Heath.\n\nT. F. H. . . . T. F. Henderson.\n\nH. S.-H. . . . The Rev. Canon Scott-Holland.\n\nF. J. A. H. . . . The late Rev. Professor Hort, D.D.\n\nA. H.-H. . . . A. Hughes-Hughes.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nH. le S. . . . Hamon le Strange.\n\nJ. L. . . . Sir Joseph Lister, Bart., D.C.L., LL.D., F.R.S.\n\nJ. H. L. . . . The Rev. J. H. Lupton.",
+   "c2s3": "¶\nÆ. M. . . . Sheriff Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse\n\nN. M. . . . Norman Moore, M.D.",
+   "c0s2": "¶\n79301"
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7002,
+    "output_tokens": 2137,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9352
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|'''IN THE THIRTY-THIRD VOLUME.'''}}\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nG. B. D. . . . G. B. Dibblee.\n\nR. D. . . . Robert Dunlop.\n\nJ. P. E. . . . J. P. Earwaker, F.S.A.\n\nC. H. F. . . . C. H. Firth.\n\nR. G. . . . Richard Garnett, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nF. H. G. . . . F. Hindes Groome. The strip appears to be blank: there is no printed text in it to transcribe.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nH. F. H. . . . H. F. Heath.\n\nT. F. H. . . . T. F. Henderson.\n\nH. S.-H. . . . The Rev. Canon Scott-Holland.\n\nF. J. A. H. . . . The late Rev. Professor Hort, D.D.\n\nA. H.-H. . . . A. Hughes-Hughes.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nR. J. J. . . . The Rev. R. Jenkin Jones.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nH. le S. . . . Hamon le Strange.\n\nJ. L. . . . Sir Joseph Lister, Bart., D.C.L., LL.D., F.R.S.\n\nJ. H. L. . . . The Rev. J. H. Lupton.\n\nÆ. M. . . . Sheriff Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse\n\nN. M. . . . Norman Moore, M.D.\n\n79301<noinclude><references/></noinclude>"
+}

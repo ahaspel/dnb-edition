@@ -1,0 +1,90 @@
+{
+ "volume": 40,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_40.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_40.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 741,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     192,
+     197,
+     1868,
+     295
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     192,
+     295,
+     910,
+     1351
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     192,
+     1351,
+     910,
+     1586
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     910,
+     295,
+     1868,
+     1586
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. H. L. . . . The Rev. J. H. Lupton, B.D.\n\nW. R. M-d. . . . W. Rae Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nE. C. M. . . . E. C. Marchant.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nP. L. N. . . . P. L. Nolan.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nW. P-h. . . . The late Wyatt Papworth.\n\nC. P. . . . The Rev. Charles Platts.",
+   "c1s2": "¶\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Porter.\n\nE. G. P. . . . Miss E. G. Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.",
+   "c2s1": "¶\n\nR. B. P. . . . R. B. Prosser.\n\nE. L. R. . . . Mrs. Radford.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nE. W. . . . Edward Walford.\n\nF. W-n. . . . Foster Watson.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W. . . . Charles Welsh.\n\nH. G. W. . . . H. G. Willink.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 3212,
+    "output_tokens": 1166,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. H. L. . . . The Rev. J. H. Lupton, B.D.\n\nW. R. M-d. . . . W. Rae Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nE. C. M. . . . E. C. Marchant.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.\n\nW. R. M. . . . W. R. Morfill.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nP. L. N. . . . P. L. Nolan.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nW. P-h. . . . The late Wyatt Papworth.\n\nC. P. . . . The Rev. Charles Platts.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Porter.\n\nE. G. P. . . . Miss E. G. Powell.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. B. P. . . . R. B. Prosser.\n\nE. L. R. . . . Mrs. Radford.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nE. W. . . . Edward Walford.\n\nF. W-n. . . . Foster Watson.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W. . . . Charles Welsh.\n\nH. G. W. . . . H. G. Willink.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

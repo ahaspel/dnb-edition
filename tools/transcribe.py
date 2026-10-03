@@ -42,8 +42,8 @@ def main() -> int:
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--batch", action="store_true")
     ap.add_argument("--wait", action="store_true")
-    ap.add_argument("--single-column", action="store_true",
-                    help="read each page across its full width (a list of writers)")
+    ap.add_argument("--columns", type=int, default=None,
+                    help="how many columns the pages print, where the ink misleads the gutter finder (a list of writers: 2)")
     a = ap.parse_args()
     todo = []
     for page in a.pages:
@@ -54,7 +54,7 @@ def main() -> int:
 
     if a.batch:
         batch.add_pages([(a.volume, p, scan_url(a.volume, p)) for p in todo], scan,
-                        single_column=a.single_column)
+                        n_columns=a.columns)
         if a.wait:
             batch.run_until_done(scan)
         else:
@@ -64,7 +64,7 @@ def main() -> int:
     for page in todo:
         img = scan(a.volume, page)
         payload = supplied.transcribe_page(img, a.volume, page, scan_url(a.volume, page),
-                                           single_column=a.single_column)
+                                           n_columns=a.columns)
         path = supplied.write(payload)
         figs = supplied.materialize_figures(payload, img)
         print(f"{report(payload, figs)} -> {path}", flush=True)

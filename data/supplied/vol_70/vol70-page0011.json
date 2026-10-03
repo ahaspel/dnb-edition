@@ -1,0 +1,131 @@
+{
+ "volume": 70,
+ "page_number": 11,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Third_Supplement.djvu/11",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Third_Supplement.djvu/11",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.25,
+  "column_width": 690,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     239,
+     139,
+     1645,
+     216
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     239,
+     216,
+     1645,
+     648
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     239,
+     648,
+     933,
+     1721
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     239,
+     1721,
+     933,
+     2042
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     933,
+     648,
+     1645,
+     1723
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     933,
+     1723,
+     1645,
+     2042
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     239,
+     2042,
+     1645,
+     2511
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||List of Contributors|}}",
+   "c0s1": "¶\nM. M. . . . May Morris.\n\nH. W. M-e. . . . Henry William Moule.\n\nG. H. M. . . . George Herbert Murray.\n\nE. B. N. . . . Evan Baillie Noel.\n\nF. W. O. . . . Frederick Wolff Ogilvie.\n\nS. L. O. . . . Sidney Leslie Ollard.\n\nC. T. O. . . . Charles Talbut Onions.\n\nO. . . . Richard William Alan Onslow, Earl of Onslow.\n\nM. S. . . . Michael Sadleir.\n\nM. E. S. . . . Michael Ernest Sadler.\n\nA. W. S. . . . †Arthur Warren Samuels.\n\nE. M. S. . . . Ernest Mason Satow.\n\nW. R. S. . . . William Robert Scott.\n\nJ. H. S. . . . James Herbert Seabrooke.\n\nW. B. S. . . . William Boothby Selbie.\n\nL. A. S. B. . . . Lewis Amherst Selby Bigge.\n\nC. S. S. . . . Charles Scott Sherrington.",
+   "c1s1": "¶\nC. V. O. . . . Charles Venn Owen.\n\nF. P. . . . Frederick Page.\n\nS. P. . . . †Stephen Paget.\n\nE. P. . . . Edith Palliser.\n\nJ. L. P. . . . John Leslie Palmer.\n\nJ. P. . . . John Parker.\n\nA. S. P. . . . Arthur Samuel Peake.\n\nE. H. P. . . . Ernest Harold Pearce.\n\nJ. R. P. . . . John Roland Peddie.\n\nG. P. . . . George Peel.\n\nN. P. . . . Norman Penney.\n\nA. B. P. . . . Arthur Beresford Pite.\n\nA. P. . . . †John Arthur Platt.\n\nB. J. P. . . . Benjamin John Plunket.\n\nR. I. P. . . . Reginald Innes Pocock.\n\nA. W. P. . . . Alfred William Pollard.\n\nR. E. P. . . . Rachael Emily Poole.\n\nD'A. P. . . . D'Arcy Power.\n\nC. H. C. P. . . . Charles Harris Curtis Prentice.\n\nL. L. P. . . . Langford Rice Price.\n\nH. A. P. . . . Harold Arthur Prichard.\n\nA. O. P. . . . Arthur Octavius Prickard.\n\nA. S. P-P. . . . Andrew Seth Pringle-Pattison.\n\nE. S. P. . . . Edward Schroder Prior.",
+   "c1s2": "¶\nL. C. P. . . . Louis Claude Purser.\n\nR. S. R. . . . Robert Sangster Rait.\n\nG. D. R. . . . George Daniel Rawle.\n\nA. W. R. . . . Arthur William Reed.\n\nW. R. . . . William Rees.\n\nV. H. R. . . . Vernon Horace Rendall.\n\nH. W. R. . . . Herbert William Rich-",
+   "c2s1": "¶\n\nW. S. S. . . . Walter Sydney Sichel.\n\nH. S. . . . Herbert Sidebotham.\n\nP. S. . . . Percy Simpson.\n\nK. S. . . . Kenneth Sisam.\n\nC. A. S. . . . Charles Aitchison Smith.\n\nD. N. S. . . . David Nichol Smith.\n\nA. S. . . . Arthur Smithells.\n\nJ. A. S. . . . John Alfred Spender.\n\nM. H. S. . . . Marion Harry Spielmann.\n\nF. P. S. . . . Frederick Puller Sprent.\n\nJ. H. S-y. . . . James Herbert Srawley.\n\nH. W. S. . . . Henry Wickham Steed.\n\nH. S-n. . . . Herbert Stephen.\n\nM. T. B. S. . . . Margaret Thyra Barbara Stephen.\n\nE. S. . . . Eugene Stock.\n\nT. B. S. . . . Thomas Banks Strong.\n\nH. S-t. . . . Henry Sturt.\n\nS. . . . John Andrew Hamilton, Baron Sumner.\n\nH. T. . . . Henry Tanner.\n\nA. H. T. . . . Alexander Hamilton Thompson.\n\nR. C. T. . . . Reginald Campbell Thompson.\n\nJ. A. T. . . . John Arthur Thomson.",
+   "c2s2": "¶\nJ. J. T. . . . Joseph John Thomson.\n\nA. J. T. . . . Arnold Joseph Toynbee.\n\nP. J. T. . . . Paget Jackson Toynbee.\n\nC. H. T. . . . Cuthbert Hamilton Turner.\n\nH. H. T. . . . Herbert Hall Turner.\n\nW. C. U. . . . William Cawthorne Un-",
+   "c0s2": "Mond.\n\nC. H. R. . . . Charles Henry Roberts.\n\nP. E. R. . . . Paul Ernest Roberts.\n\nS. C. R. . . . Sydney Castle Roberts.\n\nW. D. R. . . . William David Ross.\n\nR. N. R. B. . . . Robert Neal Rudmose Brown.\n\nE. F. R. . . . †Edward Francis Russell.\n\nE. R. . . . Ernest Rutherford.\n\nA. D. R. . . . Albert Daniel Rutherston.\n\nWin.\n\nP. V. . . . †Paul Vinogradoff.\n\nH. C. W. . . . Henry Charles Wace.\n\nE. M. W. . . . Edward Mewburn Walker.\n\nE. A. W. . . . Eric Anderson Walker.\n\nE. W. . . . Ernest Walker.\n\nW. S. W. . . . William Stewart Wallace.\n\n{{c|xi}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    11
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2503,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 4617,
+    "output_tokens": 3148,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||List of Contributors|}}</noinclude>M. M. . . . May Morris.\n\nH. W. M-e. . . . Henry William Moule.\n\nG. H. M. . . . George Herbert Murray.\n\nE. B. N. . . . Evan Baillie Noel.\n\nF. W. O. . . . Frederick Wolff Ogilvie.\n\nS. L. O. . . . Sidney Leslie Ollard.\n\nC. T. O. . . . Charles Talbut Onions.\n\nO. . . . Richard William Alan Onslow, Earl of Onslow.\n\nM. S. . . . Michael Sadleir.\n\nM. E. S. . . . Michael Ernest Sadler.\n\nA. W. S. . . . †Arthur Warren Samuels.\n\nE. M. S. . . . Ernest Mason Satow.\n\nW. R. S. . . . William Robert Scott.\n\nJ. H. S. . . . James Herbert Seabrooke.\n\nW. B. S. . . . William Boothby Selbie.\n\nL. A. S. B. . . . Lewis Amherst Selby Bigge.\n\nC. S. S. . . . Charles Scott Sherrington.\n\nC. V. O. . . . Charles Venn Owen.\n\nF. P. . . . Frederick Page.\n\nS. P. . . . †Stephen Paget.\n\nE. P. . . . Edith Palliser.\n\nJ. L. P. . . . John Leslie Palmer.\n\nJ. P. . . . John Parker.\n\nA. S. P. . . . Arthur Samuel Peake.\n\nE. H. P. . . . Ernest Harold Pearce.\n\nJ. R. P. . . . John Roland Peddie.\n\nG. P. . . . George Peel.\n\nN. P. . . . Norman Penney.\n\nA. B. P. . . . Arthur Beresford Pite.\n\nA. P. . . . †John Arthur Platt.\n\nB. J. P. . . . Benjamin John Plunket.\n\nR. I. P. . . . Reginald Innes Pocock.\n\nA. W. P. . . . Alfred William Pollard.\n\nR. E. P. . . . Rachael Emily Poole.\n\nD'A. P. . . . D'Arcy Power.\n\nC. H. C. P. . . . Charles Harris Curtis Prentice.\n\nL. L. P. . . . Langford Rice Price.\n\nH. A. P. . . . Harold Arthur Prichard.\n\nA. O. P. . . . Arthur Octavius Prickard.\n\nA. S. P-P. . . . Andrew Seth Pringle-Pattison.\n\nE. S. P. . . . Edward Schroder Prior.\n\nL. C. P. . . . Louis Claude Purser.\n\nR. S. R. . . . Robert Sangster Rait.\n\nG. D. R. . . . George Daniel Rawle.\n\nA. W. R. . . . Arthur William Reed.\n\nW. R. . . . William Rees.\n\nV. H. R. . . . Vernon Horace Rendall.\n\nH. W. R. . . . Herbert William Rich-\n\nW. S. S. . . . Walter Sydney Sichel.\n\nH. S. . . . Herbert Sidebotham.\n\nP. S. . . . Percy Simpson.\n\nK. S. . . . Kenneth Sisam.\n\nC. A. S. . . . Charles Aitchison Smith.\n\nD. N. S. . . . David Nichol Smith.\n\nA. S. . . . Arthur Smithells.\n\nJ. A. S. . . . John Alfred Spender.\n\nM. H. S. . . . Marion Harry Spielmann.\n\nF. P. S. . . . Frederick Puller Sprent.\n\nJ. H. S-y. . . . James Herbert Srawley.\n\nH. W. S. . . . Henry Wickham Steed.\n\nH. S-n. . . . Herbert Stephen.\n\nM. T. B. S. . . . Margaret Thyra Barbara Stephen.\n\nE. S. . . . Eugene Stock.\n\nT. B. S. . . . Thomas Banks Strong.\n\nH. S-t. . . . Henry Sturt.\n\nS. . . . John Andrew Hamilton, Baron Sumner.\n\nH. T. . . . Henry Tanner.\n\nA. H. T. . . . Alexander Hamilton Thompson.\n\nR. C. T. . . . Reginald Campbell Thompson.\n\nJ. A. T. . . . John Arthur Thomson.\n\nJ. J. T. . . . Joseph John Thomson.\n\nA. J. T. . . . Arnold Joseph Toynbee.\n\nP. J. T. . . . Paget Jackson Toynbee.\n\nC. H. T. . . . Cuthbert Hamilton Turner.\n\nH. H. T. . . . Herbert Hall Turner.\n\nW. C. U. . . . William Cawthorne UnMond.\n\nC. H. R. . . . Charles Henry Roberts.\n\nP. E. R. . . . Paul Ernest Roberts.\n\nS. C. R. . . . Sydney Castle Roberts.\n\nW. D. R. . . . William David Ross.\n\nR. N. R. B. . . . Robert Neal Rudmose Brown.\n\nE. F. R. . . . †Edward Francis Russell.\n\nE. R. . . . Ernest Rutherford.\n\nA. D. R. . . . Albert Daniel Rutherston.\n\nWin.\n\nP. V. . . . †Paul Vinogradoff.\n\nH. C. W. . . . Henry Charles Wace.\n\nE. M. W. . . . Edward Mewburn Walker.\n\nE. A. W. . . . Eric Anderson Walker.\n\nE. W. . . . Ernest Walker.\n\nW. S. W. . . . William Stewart Wallace.\n\n{{c|xi}}<noinclude><references/></noinclude>"
+}

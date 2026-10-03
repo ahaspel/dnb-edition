@@ -1,0 +1,78 @@
+{
+ "volume": 51,
+ "page_number": 8,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_51.djvu/8",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_51.djvu/8",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.25,
+  "column_width": 372,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     85,
+     90,
+     874,
+     243
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     243,
+     471,
+     938
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     471,
+     243,
+     874,
+     938
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nH. T. L. . . . H. Thomson Lyon.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nE. C. M. . . . E. C. Marchant.\n\nD. S. M. . . . Professor Margoliouth.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nS. J. N. . . . S. J. Nicholl.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nA. F. P. . . . A. F. Pollard.\n\nR. L. P. . . . R. L. Poole.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nG. W. P. . . . Professor G. W. Prothero.",
+   "c2s1": "¶\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nF. S. . . . The Rev. Francis Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Principal A. W. Ward, LL.D.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nJ. M. W. . . . J. M. Wheeler.\n\nS. W. . . . S. E. Wheeler.\n\nB. B. W. . . . B. B. Woodward."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 1777,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 979,
+    "output_tokens": 1087,
+    "cache_creation_input_tokens": 1169,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. H. L. . . . The Rev. J. H. Lupton, D.D.\n\nH. T. L. . . . H. Thomson Lyon.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nE. C. M. . . . E. C. Marchant.\n\nD. S. M. . . . Professor Margoliouth.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nS. J. N. . . . S. J. Nicholl.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nT. O. . . . The Rev. Thomas Olden.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nA. F. P. . . . A. F. Pollard.\n\nR. L. P. . . . R. L. Poole.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nG. W. P. . . . Professor G. W. Prothero.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nF. S. . . . The Rev. Francis Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . Principal A. W. Ward, LL.D.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. W. . . . Surgeon-Captain W. W. Webb.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nJ. M. W. . . . J. M. Wheeler.\n\nS. W. . . . S. E. Wheeler.\n\nB. B. W. . . . B. B. Woodward.<noinclude><references/></noinclude>"
+}

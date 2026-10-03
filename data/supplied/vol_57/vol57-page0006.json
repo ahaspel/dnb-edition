@@ -1,0 +1,138 @@
+{
+ "volume": 57,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_57.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_57.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.05,
+  "column_width": 798,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     83,
+     0,
+     1920,
+     86
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     86,
+     906,
+     1167
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     1167,
+     906,
+     1655
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     1655,
+     906,
+     2357
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     2357,
+     906,
+     2833
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     906,
+     86,
+     1920,
+     1163
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     906,
+     1163,
+     1920,
+     1850
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     906,
+     1850,
+     1920,
+     2833
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nE. C. M. . . . E. C. Marchant.\n\nA. M–r. . . . Sir Alfred Milner, G.C.M.G.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. H. M. . . . G. H. Murray, C.B.\n\nR. N. . . . Mrs. Newmarch.\n\nA. N. . . . Albert Nicholson.\n\nE. T. N. . . . E. T. Nicolle.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Bertha Porter.",
+   "c1s2": "¶\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. L. R. . . . Mrs. Radford.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.",
+   "c1s3": "",
+   "c1s4": "",
+   "c2s1": "¶\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. F. T. . . . E. F. Turner.\n\nJ. A. T. . . . J. A. Twemlow.\n\nL. C. T. . . . Mrs. Tyndall.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nW. W. W. . . . Captain W. W. Webb, M.D.,",
+   "c2s2": "F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c2s3": "This strip contains no printed text, so there is nothing to transcribe."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2341,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7169,
+    "output_tokens": 1060,
+    "cache_creation_input_tokens": 7014,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>E. C. M. . . . E. C. Marchant.\n\nA. M–r. . . . Sir Alfred Milner, G.C.M.G.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. H. M. . . . G. H. Murray, C.B.\n\nR. N. . . . Mrs. Newmarch.\n\nA. N. . . . Albert Nicholson.\n\nE. T. N. . . . E. T. Nicolle.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nE. L. R. . . . Mrs. Radford.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. F. T. . . . E. F. Turner.\n\nJ. A. T. . . . J. A. Twemlow.\n\nL. C. T. . . . Mrs. Tyndall.\n\nA. R. U. . . . A. R. Urquhart, M.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nW. W. W. . . . Captain W. W. Webb, M.D., F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A. This strip contains no printed text, so there is nothing to transcribe.<noinclude><references/></noinclude>"
+}

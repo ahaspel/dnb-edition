@@ -1,0 +1,147 @@
+{
+ "volume": 13,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_13.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_13.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 568,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     18,
+     44,
+     1799,
+     93
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     18,
+     93,
+     873,
+     1157
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     18,
+     1157,
+     873,
+     2236
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     18,
+     2236,
+     873,
+     2864
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     873,
+     93,
+     1799,
+     1040
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     873,
+     1040,
+     1799,
+     2118
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     873,
+     2118,
+     1799,
+     2864
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     18,
+     2864,
+     1799,
+     3093
+    ]
+   }
+  ],
+  "readings": {
+   "head": "REFERENCE",
+   "c1s1": "¶\nLIST O\n\nIN THE T\n\nO. A. . . . Osmund Airy.",
+   "c1s2": "¶\nE. H.-A. . . . Edward Heron-Allen.\n\nT. A. A. . . . T. A. Archer.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nW. B. . . . The Rev. William Benham,\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nH. B. . . . Henry Bradley.\n\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.",
+   "c1s3": "¶\nW. C-e. . . . Walter Clode.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nJ. D-s. . . . James Dallas.\n\nJ. D. . . . James Dixon, M.D.\n\nR. W. D. . . . The Rev. Canon Dixon.\n\nA. D. . . . Austin Dobson.",
+   "c2s1": "",
+   "c2s2": "¶\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.",
+   "c2s3": "¶\nR. H-t. . . . The late Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nT. M. . . . Sir Theodore Martin, K.C.B.",
+   "c0s1": "¶\nR. K. D. . . . Professor R. K. Douglas.\n\nC. M. . . . Cosmo Monkhouse."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {
+   "c2s1": "too short for its ink (28 characters for 3 printed lines)"
+  },
+  "rejected": {
+   "c2s1": "¶\nF WRITERS\n\nHIRTEENTH VOLUME."
+  },
+  "disagreements": {
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2124,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 8590,
+    "output_tokens": 2537,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 7014
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>REFERENCE\n\nLIST O\n\nIN THE T\n\nO. A. . . . Osmund Airy.\n\nE. H.-A. . . . Edward Heron-Allen.\n\nT. A. A. . . . T. A. Archer.\n\nW. E. A. A. . . . W. E. A. Axon.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nW. B. . . . The Rev. William Benham,\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nH. B. . . . Henry Bradley.\n\nA. H. B. . . . A. H. Bullen.\n\nG. W. B. . . . G. W. Burnett.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nW. C-e. . . . Walter Clode.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . Professor Creighton.\n\nL. C. . . . Lionel Cust.\n\nJ. D-s. . . . James Dallas.\n\nJ. D. . . . James Dixon, M.D.\n\nR. W. D. . . . The Rev. Canon Dixon.\n\nA. D. . . . Austin Dobson.\n\nJ. W. E. . . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. . . . James Gairdner.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nR. H. . . . Robert Harrison.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nR. H-t. . . . The late Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nT. M. . . . Sir Theodore Martin, K.C.B.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nC. M. . . . Cosmo Monkhouse.<noinclude><references/></noinclude>"
+}

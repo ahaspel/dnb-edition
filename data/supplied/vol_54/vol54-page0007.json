@@ -1,0 +1,102 @@
+{
+ "volume": 54,
+ "page_number": 7,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_54.djvu/7",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_54.djvu/7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.25,
+  "column_width": 607,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     156,
+     84,
+     1800,
+     193
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     156,
+     193,
+     948,
+     1241
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     156,
+     1241,
+     948,
+     1294
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     948,
+     193,
+     1800,
+     1243
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     948,
+     1243,
+     1800,
+     1294
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nR. H. L. . . . R. H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. E. P. . . . R. E. Prothero.\n\nJ. M. R. . . . J. M. Rigg.",
+   "c1s2": "¶\nG. W. E. R. . . . G. W. E. Russell.",
+   "c2s1": "¶\nF. S. . . . The Rev. Francis Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nD. A. S. . . . D. A. Stevenson.\n\nC. C. S. . . . Mrs. Stopes.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nW. W. T. . . . The Rev. W. W. Tulloch, D.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nE. T. W. . . . E. T. Wedmore.\n\nS. W. . . . Stephen Wheeler.",
+   "c2s2": "¶\n\nB. B. W. . . . B. B. {{sc|Woodward}}."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 2766,
+    "output_tokens": 814,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>R. H. L. . . . R. H. Legge.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. E. P. . . . R. E. Prothero.\n\nJ. M. R. . . . J. M. Rigg.\n\nG. W. E. R. . . . G. W. E. Russell.\n\nF. S. . . . The Rev. Francis Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nD. A. S. . . . D. A. Stevenson.\n\nC. C. S. . . . Mrs. Stopes.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nW. W. T. . . . The Rev. W. W. Tulloch, D.D.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nE. T. W. . . . E. T. Wedmore.\n\nS. W. . . . Stephen Wheeler.\n\nB. B. W. . . . B. B. {{sc|Woodward}}.<noinclude><references/></noinclude>"
+}

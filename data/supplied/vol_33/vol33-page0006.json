@@ -1,0 +1,78 @@
+{
+ "volume": 33,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_33.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_33.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 727,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     208,
+     155,
+     1836,
+     252
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     208,
+     252,
+     947,
+     1236
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     947,
+     252,
+     1836,
+     1236
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nG. P. M-y. . . . G. P. Moriarty.\n\nA. N. . . . Albert Nicholson.\n\nE. T. N. . . . E. T. Nicolle.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nH. P. . . . Henry Paton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nC. P. . . . The Rev. Charles Platts.\n\nB. P. . . . Miss Porter.\n\nD'A. P. . . . D'Arcy Power, M.B., F.R.C.S.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nW. R. . . . Walter Rye.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. B. S. . . . T. Bailey Saunders.\n\nT. S. . . . Thomas Seccombe.",
+   "c2s1": "¶\nR. F. S. . . . R. Farquharson Sharp.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T–t. . . . James Tait.\n\nO. W. T. . . . The Rev. O. W. Tancock.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nA. W. W. . . . A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nC. W–h. . . . Charles Welch, F.S.A.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 2440,
+    "output_tokens": 1070,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>G. P. M-y. . . . G. P. Moriarty.\n\nA. N. . . . Albert Nicholson.\n\nE. T. N. . . . E. T. Nicolle.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nH. P. . . . Henry Paton.\n\nJ. F. P. . . . J. F. Payne, M.D.\n\nC. P. . . . The Rev. Charles Platts.\n\nB. P. . . . Miss Porter.\n\nD'A. P. . . . D'Arcy Power, M.B., F.R.C.S.\n\nW. R-l. . . . The Rev. William Reynell, B.D.\n\nJ. M. R. . . . J. M. Rigg.\n\nW. R. . . . Walter Rye.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nT. B. S. . . . T. Bailey Saunders.\n\nT. S. . . . Thomas Seccombe.\n\nR. F. S. . . . R. Farquharson Sharp.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T–t. . . . James Tait.\n\nO. W. T. . . . The Rev. O. W. Tancock.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E.\n\nA. W. W. . . . A. W. Ward, LL.D.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nC. W–h. . . . Charles Welch, F.S.A.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,78 @@
+{
+ "volume": 16,
+ "page_number": 7,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_16.djvu/7",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_16.djvu/7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 691,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     131,
+     98,
+     1800,
+     207
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     131,
+     207,
+     897,
+     1164
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     897,
+     207,
+     1800,
+     1164
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nN. M. . . . Norman Moore, M.D.\n\nA. N. . . . Albert Nicholson.\n\nR. B. O'B. . . . R. Barry O'Brien.\n\nT. O. . . . The Rev. Thomas Olden.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nN. P. . . . The Rev. Nicholas Pocock.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nJ. M. R. . . . J. M. Rigg.\n\nW. R. . . . William Roberts.\n\nC. J. R. . . . Rev. C. J. Robinson.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nG. B. S. . . . G. Barnett Smith.",
+   "c2s1": "¶\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Lieut.-Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W–t. . . . Francis Watt.\n\nC. W–h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 2455,
+    "output_tokens": 1004,
+    "cache_creation_input_tokens": 2338,
+    "cache_read_input_tokens": 1169
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>N. M. . . . Norman Moore, M.D.\n\nA. N. . . . Albert Nicholson.\n\nR. B. O'B. . . . R. Barry O'Brien.\n\nT. O. . . . The Rev. Thomas Olden.\n\nN. D. F. P. . . . N. D. F. Pearce.\n\nG. G. P. . . . The Rev. Canon Perry.\n\nN. P. . . . The Rev. Nicholas Pocock.\n\nR. L. P. . . . R. L. Poole.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nJ. M. R. . . . J. M. Rigg.\n\nW. R. . . . William Roberts.\n\nC. J. R. . . . Rev. C. J. Robinson.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nG. B. S. . . . G. Barnett Smith.\n\nW. B. S. . . . W. Barclay Squire.\n\nL. S. . . . Leslie Stephen.\n\nH. M. S. . . . H. Morse Stephens.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Lieut.-Colonel Vetch, R.E.\n\nA. V. . . . Alsager Vian.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nF. W–t. . . . Francis Watt.\n\nC. W–h. . . . Charles Welch.\n\nW. W. . . . Warwick Wroth.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,126 @@
+{
+ "volume": 38,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_38.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_38.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.6,
+  "column_width": 594,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     1791,
+     697
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     697,
+     1791,
+     1228
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1228,
+     970,
+     2248
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2248,
+     970,
+     2656
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     970,
+     1228,
+     1791,
+     2049
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     970,
+     2049,
+     1791,
+     2656
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     2656,
+     1791,
+     2906
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\n{{c|IN THE THIRTY-EIGHTH VOLUME.}}\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nG. G. . . . Gordon Goodwin.",
+   "c1s1": "¶\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nH. C. B. . . . The Rev. H. C. Beeching.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nM. B–s. . . . Professor Montagu Burrows.\n\nW. C. . . . William Carr.\n\nH. M. C. . . . The late Henry Manners Chichester.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.",
+   "c1s2": "¶\nW. P. C. . . . W. P. Courtney.\n\nJ. C. . . . James Cranstoun, LL.D.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nL. D. . . . Major Leonard Darwin, R.E., M.P.\n\nG. T. D. . . . G. Thorn Drury.",
+   "c2s1": "¶\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris.\n\nE. G. H. . . . E. G. Hawke.\n\nT. F. H. . . . T. F. Henderson.\n\nC. H. H. . . . Professor C. H. Herford.",
+   "c2s2": "¶\nW. A. S. H. . . . W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.",
+   "c0s2": "¶\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nJ. E. L. . . . John Edward Lloyd.\n\nÆ. M. . . . Sheriff Mackay, LL.D."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2286,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6952,
+    "output_tokens": 1711,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 4676
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE THIRTY-EIGHTH VOLUME.}}\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nH. C. B. . . . The Rev. H. C. Beeching.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. R. B. . . . The Rev. A. R. Buckland.\n\nM. B–s. . . . Professor Montagu Burrows.\n\nW. C. . . . William Carr.\n\nH. M. C. . . . The late Henry Manners Chichester.\n\nJ. W. C–k. . . . J. Willis Clark.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nJ. C. . . . James Cranstoun, LL.D.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nL. D. . . . Major Leonard Darwin, R.E., M.P.\n\nG. T. D. . . . G. Thorn Drury.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nC. A. H. . . . C. Alexander Harris.\n\nE. G. H. . . . E. G. Hawke.\n\nT. F. H. . . . T. F. Henderson.\n\nC. H. H. . . . Professor C. H. Herford.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nJ. E. L. . . . John Edward Lloyd.\n\nÆ. M. . . . Sheriff Mackay, LL.D.<noinclude><references/></noinclude>"
+}

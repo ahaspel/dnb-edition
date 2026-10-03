@@ -1,0 +1,131 @@
+{
+ "volume": 26,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_26.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_26.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.45,
+  "column_width": 529,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     219,
+     574,
+     1687,
+     668
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     219,
+     668,
+     1687,
+     793
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     219,
+     793,
+     930,
+     1891
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     219,
+     1891,
+     930,
+     2646
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     930,
+     793,
+     1687,
+     1833
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     930,
+     1833,
+     1687,
+     2646
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     219,
+     2646,
+     1687,
+     2792
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "¶\n{{c|IN THE TWENTY-SIXTH VOLUME.}}",
+   "c1s1": "¶\nJ. G. A. . . . J. G. Alger.\n\nR. E. A. . . . R. E. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The late Rev. B. H. Blacker.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nG. C. . . . George Clinch.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.",
+   "c1s2": "¶\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Bishop of Peterborough.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nW. E. D. . . . W. E. Doubleday.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nJ. G. . . . James Gairdner.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nG. G. . . . Gordon Goodwin.",
+   "c2s1": "¶\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. M. G. . . . J. M. Gray.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nT. F. H. . . . T. F. Henderson.\n\nG. B. H. . . . G. Birkbeck Hill, D.C.L.\n\nG. J. H. . . . G. J. Holyoake.\n\nR. H–r. . . . The Rev. Richard Hooper.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. E. J. . . . T. Evan Jacob.\n\nH. G. K. . . . H. G. Keene, C.I.E.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.",
+   "c2s2": "¶\nS. L. L. . . . Sidney Lee.\n\nA. G. L. . . . A. G. Little.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.",
+   "c0s2": "¶\n{{c|'''350274'''}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    7
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 4621,
+    "output_tokens": 1662,
+    "cache_creation_input_tokens": 2338,
+    "cache_read_input_tokens": 5845
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS\n\n{{c|IN THE TWENTY-SIXTH VOLUME.}}\n\nJ. G. A. . . . J. G. Alger.\n\nR. E. A. . . . R. E. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The late Rev. B. H. Blacker.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. H. B. . . . A. H. Bullen.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nG. C. . . . George Clinch.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nC. C. . . . Charles Creighton, M.D.\n\nM. C. . . . The Bishop of Peterborough.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nW. E. D. . . . W. E. Doubleday.\n\nR. D. . . . Robert Dunlop.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nJ. G. . . . James Gairdner.\n\nJ. T. G. . . . J. T. Gilbert, F.S.A.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nJ. M. G. . . . J. M. Gray.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nT. F. H. . . . T. F. Henderson.\n\nG. B. H. . . . G. Birkbeck Hill, D.C.L.\n\nG. J. H. . . . G. J. Holyoake.\n\nR. H–r. . . . The Rev. Richard Hooper.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. E. J. . . . T. Evan Jacob.\n\nH. G. K. . . . H. G. Keene, C.I.E.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . Sidney Lee.\n\nA. G. L. . . . A. G. Little.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nW. D. M. . . . The Rev. W. D. Macray, F.S.A.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\n{{c|'''350274'''}}<noinclude><references/></noinclude>"
+}

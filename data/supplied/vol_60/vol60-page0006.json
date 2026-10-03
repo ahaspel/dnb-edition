@@ -1,0 +1,102 @@
+{
+ "volume": 60,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_60.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_60.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 751,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     318,
+     134,
+     1878,
+     237
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     318,
+     237,
+     1072,
+     1291
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     318,
+     1291,
+     1072,
+     1671
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1072,
+     237,
+     1878,
+     1283
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1072,
+     1283,
+     1878,
+     1671
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. K. L. . . . Professor J. K. Laughton.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nF. M. . . . Falconer Madan.\n\nD. S. M. . . . Professor D. S. Margoliouth.\n\nA. P. M. . . . A. Patchett Martin.\n\nA. M-e. . . . Arthur Mee.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.",
+   "c1s2": "¶\nF. M. O'D. . . F. M. O'Donoghue, F.S.A.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.",
+   "c2s1": "¶\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nS. P. T. . . . Professor Sylvanus Thompson, F.R.S.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . A. W. Ward, LL.D., Litt.D.\n\nP. W. . . . Paul Waterhouse.\n\nA. W. . . . Arthur Waugh.\n\nC. C. J. W. . . . Clement C. J. Webb.",
+   "c2s2": "¶\nW. W. W. . . . Captain W. W. Webb, M.D. F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nH. T. W. . . . Sir Henry Trueman Wood.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2232,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 3266,
+    "output_tokens": 1196,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5845
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. K. L. . . . Professor J. K. Laughton.\n\nI. S. L. . . . I. S. Leadam.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nE. M. L. . . . Colonel E. M. Lloyd, R.E.\n\nF. M. . . . Falconer Madan.\n\nD. S. M. . . . Professor D. S. Margoliouth.\n\nA. P. M. . . . A. Patchett Martin.\n\nA. M-e. . . . Arthur Mee.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . F. M. O'Donoghue, F.S.A.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nH. R. T. . . . H. R. Tedder.\n\nS. P. T. . . . Professor Sylvanus Thompson, F.R.S.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . A. W. Ward, LL.D., Litt.D.\n\nP. W. . . . Paul Waterhouse.\n\nA. W. . . . Arthur Waugh.\n\nC. C. J. W. . . . Clement C. J. Webb.\n\nW. W. W. . . . Captain W. W. Webb, M.D. F.S.A.\n\nS. W. . . . Stephen Wheeler.\n\nH. T. W. . . . Sir Henry Trueman Wood.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

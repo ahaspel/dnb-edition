@@ -1,0 +1,114 @@
+{
+ "volume": 42,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_42.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_42.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 721,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     213,
+     166,
+     1677,
+     265
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     213,
+     265,
+     1677,
+     694
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     213,
+     694,
+     937,
+     1748
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     213,
+     1748,
+     937,
+     2761
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     937,
+     694,
+     1677,
+     2310
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     937,
+     2310,
+     1677,
+     2761
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c0s1": "¶\nA. G. L. . . . A. G. Little.\n\nJ. E. L. . . . John Edward Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, B.D.\n\nM. MacD. . . . M. MacDonagh.\n\nJ. R. M. . . . J. R. MacDonald.\n\nJ. M. . . . The Rev. James Mackinnon, Ph.D.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. R. . . . Herbert Rix.\n\nL. C. S. . . . Lloyd C. Sanders.",
+   "c1s1": "¶\nW. D. M. . . . The Rev. W. D. Macray.\n\nE. H. M. . . . E. H. Marshall.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M–y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nP. L. N. . . . P. L. Nolan.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nJ. S. O'H. . . . J. S. O'Halloran.\n\nT. O. . . . The late Rev. Thomas Olden.\n\nJ. O'L. . . . John O'Leary.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.",
+   "c1s2": "¶\nC. P. . . . The Rev. Charles Platts.\n\nA. F. P. . . . A. F. Pollard.",
+   "c2s1": "¶\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. G. S. . . . G. Gregory Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . A. W. Ward, LL.D., Litt.D.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nH. T. W. . . . Sir Henry Trueman Wood.\n\nW. W. . . . Warwick Wroth, F.S.A.",
+   "c2s2": "This strip is blank: there is no printed text to transcribe."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2287,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5190,
+    "output_tokens": 1745,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>A. G. L. . . . A. G. Little.\n\nJ. E. L. . . . John Edward Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton, B.D.\n\nM. MacD. . . . M. MacDonagh.\n\nJ. R. M. . . . J. R. MacDonald.\n\nJ. M. . . . The Rev. James Mackinnon, Ph.D.\n\nS. L.-P. . . . Stanley Lane-Poole.\n\nB. P. . . . Miss Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nR. B. P. . . . R. B. Prosser.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. R. . . . Herbert Rix.\n\nL. C. S. . . . Lloyd C. Sanders.\n\nW. D. M. . . . The Rev. W. D. Macray.\n\nE. H. M. . . . E. H. Marshall.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nC. M. . . . Cosmo Monkhouse.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M–y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nP. L. N. . . . P. L. Nolan.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nJ. S. O'H. . . . J. S. O'Halloran.\n\nT. O. . . . The late Rev. Thomas Olden.\n\nJ. O'L. . . . John O'Leary.\n\nJ. H. O. . . . The Rev. Canon Overton.\n\nH. P. . . . Henry Paton.\n\nC. P. . . . The Rev. Charles Platts.\n\nA. F. P. . . . A. F. Pollard.\n\nT. S. . . . Thomas Seccombe.\n\nW. A. S. . . . W. A. Shaw.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. G. S. . . . G. Gregory Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. W. W. . . . A. W. Ward, LL.D., Litt.D.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nH. T. W. . . . Sir Henry Trueman Wood.\n\nW. W. . . . Warwick Wroth, F.S.A. This strip is blank: there is no printed text to transcribe.<noinclude><references/></noinclude>"
+}

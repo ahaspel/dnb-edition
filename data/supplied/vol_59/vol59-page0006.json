@@ -1,0 +1,102 @@
+{
+ "volume": 59,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_59.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_59.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 816,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     163,
+     119,
+     1830,
+     230
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     163,
+     230,
+     975,
+     1267
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     163,
+     1267,
+     975,
+     1668
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     975,
+     230,
+     1830,
+     571
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     975,
+     571,
+     1830,
+     1668
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nJ. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nE. C. M. . . . E. C. Marchant.\n\nD. S. M. . . . Professor D. S. Margoliouth.\n\nE. H. M. . . . E. H. Marshall.\n\nH. E. M. . . . The Right Hon. Sir Herbert Maxwell, Bart., M.P., F.R.S.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.",
+   "c1s2": "¶\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.",
+   "c2s1": "¶\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.",
+   "c2s2": "¶\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nJ. R. T. . . . J. R. Thursfield.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nS. W-e. . . . Sir Spencer Walpole, K.C.B.\n\nA. W. W. . . . A. W. Ward, LL.D., Litt.D.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. W. . . . Captain W. W. Webb, M.D., F.S.A.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. R. W. . . . W. R. Williams.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 3550,
+    "output_tokens": 1220,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 5845
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. R. M. . . . J. R. Macdonald.\n\nÆ. M. . . . Sheriff Mackay.\n\nE. C. M. . . . E. C. Marchant.\n\nD. S. M. . . . Professor D. S. Margoliouth.\n\nE. H. M. . . . E. H. Marshall.\n\nH. E. M. . . . The Right Hon. Sir Herbert Maxwell, Bart., M.P., F.R.S.\n\nA. H. M. . . . A. H. Millar.\n\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N. . . . Albert Nicholson.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nJ. R. T. . . . J. R. Thursfield.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nS. W-e. . . . Sir Spencer Walpole, K.C.B.\n\nA. W. W. . . . A. W. Ward, LL.D., Litt.D.\n\nP. W. . . . Paul Waterhouse.\n\nW. W. W. . . . Captain W. W. Webb, M.D., F.S.A.\n\nC. W-h. . . . Charles Welch, F.S.A.\n\nW. R. W. . . . W. R. Williams.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

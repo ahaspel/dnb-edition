@@ -1,0 +1,90 @@
+{
+ "volume": 37,
+ "page_number": 14,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_37.djvu/14",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_37.djvu/14",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -1.35,
+  "column_width": 801,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     82,
+     220,
+     1712,
+     329
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     82,
+     329,
+     1712,
+     534
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     534,
+     878,
+     1620
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     878,
+     534,
+     1712,
+     1620
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c0s1": "¶\nJ. E. L. . . . John Edward Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton.\n\nR. M. . . . The Rev. Robert Macpherson.\n\nR. B. P. . . . R. B. Prosser.\n\nG. N. R. . . . G. N. Richardson.\n\nJ. M. R. . . . J. M. Rigg.",
+   "c1s1": "¶\nJ. C. M. . . . Mr. Justice Mathew.\n\nC. H. M. . . . The Rev. C. H. Mayo.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nH. M. . . . Hugh Miller.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nC. O. . . . Miss Osborne.\n\nH. P. . . . Henry Paton.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.",
+   "c2s1": "¶\nT. B. S. . . . T. Bailey Saunders.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nE. T. S. . . . Mrs. A. Murray Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nG. S–h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T–t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nE. W. . . . Edward Walford.\n\nC. W–h. . . . Charles Welch, F.S.A.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 3114,
+    "output_tokens": 952,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4676
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>J. E. L. . . . John Edward Lloyd.\n\nJ. H. L. . . . The Rev. J. H. Lupton.\n\nR. M. . . . The Rev. Robert Macpherson.\n\nR. B. P. . . . R. B. Prosser.\n\nG. N. R. . . . G. N. Richardson.\n\nJ. M. R. . . . J. M. Rigg.\n\nJ. C. M. . . . Mr. Justice Mathew.\n\nC. H. M. . . . The Rev. C. H. Mayo.\n\nL. M. M. . . . Miss Middleton.\n\nA. H. M. . . . A. H. Millar.\n\nH. M. . . . Hugh Miller.\n\nN. M. . . . Norman Moore, M.D.\n\nG. P. M-y. . . . G. P. Moriarty.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nF. M. O'D. . . . F. M. O'Donoghue.\n\nC. O. . . . Miss Osborne.\n\nH. P. . . . Henry Paton.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nT. B. S. . . . T. Bailey Saunders.\n\nT. S. . . . Thomas Seccombe.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nE. T. S. . . . Mrs. A. Murray Smith.\n\nG. W. S. . . . The Rev. G. W. Sprott, D.D.\n\nL. S. . . . Leslie Stephen.\n\nG. S–h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T–t. . . . James Tait.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nT. F. T. . . . Professor T. F. Tout.\n\nE. V. . . . The Rev. Canon Venables.\n\nE. W. . . . Edward Walford.\n\nC. W–h. . . . Charles Welch, F.S.A.\n\nB. B. W. . . . B. B. Woodward.\n\nW. W. . . . Warwick Wroth, F.S.A.<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,114 @@
+{
+ "volume": 37,
+ "page_number": 13,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_37.djvu/13",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_37.djvu/13",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 636,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     140,
+     681,
+     1793,
+     782
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     140,
+     782,
+     1793,
+     920
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     140,
+     920,
+     960,
+     2008
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     140,
+     2008,
+     960,
+     2833
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     920,
+     1793,
+     1941
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     960,
+     1941,
+     1793,
+     2833
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE THIRTY-SEVENTH VOLUME.",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nE. H.-A. . . . E. Heron-Allen.\n\nR. B–l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nR. B–e. . . . Robert Boyle.\n\nM. B–s. . . . Professor Montagu Burrows.",
+   "c1s2": "¶\nW. C—r. . . . William Carr.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nJ. A. C. . . . J. A. Cramb.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nL. D. . . . Major Leonard Darwin, R.E., M.P.\n\nG. T. D. . . . G. Thorn Drury.\n\nR D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.",
+   "c2s1": "¶\nJ. D. F. . . . J. D. Fitzgerald.\n\nM. F. . . . Dr. Friedlander.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nR. T. G. . . . R. T. Glazebrook, F.R.S.\n\nF. J. G. . . . Major-General Sir Frederic J. Goldsmid, K.C.S.I., C.B.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.",
+   "c2s2": "¶\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nC. H. H. . . . Professor C. H. Herford.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton.\n\nJ. A. J. . . . The Rev. J. A. Jenkins.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nA. G. L. . . . A. G. Little."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2124,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 4835,
+    "output_tokens": 1607,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}} IN THE THIRTY-SEVENTH VOLUME.\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nE. H.-A. . . . E. Heron-Allen.\n\nR. B–l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nC. B. . . . Professor Cecil Bendall.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nR. B–e. . . . Robert Boyle.\n\nM. B–s. . . . Professor Montagu Burrows.\n\nW. C—r. . . . William Carr.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nJ. A. C. . . . J. A. Cramb.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nL. D. . . . Major Leonard Darwin, R.E., M.P.\n\nG. T. D. . . . G. Thorn Drury.\n\nR D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nM. F. . . . Dr. Friedlander.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. T. G. . . . J. T. Gilbert, LL.D., F.S.A.\n\nR. T. G. . . . R. T. Glazebrook, F.R.S.\n\nF. J. G. . . . Major-General Sir Frederic J. Goldsmid, K.C.S.I., C.B.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nC. H. H. . . . Professor C. H. Herford.\n\nW. A. S. H. . . . W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton.\n\nJ. A. J. . . . The Rev. J. A. Jenkins.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight, F.S.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nE. L. . . . Miss Elizabeth Lee.\n\nS. L. . . . Sidney Lee.\n\nA. G. L. . . . A. G. Little.<noinclude><references/></noinclude>"
+}

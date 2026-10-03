@@ -1,0 +1,126 @@
+{
+ "volume": 31,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_31.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_31.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.4,
+  "column_width": 843,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     167,
+     682,
+     1920,
+     772
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     167,
+     772,
+     1920,
+     894
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     167,
+     894,
+     894,
+     1985
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     167,
+     1985,
+     894,
+     2628
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     894,
+     894,
+     1920,
+     1870
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     894,
+     1870,
+     1920,
+     2628
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     167,
+     2628,
+     1920,
+     2732
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c0s1": "'''IN THE THIRTY-FIRST VOLUME.'''",
+   "c1s1": "¶\nA. A. . . . The Rev. Canon Ainger.\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nE. H.-A. . . . E. Heron-Allen.\n\nR. E. A. . . . R. E. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nG. E. P. A. . . . G. E. P. Arkwright.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . The late G. T. Bettany.\n\nB. H. B. . . . The late Rev. B. H. Blacker.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.",
+   "c1s2": "¶\nA. H. B. . . . A. H. Bullen.\n\nA. J. B. . . . Arthur John Butler.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . The Bishop of Peterborough.\n\nC. A. H. C. . . . Mrs. Andrew Crosse.\n\nL. C. . . . Lionel Cust, F.S.A.",
+   "c2s1": "¶\nR. K. D. . . . Professor R. K. Douglas.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nR. G. . . . Richard Garnett, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . G. J. Holyoake.",
+   "c2s2": "¶\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nJ. K-y. . . . James Kennedy.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nH. K. . . . Colonel Henry Knollys, R.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . R. H. Legge.",
+   "c0s2": "350279"
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2286,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 4942,
+    "output_tokens": 2151,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 8183
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS '''IN THE THIRTY-FIRST VOLUME.'''\n\nA. A. . . . The Rev. Canon Ainger.\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nE. H.-A. . . . E. Heron-Allen.\n\nR. E. A. . . . R. E. Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nG. E. P. A. . . . G. E. P. Arkwright.\n\nR. B-l. . . . Richard Bagwell.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nG. T. B. . . . The late G. T. Bettany.\n\nB. H. B. . . . The late Rev. B. H. Blacker.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nE. T. B. . . . Miss Bradley.\n\nA. H. B. . . . A. H. Bullen.\n\nA. J. B. . . . Arthur John Butler.\n\nH. M. C. . . . H. Manners Chichester.\n\nA. M. C. . . . Miss A. M. Clerke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nM. C. . . . The Bishop of Peterborough.\n\nC. A. H. C. . . . Mrs. Andrew Crosse.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nR. K. D. . . . Professor R. K. Douglas.\n\nR. D. . . . Robert Dunlop.\n\nC. H. F. . . . C. H. Firth.\n\nJ. D. F. . . . J. D. Fitzgerald.\n\nJ. G. F. . . . J. G. Fotheringham.\n\nR. G. . . . Richard Garnett, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . G. J. Holyoake.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nT. B. J. . . . The Rev. T. B. Johnstone.\n\nJ. K-y. . . . James Kennedy.\n\nC. K. . . . Charles Kent.\n\nC. L. K. . . . C. L. Kingsford.\n\nJ. K. . . . Joseph Knight.\n\nH. K. . . . Colonel Henry Knollys, R.A.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nT. G. L. . . . T. G. Law.\n\nS. L. . . . Sidney Lee.\n\nR. H. L. . . . R. H. Legge. 350279<noinclude><references/></noinclude>"
+}

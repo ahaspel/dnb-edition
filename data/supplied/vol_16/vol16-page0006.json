@@ -1,0 +1,126 @@
+{
+ "volume": 16,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_16.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_16.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 878,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     52,
+     567,
+     1780,
+     700
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     52,
+     700,
+     1780,
+     839
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     839,
+     931,
+     1917
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     1917,
+     931,
+     2730
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     839,
+     1780,
+     1212
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     1212,
+     1780,
+     2551
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     2551,
+     1780,
+     2730
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "¶\n{{c|'''IN THE SIXTEENTH VOLUME.'''}}",
+   "c1s1": "¶\nO. A. . . . Osmund Airy.\n\nJ. G. A. . . . J. G. Alger.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nW. B. . . . The Rev. William Benham, B.D., F.S.A.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. H. B. . . . A. H. Bullen.\n\nE. C-n. . . . Edwin Cannan.",
+   "c1s2": "¶\nH. M. C. . . H. Manners Chichester.\n\nA. M. C. . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . W. P. Courtney.\n\nL. C. . . . Lionel Cust.\n\nR. W. D. . . The Rev. Canon Dixon.\n\nR. D. . . . Robert Dunlop.\n\nJ. W. E. . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . C. H. Firth.\n\nJ. G. F. . . J. G. Fotheringham.",
+   "c2s1": "¶\nW. H. F. . . . The Hon. and Rev. Canon Fremantle.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nG. G. . . . Gordon Goodwin.",
+   "c2s2": "¶\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . G. J. Holyoake.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H–t. . . . The Late Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.",
+   "c2s3": "¶\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nF. T. M. . . . F. T. Marzials.\n\nC. M. . . . Cosmo Monkhouse."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 5147,
+    "output_tokens": 1737,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}}\n\n{{c|'''IN THE SIXTEENTH VOLUME.'''}}\n\nO. A. . . . Osmund Airy.\n\nJ. G. A. . . . J. G. Alger.\n\nT. A. A. . . . T. A. Archer.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nT. B. . . . Thomas Bayne.\n\nW. B. . . . The Rev. William Benham, B.D., F.S.A.\n\nG. T. B. . . . G. T. Bettany.\n\nA. C. B. . . . A. C. Bickley.\n\nB. H. B. . . . The Rev. B. H. Blacker.\n\nW. G. B. . . . The Rev. Professor Blaikie, D.D.\n\nG. C. B. . . . G. C. Boase.\n\nG. S. B. . . . G. S. Boulger.\n\nA. H. B. . . . A. H. Bullen.\n\nE. C-n. . . . Edwin Cannan.\n\nH. M. C. . . H. Manners Chichester.\n\nA. M. C. . . Miss A. M. Clerke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . W. P. Courtney.\n\nL. C. . . . Lionel Cust.\n\nR. W. D. . . The Rev. Canon Dixon.\n\nR. D. . . . Robert Dunlop.\n\nJ. W. E. . . The Rev. J. W. Ebsworth, F.S.A.\n\nF. E. . . . Francis Espinasse.\n\nL. F. . . . Louis Fagan.\n\nC. H. F. . . C. H. Firth.\n\nJ. G. F. . . J. G. Fotheringham.\n\nW. H. F. . . . The Hon. and Rev. Canon Fremantle.\n\nR. G. . . . Richard Garnett, LL.D.\n\nJ. W.-G. . . . J. Westby-Gibson, LL.D.\n\nG. G. . . . Gordon Goodwin.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nR. E. G. . . . R. E. Graves.\n\nW. A. G. . . . W. A. Greenhill, M.D.\n\nJ. A. H. . . . J. A. Hamilton.\n\nT. H. . . . The Rev. Thomas Hamilton, D.D.\n\nW. J. H. . . . Professor W. Jerome Harrison.\n\nT. F. H. . . . T. F. Henderson.\n\nG. J. H. . . . G. J. Holyoake.\n\nJ. H. . . . Miss Jennett Humphreys.\n\nR. H–t. . . . The Late Robert Hunt, F.R.S.\n\nW. H. . . . The Rev. William Hunt.\n\nB. D. J. . . . B. D. Jackson.\n\nA. J. . . . The Rev. Augustus Jessopp, D.D.\n\nJ. K. L. . . . Professor J. K. Laughton.\n\nS. L. L. . . . S. L. Lee.\n\nH. R. L. . . . The Rev. H. R. Luard, D.D.\n\nG. P. M. . . . G. P. Macdonell.\n\nÆ. M. . . . Æneas Mackay, LL.D.\n\nJ. A. F. M. . . . J. A. Fuller Maitland.\n\nC. T. M. . . . C. Trice Martin, F.S.A.\n\nF. T. M. . . . F. T. Marzials.\n\nC. M. . . . Cosmo Monkhouse.<noinclude><references/></noinclude>"
+}

@@ -9,7 +9,10 @@ Write each row on its own line, exactly as printed: the initials, then
 mixed case, and its degrees after the comma. A name that wraps onto a second
 printed line is one row. A dagger (†) or other mark before a name is printed
 and kept. Do not join rows into paragraphs: one printed row, one line, with a
-blank line between rows.
+blank line between rows. Every row begins a paragraph of its own, so a strip
+whose first line begins a row (with its initials) begins with the paragraph
+mark; only a strip whose first line is the wrapped end of a name ("F.R.S.")
+continues the row above it.
 
 An entry begins with its subject's surname in bold at the margin. Footnotes,
 quotations and the bracketed list of sources at an entry's end are printed in

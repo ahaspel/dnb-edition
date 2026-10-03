@@ -1,0 +1,131 @@
+{
+ "volume": 70,
+ "page_number": 12,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Third_Supplement.djvu/12",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Third_Supplement.djvu/12",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.05,
+  "column_width": 598,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     247,
+     113,
+     1722,
+     191
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     247,
+     191,
+     999,
+     696
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     247,
+     696,
+     999,
+     1698
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     247,
+     1698,
+     999,
+     2645
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     999,
+     191,
+     1722,
+     735
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     999,
+     735,
+     1722,
+     1708
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     999,
+     1708,
+     1722,
+     2645
+    ]
+   }
+  ],
+  "readings": {
+   "head": "List of Contributors",
+   "c1s1": "¶\nT. H. W. . . . Thomas Herbert Warren.\n\nF. W. . . . Foster Watson.\n\nP. W. . . . †Philip Watts.\n\nW. T. W. . . . William Templeton Waugh.\n\nJ. R. H. W. . . . John Reginald Homer Weaver.\n\nJ. W. . . . Joseph Wells.\n\nE. A. W–r. . . . Emil Alphonse Werner.\n\nC. W. . . . Charles Whibley.\n\nF. E. W. . . . Frederick Ernest Whit-",
+   "c1s2": "ton.\n\nF. W. W. . . . Frederic William Whyte.",
+   "c1s3": "xii",
+   "c2s1": "¶\nC. H. W. . . . Cyril Hackett Wilkinson.\n\nB. W. . . . Arthur Frederic Basil Williams.\n\nG. P. W. . . . Griffith Price Williams.\n\nH. W. W. . . . Herbert Wrigley Wilson.\n\nB. C. A. W. . . . Bertram Coghill Alan Windle.\n\nT. J. W. . . . Thomas James Wise.\n\nA. F. R. W. . . . Alexander Frederick Richmond Wollaston.\n\nD. W. . . . Dudley Wright.\n\nE. M. W-g. . . . †Edward Murray Wrong.\n\nG. M. W. . . . George Mackinnon",
+   "c2s2": "¶\n{{c|'''{{sc|Wrong.}}'''}}",
+   "c2s3": "The image appears to be blank: there is no printed text in this strip to transcribe."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2395,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 5056,
+    "output_tokens": 1420,
+    "cache_creation_input_tokens": 5845,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>List of Contributors\n\nT. H. W. . . . Thomas Herbert Warren.\n\nF. W. . . . Foster Watson.\n\nP. W. . . . †Philip Watts.\n\nW. T. W. . . . William Templeton Waugh.\n\nJ. R. H. W. . . . John Reginald Homer Weaver.\n\nJ. W. . . . Joseph Wells.\n\nE. A. W–r. . . . Emil Alphonse Werner.\n\nC. W. . . . Charles Whibley.\n\nF. E. W. . . . Frederick Ernest Whitton.\n\nF. W. W. . . . Frederic William Whyte. xii\n\nC. H. W. . . . Cyril Hackett Wilkinson.\n\nB. W. . . . Arthur Frederic Basil Williams.\n\nG. P. W. . . . Griffith Price Williams.\n\nH. W. W. . . . Herbert Wrigley Wilson.\n\nB. C. A. W. . . . Bertram Coghill Alan Windle.\n\nT. J. W. . . . Thomas James Wise.\n\nA. F. R. W. . . . Alexander Frederick Richmond Wollaston.\n\nD. W. . . . Dudley Wright.\n\nE. M. W-g. . . . †Edward Murray Wrong.\n\nG. M. W. . . . George Mackinnon\n\n{{c|'''{{sc|Wrong.}}'''}} The image appears to be blank: there is no printed text in this strip to transcribe.<noinclude><references/></noinclude>"
+}

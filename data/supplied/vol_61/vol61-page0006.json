@@ -1,0 +1,114 @@
+{
+ "volume": 61,
+ "page_number": 6,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_61.djvu/6",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_61.djvu/6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.2,
+  "column_width": 831,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     129,
+     76,
+     1766,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     186,
+     961,
+     1222
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     1222,
+     961,
+     2094
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     186,
+     1766,
+     1281
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     1281,
+     1766,
+     2094
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     129,
+     2094,
+     1766,
+     2709
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|List of Writers.|}}",
+   "c1s1": "¶\nN. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N-n. . . . Professor Alfred Newton, F.R.S.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. R. . . . Herbert Rix.",
+   "c1s2": "¶\nF. S. . . . The Rev. F. Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nP. A. S. . . . P. A. Sillard.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.",
+   "c2s1": "¶\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nE. L. T. . . . The Rev. Ethelred Taunton.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . A. W. Ward, LL.D., Litt.D.\n\nP. W. . . . Paul Waterhouse.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nW. W. W. . . . Captain W. W. Webb, M.D., F.S.A.\n\nM. H. W. . . . Martin H. Wilkin.",
+   "c2s2": "¶\nJ. F. W. . . . The Rev. J. Frome Wilkinson.\n\nE. W-s. . . . Mrs. Rowland Williams.\n\nW. R. W. . . . W. R. Williams.\n\nB. B. W. . . . B. B. Woodward.",
+   "c0s1": "¶\n⁂ In vol. lx. (p. 89, col. 1, ll. 4-2 from end) ''omit'' He was father of the antiquary and historian, Mr. William Henry James Weale; (p. 212, col. 2, l. 8) ''for'' Lahore ''read'' Indore."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2178,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 5789,
+    "output_tokens": 1539,
+    "cache_creation_input_tokens": 3507,
+    "cache_read_input_tokens": 3507
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|List of Writers.|}}</noinclude>N. M. . . . Norman Moore, M.D.\n\nJ. B. M. . . . J. Bass Mullinger.\n\nA. N-n. . . . Professor Alfred Newton, F.R.S.\n\nG. Le G. N. . . . G. Le Grys Norgate.\n\nK. N. . . . Miss Kate Norgate.\n\nD. J. O'D. . . . D. J. O'Donoghue.\n\nF. M. O'D. . . . F. M. O'Donoghue, F.S.A.\n\nA. F. P. . . . A. F. Pollard.\n\nB. P. . . . Miss Bertha Porter.\n\nD'A. P. . . . D'Arcy Power, F.R.C.S.\n\nF. R. . . . Fraser Rae.\n\nW. E. R. . . . W. E. Rhodes.\n\nJ. M. R. . . . J. M. Rigg.\n\nH. R. . . . Herbert Rix.\n\nF. S. . . . The Rev. F. Sanders.\n\nT. S. . . . Thomas Seccombe.\n\nP. A. S. . . . P. A. Sillard.\n\nC. F. S. . . . Miss C. Fell Smith.\n\nL. S. . . . Leslie Stephen.\n\nG. S-h. . . . George Stronach.\n\nC. W. S. . . . C. W. Sutton.\n\nJ. T-t. . . . James Tait.\n\nE. L. T. . . . The Rev. Ethelred Taunton.\n\nH. R. T. . . . H. R. Tedder, F.S.A.\n\nD. Ll. T. . . . D. Lleufer Thomas.\n\nM. T. . . . Mrs. Tout.\n\nT. F. T. . . . Professor T. F. Tout.\n\nR. H. V. . . . Colonel R. H. Vetch, R.E., C.B.\n\nA. V. . . . Alsager Vian.\n\nA. W. W. . . . A. W. Ward, LL.D., Litt.D.\n\nP. W. . . . Paul Waterhouse.\n\nM. G. W. . . . The Rev. M. G. Watkins.\n\nW. W. W. . . . Captain W. W. Webb, M.D., F.S.A.\n\nM. H. W. . . . Martin H. Wilkin.\n\nJ. F. W. . . . The Rev. J. Frome Wilkinson.\n\nE. W-s. . . . Mrs. Rowland Williams.\n\nW. R. W. . . . W. R. Williams.\n\nB. B. W. . . . B. B. Woodward.\n\n⁂ In vol. lx. (p. 89, col. 1, ll. 4-2 from end) ''omit'' He was father of the antiquary and historian, Mr. William Henry James Weale; (p. 212, col. 2, l. 8) ''for'' Lahore ''read'' Indore.<noinclude><references/></noinclude>"
+}

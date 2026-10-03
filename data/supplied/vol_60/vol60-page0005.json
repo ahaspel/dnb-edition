@@ -1,0 +1,114 @@
+{
+ "volume": 60,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_60.djvu/5",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_60.djvu/5",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.0,
+  "column_width": 623,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     656,
+     1627,
+     754
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     754,
+     1627,
+     888
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     888,
+     843,
+     1656
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1656,
+     843,
+     2701
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     843,
+     888,
+     1627,
+     1959
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     843,
+     1959,
+     1627,
+     2701
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|LIST OF WRITERS}}",
+   "c0s1": "IN THE SIXTIETH VOLUME.",
+   "c1s1": "¶\nG. A. A. . . . G. A. Aitken.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nT. G. B. . . . The Rev. Professor Bonney,",
+   "c1s2": "F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nF. B-l. . . . Sir Frederick Bramwell, Bart., F.R.S., D.C.L.\n\nW. S. B. . . . W. S. Brassington, F.S.A.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nA. H. C. . . . Professor A. H. Church, F.R.S.\n\nE. C-e. . . . Sir Ernest Clarke.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nC. D-n. . . . Charles Dalton.",
+   "c2s1": "¶\nL. D. . . . Major Leonard Darwin, R.E.\n\nH. D. . . . Henry Davey.\n\nC. W. D. . . . The Right Hon. Sir Charles Wentworth Dilke, Bart., M.P.\n\nC. D. . . . Campbell Dodgson.\n\nR. D. . . . Robert Dunlop.\n\nF. G. E. . . . F. G. Edwards.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nE. F. . . . Lord Edmond Fitzmaurice, M.P.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nS. R. G. . . . S. R. Gardiner, LL.D., D.C.L.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.",
+   "c2s2": "¶\nF. H. G. . . . F. Hindes Groome.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nC. H. H. . . . Professor C. H. Herford.\n\nW. A. S. H. . . . Professor W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nJ. K. . . . Joseph Knight, F.S.A."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2232,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 4580,
+    "output_tokens": 1637,
+    "cache_creation_input_tokens": 4676,
+    "cache_read_input_tokens": 2338
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WRITERS}} IN THE SIXTIETH VOLUME.\n\nG. A. A. . . . G. A. Aitken.\n\nA. J. A. . . . Sir Alexander J. Arbuthnot, K.C.S.I.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nR. B-l. . . . Richard Bagwell.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nH. E. D. B. . . . The Rev. H. E. D. Blakiston.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nF. B-l. . . . Sir Frederick Bramwell, Bart., F.R.S., D.C.L.\n\nW. S. B. . . . W. S. Brassington, F.S.A.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nA. H. C. . . . Professor A. H. Church, F.R.S.\n\nE. C-e. . . . Sir Ernest Clarke.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nJ. S. C. . . . J. S. Cotton.\n\nW. P. C. . . . W. P. Courtney.\n\nL. C. . . . Lionel Cust, F.S.A.\n\nC. D-n. . . . Charles Dalton.\n\nL. D. . . . Major Leonard Darwin, R.E.\n\nH. D. . . . Henry Davey.\n\nC. W. D. . . . The Right Hon. Sir Charles Wentworth Dilke, Bart., M.P.\n\nC. D. . . . Campbell Dodgson.\n\nR. D. . . . Robert Dunlop.\n\nF. G. E. . . . F. G. Edwards.\n\nF. E. . . . Francis Espinasse.\n\nC. H. F. . . . C. H. Firth.\n\nE. F. . . . Lord Edmond Fitzmaurice, M.P.\n\nW. G. D. F. . . . The Rev. W. G. D. Fletcher.\n\nS. R. G. . . . S. R. Gardiner, LL.D., D.C.L.\n\nR. G. . . . Richard Garnett, LL.D., C.B.\n\nA. G. . . . The Rev. Alexander Gordon.\n\nF. H. G. . . . F. Hindes Groome.\n\nJ. C. H. . . . J. Cuthbert Hadden.\n\nJ. A. H. . . . J. A. Hamilton.\n\nC. A. H. . . . C. Alexander Harris.\n\nP. J. H. . . . P. J. Hartog.\n\nT. F. H. . . . T. F. Henderson.\n\nC. H. H. . . . Professor C. H. Herford.\n\nW. A. S. H. . . . Professor W. A. S. Hewins.\n\nW. H. . . . The Rev. William Hunt.\n\nW. H. H. . . . The Rev. W. H. Hutton, B.D.\n\nJ. K. . . . Joseph Knight, F.S.A.<noinclude><references/></noinclude>"
+}

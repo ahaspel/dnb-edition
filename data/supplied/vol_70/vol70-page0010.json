@@ -1,0 +1,138 @@
+{
+ "volume": 70,
+ "page_number": 10,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Third_Supplement.djvu/10",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Third_Supplement.djvu/10",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.15,
+  "column_width": 730,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     275,
+     120,
+     1798,
+     199
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     275,
+     199,
+     1798,
+     323
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     275,
+     323,
+     1006,
+     1421
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     275,
+     1421,
+     1006,
+     2516
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     275,
+     2516,
+     1006,
+     2647
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1006,
+     323,
+     1798,
+     1379
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1006,
+     1379,
+     1798,
+     2440
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1006,
+     2440,
+     1798,
+     2647
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{c|List of Contributors}}",
+   "c0s1": "¶\nJ. B. F. . . . John Benjamin Firth.\n\nS. V. FG. . . . Seymour Vesey FitzGerald.\n\nA. H. J. . . . †Arthur Henry Johnson.\n\nF. C. J. . . . Fanny Cecilia Johnson.\n\nH. J. . . . Hilda Johnstone.",
+   "c1s1": "¶\nA. P. M. F. . . . Arthur Percy Morris Fleming.\n\nW. F. . . . William Foster.\n\nJ. H. F. . . . John Henry Fowler.\n\nF. F. . . . Frank Fox.\n\nJ. F. . . . John Fraser.\n\nW. H. F. . . . Walter Howard Frere.\n\nE. G. . . . Edward Garnett.\n\nA. E. G. . . . Archibald Edward Garrod.\n\nK. F. G. . . . Kenneth Francis Gibbs.\n\nB. W. G. . . . Benedict William Ginsburg.\n\nR. J. G. . . . †Rickman John Godlee.\n\nH. S. G.-R. . . . Harry Stuart Goodhart-Rendel.\n\nG. S. G. . . . George Stuart Gordon.\n\nE. G–e. . . . Edmund Gosse.\n\nW. L. G. . . . William Lawson Grant.\n\nW. F. G. . . . William Forbes Gray.\n\nG. G. . . . †George Greenhill.\n\nE. F. B. G. . . . Ellinor Flora Bosworth Grogan.\n\nJ. A. G. . . . James Andrew Gunn.\n\nE. J. G. . . . Edward John Gwynn.",
+   "c1s2": "¶\nS. G. . . . Stephen Lucius Gwynn.\n\nH. M. H. . . . Henry Mendelssohn Hake.\n\nF. de H. H. . . . Francis de Havilland Hall.\n\nP. H. . . . Philip Hanson.\n\nH. B. H. . . . Harold Brewer Hartley.\n\nH. H. . . . Henry Head.\n\nR. D. H. . . . Robert Drew Hicks.\n\nG. F. H. . . . George Francis Hill.\n\nN. L. H. . . . Nina Louisa Hills.\n\nC. N. H. . . . Cyril Norman Hinshelwood.\n\nF. W. H. . . . Francis Wrigley Hirst.\n\nD. G. H. . . . †David George Hogarth.\n\nB. H. H. . . . †Bernard Henry Holland.\n\nA. F. H. . . . Arthur Fenton Hort.\n\nA. H. . . . Archibald Hurd.\n\nJ. S. H. . . . Julian Sorell Huxley.\n\nL. H. . . . Leonard Huxley.\n\nA. M. H. . . . Albert Montefiore Hyamson.\n\nG. V. J. . . . Graham Vernon Jacks.\n\nJ. H. J. . . . James Hopwood Jeans.",
+   "c1s3": "¶\nF. T. J. . . . Fryn Tennyson Jesse.\n\nK. J-B. . . . Katharine Jex-Blake.",
+   "c2s1": "¶\nH. A. J. . . . Henry Albert Jones.\n\nC. J. . . . Henry Chapman Jones.\n\nJ. N. J. . . . †John Newell Jordan.\n\nA. B. K. . . . Arthur Berriedale Keith.\n\nE. A. K. . . . Edmund Arbuthnott Knox.\n\nH. L. . . . Horace Lamb.\n\nP. A. L. . . . Philip Aislabie Landon.\n\nA. F. L. . . . Alan Frederick Lascelles.\n\nJ. B. L. . . . John Bowring Lawford.\n\nR. W. L. . . . Robert Warden Lee.\n\nS. L. . . . Shane Leslie.\n\nE. G. T. L. . . . Edward George Tandy Liddell.\n\nW. A. L. . . . †William Alexander Lindsay.\n\nR. L. . . . Reginald Littleboy.\n\nW. L. . . . Walter Lock.\n\nR. L–e. . . . Richard Lodge.\n\nH. V. L. . . . Harrington Verney Lovett.\n\nP. L. . . . Percy Lubbock.",
+   "c2s2": "¶\nH. W. L. . . . †Henry William Lucy.\n\nH. E. L. . . . †Henry Elford Luxmoore.\n\nA. B. M. . . . Alexander Beith Macaulay.\n\nG. M. . . . George Macdonald.\n\nC. K. M. . . . Charles Kincaid Mackenzie, Lord Mackenzie.\n\nF. D. M. . . . Frank Douglas Mackinnon.\n\nH. P. M. . . . Hugh Pattison Macmillan.\n\nJ. R. M. . . . John Richard Magrath.\n\nH. D. A. M. . . . Henry Dewsbury Alves Major.\n\nD. O. M. . . . Dougal Orme Malcolm.\n\nJ. J. M. . . . James Joseph Mallon.\n\nR. R. M. . . . Robert Ranulph Marett.\n\nE. M. . . . Edward Howard Marsh.\n\nC. C. M. . . . Cyril Charles Martindale.\n\nH. W. M. . . . †Henry William Massingham.\n\nP. E. M. . . . Percy Ewing Matheson.\n\nT. M. . . . Theobald Mathew.",
+   "c2s3": "¶\n\nF. M. . . . Frederick Barton Maurice.\n\nH. R. M. . . . Hugh Robert Mill.\n\nA. A. M. . . . Alan Alexander Milne."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2395,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 5376,
+    "output_tokens": 2963,
+    "cache_creation_input_tokens": 2338,
+    "cache_read_input_tokens": 7014
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|List of Contributors}}\n\nJ. B. F. . . . John Benjamin Firth.\n\nS. V. FG. . . . Seymour Vesey FitzGerald.\n\nA. H. J. . . . †Arthur Henry Johnson.\n\nF. C. J. . . . Fanny Cecilia Johnson.\n\nH. J. . . . Hilda Johnstone.\n\nA. P. M. F. . . . Arthur Percy Morris Fleming.\n\nW. F. . . . William Foster.\n\nJ. H. F. . . . John Henry Fowler.\n\nF. F. . . . Frank Fox.\n\nJ. F. . . . John Fraser.\n\nW. H. F. . . . Walter Howard Frere.\n\nE. G. . . . Edward Garnett.\n\nA. E. G. . . . Archibald Edward Garrod.\n\nK. F. G. . . . Kenneth Francis Gibbs.\n\nB. W. G. . . . Benedict William Ginsburg.\n\nR. J. G. . . . †Rickman John Godlee.\n\nH. S. G.-R. . . . Harry Stuart Goodhart-Rendel.\n\nG. S. G. . . . George Stuart Gordon.\n\nE. G–e. . . . Edmund Gosse.\n\nW. L. G. . . . William Lawson Grant.\n\nW. F. G. . . . William Forbes Gray.\n\nG. G. . . . †George Greenhill.\n\nE. F. B. G. . . . Ellinor Flora Bosworth Grogan.\n\nJ. A. G. . . . James Andrew Gunn.\n\nE. J. G. . . . Edward John Gwynn.\n\nS. G. . . . Stephen Lucius Gwynn.\n\nH. M. H. . . . Henry Mendelssohn Hake.\n\nF. de H. H. . . . Francis de Havilland Hall.\n\nP. H. . . . Philip Hanson.\n\nH. B. H. . . . Harold Brewer Hartley.\n\nH. H. . . . Henry Head.\n\nR. D. H. . . . Robert Drew Hicks.\n\nG. F. H. . . . George Francis Hill.\n\nN. L. H. . . . Nina Louisa Hills.\n\nC. N. H. . . . Cyril Norman Hinshelwood.\n\nF. W. H. . . . Francis Wrigley Hirst.\n\nD. G. H. . . . †David George Hogarth.\n\nB. H. H. . . . †Bernard Henry Holland.\n\nA. F. H. . . . Arthur Fenton Hort.\n\nA. H. . . . Archibald Hurd.\n\nJ. S. H. . . . Julian Sorell Huxley.\n\nL. H. . . . Leonard Huxley.\n\nA. M. H. . . . Albert Montefiore Hyamson.\n\nG. V. J. . . . Graham Vernon Jacks.\n\nJ. H. J. . . . James Hopwood Jeans.\n\nF. T. J. . . . Fryn Tennyson Jesse.\n\nK. J-B. . . . Katharine Jex-Blake.\n\nH. A. J. . . . Henry Albert Jones.\n\nC. J. . . . Henry Chapman Jones.\n\nJ. N. J. . . . †John Newell Jordan.\n\nA. B. K. . . . Arthur Berriedale Keith.\n\nE. A. K. . . . Edmund Arbuthnott Knox.\n\nH. L. . . . Horace Lamb.\n\nP. A. L. . . . Philip Aislabie Landon.\n\nA. F. L. . . . Alan Frederick Lascelles.\n\nJ. B. L. . . . John Bowring Lawford.\n\nR. W. L. . . . Robert Warden Lee.\n\nS. L. . . . Shane Leslie.\n\nE. G. T. L. . . . Edward George Tandy Liddell.\n\nW. A. L. . . . †William Alexander Lindsay.\n\nR. L. . . . Reginald Littleboy.\n\nW. L. . . . Walter Lock.\n\nR. L–e. . . . Richard Lodge.\n\nH. V. L. . . . Harrington Verney Lovett.\n\nP. L. . . . Percy Lubbock.\n\nH. W. L. . . . †Henry William Lucy.\n\nH. E. L. . . . †Henry Elford Luxmoore.\n\nA. B. M. . . . Alexander Beith Macaulay.\n\nG. M. . . . George Macdonald.\n\nC. K. M. . . . Charles Kincaid Mackenzie, Lord Mackenzie.\n\nF. D. M. . . . Frank Douglas Mackinnon.\n\nH. P. M. . . . Hugh Pattison Macmillan.\n\nJ. R. M. . . . John Richard Magrath.\n\nH. D. A. M. . . . Henry Dewsbury Alves Major.\n\nD. O. M. . . . Dougal Orme Malcolm.\n\nJ. J. M. . . . James Joseph Mallon.\n\nR. R. M. . . . Robert Ranulph Marett.\n\nE. M. . . . Edward Howard Marsh.\n\nC. C. M. . . . Cyril Charles Martindale.\n\nH. W. M. . . . †Henry William Massingham.\n\nP. E. M. . . . Percy Ewing Matheson.\n\nT. M. . . . Theobald Mathew.\n\nF. M. . . . Frederick Barton Maurice.\n\nH. R. M. . . . Hugh Robert Mill.\n\nA. A. M. . . . Alan Alexander Milne.<noinclude><references/></noinclude>"
+}
