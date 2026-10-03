@@ -12,6 +12,13 @@ from wikikit.corpora import Corpus
 from dnb.boundaries import article_starts
 from dnb.headings import heading_end
 
+
+def _bind_contributors(session, payloads):
+    """`dnb.contributors.bind_contributors`, imported when the post-export pass
+    calls it: that module reads the export's paths, which need this profile."""
+    from dnb.contributors import bind_contributors
+    return bind_contributors(session, payloads)
+
 # --- how many scanned pages each volume has ----------------------------------
 # The DNB's were measured from the DjVu files themselves through the Wikisource
 # API, all 71 volumes resolving, 33,824 pages in total.
@@ -107,8 +114,11 @@ DNB = Corpus(
     # Where a heading ends: the subject's full name, past the bold surname
     # (dnb/headings.py).
     heading_end=heading_end,
+    # Who wrote what: each signature bound to its volume's LIST OF WRITERS
+    # (dnb/contributors.py); the signatures render from data/signatures.json.
+    bind_contributors=_bind_contributors,
     # Transcription faults, corrected before anything reads the source.
-    data_files=frozenset({"corrections.json", "templates/scan_page.md"}),
+    data_files=frozenset({"corrections.json", "templates/scan_page.md", "signatures.json"}),
     # Under this repository's root — a book of its own, so no other book's
     # outputs can share them.
     derived_dir="data/derived",

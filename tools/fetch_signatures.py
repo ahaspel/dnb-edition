@@ -12,7 +12,8 @@ than guessed from its spelling.
 
 Every bare `{{DNB <name>}}` in the source pages is collected (MediaWiki ignores
 the spaces around a template name, so `{{DNB  EIC}}` is `EIC`).  The output maps
-each name to:
+each FULL template name ("DNB LC" — the engine's key, `wikikit.contributors.
+signatures`, which renders each signature as `printed`) to:
 
     printed  the signature as the book prints it ("L. C.")
     author   the Author: page it links to ("Lionel Henry Cust"), or null
@@ -90,10 +91,11 @@ def main() -> int:
         links = _LINKED.findall(raw)
         if len(links) == 1:
             author, printed = links[0]
-            table[name] = {"printed": _TAGS.sub("", printed).strip(), "author": author.strip(), "raw": raw}
+            table[f"DNB {name}"] = {"printed": _TAGS.sub("", printed).strip(), "author": author.strip(),
+                                    "raw": raw}
         else:
             text = _TAGS.sub("", raw).strip()
-            table[name] = {"printed": text, "author": None, "raw": raw}
+            table[f"DNB {name}"] = {"printed": text, "author": None, "raw": raw}
             odd.append(name)
     OUT.write_text(json.dumps(table, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"wrote {len(table)} names to {OUT}")

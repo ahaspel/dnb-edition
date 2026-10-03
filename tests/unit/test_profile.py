@@ -61,7 +61,7 @@ def test_the_dnb_has_no_slug_yet():
 
 def test_every_file_the_dnb_declares_exists():
     """A declaration is a promise."""
-    assert DNB.data_files == {"corrections.json", "templates/scan_page.md"}
+    assert DNB.data_files == {"corrections.json", "templates/scan_page.md", "signatures.json"}
     for name in DNB.data_files:
         assert DNB.data(name).is_file(), name
 
