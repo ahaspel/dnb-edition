@@ -15,6 +15,7 @@ __pycache__/
 data/raw/
 data/derived/
 data/images/
+data/scans/
 
 # OS / editor
 .DS_Store

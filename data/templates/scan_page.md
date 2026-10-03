@@ -1,0 +1,17 @@
+The page is from the Dictionary of National Biography (London, 1885-1900,
+with supplements of 1901, 1912 and 1927), set in two columns.
+
+A page may be the LIST OF WRITERS printed at the front of a volume: two
+columns of rows, each row a writer's initials, a run of leader dots, and the
+writer's name with any title or degree ("R. B. . . . The Rev. Ronald Bayne.").
+Write each row on its own line, exactly as printed: the initials, then
+" . . . ", then the name, with its title, small capitals written in ordinary
+mixed case, and its degrees after the comma. A name that wraps onto a second
+printed line is one row. A dagger (†) or other mark before a name is printed
+and kept. Do not join rows into paragraphs: one printed row, one line, with a
+blank line between rows.
+
+An entry begins with its subject's surname in bold at the margin. Footnotes,
+quotations and the bracketed list of sources at an entry's end are printed in
+smaller type. An entry is signed at its foot with its writer's initials, set
+flush right.

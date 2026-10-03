@@ -108,7 +108,7 @@ DNB = Corpus(
     # (dnb/headings.py).
     heading_end=heading_end,
     # Transcription faults, corrected before anything reads the source.
-    data_files=frozenset({"corrections.json"}),
+    data_files=frozenset({"corrections.json", "templates/scan_page.md"}),
     # Under this repository's root — a book of its own, so no other book's
     # outputs can share them.
     derived_dir="data/derived",

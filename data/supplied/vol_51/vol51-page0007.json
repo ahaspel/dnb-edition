@@ -1,0 +1,77 @@
+{
+ "volume": 51,
+ "page_number": 7,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_51.djvu/7",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_51.djvu/7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.25,
+  "column_width": 388,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     89,
+     86,
+     873,
+     134
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     89,
+     134,
+     477,
+     1135
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     584,
+     134,
+     873,
+     1135
+    ]
+   }
+  ],
+  "readings": {
+   "head": "LIST OF WRITERS",
+   "c1s1": "IN THE FIFTY-\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nJ. A-n. . . . The Rev. John Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nJ. B. B. . . . The late J. B. Bailey.\n\nH. F. B. . . . H. F. Baker.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nD. J. B. . . . D. J. Belgrave.\n\nE. M. B. . . . E. M. Beloe, F.S.A.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nW. S. C. . . . W. S. Church, D.M.\n\nE. C-e. . . . Ernest Clarke, F.S.A.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nH. C. . . . Henry Craik, C.B.\n\nJ. C-n. . . . James Cranstoun, LL.D.",
+   "c2s1": "LUME.\n\n. Lionel Cust, F.S.A.\n\n. J. A. Doyle.\n\n. E. Gordon Duff.\n\n. Robert Dunlop.\n\n. C. Litton Falkiner.\n\n. C. H. Firth.\n\n. The Right Hon. Sir Edward Fry, D.C.L., LL.D., F.R.S.\n\n. James Gairdner, LL.D.\n\n. Richard Garnett, LL.D., C.B.\n\n. Gordon Goodwin.\n\n. The Rev. Alexander Gordon.\n\n. R. E. Graves.\n\n. J. Cuthbert Hadden.\n\n. J. A. Hamilton.\n\n. C. Alexander Harris.\n\n. T. F. Henderson.\n\n. The Rev. William Hunt.\n\n. C. L. Kingsford.\n\n. Joseph Knight, F.S.A.\n\n. Andrew Lang.\n\n. Professor J. K. Laughton.\n\n. T. G. Law.\n\n. G. S. Layard.\n\n. Miss Elizabeth Lee.\n\n. Sidney Lee.\n\n. R. H. Legge.\n\n. Colonel E. M. Lloyd, R.E."
+  },
+  "figure_files": {},
+  "figures": [],
+  "refused": [],
+  "unread": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "input_tokens": 1882,
+    "output_tokens": 9,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "model": "claude-opus-5-5",
+    "calls": 3,
+    "input_tokens": 1036,
+    "output_tokens": 1451,
+    "cache_creation_input_tokens": 1089,
+    "cache_read_input_tokens": 2178
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>LIST OF WRITERS IN THE FIFTY-\n\nG. A. A. . . . G. A. Aitken.\n\nJ. G. A. . . . J. G. Alger.\n\nJ. A-n. . . . The Rev. John Anderson.\n\nW. A. J. A. . . . W. A. J. Archbold.\n\nJ. B. B. . . . The late J. B. Bailey.\n\nH. F. B. . . . H. F. Baker.\n\nG. F. R. B. . . . G. F. Russell Barker.\n\nM. B. . . . Miss Bateson.\n\nR. B. . . . The Rev. Ronald Bayne.\n\nT. B. . . . Thomas Bayne.\n\nD. J. B. . . . D. J. Belgrave.\n\nE. M. B. . . . E. M. Beloe, F.S.A.\n\nH. L. B. . . . The Rev. Canon Leigh Bennett.\n\nG. C. B. . . . G. C. Boase.\n\nT. G. B. . . . The Rev. Professor Bonney, F.R.S.\n\nG. S. B. . . . G. S. Boulger.\n\nE. I. C. . . . E. Irving Carlyle.\n\nW. C-r. . . . William Carr.\n\nJ. L. C. . . . J. L. Caw.\n\nW. S. C. . . . W. S. Church, D.M.\n\nE. C-e. . . . Ernest Clarke, F.S.A.\n\nA. M. C-e. . . . Miss A. M. Cooke.\n\nJ. C. . . . The Rev. James Cooper.\n\nT. C. . . . Thompson Cooper, F.S.A.\n\nW. P. C. . . . W. P. Courtney.\n\nH. C. . . . Henry Craik, C.B.\n\nJ. C-n. . . . James Cranstoun, LL.D. LUME.\n\n. Lionel Cust, F.S.A.\n\n. J. A. Doyle.\n\n. E. Gordon Duff.\n\n. Robert Dunlop.\n\n. C. Litton Falkiner.\n\n. C. H. Firth.\n\n. The Right Hon. Sir Edward Fry, D.C.L., LL.D., F.R.S.\n\n. James Gairdner, LL.D.\n\n. Richard Garnett, LL.D., C.B.\n\n. Gordon Goodwin.\n\n. The Rev. Alexander Gordon.\n\n. R. E. Graves.\n\n. J. Cuthbert Hadden.\n\n. J. A. Hamilton.\n\n. C. Alexander Harris.\n\n. T. F. Henderson.\n\n. The Rev. William Hunt.\n\n. C. L. Kingsford.\n\n. Joseph Knight, F.S.A.\n\n. Andrew Lang.\n\n. Professor J. K. Laughton.\n\n. T. G. Law.\n\n. G. S. Layard.\n\n. Miss Elizabeth Lee.\n\n. Sidney Lee.\n\n. R. H. Legge.\n\n. Colonel E. M. Lloyd, R.E.<noinclude><references/></noinclude>"
+}
