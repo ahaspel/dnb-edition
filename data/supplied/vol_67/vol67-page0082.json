@@ -1,0 +1,136 @@
+{
+ "volume": 67,
+ "page_number": 82,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/82",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/82",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.05,
+  "column_width": 895,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     109,
+     0,
+     1832,
+     243
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     109,
+     243,
+     948,
+     1286
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     109,
+     1286,
+     948,
+     1549
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     109,
+     1549,
+     948,
+     2895
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     948,
+     243,
+     1832,
+     1632
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     948,
+     1632,
+     1832,
+     2720
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     948,
+     2720,
+     1832,
+     2895
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Arnold-Forster|62|Arnold-Forster}}",
+   "c1s1": "sister, Jane Martha, and her husband, William Edward Forster [q. v.], who had no children of their own. Perfect confidence and affection marked for life the relations between foster-parents and adopted children.\n\nFrom a private school at Exmouth kept by his kinsman, John Penrose, Hugh passed in 1869 to Rugby, then under the headmastership of Frederick Temple; but when Temple was succeeded by Dr. Hayman [q. v. Suppl. II] Forster removed the boy and placed him under a private tutor. On 24 Jan. 1874 he matriculated at University College, Oxford. There he graduated B.A. in 1877 with a first class in modern history. He only proceeded M.A. in 1900. At the time of leaving Oxford he with his brother and sisters formally assumed the name of Arnold-Forster.\n\nSettling in London, Arnold-Forster read for the bar in the chambers of Mr. R. A. M'Call (now K.C.) and was called to Lincoln's Inn on 5 Nov. 1879. There was",
+   "c1s2": "early promise of a lucrative practice, but on Forster's appointment as chief secretary for Ireland in the second Gladstone administration in 1880, Arnold-Forster, his adopted son, became his private secretary, and he shared Forster's labours, anxieties,",
+   "c1s3": "and incessant perils through the next two years. During this period, too, he gave first proof of his literary aptitudes. In 1881 he published anonymously 'The Truth about the Land League,' a damaging collection of facts, speeches, and documents, which ran through many editions and helped to discredit the nationalist cause in Great Britain. Thenceforth Arnold-Forster wrote much on political and social questions in the press or in independent books.\n\nIn 1885 he became a member of the publishing firm of Cassell & Co., and devoted himself with characteristic thoroughness to its affairs, until he became absorbed in politics. For Cassell's he prepared many educational handbooks designed to propagate a wise patriotism. These works included 'Citizen Reader' series (1886 and frequently re-issued), describing for children the principles and purposes of English institutions; 'The Laws of Every-day Life' (1889); 'This World of Ours,' lessons in geography (1891); 'Things New and Old' (1893, English History readers in seven volumes); 'History of England for Children' (1897); and 'Our Great City' (1900). He was also largely concerned as a member of the firm of Cassell's in the preparation of 'The",
+   "c2s1": "Universal Atlas,' which subsequently became 'The Times Atlas.'\n\nMeanwhile he was developing his political interests. In 1884, on the foundation of the Imperial Federation League with Forster for its president, he became its secretary, and thenceforward enthusiastically advocated a closer union of the empire, actively supporting the efforts of Mr. Joseph Chamberlain in that direction and ultimately accepting his policy of tariff reform and colonial preference. From boyhood he had devoted himself to the close study of naval affairs and of warships. His love of the sea was insatiable, and he spent many a holiday cruising in a Thames barge, which he fitted out in quite homely fashion. In 1884 he inspired the famous articles on 'The Truth about the Navy' (published by Mr. Stead in the 'Pall Mall Gazette'), which led to a large increase in the navy estimates under the Gladstone government and to endeavours of later governments to place the navy on a footing of adequate efficiency. In a forecast of a modern naval battle entitled 'In a Conning Tower' (1888, 8th edit. 1898) he showed a technical knowledge remarkable in a civilian.\n\nAs early as 1881 Arnold-Forster declined an invitation to stand for parliament as liberal candidate for Oxford. In 1883 a",
+   "c2s2": "similar invitation from Devonport led him to make several speeches in that constituency; but before the election (of 1885) he followed Forster in dissent from the liberal policy, especially in Egypt, and he withdrew his candidature. He joined the newly formed liberal unionist party in 1886 on Gladstone's adoption of home rule, and was defeated as a unionist candidate in June 1886 for Darlington, and again at a bye-election in 1888 for Dewsbury. At the general election of 1892 he was elected for West Belfast, and retained that seat until 1906. As a private member of parliament he addressed himself with somewhat uncompromising independence chiefly to naval, military, and imperial questions. Pamphlets on 'Our Home Army' (1892), 'Army Letters' (1898), and 'The War Office, the Army, and the Empire' (1900) gave him some reputation as a critic of military affairs. Interesting himself during the early stages of the Boer war in land settlement in South Africa, he pressed the subject on the attention of Mr. Chamberlain, then colonial",
+   "c2s3": "secretary, who in August 1900 sent out a commission of inquiry with Arnold-Forster as chairman. Amid many interruptions and impediments he completed his task"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2344,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6720,
+    "output_tokens": 1709,
+    "cache_creation_input_tokens": 4852,
+    "cache_read_input_tokens": 3639
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Arnold-Forster|62|Arnold-Forster}}</noinclude>sister, Jane Martha, and her husband, William Edward Forster [q. v.], who had no children of their own. Perfect confidence and affection marked for life the relations between foster-parents and adopted children.\n\nFrom a private school at Exmouth kept by his kinsman, John Penrose, Hugh passed in 1869 to Rugby, then under the headmastership of Frederick Temple; but when Temple was succeeded by Dr. Hayman [q. v. Suppl. II] Forster removed the boy and placed him under a private tutor. On 24 Jan. 1874 he matriculated at University College, Oxford. There he graduated B.A. in 1877 with a first class in modern history. He only proceeded M.A. in 1900. At the time of leaving Oxford he with his brother and sisters formally assumed the name of Arnold-Forster.\n\nSettling in London, Arnold-Forster read for the bar in the chambers of Mr. R. A. M'Call (now K.C.) and was called to Lincoln's Inn on 5 Nov. 1879. There was early promise of a lucrative practice, but on Forster's appointment as chief secretary for Ireland in the second Gladstone administration in 1880, Arnold-Forster, his adopted son, became his private secretary, and he shared Forster's labours, anxieties, and incessant perils through the next two years. During this period, too, he gave first proof of his literary aptitudes. In 1881 he published anonymously 'The Truth about the Land League,' a damaging collection of facts, speeches, and documents, which ran through many editions and helped to discredit the nationalist cause in Great Britain. Thenceforth Arnold-Forster wrote much on political and social questions in the press or in independent books.\n\nIn 1885 he became a member of the publishing firm of Cassell & Co., and devoted himself with characteristic thoroughness to its affairs, until he became absorbed in politics. For Cassell's he prepared many educational handbooks designed to propagate a wise patriotism. These works included 'Citizen Reader' series (1886 and frequently re-issued), describing for children the principles and purposes of English institutions; 'The Laws of Every-day Life' (1889); 'This World of Ours,' lessons in geography (1891); 'Things New and Old' (1893, English History readers in seven volumes); 'History of England for Children' (1897); and 'Our Great City' (1900). He was also largely concerned as a member of the firm of Cassell's in the preparation of 'The Universal Atlas,' which subsequently became 'The Times Atlas.'\n\nMeanwhile he was developing his political interests. In 1884, on the foundation of the Imperial Federation League with Forster for its president, he became its secretary, and thenceforward enthusiastically advocated a closer union of the empire, actively supporting the efforts of Mr. Joseph Chamberlain in that direction and ultimately accepting his policy of tariff reform and colonial preference. From boyhood he had devoted himself to the close study of naval affairs and of warships. His love of the sea was insatiable, and he spent many a holiday cruising in a Thames barge, which he fitted out in quite homely fashion. In 1884 he inspired the famous articles on 'The Truth about the Navy' (published by Mr. Stead in the 'Pall Mall Gazette'), which led to a large increase in the navy estimates under the Gladstone government and to endeavours of later governments to place the navy on a footing of adequate efficiency. In a forecast of a modern naval battle entitled 'In a Conning Tower' (1888, 8th edit. 1898) he showed a technical knowledge remarkable in a civilian.\n\nAs early as 1881 Arnold-Forster declined an invitation to stand for parliament as liberal candidate for Oxford. In 1883 a similar invitation from Devonport led him to make several speeches in that constituency; but before the election (of 1885) he followed Forster in dissent from the liberal policy, especially in Egypt, and he withdrew his candidature. He joined the newly formed liberal unionist party in 1886 on Gladstone's adoption of home rule, and was defeated as a unionist candidate in June 1886 for Darlington, and again at a bye-election in 1888 for Dewsbury. At the general election of 1892 he was elected for West Belfast, and retained that seat until 1906. As a private member of parliament he addressed himself with somewhat uncompromising independence chiefly to naval, military, and imperial questions. Pamphlets on 'Our Home Army' (1892), 'Army Letters' (1898), and 'The War Office, the Army, and the Empire' (1900) gave him some reputation as a critic of military affairs. Interesting himself during the early stages of the Boer war in land settlement in South Africa, he pressed the subject on the attention of Mr. Chamberlain, then colonial secretary, who in August 1900 sent out a commission of inquiry with Arnold-Forster as chairman. Amid many interruptions and impediments he completed his task<noinclude><references/></noinclude>"
+}

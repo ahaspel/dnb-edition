@@ -1,0 +1,108 @@
+{
+ "volume": 68,
+ "page_number": 46,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/46",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/46",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 968,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     172,
+     2,
+     1920,
+     259
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     259,
+     961,
+     1284
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     1284,
+     961,
+     1857
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     1857,
+     961,
+     2912
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     961,
+     259,
+     1920,
+     2912
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Fison|26|Fison}}",
+   "c1s1": "and a fellow on 6 April 1895. He sent forty-seven contributions in all to the society's gallery. His etchings and mezzotints, which are represented by specimens in the print-room of the British Museum, aim too much at a full pictorial effect, instead of observing the restrictions of graphic art. As a painter he is represented in the Walker Art Gallery at Liverpool. On retiring from the School of Art, in 1896, Finnie broke up his home in Huskisson Street and settled at Tywyn, near Llandudno, where he spent his life in painting, engraving, and music. He retained full vigour until an attack of influenza injured his heart in 1905. He returned to Liverpool, where he died on 27 Feb. 1907. He was buried at Smithdown Road cemetery beside his wife, Agnes James Ellison, who died on 8 July 1889. One son, Dr. Ellison Finnie, survived him. A memorial exhibition of his art, comprising 438 numbers, was held at the Walker Art Gallery, Liverpool, in 1907.\n\n{{smaller|[Biographical Sketch by E. Rimbault Dibdin in Cat. of Finnie Memorial Exhibition,}}",
+   "c1s2": "{{smaller|Liverpool, 1907; Graves, Royal Acad. Exhibitors, 1905; H. C. Marillier, The Liverpool School of Painters, 1904, p. 119.]}}\n{{right|C. D.}}\n\n'''FISON, LORIMER''' (1832–1907), Wesleyan missionary and anthropologist, born on 9 Nov. 1832, was thirteenth child, in a family of twenty, of Thomas Fison of Barningham, Suffolk. His mother was a daughter of the Rev. John Reynolds, whose translations of Fénelon, Massillon, and Bourdaloue achieved some popularity. After education at Sheffield he matriculated as a pensioner from Caius College, Cambridge, on 27 June 1855. He studied mathematics",
+   "c1s3": "under Robert Potts [q. v.], the editor of Euclid, whose second wife was Fison's sister, but left the university at the end of his second term after a boyish escapade, and sailed for Australia in search of gold. Coming under religious influence there, he joined at Melbourne the Wesleyan communion. In 1863 he was ordained a Wesleyan minister, and was almost immediately after sent to Fiji as a missionary. He served there for a first period of eight years, till 1871, winning the confidence of natives and Europeans.\n\nWhile in Fiji Fison got into unusually close touch with the natives, and became much interested in the subject of family relationships. The publication of Lewis Morgan's ‘Systems of Consanguinity’ (1871) stimulated his interest and he met Alfred William Howitt [q. v. Suppl. II], who had been for very many years working at the same subject in",
+   "c2s1": "Australia. Fison spent the years 1871–5 in New South Wales and Victoria, combining ministerial labour with anthropological research. Thenceforward the names of Fison and Howitt were associated as fellow-workers [see under {{sc|Howitt, Alfred William}}, Suppl. II]. In 1875 he returned to Fiji, and remained there till 1884. During this period he was principal of the institution at Navuloa for the training of natives as teachers. Fison wrote a remarkable paper on the little understood subject of Fijian land tenure. Its substance was first published in the ‘Journal of the Anthropological Institute’ in 1881. It was reprinted in pamphlet form by the Fiji government press in 1903. Apart from this work and his collaboration with Howitt in ‘Kamilaroi and Kurnai’ (1880), he wrote in the ‘Journal of the Royal Anthropological Institute’ on Fijian antiquities (1881–95).\n\nIn 1884 Fison on returning to Australia engaged till 1888 in ministerial work at Hawthorn and at Flemmington in Victoria. In 1888 he settled at Melbourne and from that year to 1905 he edited the Melbourne ‘Spectator,’ a Wesleyan periodical. He also helped to found the (Wesleyan) Queen's College in Melbourne University and was active in its management.\n\nIn 1892 he was president of the anthropological section of the Australian Advancement of Science meeting at Hobart Town. In 1894 he attended the meeting of the British Association at Oxford, when the results of his scientific research into the organisation of Australian tribes received full recognition. Of brilliant gifts as a linguist Lorimer excelled in conversation and greatly impressed scholarly society in England. After his return to Australia his health soon compelled absolute repose. But in 1904 he published ‘Tales from Old Fiji,’ which—partly perhaps because of a natural hesitation to publish for general information all that he knew about Fijian mythology—is the least valuable of his contributions to scientific anthropology. In 1905 he was awarded a civil list pension of 150''l.'' He died at a house which he had built at Essenden, Victoria, on 29 Dec. 1907. His widow survived him with two sons and four daughters.\n\n{{smaller block|[Fison's writings; Johns' Notable Australians, 1908; J. G. Frazer's Howitt and Fison, in Folklore, June 1909, p. 144 seq.; The Victorian Naturalist, vol. xxiv. April 1908; Australian Methodist Missionary Review, Sydney, 4 Feb. 1908 (by Dr. George Brown).]}}\n\n{{right|E. {{sc|im}} T.}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2452,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 6672,
+    "output_tokens": 2159,
+    "cache_creation_input_tokens": 3639,
+    "cache_read_input_tokens": 2426
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Fison|26|Fison}}</noinclude>and a fellow on 6 April 1895. He sent forty-seven contributions in all to the society's gallery. His etchings and mezzotints, which are represented by specimens in the print-room of the British Museum, aim too much at a full pictorial effect, instead of observing the restrictions of graphic art. As a painter he is represented in the Walker Art Gallery at Liverpool. On retiring from the School of Art, in 1896, Finnie broke up his home in Huskisson Street and settled at Tywyn, near Llandudno, where he spent his life in painting, engraving, and music. He retained full vigour until an attack of influenza injured his heart in 1905. He returned to Liverpool, where he died on 27 Feb. 1907. He was buried at Smithdown Road cemetery beside his wife, Agnes James Ellison, who died on 8 July 1889. One son, Dr. Ellison Finnie, survived him. A memorial exhibition of his art, comprising 438 numbers, was held at the Walker Art Gallery, Liverpool, in 1907.\n\n{{smaller|[Biographical Sketch by E. Rimbault Dibdin in Cat. of Finnie Memorial Exhibition, Liverpool, 1907; Graves, Royal Acad. Exhibitors, 1905; H. C. Marillier, The Liverpool School of Painters, 1904, p. 119.]}}\n{{right|C. D.}}\n\n'''FISON, LORIMER''' (1832–1907), Wesleyan missionary and anthropologist, born on 9 Nov. 1832, was thirteenth child, in a family of twenty, of Thomas Fison of Barningham, Suffolk. His mother was a daughter of the Rev. John Reynolds, whose translations of Fénelon, Massillon, and Bourdaloue achieved some popularity. After education at Sheffield he matriculated as a pensioner from Caius College, Cambridge, on 27 June 1855. He studied mathematics under Robert Potts [q. v.], the editor of Euclid, whose second wife was Fison's sister, but left the university at the end of his second term after a boyish escapade, and sailed for Australia in search of gold. Coming under religious influence there, he joined at Melbourne the Wesleyan communion. In 1863 he was ordained a Wesleyan minister, and was almost immediately after sent to Fiji as a missionary. He served there for a first period of eight years, till 1871, winning the confidence of natives and Europeans.\n\nWhile in Fiji Fison got into unusually close touch with the natives, and became much interested in the subject of family relationships. The publication of Lewis Morgan's ‘Systems of Consanguinity’ (1871) stimulated his interest and he met Alfred William Howitt [q. v. Suppl. II], who had been for very many years working at the same subject in Australia. Fison spent the years 1871–5 in New South Wales and Victoria, combining ministerial labour with anthropological research. Thenceforward the names of Fison and Howitt were associated as fellow-workers [see under {{sc|Howitt, Alfred William}}, Suppl. II]. In 1875 he returned to Fiji, and remained there till 1884. During this period he was principal of the institution at Navuloa for the training of natives as teachers. Fison wrote a remarkable paper on the little understood subject of Fijian land tenure. Its substance was first published in the ‘Journal of the Anthropological Institute’ in 1881. It was reprinted in pamphlet form by the Fiji government press in 1903. Apart from this work and his collaboration with Howitt in ‘Kamilaroi and Kurnai’ (1880), he wrote in the ‘Journal of the Royal Anthropological Institute’ on Fijian antiquities (1881–95).\n\nIn 1884 Fison on returning to Australia engaged till 1888 in ministerial work at Hawthorn and at Flemmington in Victoria. In 1888 he settled at Melbourne and from that year to 1905 he edited the Melbourne ‘Spectator,’ a Wesleyan periodical. He also helped to found the (Wesleyan) Queen's College in Melbourne University and was active in its management.\n\nIn 1892 he was president of the anthropological section of the Australian Advancement of Science meeting at Hobart Town. In 1894 he attended the meeting of the British Association at Oxford, when the results of his scientific research into the organisation of Australian tribes received full recognition. Of brilliant gifts as a linguist Lorimer excelled in conversation and greatly impressed scholarly society in England. After his return to Australia his health soon compelled absolute repose. But in 1904 he published ‘Tales from Old Fiji,’ which—partly perhaps because of a natural hesitation to publish for general information all that he knew about Fijian mythology—is the least valuable of his contributions to scientific anthropology. In 1905 he was awarded a civil list pension of 150''l.'' He died at a house which he had built at Essenden, Victoria, on 29 Dec. 1907. His widow survived him with two sons and four daughters.\n\n{{smaller block|[Fison's writings; Johns' Notable Australians, 1908; J. G. Frazer's Howitt and Fison, in Folklore, June 1909, p. 144 seq.; The Victorian Naturalist, vol. xxiv. April 1908; Australian Methodist Missionary Review, Sydney, 4 Feb. 1908 (by Dr. George Brown).]}}\n\n{{right|E. {{sc|im}} T.}}<noinclude><references/></noinclude>"
+}

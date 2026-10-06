@@ -1,0 +1,148 @@
+{
+ "volume": 67,
+ "page_number": 378,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/378",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/378",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": 0.1,
+  "column_width": 834,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     142,
+     149,
+     1791,
+     244
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     244,
+     967,
+     1091
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     1091,
+     967,
+     1429
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     1429,
+     967,
+     2523
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     2523,
+     967,
+     2824
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     967,
+     244,
+     1791,
+     1393
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     967,
+     1393,
+     1791,
+     2445
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     967,
+     2445,
+     1791,
+     2824
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Cheadle|358|Cheetham}}",
+   "c1s1": "on pathology for ten years, on medicine jointly with Sir William Broadbent [q. v. Suppl. II] and Dr. David Bridge Lees for ten years, and on clinical medicine for twelve years. For St. Mary's medical school he did much good service, helping to found scholarships and encouraging the athletic clubs. In 1898 he gave over 1000''l.'' to endow a Cheadle prize (value 20''l.'') and a gold medal for an essay on clinical medicine. As a teacher he was best at the bedside with senior students and qualified men. In treatment he relied on experience and intuition, and while always careful to ease his patients in their suffering, put faith in nature and time as healing agents. In 1869 he had also been appointed assistant physician to the Hospital for Sick Children, Great Ormond Street, where his active work on the staff terminated in 1892, when he became",
+   "c1s2": "honorary consulting physician. During his twenty-three years' service at the Children's Hospital he endowed the 'Cheadle' cot in memory of his first wife. It was among children that his private practice mainly lay, and his chief writings dealt with children's health and ailments.\n\nCheadle was the first (1877) to define the",
+   "c1s3": "nature of a then mysterious disease in childhood characterised by pain and tenderness of the limbs, hæmorrhages, and swelling of the gums. He ascribed the disease to artificial foods that possessed no antiscorbutic properties, giving it the name of 'infantile scurvy.' The pathology of the disease was afterwards worked out by Sir Thomas Barlow (''Lancet'', 1878, ii.). A valuable series of lectures on the proper way to feed infants, in the post-graduate course at St. Mary's Hospital and at the Hospital for Sick Children, Great Ormond Street, were published under the title 'On the Principles and Exact Conditions to be observed in the Artificial Feeding of Infants; the Properties of Artificial Foods; and the Diseases which arise from Faults of Diet in Early Life' (1889; 5th edit., ed. by Dr. F. J. Poynton, 1902). Cheadle also published 'The Various Manifestations of the Rheumatic State as exemplified in Childhood and Early Life' (1889). It contained the Harveian lectures delivered before the Medical Society in 1888. Cheadle maintained that the true",
+   "c1s4": "type of acute rheumatism is that which occurs with manifold and serious symptoms and complications in childhood, and not the less severe affection of adult life.\n\nA radical in politics, Cheadle was one of the early supporters in face of much professional opposition of the claims of medical",
+   "c2s1": "women, and was one of the first to lecture at the London School of Medicine for Women. He visited Canada with the British Association in 1884, and contracted dysentery which permanently injured his health. He died on 25 March 1910 at 19 Portman Square, London, and was buried in Ocklynge cemetery, Eastbourne.\n\nHe was married twice: (1) on 31 Jan. 1866, to Anne, youngest daughter of William Murgatroyd of Bankfield, near Bingley, Yorkshire; and (2) on 4 Aug. 1892, to Emily, daughter of Robert Mansel, of Rothbury, Northumberland, inspector of Queen Victoria's Jubilee Institute for Nurses. Both wives predeceased him. Four sons by his first wife survive him.\n\nTall and of heavy build, he was dignified and reserved in manner, but won the confidence of his many child patients. A portrait painted by George Henry, R.S.A., presented to Cheadle on his retiring from the active staff of St. Mary's Hospital, now hangs in the library of St. Mary's Hospital Medical School, to which it was bequeathed. There is also a portrait on china in the possession of Cheadle's son Walter.",
+   "c2s2": "¶\n{{smaller|[Information from Mr. Walter W. Cheadle; Lancet, 2 April 1910 (portrait); Brit. Med. Journal, 9 April 1910; St. Mary's Hosp. Gaz., Dec. 1904 (portrait) and Feb. 1907.]}}\n\n{{right|E. M. B.}}\n\n'''CHEETHAM, SAMUEL''' (1827–1908), archdeacon of Rochester, was the son, by Emma Mary Woolston his wife, of Samuel Cheetham, farmer, of Hambleton, Rutland, where he was born on 3 March 1827. Educated at the neighbouring grammar school of Oakham, he matriculated at Christ's College, Cambridge, in 1846. He graduated B.A. in 1850, being a senior optime and eighth in the first class of the classical tripos, and was elected to a fellowship at his college. He proceeded M.A. in 1853 and D.D. in 1880. Meanwhile in 1851 he became vice-principal of the Collegiate Institute, Liverpool, and, being ordained deacon in 1851 and priest in 1852, was licensed to the curacy of St. Mary, Edgehill. In 1853 he returned to Cambridge to serve as tutor of Christ's College till 1858. He was curate of Hitchin, Hertfordshire (1858–61), and was vice-",
+   "c2s3": "principal of the Theological College at Chichester (1861–3), at the same time acting as curate of St. Bartholomew's. In 1863 he was appointed professor of pastoral theology at King's College, London, where for nineteen years he did excellent work.\n\nCheetham was associated with Sir William Smith [q. v.] as editor of the ‘Dictionary"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2398,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6111,
+    "output_tokens": 2115,
+    "cache_creation_input_tokens": 9704,
+    "cache_read_input_tokens": 0
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Cheadle|358|Cheetham}}</noinclude>on pathology for ten years, on medicine jointly with Sir William Broadbent [q. v. Suppl. II] and Dr. David Bridge Lees for ten years, and on clinical medicine for twelve years. For St. Mary's medical school he did much good service, helping to found scholarships and encouraging the athletic clubs. In 1898 he gave over 1000''l.'' to endow a Cheadle prize (value 20''l.'') and a gold medal for an essay on clinical medicine. As a teacher he was best at the bedside with senior students and qualified men. In treatment he relied on experience and intuition, and while always careful to ease his patients in their suffering, put faith in nature and time as healing agents. In 1869 he had also been appointed assistant physician to the Hospital for Sick Children, Great Ormond Street, where his active work on the staff terminated in 1892, when he became honorary consulting physician. During his twenty-three years' service at the Children's Hospital he endowed the 'Cheadle' cot in memory of his first wife. It was among children that his private practice mainly lay, and his chief writings dealt with children's health and ailments.\n\nCheadle was the first (1877) to define the nature of a then mysterious disease in childhood characterised by pain and tenderness of the limbs, hæmorrhages, and swelling of the gums. He ascribed the disease to artificial foods that possessed no antiscorbutic properties, giving it the name of 'infantile scurvy.' The pathology of the disease was afterwards worked out by Sir Thomas Barlow (''Lancet'', 1878, ii.). A valuable series of lectures on the proper way to feed infants, in the post-graduate course at St. Mary's Hospital and at the Hospital for Sick Children, Great Ormond Street, were published under the title 'On the Principles and Exact Conditions to be observed in the Artificial Feeding of Infants; the Properties of Artificial Foods; and the Diseases which arise from Faults of Diet in Early Life' (1889; 5th edit., ed. by Dr. F. J. Poynton, 1902). Cheadle also published 'The Various Manifestations of the Rheumatic State as exemplified in Childhood and Early Life' (1889). It contained the Harveian lectures delivered before the Medical Society in 1888. Cheadle maintained that the true type of acute rheumatism is that which occurs with manifold and serious symptoms and complications in childhood, and not the less severe affection of adult life.\n\nA radical in politics, Cheadle was one of the early supporters in face of much professional opposition of the claims of medical women, and was one of the first to lecture at the London School of Medicine for Women. He visited Canada with the British Association in 1884, and contracted dysentery which permanently injured his health. He died on 25 March 1910 at 19 Portman Square, London, and was buried in Ocklynge cemetery, Eastbourne.\n\nHe was married twice: (1) on 31 Jan. 1866, to Anne, youngest daughter of William Murgatroyd of Bankfield, near Bingley, Yorkshire; and (2) on 4 Aug. 1892, to Emily, daughter of Robert Mansel, of Rothbury, Northumberland, inspector of Queen Victoria's Jubilee Institute for Nurses. Both wives predeceased him. Four sons by his first wife survive him.\n\nTall and of heavy build, he was dignified and reserved in manner, but won the confidence of his many child patients. A portrait painted by George Henry, R.S.A., presented to Cheadle on his retiring from the active staff of St. Mary's Hospital, now hangs in the library of St. Mary's Hospital Medical School, to which it was bequeathed. There is also a portrait on china in the possession of Cheadle's son Walter.\n\n{{smaller|[Information from Mr. Walter W. Cheadle; Lancet, 2 April 1910 (portrait); Brit. Med. Journal, 9 April 1910; St. Mary's Hosp. Gaz., Dec. 1904 (portrait) and Feb. 1907.]}}\n\n{{right|E. M. B.}}\n\n'''CHEETHAM, SAMUEL''' (1827–1908), archdeacon of Rochester, was the son, by Emma Mary Woolston his wife, of Samuel Cheetham, farmer, of Hambleton, Rutland, where he was born on 3 March 1827. Educated at the neighbouring grammar school of Oakham, he matriculated at Christ's College, Cambridge, in 1846. He graduated B.A. in 1850, being a senior optime and eighth in the first class of the classical tripos, and was elected to a fellowship at his college. He proceeded M.A. in 1853 and D.D. in 1880. Meanwhile in 1851 he became vice-principal of the Collegiate Institute, Liverpool, and, being ordained deacon in 1851 and priest in 1852, was licensed to the curacy of St. Mary, Edgehill. In 1853 he returned to Cambridge to serve as tutor of Christ's College till 1858. He was curate of Hitchin, Hertfordshire (1858–61), and was viceprincipal of the Theological College at Chichester (1861–3), at the same time acting as curate of St. Bartholomew's. In 1863 he was appointed professor of pastoral theology at King's College, London, where for nineteen years he did excellent work.\n\nCheetham was associated with Sir William Smith [q. v.] as editor of the ‘Dictionary<noinclude><references/></noinclude>"
+}

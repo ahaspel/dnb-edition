@@ -18,3 +18,11 @@ An entry begins with its subject's surname in bold at the margin. Footnotes,
 quotations and the bracketed list of sources at an entry's end are printed in
 smaller type. An entry is signed at its foot with its writer's initials, set
 flush right.
+
+The supplements print SHOULDER NOTES: a few words in small type in the
+margin beside the text ("The federation of Australia, 1900."). They are not
+part of the sentence beside them, and they do not break its paragraph. Write
+each as {{PT Shoulder Heading|text}} INLINE, in the running text, just before
+the first word of the printed line it stands beside — even in the middle of a
+sentence — with a single space on each side and no line break or blank line
+around it. Never write one as {{smaller|…}}.

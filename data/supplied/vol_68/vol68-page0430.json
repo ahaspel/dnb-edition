@@ -1,0 +1,119 @@
+{
+ "volume": 68,
+ "page_number": 430,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/430",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_2.djvu/430",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-03",
+  "angle": -0.1,
+  "column_width": 928,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     207,
+     1,
+     1920,
+     88
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     88,
+     982,
+     1102
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     1102,
+     982,
+     1765
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     982,
+     88,
+     1920,
+     1765
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     207,
+     1765,
+     1920,
+     2826
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c1s1": "and Cambridge race of 1856, and was stroke in 1858. He was a member of the Alpine Club from 1862 to 1875. He was one of the earliest members of the Amateur Dramatic Club, and became a freemason. Throughout his life he was devoted to the craft, passing the chair in Foundation Lodge, Cheltenham, and afterwards being grand chaplain of England and one of the founders of Universities Lodge, Durham.\n\nIn 1858 Snow returned to Eton as assistant master and was ordained deacon in 1859 and priest in 1860. After sixteen years at Eton, he was elected principal of Cheltenham College in 1874. In 1875 he assumed his mother's family surname of Kynaston. In 1881 he proceeded B.D. and the next year D.D. at Cambridge; for the former degree he wrote a Latin thesis on the use of the expression 'The Kingdom of God' in the New Testament, and for the latter an",
+   "c1s2": "English essay on 'The Influence of the Holy Spirit on the Life of Man.'\n\nResigning Cheltenham in 1888, Kynaston was for nearly a year vicar of St. Luke's, Kentish Town. In 1889 Bishop Lightfoot appointed him canon of Durham and professor of Greek in the university, in succession to the distinguished scholar and teacher, Thomas Saunders Evans. He remained at Durham till his death there on 1 Aug. 1910.\n\nHe married (1) in 1860 Mary Louisa Anne, daughter of Thomas Bros, barrister; and (2) in 1865 Charlotte, daughter of Rev.",
+   "c2s1": "John Cordeaux of Hooton Roberts. He had four sons and three daughters.\n\nKynaston's academic distinctions fail to exhibit the range of his powers. Always devoted to music, of which he had a practical as well as a theoretical knowledge, he had a good tenor voice. As a linguist he was at home in five or six languages, and could improvise effective poetical translations. Once, in less than two hours, he rendered an Italian song into English verse which fitted the music.\n\nAn admirable composer in Greek and Latin, Kynaston was too fastidious a writer to make any contribution to scholarly literature commensurate with his capacities. His best-known book is an edition of Theocritus with English notes (Oxford, 1869; 5th edit. 1910). His other works are: 1. ‘Nucipruna: exercises in Latin Elegiac Verse,’ 12mo, 1873. 2. ‘Sermons preached in the College Chapel, Cheltenham,’ 1876. 3. ‘Poetæ Græci,’ extracts with English notes, 1879. 4. ‘Exercises in Greek Iambic Verse’ and Key, 12mo, 1879–80. 5. ‘Exemplaria Cheltoniensia,’ 1880. 6. ‘Selections from the Greek Elegiac Poets,’ 18mo, 1880. He also published translations of Euripides's ‘Alcestis’ into English verse (1906) and of the prayers from ‘Vita Jesu Christi’ of Ludolphus of Saxony (1909).\n\n{{smaller|[The Times, 2 and 8 Aug. 1910; Eagle, Dec. 1911; Life of Kynaston, by E. D. Stone, 1912; Classical Review, Nov. 1910; personal knowledge; private information.]}}\n{{right|H. E.}}",
+   "c0s1": "¶\n{{c|L}}\n\n'''LABOUCHERE''', {{sc|Mrs.}} '''HENRY'''. [See {{sc|Hodson, Henrietta}} (1841–1910), actress.]\n\n'''LAFONT, EUGÈNE''' (1837–1908), science teacher in India, born at Mons, Belgium, on 26 March 1837, was eldest son of Pierre Lafont by his wife Marie Soudar. Educated at St. Barbara's College, Ghent, and at the Jesuits' seminary, he was admitted to the order in 1854, and did educational work in Belgium until 1865. He was then sent to Calcutta to inaugurate science teaching at St. Xavier's College, which had been founded by the Jesuit fathers in 1860 for the 'domiciled' European and Eurasian communities. He was rector of the college from 1873 to 1904, when failing health caused his retirement. After leaving Europe he only revisited it twice, in 1878 to recruit after severe illness, and in 1900 to visit the Paris exhibition for scientific purposes.\n\nIndian education on Lafont's arrival in India was almost exclusively literary, and Lafont was the pioneer of scientific teaching in Bengal. He combined a thorough knowledge of experimental physics with great skill as a teacher and lecturer. He equipped St. Xavier's with a fine meteorological and solar observatory, and with a physical laboratory second to none in India. He was one of the founders of the Indian Association for the Cultivation of Science, and for nineteen years gave weekly honorary lectures under its auspices, and was its senior vice-president. A popular and eloquent preacher, he also frequently lectured on Christian evidences, claiming that true science was the handmaid of faith."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    953,
+    1762,
+    1017,
+    1828
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    1,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2507,
+    "output_tokens": 32,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 6482,
+    "output_tokens": 2913,
+    "cache_creation_input_tokens": 3639,
+    "cache_read_input_tokens": 2426
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>and Cambridge race of 1856, and was stroke in 1858. He was a member of the Alpine Club from 1862 to 1875. He was one of the earliest members of the Amateur Dramatic Club, and became a freemason. Throughout his life he was devoted to the craft, passing the chair in Foundation Lodge, Cheltenham, and afterwards being grand chaplain of England and one of the founders of Universities Lodge, Durham.\n\nIn 1858 Snow returned to Eton as assistant master and was ordained deacon in 1859 and priest in 1860. After sixteen years at Eton, he was elected principal of Cheltenham College in 1874. In 1875 he assumed his mother's family surname of Kynaston. In 1881 he proceeded B.D. and the next year D.D. at Cambridge; for the former degree he wrote a Latin thesis on the use of the expression 'The Kingdom of God' in the New Testament, and for the latter an English essay on 'The Influence of the Holy Spirit on the Life of Man.'\n\nResigning Cheltenham in 1888, Kynaston was for nearly a year vicar of St. Luke's, Kentish Town. In 1889 Bishop Lightfoot appointed him canon of Durham and professor of Greek in the university, in succession to the distinguished scholar and teacher, Thomas Saunders Evans. He remained at Durham till his death there on 1 Aug. 1910.\n\nHe married (1) in 1860 Mary Louisa Anne, daughter of Thomas Bros, barrister; and (2) in 1865 Charlotte, daughter of Rev. John Cordeaux of Hooton Roberts. He had four sons and three daughters.\n\nKynaston's academic distinctions fail to exhibit the range of his powers. Always devoted to music, of which he had a practical as well as a theoretical knowledge, he had a good tenor voice. As a linguist he was at home in five or six languages, and could improvise effective poetical translations. Once, in less than two hours, he rendered an Italian song into English verse which fitted the music.\n\nAn admirable composer in Greek and Latin, Kynaston was too fastidious a writer to make any contribution to scholarly literature commensurate with his capacities. His best-known book is an edition of Theocritus with English notes (Oxford, 1869; 5th edit. 1910). His other works are: 1. ‘Nucipruna: exercises in Latin Elegiac Verse,’ 12mo, 1873. 2. ‘Sermons preached in the College Chapel, Cheltenham,’ 1876. 3. ‘Poetæ Græci,’ extracts with English notes, 1879. 4. ‘Exercises in Greek Iambic Verse’ and Key, 12mo, 1879–80. 5. ‘Exemplaria Cheltoniensia,’ 1880. 6. ‘Selections from the Greek Elegiac Poets,’ 18mo, 1880. He also published translations of Euripides's ‘Alcestis’ into English verse (1906) and of the prayers from ‘Vita Jesu Christi’ of Ludolphus of Saxony (1909).\n\n{{smaller|[The Times, 2 and 8 Aug. 1910; Eagle, Dec. 1911; Life of Kynaston, by E. D. Stone, 1912; Classical Review, Nov. 1910; personal knowledge; private information.]}}\n{{right|H. E.}}\n\n{{c|L}}\n\n'''LABOUCHERE''', {{sc|Mrs.}} '''HENRY'''. [See {{sc|Hodson, Henrietta}} (1841–1910), actress.]\n\n'''LAFONT, EUGÈNE''' (1837–1908), science teacher in India, born at Mons, Belgium, on 26 March 1837, was eldest son of Pierre Lafont by his wife Marie Soudar. Educated at St. Barbara's College, Ghent, and at the Jesuits' seminary, he was admitted to the order in 1854, and did educational work in Belgium until 1865. He was then sent to Calcutta to inaugurate science teaching at St. Xavier's College, which had been founded by the Jesuit fathers in 1860 for the 'domiciled' European and Eurasian communities. He was rector of the college from 1873 to 1904, when failing health caused his retirement. After leaving Europe he only revisited it twice, in 1878 to recruit after severe illness, and in 1900 to visit the Paris exhibition for scientific purposes.\n\nIndian education on Lafont's arrival in India was almost exclusively literary, and Lafont was the pioneer of scientific teaching in Bengal. He combined a thorough knowledge of experimental physics with great skill as a teacher and lecturer. He equipped St. Xavier's with a fine meteorological and solar observatory, and with a physical laboratory second to none in India. He was one of the founders of the Indian Association for the Cultivation of Science, and for nineteen years gave weekly honorary lectures under its auspices, and was its senior vice-president. A popular and eloquent preacher, he also frequently lectured on Christian evidences, claiming that true science was the handmaid of faith.<noinclude><references/></noinclude>"
+}
