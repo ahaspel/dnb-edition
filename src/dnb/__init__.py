@@ -19,6 +19,22 @@ def _bind_contributors(session, payloads):
     from dnb.contributors import bind_contributors
     return bind_contributors(session, payloads)
 
+
+def _page_scan(volume, page):
+    """`dnb.scans.scan`, imported when a transcription asks for a page."""
+    from dnb.scans import scan
+    return scan(volume, page)
+
+
+def _page_scan_url(volume, page):
+    from dnb.scans import scan_url
+    return scan_url(volume, page)
+
+
+def _page_layout(volume, page):
+    from dnb.scans import page_layout
+    return page_layout(volume, page)
+
 # --- how many scanned pages each volume has ----------------------------------
 # The DNB's were measured from the DjVu files themselves through the Wikisource
 # API, all 71 volumes resolving, 33,824 pages in total.
@@ -117,6 +133,12 @@ DNB = Corpus(
     # Who wrote what: each signature bound to its volume's LIST OF WRITERS
     # (dnb/contributors.py); the signatures render from data/signatures.json.
     bind_contributors=_bind_contributors,
+    # Pages the book transcribes itself: the Wikisource DjVu, or an Archive
+    # leaf where that file is poor (dnb/scans.py).
+    page_scan=_page_scan,
+    page_scan_url=_page_scan_url,
+    # The lists of writers print two columns (dnb/scans.py).
+    page_layout=_page_layout,
     # Transcription faults, corrected before anything reads the source.
     data_files=frozenset({"corrections.json", "templates/scan_page.md", "signatures.json"}),
     # Under this repository's root — a book of its own, so no other book's

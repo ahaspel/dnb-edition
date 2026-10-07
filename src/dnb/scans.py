@@ -1,28 +1,27 @@
 """The DNB's page scans, for the pages the book transcribes itself
 (`wikikit.scan`): fetched once and cached in data/scans/ (never committed).
 
-Most come from the volume's DjVu on Wikisource, rendered at the file's own
-width (never upscaled).  Where that file is poor — some volumes' Commons
-files render under 1000 px wide — a page comes instead from the Internet
-Archive leaf that prints it (data/scan_sources.json): the book takes the best
-scan it can find, whoever holds it."""
+Most come from the volume's DjVu on Wikisource (`wikikit.scan.wikisource`).
+Where that file is poor — some volumes' Commons files render under 1000 px
+wide — a page comes instead from the Internet Archive leaf that prints it
+(data/scan_sources.json): the book takes the best scan it can find, whoever
+holds it."""
 from __future__ import annotations
 
-import io
 import json
 import time
+from functools import lru_cache
 from pathlib import Path
 
 import requests
 from PIL import Image
 
-from dnb import DNB
+from wikikit.scan import wikisource
 
 SCANS = Path("data/scans")
 SOURCES = Path("data/scan_sources.json")
-API = "https://en.wikisource.org/w/api.php"
 ARCHIVE = "https://archive.org"
-AGENT = {"User-Agent": "dnb-edition/0.1 (ahaspel@gmail.com)"}
+AGENT = "dnb-edition/0.1 (ahaspel@gmail.com)"
 
 
 def archive_leaf(volume: int, page: int) -> tuple[str, int] | None:
@@ -36,45 +35,38 @@ def archive_leaf(volume: int, page: int) -> tuple[str, int] | None:
     return src["item"], src["pages"][str(page)]
 
 
-def scan_title(volume: int) -> str:
-    """The volume's DjVu file on Commons/Wikisource."""
-    return "File:" + DNB.page_title(volume, 1).split(":", 1)[1].rsplit("/", 1)[0]
-
-
 def scan_url(volume: int, page: int) -> str:
     """The scan a supplied page names as its source: the Archive leaf, or the
     Wikisource page."""
     leaf = archive_leaf(volume, page)
     if leaf:
         return f"{ARCHIVE}/details/{leaf[0]}/page/n{leaf[1]}"
-    return f"https://en.wikisource.org/wiki/{DNB.page_title(volume, page).replace(' ', '_')}"
+    return wikisource.page_url(volume, page)
+
+
+@lru_cache(maxsize=None)
+def _list_pages(volume: int) -> frozenset[int]:
+    from dnb.writers import list_pages
+    return frozenset(n for n, _ in list_pages(volume))
+
+
+def page_layout(volume: int, page: int):
+    """A volume's LIST OF WRITERS prints two columns, whose leader dots
+    mislead the gutter finder; every other page the ink decides."""
+    from wikikit.scan.layout import PageLayout
+    return PageLayout(columns=2 if page in _list_pages(volume) else None)
 
 
 def scan(volume: int, page: int) -> Image.Image:
     leaf = archive_leaf(volume, page)
-    if leaf:
-        path = SCANS / f"vol_{volume:02d}" / f"page{page:04d}-archive.jpg"
-        if not path.exists():
-            r = requests.get(f"{ARCHIVE}/download/{leaf[0]}/page/n{leaf[1]}.jpg", headers=AGENT, timeout=180)
-            r.raise_for_status()
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(r.content)
-            time.sleep(1)
-        return Image.open(path)
-    path = SCANS / f"vol_{volume:02d}" / f"page{page:04d}.png"
+    if not leaf:
+        return wikisource.page_image(volume, page, AGENT, SCANS)
+    path = SCANS / f"vol_{volume:02d}" / f"page{page:04d}-archive.jpg"
     if not path.exists():
-        info = requests.get(API, params={
-            "action": "query", "titles": scan_title(volume), "prop": "imageinfo",
-            "iiprop": "url|size", "format": "json", "formatversion": 2},
-            headers=AGENT, timeout=60).json()["query"]["pages"][0]["imageinfo"][0]
-        width = info["width"]
-        thumb = requests.get(API, params={
-            "action": "query", "titles": scan_title(volume), "prop": "imageinfo", "iiprop": "url",
-            "iiurlwidth": width, "iiurlparam": f"page{page}-{width}px", "format": "json",
-            "formatversion": 2}, headers=AGENT, timeout=60).json()["query"]["pages"][0]["imageinfo"][0]
-        r = requests.get(thumb["thumburl"], headers=AGENT, timeout=180)
+        r = requests.get(f"{ARCHIVE}/download/{leaf[0]}/page/n{leaf[1]}.jpg",
+                         headers={"User-Agent": AGENT}, timeout=180)
         r.raise_for_status()
         path.parent.mkdir(parents=True, exist_ok=True)
-        Image.open(io.BytesIO(r.content)).save(path)
+        path.write_bytes(r.content)
         time.sleep(1)
     return Image.open(path)
