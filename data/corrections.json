@@ -101,6 +101,11 @@
    "from": "{{sc|Ramusio}{}",
    "to": "{{sc|Ramusio}}",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "phere’ ({{sc|Ramusio}{}, Eden's tr",
+   "to": "phere’ ({{sc|Ramusio}}{}, Eden's tr",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "8:298": [
@@ -108,6 +113,11 @@
    "from": "{{sc|Raynald}.",
    "to": "{{sc|Raynald}}.",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "otland ({{sc|Raynald}. ix. 231). T",
+   "to": "otland ({{sc|Raynald}}. ix. 231). T",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "12:320": [
@@ -115,6 +125,11 @@
    "from": "{{sc|John},",
    "to": "{{sc|John}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "on, Sir {{sc|John}, sixth baron",
+   "to": "on, Sir {{sc|John}}, sixth baron",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "14:13": [
@@ -122,6 +137,11 @@
    "from": "{{sc|Danvers, Henry},",
    "to": "{{sc|Danvers, Henry}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "}. [See {{sc|Danvers, Henry}, 1573–1643; ",
+   "to": "}. [See {{sc|Danvers, Henry}}, 1573–1643; ",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "14:249": [
@@ -129,6 +149,11 @@
    "from": "{{sc|Strype},",
    "to": "{{sc|Strype}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "erally ({{sc|Strype}, ''Whitgift'",
+   "to": "erally ({{sc|Strype}}, ''Whitgift'",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "17:65": [
@@ -136,6 +161,11 @@
    "from": "{{sc|Knighton]},",
    "to": "{{sc|Knighton}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "e town ({{sc|Knighton]}, c. 2593). I",
+   "to": "e town ({{sc|Knighton]}}, c. 2593). I",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "19:246": [
@@ -143,6 +173,11 @@
    "from": "{{sc|Simeon of Durham},",
    "to": "{{sc|Simeon of Durham}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": ". 1128 ({{sc|Simeon of Durham}, Hist. Reg. ",
+   "to": ". 1128 ({{sc|Simeon of Durham}}, Hist. Reg. ",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "22:54": [
@@ -150,6 +185,11 @@
    "from": "{{sc|John of Hexham},",
    "to": "{{sc|John of Hexham}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "i. 205, {{sc|John of Hexham}, ii. 309, an",
+   "to": "i. 205, {{sc|John of Hexham}}, ii. 309, an",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "25:242": [
@@ -157,6 +197,11 @@
    "from": "{{sc|Higden},",
    "to": "{{sc|Higden}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": " peace ({{sc|Higden}, ''Rolls Ser",
+   "to": " peace ({{sc|Higden}}, ''Rolls Ser",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "33:335": [
@@ -164,6 +209,11 @@
    "from": "{{sc|Earls of}.",
    "to": "{{sc|Earls of}}.",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "GOW''', {{sc|Earls of}. [See {{sc|L",
+   "to": "GOW''', {{sc|Earls of}}. [See {{sc|L",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "33:410": [
@@ -171,6 +221,11 @@
    "from": "{{sc|Calderwood},",
    "to": "{{sc|Calderwood}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "ng May ({{sc|Calderwood}, v. 96). He ",
+   "to": "ng May ({{sc|Calderwood}}, v. 96). He ",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "34:260": [
@@ -178,6 +233,11 @@
    "from": "{{sc|Dr. Isaac Milner's} ",
    "to": "{{sc|Dr. Isaac Milner's}} ",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "thers’ ({{sc|Dr. Isaac Milner's} Pref. to {{s",
+   "to": "thers’ ({{sc|Dr. Isaac Milner's}} Pref. to {{s",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "38:248": [
@@ -185,6 +245,11 @@
    "from": "{{sc|Hayley},",
    "to": "{{sc|Hayley}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "after' ({{sc|Hayley}, ''Life of C",
+   "to": "after' ({{sc|Hayley}}, ''Life of C",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "39:392": [
@@ -192,6 +257,11 @@
    "from": "{{sc|Forbes},",
    "to": "{{sc|Forbes}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": " send' ({{sc|Forbes}, ''Jacobite ",
+   "to": " send' ({{sc|Forbes}}, ''Jacobite ",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "40:135": [
@@ -199,6 +269,11 @@
    "from": "{{sc|of} ",
    "to": "{{sc|of}} ",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "', JOAN {{sc|of} (1370?-1437)",
+   "to": "', JOAN {{sc|of}} (1370?-1437)",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "41:169": [
@@ -206,6 +281,11 @@
    "from": "{{sc|Lord John Russell},",
    "to": "{{sc|Lord John Russell}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "a Bill ({{sc|Lord John Russell}, ''Life and ",
+   "to": "a Bill ({{sc|Lord John Russell}}, ''Life and ",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "41:210": [
@@ -213,6 +293,11 @@
    "from": "{{sc|Matt. Paris},",
    "to": "{{sc|Matt. Paris}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "344–346;{{sc|Matt. Paris}, iii. 334–5,",
+   "to": "344–346;{{sc|Matt. Paris}}, iii. 334–5,",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "44:361": [
@@ -220,6 +305,11 @@
    "from": "{{sc|Strype},",
    "to": "{{sc|Strype}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "words’ ({{sc|Strype}, ''Whitgift'",
+   "to": "words’ ({{sc|Strype}}, ''Whitgift'",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "50:346": [
@@ -227,6 +317,11 @@
    "from": "{{sc|Grattan},",
    "to": "{{sc|Grattan}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "eland’ ({{sc|Grattan}, ''Life of G",
+   "to": "eland’ ({{sc|Grattan}}, ''Life of G",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "51:63": [
@@ -234,6 +329,11 @@
    "from": "{{sc|Byron, George Gordon},",
    "to": "{{sc|Byron, George Gordon}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "cy [see {{sc|Byron, George Gordon}, sixth {{sc|",
+   "to": "cy [see {{sc|Byron, George Gordon}}, sixth {{sc|",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "51:112": [
@@ -241,6 +341,11 @@
    "from": "{{sc|Sadler, Sir Ralph}]",
    "to": "{{sc|Sadler, Sir Ralph}}]",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "}}, and {{sc|Sadler, Sir Ralph}], 1809–10, 2",
+   "to": "}}, and {{sc|Sadler, Sir Ralph}}], 1809–10, 2",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "57:83": [
@@ -248,6 +353,11 @@
    "from": "{{sc|Cobbett},",
    "to": "{{sc|Cobbett}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "y 1631 ({{sc|Cobbett}, ''State Tri",
+   "to": "y 1631 ({{sc|Cobbett}}, ''State Tri",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "59:61": [
@@ -255,6 +365,11 @@
    "from": "{{sc|Luttrell},",
    "to": "{{sc|Luttrell}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "xt day ({{sc|Luttrell}, ''Diary'', ",
+   "to": "xt day ({{sc|Luttrell}}, ''Diary'', ",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "62:38": [
@@ -262,6 +377,11 @@
    "from": "{{sc|Husband},",
    "to": "{{sc|Husband}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "nshire ({{sc|Husband}, ''Ordinance",
+   "to": "nshire ({{sc|Husband}}, ''Ordinance",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "62:48": [
@@ -269,6 +389,11 @@
    "from": "{{sc|Bacon},",
    "to": "{{sc|Bacon}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": " later ({{sc|Bacon}, p. 191).\n\nS",
+   "to": " later ({{sc|Bacon}}, p. 191).\n\nS",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "65:373": [
@@ -276,6 +401,11 @@
    "from": "{{sc|Wakefield, Edward Gibbon}]",
    "to": "{{sc|Wakefield, Edward Gibbon}}]",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": "on [see {{sc|Wakefield, Edward Gibbon}], he introdu",
+   "to": "on [see {{sc|Wakefield, Edward Gibbon}}], he introdu",
+   "why": "markup slip on Wikisource: a small-capitals template closed with one brace"
   }
  ],
  "6:103": [
@@ -332,6 +462,2154 @@
    "from": "[['''HERAULT''', JOHN",
    "to": "'''HERAULT''', JOHN",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a stray [[ before the headword (it also hid the entry's start)"
+  }
+ ],
+ "1:292": [
+  {
+   "from": "hat of 1636 (cf. {{sc|Laing's}} ''Baillie's Letters and Journals'', iii. 529}. It seems cl",
+   "to": "hat of 1636 (cf. {{sc|Laing's}} ''Baillie's Letters and Journals'', iii. 529). It seems cl",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "2:51": [
+  {
+   "from": "re composed' {Letter to Mon",
+   "to": "re composed' (Letter to Mon",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "n by Walpole {Letter to Con",
+   "to": "n by Walpole (Letter to Con",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "3:100": [
+  {
+   "from": "cal censures {''ib.'' 150).",
+   "to": "cal censures (''ib.'' 150).",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "3:102": [
+  {
+   "from": " or the Hall {''Aula'') of ",
+   "to": " or the Hall (''Aula'') of ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "ances for it {''in aliquibu",
+   "to": "ances for it (''in aliquibu",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "even fellows {''Documents''",
+   "to": "even fellows (''Documents''",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "4:32": [
+  {
+   "from": "we}}, 63). \n\n{smaller block",
+   "to": "we}}, 63). \n\n{{smaller block",
+   "why": "markup slip on Wikisource: a small-type template opened with one brace"
+  }
+ ],
+ "4:114": [
+  {
+   "from": "y-one years ({{sc|Aske}}'s ''Burial Register''}.\n{{smaller b",
+   "to": "y-one years ({{sc|Aske}}'s ''Burial Register'').\n{{smaller b",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "4:118": [
+  {
+   "from": "e \nyear 1553 {''Burghley Pa",
+   "to": "e \nyear 1553 (''Burghley Pa",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "4:140": [
+  {
+   "from": "smaller block[The chief aut",
+   "to": "smaller block|[The chief aut",
+   "why": "markup slip on Wikisource: a small-type template missing its bar"
+  }
+ ],
+ "4:183": [
+  {
+   "from": " Chant Book (1882}; Grove's Dic",
+   "to": " Chant Book (1882); Grove's Dic",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "4:219": [
+  {
+   "from": "t from Rome ({sc|Beda}}, ''",
+   "to": "t from Rome ({{sc|Beda}}, ''",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "4:235": [
+  {
+   "from": "n the point ({sc|Carte's}} ",
+   "to": "n the point ({{sc|Carte's}} ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "4:248": [
+  {
+   "from": "ic Ganglion' {''London Medi",
+   "to": "ic Ganglion' (''London Medi",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "4:330": [
+  {
+   "from": "ope approved {''Recueil'' x",
+   "to": "ope approved (''Recueil'' x",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "4:357": [
+  {
+   "from": "n to 'Siris' {''ib''. ii. 3",
+   "to": "n to 'Siris' (''ib''. ii. 3",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "4:455": [
+  {
+   "from": "itish Museum {Add, M88. 115",
+   "to": "itish Museum (Add, M88. 115",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "5:29": [
+  {
+   "from": "nued to 1814 {translated, a",
+   "to": "nued to 1814 (translated, a",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "5:330": [
+  {
+   "from": "m in Norfolk {''ib''. p.568",
+   "to": "m in Norfolk (''ib''. p.568",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:31": [
+  {
+   "from": " being Major {now Major-gen",
+   "to": " being Major (now Major-gen",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:76": [
+  {
+   "from": " compromise (''Rot. Parl''. iii. 652 b}. \n\nIn 1410 h",
+   "to": " compromise (''Rot. Parl''. iii. 652 b). \n\nIn 1410 h",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:125": [
+  {
+   "from": "with money' (''True Remembrances''}. To defeat t",
+   "to": "with money' (''True Remembrances''). To defeat t",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:128": [
+  {
+   "from": "te into coin {''State Paper",
+   "to": "te into coin (''State Paper",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:144": [
+  {
+   "from": "ne children (''ib.'', and {{sc|Hasted}}, ''Hist. of Kent'', iv. 222 ''n.''} In the same ",
+   "to": "ne children (''ib.'', and {{sc|Hasted}}, ''Hist. of Kent'', iv. 222 ''n.'') In the same ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:158": [
+  {
+   "from": "of the king (i. cap. viii. § 5, fol. 5; ii. cap. xvi. § 3, fol. 34; iii. tract i. cap. ix. fol. 107 ''b''} were cited b",
+   "to": "of the king (i. cap. viii. § 5, fol. 5; ii. cap. xvi. § 3, fol. 34; iii. tract i. cap. ix. fol. 107 ''b'') were cited b",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:242": [
+  {
+   "from": "Mr. Pearson (''England in the Middle Ages'', p. 53, n.} denies even ",
+   "to": "Mr. Pearson (''England in the Middle Ages'', p. 53, n.) denies even ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:266": [
+  {
+   "from": "rters in 764 {''Codex Dipl.",
+   "to": "rters in 764 (''Codex Dipl.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:276": [
+  {
+   "from": "rother [see: {sc|Brenton, S",
+   "to": "rother [see: {{sc|Brenton, S",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "6:310": [
+  {
+   "from": " Derbyshire ({{sc|Dugdale}}, ''Bar.''} He married B",
+   "to": " Derbyshire ({{sc|Dugdale}}, ''Bar.'') He married B",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "ed to Louis (''Ann. Wav.''} The next yea",
+   "to": "ed to Louis (''Ann. Wav.'') The next yea",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "ary ransom' (''Ann. Wig.''} With the res",
+   "to": "ary ransom' (''Ann. Wig.'') With the res",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "e exchequer (Foss, ''Biog. Jurid.''} He was one o",
+   "to": "e exchequer (Foss, ''Biog. Jurid.'') He was one o",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "th a market ({{sc|Dugdale}}, ''Bar.''} In this town",
+   "to": "th a market ({{sc|Dugdale}}, ''Bar.'') In this town",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:317": [
+  {
+   "from": "seph Hunter (''Collections concerning the Early History of the Founders of New England''} as Scrooby, ",
+   "to": "seph Hunter (''Collections concerning the Early History of the Founders of New England'') as Scrooby, ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:332": [
+  {
+   "from": "ted 16 Nov. (''Hist. MSS. Comm. 4th Rep. 234 b''}. He at once ",
+   "to": "ted 16 Nov. (''Hist. MSS. Comm. 4th Rep. 234 b''). He at once ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:382": [
+  {
+   "from": "Institution ({{sc|Graves}}, ''Dict. of Artists''}. The works h",
+   "to": "Institution ({{sc|Graves}}, ''Dict. of Artists''). The works h",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:464": [
+  {
+   "from": "n of slavery {''Speeches'',",
+   "to": "n of slavery (''Speeches'',",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "6:466": [
+  {
+   "from": "rd Hamerton (Littleton}, Memoir of''",
+   "to": "rd Hamerton (Littleton), Memoir of''",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "7:153": [
+  {
+   "from": "{sc|de}}, or {sc|Mannyng}}.",
+   "to": "{sc|de}}, or {{sc|Mannyng}}.",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "7:293": [
+  {
+   "from": "n of body’  ({sc|Overbury}}",
+   "to": "n of body’  ({{sc|Overbury}}",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "8:134": [
+  {
+   "from": "t Manchester {''Remains,'' ",
+   "to": "t Manchester (''Remains,'' ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "rom's family {''Remains,'' ",
+   "to": "rom's family (''Remains,'' ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "9:73": [
+  {
+   "from": "cal Efforts' {''ib''. lxxvi",
+   "to": "cal Efforts' (''ib''. lxxvi",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "9:115": [
+  {
+   "from": "of his Life (1882}; Froude's Th",
+   "to": "of his Life (1882); Froude's Th",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "9:424": [
+  {
+   "from": "e of Linacre {1835); Linacr",
+   "to": "e of Linacre (1835); Linacr",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "10:39": [
+  {
+   "from": "itish Museum {Cotton. MS. T",
+   "to": "itish Museum (Cotton. MS. T",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "10:103": [
+  {
+   "from": "r grievances {''Cal.'' 1665",
+   "to": "r grievances (''Cal.'' 1665",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "10:133": [
+  {
+   "from": "ot stand it' {''Life of Lor",
+   "to": "ot stand it' (''Life of Lor",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "10:223": [
+  {
+   "from": "respondence (Parker Soc.}, 349; Strype",
+   "to": "respondence (Parker Soc.), 349; Strype",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "10:348": [
+  {
+   "from": "50,000''l''. {Conduct, 291-",
+   "to": "50,000''l''. (Conduct, 291-",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "10:353": [
+  {
+   "from": "atron in Dr. {afterwards Si",
+   "to": "atron in Dr. (afterwards Si",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "10:361": [
+  {
+   "from": "or Mr. Colly {sic), as Cibb",
+   "to": "or Mr. Colly (sic), as Cibb",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "10:363": [
+  {
+   "from": "al salaries' {''Apology'', ",
+   "to": "al salaries' (''Apology'', ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "11:99": [
+  {
+   "from": "er than 1123 {''Monast. Ang",
+   "to": "er than 1123 (''Monast. Ang",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "11:183": [
+  {
+   "from": "or the union {''Act Parl''.",
+   "to": "or the union (''Act Parl''.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "11:243": [
+  {
+   "from": "ity of money {26 Feb.) He e",
+   "to": "ity of money (26 Feb.) He e",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "11:430": [
+  {
+   "from": "ovember 1690 {''Probate Act",
+   "to": "ovember 1690 (''Probate Act",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "11:431": [
+  {
+   "from": "otch Peerage {Wood), ii. 37",
+   "to": "otch Peerage (Wood), ii. 37",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "11:469": [
+  {
+   "from": "n}}, i. 343; {sc|Barbour}},",
+   "to": "n}}, i. 343; {{sc|Barbour}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "12:239": [
+  {
+   "from": "smaller block[Manning's Liv",
+   "to": "smaller block|[Manning's Liv",
+   "why": "markup slip on Wikisource: a small-type template missing its bar"
+  }
+ ],
+ "12:249": [
+  {
+   "from": "g to church' {''ib''. Add. ",
+   "to": "g to church' (''ib''. Add. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "12:352": [
+  {
+   "from": "alsingham}}; {sc|Mon. Evesh",
+   "to": "alsingham}}; {{sc|Mon. Evesh",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "13:165": [
+  {
+   "from": "g the battle {''Memoirs,'' ",
+   "to": "g the battle (''Memoirs,'' ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "16:12": [
+  {
+   "from": "gan-screen’ ({sc|Cooper}}, ",
+   "to": "gan-screen’ ({{sc|Cooper}}, ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "16:169": [
+  {
+   "from": "entioned.]}}\n{DNB GTB}}<sec",
+   "to": "entioned.]}}\n{{DNB GTB}}<sec",
+   "why": "markup slip on Wikisource: a signature template opened with one brace"
+  }
+ ],
+ "17:114": [
+  {
+   "from": "new]] [q. v.]] and Anderson",
+   "to": "new]] [q. v.] and Anderson",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "17:166": [
+  {
+   "from": "ery}} [q. v.]]] was original",
+   "to": "ery}} [q. v.] was original",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "17:267": [
+  {
+   "from": "Minto [q. v.]]], was promote",
+   "to": "Minto [q. v.], was promote",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "17:301": [
+  {
+   "from": "ohn}} [q. v.]]], to whom he ",
+   "to": "ohn}} [q. v.], to whom he ",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "19:103": [
+  {
+   "from": "e of Calais (''Rot. Parl''. ii. 163 b}. In 1348 and",
+   "to": "e of Calais (''Rot. Parl''. ii. 163 b). In 1348 and",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "19:107": [
+  {
+   "from": "of Woodstock {who was alrea",
+   "to": "of Woodstock (who was alrea",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "19:125": [
+  {
+   "from": "l of Ossory \n{he had recent",
+   "to": "l of Ossory \n(he had recent",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "19:188": [
+  {
+   "from": "ncellorship ({sc|Richard of",
+   "to": "ncellorship ({{sc|Richard of",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "19:260": [
+  {
+   "from": "4, and 1797 (6 vols. Newcastle}. {{DNB lkpl|",
+   "to": "4, and 1797 (6 vols. Newcastle). {{DNB lkpl|",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "20:424": [
+  {
+   "from": "\ndecorations {''Well. Suppl",
+   "to": "\ndecorations (''Well. Suppl",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "21:201": [
+  {
+   "from": "ding night \n(''Diary of the Times of George IV''}. The honeymo",
+   "to": "ding night \n(''Diary of the Times of George IV''). The honeymo",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "22:110": [
+  {
+   "from": "ow of fifty ({sc|Chester}},",
+   "to": "ow of fifty ({{sc|Chester}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "22:132": [
+  {
+   "from": "elev-Goodere {so also [[Gen",
+   "to": "elev-Goodere (so also [[Gen",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "22:220": [
+  {
+   "from": "ish Peerage (Wood}, i. 27; Howi",
+   "to": "ish Peerage (Wood), i. 27; Howi",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "22:262": [
+  {
+   "from": "y dispersed ({sc|Symeon}}, ",
+   "to": "y dispersed ({{sc|Symeon}}, ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "22:422": [
+  {
+   "from": "d Granville’ {Charles I's g",
+   "to": "d Granville’ (Charles I's g",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "23:244": [
+  {
+   "from": "f. ''Addit. (Cole} MS''. \n5816,",
+   "to": "f. ''Addit. (Cole) MS''. \n5816,",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "23:310": [
+  {
+   "from": "land or Man (''Life''}. A curious t",
+   "to": "land or Man (''Life''). A curious t",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "23:355": [
+  {
+   "from": "ting fame' \n(''Athenæ Oxon''.} Wood also te",
+   "to": "ting fame' \n(''Athenæ Oxon''.) Wood also te",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "23:398": [
+  {
+   "from": "l, and zeal (''loc. cit''.} Guy \nimporte",
+   "to": "l, and zeal (''loc. cit''.) Guy \nimporte",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "23:419": [
+  {
+   "from": "ome in 1061 (''ib''.} There is no ",
+   "to": "ome in 1061 (''ib''.) There is no ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "24:212": [
+  {
+   "from": "ingtonshire (''ib.'' ix. 27 b}, and in comm",
+   "to": "ingtonshire (''ib.'' ix. 27 b), and in comm",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "24:242": [
+  {
+   "from": "rations (see {sc|Mrs. Gordo",
+   "to": "rations (see {{sc|Mrs. Gordo",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "24:299": [
+  {
+   "from": "d 'Berenice' {18 May). Duri",
+   "to": "d 'Berenice' (18 May). Duri",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "24:301": [
+  {
+   "from": "rin in 1780 ({{sc|Kade}}, ''Die ersten drei Aufführungen des Messias in Deutschland''}. \n\nHandel re",
+   "to": "rin in 1780 ({{sc|Kade}}, ''Die ersten drei Aufführungen des Messias in Deutschland''). \n\nHandel re",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "24:349": [
+  {
+   "from": "cian abbeys (''ib.''} The order wa",
+   "to": "cian abbeys (''ib.'') The order wa",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "24:361": [
+  {
+   "from": "'s Serjeant ({{sc|Wynne}}, ''Serjeants-at-Law''}, and in 1679",
+   "to": "'s Serjeant ({{sc|Wynne}}, ''Serjeants-at-Law''), and in 1679",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "24:372": [
+  {
+   "from": "v.], and Sir {DNB lkpl|Hard",
+   "to": "v.], and Sir {{DNB lkpl|Hard",
+   "why": "markup slip on Wikisource: a link template opened with one brace"
+  }
+ ],
+ "24:421": [
+  {
+   "from": "ey, esquire' {Materials ill",
+   "to": "ey, esquire' (Materials ill",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "24:438": [
+  {
+   "from": " his brother {Roman de Ron,",
+   "to": " his brother (Roman de Ron,",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "24:446": [
+  {
+   "from": "eth's reign (see his Introduction}. The book is",
+   "to": "eth's reign (see his Introduction). The book is",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "25:57": [
+  {
+   "from": "st earl; and {sc|Ryder, Dud",
+   "to": "st earl; and {{sc|Ryder, Dud",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "26:70": [
+  {
+   "from": "es'', p. 74; {sc|Whethamste",
+   "to": "es'', p. 74; {{sc|Whethamste",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "26:74": [
+  {
+   "from": "sh presents ({sc|Whethamste",
+   "to": "sh presents ({{sc|Whethamste",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "26:166": [
+  {
+   "from": "f Angus [see {sc|Douglas, A",
+   "to": "f Angus [see {{sc|Douglas, A",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "26:184": [
+  {
+   "from": "d, the heir (see ''ad fin''.}; Edward, of ",
+   "to": "d, the heir (see ''ad fin''.); Edward, of ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "26:325": [
+  {
+   "from": " April 1633 (''ib''. {{sc|II}}. iii. 357}. He publishe",
+   "to": " April 1633 (''ib''. {{sc|II}}. iii. 357). He publishe",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "26:413": [
+  {
+   "from": "ew, Norwich ({{sc|Blomefield}}, ''Norfolk'', 8vo ed., iv. 301}. Hill took a",
+   "to": "ew, Norwich ({{sc|Blomefield}}, ''Norfolk'', 8vo ed., iv. 301). Hill took a",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "26:441": [
+  {
+   "from": " Pain,' 1863 {second and su",
+   "to": " Pain,' 1863 (second and su",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "27:143": [
+  {
+   "from": "{{sc|Lady}} (1770–1845}, wife of the",
+   "to": "{{sc|Lady}} (1770–1845), wife of the",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:8": [
+  {
+   "from": "d his head ' {''History of ",
+   "to": "d his head ' (''History of ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:65": [
+  {
+   "from": "d; but Cole (''Athenæ Cantabr.''}, who has par",
+   "to": "d; but Cole (''Athenæ Cantabr.''), who has par",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:114": [
+  {
+   "from": "les Cambriæ ([[w:Annales Cambriae|Rolls Ser.]]}(the dates ha",
+   "to": "les Cambriæ ([[w:Annales Cambriae|Rolls Ser.]])(the dates ha",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:138": [
+  {
+   "from": " his health (cf. his ''Ode to Sleep''}. He took hol",
+   "to": " his health (cf. his ''Ode to Sleep''). He took hol",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:312": [
+  {
+   "from": "Fitz Osbert (''ib''.}, and in 1208",
+   "to": "Fitz Osbert (''ib''.), and in 1208",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:397": [
+  {
+   "from": "countenance (''ib''.} On 24 Sept. ",
+   "to": "countenance (''ib''.) On 24 Sept. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:413": [
+  {
+   "from": "lanllawddog (''Register of Panteg Independent Church''}.\n\nIago was a",
+   "to": "lanllawddog (''Register of Panteg Independent Church'').\n\nIago was a",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:414": [
+  {
+   "from": "le in 1039. (''Annales Cambriæ; Brut y Tywysogion; Gwentian Chron.''} Gruflydd the",
+   "to": "le in 1039. (''Annales Cambriæ; Brut y Tywysogion; Gwentian Chron.'') Gruflydd the",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "28:444": [
+  {
+   "from": "ous escape' (''Hotham MS''.} Inglefield m",
+   "to": "ous escape' (''Hotham MS''.) Inglefield m",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "29:202": [
+  {
+   "from": "6 seqq.; cf. {sc|Macpherson",
+   "to": "6 seqq.; cf. {{sc|Macpherson",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  },
+  {
+   "from": ". 572 seqq.; {sc|Macpherson",
+   "to": ". 572 seqq.; {{sc|Macpherson",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  },
+  {
+   "from": ", ii. 574–5; {sc|Macpherson",
+   "to": ", ii. 574–5; {{sc|Macpherson",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  },
+  {
+   "from": "austerities ({sc|Macpherson",
+   "to": "austerities ({{sc|Macpherson",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  },
+  {
+   "from": "ntercession ({sc|Macpherson",
+   "to": "ntercession ({{sc|Macpherson",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "29:267": [
+  {
+   "from": "x, Alexander {1757-1831)|Kn",
+   "to": "x, Alexander (1757-1831)|Kn",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "30:157": [
+  {
+   "from": "NES''', PAUL {1747–1792), n",
+   "to": "NES''', PAUL (1747–1792), n",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "31:314": [
+  {
+   "from": "he Reformers {Maitland Club",
+   "to": "he Reformers (Maitland Club",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "31:395": [
+  {
+   "from": " at Weobley ({sc|Leland}}, ",
+   "to": " at Weobley ({{sc|Leland}}, ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "32:89": [
+  {
+   "from": " late times ({sc|Patrick}} ",
+   "to": " late times ({{sc|Patrick}} ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "32:119": [
+  {
+   "from": "ohn of Gaunt {''Constitutio",
+   "to": "ohn of Gaunt (''Constitutio",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "32:149": [
+  {
+   "from": "smaller block[Wood's Fasti,",
+   "to": "smaller block|[Wood's Fasti,",
+   "why": "markup slip on Wikisource: a small-type template missing its bar"
+  }
+ ],
+ "32:240": [
+  {
+   "from": "NB00)|[q. v.]]], bishop of B",
+   "to": "NB00)|[q. v.], bishop of B",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "32:255": [
+  {
+   "from": "never return {''Vita S. God",
+   "to": "never return (''Vita S. God",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "32:346": [
+  {
+   "from": "ish language {Account of Ag",
+   "to": "ish language (Account of Ag",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "32:364": [
+  {
+   "from": "as unsullied {''Annual Regi",
+   "to": "as unsullied (''Annual Regi",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "32:370": [
+  {
+   "from": "e Gaddesden (from 1655}, and of Berk",
+   "to": "e Gaddesden (from 1655), and of Berk",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "32:403": [
+  {
+   "from": " the reciter {''Dublin Univ",
+   "to": " the reciter (''Dublin Univ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "32:422": [
+  {
+   "from": " Sunderland (''Hist. MSS. Comm.'' 11th Rep. pt. v. p. 296}, and in the ",
+   "to": " Sunderland (''Hist. MSS. Comm.'' 11th Rep. pt. v. p. 296), and in the ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "32:444": [
+  {
+   "from": " and others (''ib.'' iv. 2283, 2309, v. 309, 313, vii. 81, &c, 505, 529}. On 16 Dec. ",
+   "to": " and others (''ib.'' iv. 2283, 2309, v. 309, 313, vii. 81, &c, 505, 529). On 16 Dec. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "33:15": [
+  {
+   "from": "still extant {Colleges of O",
+   "to": "still extant (Colleges of O",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "33:105": [
+  {
+   "from": "d subjects' ({{sc|Balfour}}, ''Annals'', ii. 153}, but ultimat",
+   "to": "d subjects' ({{sc|Balfour}}, ''Annals'', ii. 153), but ultimat",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "33:156": [
+  {
+   "from": "ien régime'' {''La Liberté'",
+   "to": "ien régime'' (''La Liberté'",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": " Palmerston (October 1865} his claims t",
+   "to": " Palmerston (October 1865) his claims t",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "33:305": [
+  {
+   "from": "obert Lippe (New Spalding Club, Aberdeen. 1890}; A. Maxwell'",
+   "to": "obert Lippe (New Spalding Club, Aberdeen. 1890); A. Maxwell'",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "33:370": [
+  {
+   "from": "n March 1891 {''Times'', 26",
+   "to": "n March 1891 (''Times'', 26",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "over,’ 1873 (four editions}, and ‘The Al",
+   "to": "over,’ 1873 (four editions), and ‘The Al",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "34:82": [
+  {
+   "from": "t Buttevant ({sc|D'Alton}},",
+   "to": "t Buttevant ({{sc|D'Alton}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "35:7": [
+  {
+   "from": "fore 4 Sept. {''ib''. iii. ",
+   "to": "fore 4 Sept. (''ib''. iii. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:79": [
+  {
+   "from": " university (1861-4}, and license",
+   "to": " university (1861-4), and license",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:88": [
+  {
+   "from": "ley Ferbisie {''Clarendon M",
+   "to": "ley Ferbisie (''Clarendon M",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:132": [
+  {
+   "from": "Cleland [see {sc|Cleland, W",
+   "to": "Cleland [see {{sc|Cleland, W",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "35:179": [
+  {
+   "from": "51) [q. v.] (afterwards Lord Granton}, of {{DNB lk",
+   "to": "51) [q. v.] (afterwards Lord Granton), of {{DNB lk",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:191": [
+  {
+   "from": ", Elizabeth (''d''. 10 March 1813}, eldest daug",
+   "to": ", Elizabeth (''d''. 10 March 1813), eldest daug",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:211": [
+  {
+   "from": "Macleay}}}} (1809-1891}, Australian ",
+   "to": "Macleay}}}} (1809-1891), Australian ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:217": [
+  {
+   "from": "yclopaedia' (1868}, followed by",
+   "to": "yclopaedia' (1868), followed by",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:262": [
+  {
+   "from": "c|Shaw}} and {sc|Maclean}},",
+   "to": "c|Shaw}} and {{sc|Maclean}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "35:276": [
+  {
+   "from": "is regiment (the 8th native infantry}, which was e",
+   "to": "is regiment (the 8th native infantry), which was e",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:311": [
+  {
+   "from": "Bedfordshire {''Historical ",
+   "to": "Bedfordshire (''Historical ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "35:387": [
+  {
+   "from": "h the regent {''Memoirs'', ",
+   "to": "h the regent (''Memoirs'', ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "36:13": [
+  {
+   "from": "ars, London (Coll. Top. et Gen.} By his \nfirs",
+   "to": "ars, London (Coll. Top. et Gen.) By his \nfirs",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "36:85": [
+  {
+   "from": "e chaplains (''ib''. ; {{sc|Sharpe}}, ''Calendar of Wills in Court of Husting'', ii. 26, 107}. But this pl",
+   "to": "e chaplains (''ib''. ; {{sc|Sharpe}}, ''Calendar of Wills in Court of Husting'', ii. 26, 107). But this pl",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "36:99": [
+  {
+   "from": "dcliffe [see {sc|Canning, S",
+   "to": "dcliffe [see {{sc|Canning, S",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "36:118": [
+  {
+   "from": "ssed to him (''ib.'' i. 271-89}, and preserv",
+   "to": "ssed to him (''ib.'' i. 271-89), and preserv",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "36:161": [
+  {
+   "from": " legitimacy ({sc|Green}}, p",
+   "to": " legitimacy ({{sc|Green}}, p",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "36:167": [
+  {
+   "from": "named Jordan {Documents, No",
+   "to": "named Jordan (Documents, No",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "37:39": [
+  {
+   "from": " about 1759 ({{sc|Croker}}, p. 78, ''n''.}\n{{smaller bl",
+   "to": " about 1759 ({{sc|Croker}}, p. 78, ''n''.)\n{{smaller bl",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:46": [
+  {
+   "from": "57) [q. v.] (''Bodleian Cat''.} Two commonpl",
+   "to": "57) [q. v.] (''Bodleian Cat''.) Two commonpl",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:190": [
+  {
+   "from": "f parliament {''Hist. MSS. ",
+   "to": "f parliament (''Hist. MSS. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:191": [
+  {
+   "from": "pate papists {''Hist. Obser",
+   "to": "pate papists (''Hist. Obser",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:201": [
+  {
+   "from": "shop's fine (cf. Monson's letters to Laud, of 11 Dec. 1635 and 9 Aug. 1606, and his petition to the king in ''Lambeth MSS.''} \n\nIn 1641 Mo",
+   "to": "shop's fine (cf. Monson's letters to Laud, of 11 Dec. 1635 and 9 Aug. 1606, and his petition to the king in ''Lambeth MSS.'') \n\nIn 1641 Mo",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:214": [
+  {
+   "from": "ied in 1317 (''Continuatio Nicholas Trivet,'' ed. 1722, p. 24; ''Parl. Writs''}. Montacute m",
+   "to": "ied in 1317 (''Continuatio Nicholas Trivet,'' ed. 1722, p. 24; ''Parl. Writs''). Montacute m",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:223": [
+  {
+   "from": "known Burns (cf. his complimentary letter to her dated Dumfries, 21 March 1793, in his Correspondence}. She was a f",
+   "to": "known Burns (cf. his complimentary letter to her dated Dumfries, 21 March 1793, in his Correspondence). She was a f",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:231": [
+  {
+   "from": " parliament (''Duke of Manchester's MSS''.}, and on 21 M",
+   "to": " parliament (''Duke of Manchester's MSS''.), and on 21 M",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:247": [
+  {
+   "from": " description {Letters, 1770",
+   "to": " description (Letters, 1770",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:267": [
+  {
+   "from": "ied a debt' (Epilogue to Satires}, were of imp",
+   "to": "ied a debt' (Epilogue to Satires), were of imp",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:275": [
+  {
+   "from": "nt on 9 May ({{sc|Le Neve}}, ''Dignitaries'', p. 212, and ''Cal. State Papers''}. The tempora",
+   "to": "nt on 9 May ({{sc|Le Neve}}, ''Dignitaries'', p. 212, and ''Cal. State Papers''). The tempora",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:303": [
+  {
+   "from": "f Galloway' (''MS. Adv. Lib.''}, drawn up in",
+   "to": "f Galloway' (''MS. Adv. Lib.''), drawn up in",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:305": [
+  {
+   "from": "eed to ward (''ib''.} Eglinton was",
+   "to": "eed to ward (''ib''.) Eglinton was",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:313": [
+  {
+   "from": "rom England (''ib.''} On this acco",
+   "to": "rom England (''ib.'') On this acco",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:315": [
+  {
+   "from": "d to desist (''ib''.} The students",
+   "to": "d to desist (''ib''.) The students",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:353": [
+  {
+   "from": "ed to Moore (cf. ''Brit. Mus. Cat.''}, but was wri",
+   "to": "ed to Moore (cf. ''Brit. Mus. Cat.''), but was wri",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:369": [
+  {
+   "from": "of Rowallan (letter in the Caldwell Papers}, a presbyter",
+   "to": "of Rowallan (letter in the Caldwell Papers), a presbyter",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:372": [
+  {
+   "from": "ext morning (ib.} The regiment",
+   "to": "ext morning (ib.) The regiment",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:377": [
+  {
+   "from": " his country {Life, ii. 235",
+   "to": " his country (Life, ii. 235",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:398": [
+  {
+   "from": "47, 148, see {sc|Freeman}},",
+   "to": "47, 148, see {{sc|Freeman}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "38:411": [
+  {
+   "from": "nd conduct' (''Minutes of the Court-martial''}. Three month",
+   "to": "nd conduct' (''Minutes of the Court-martial''). Three month",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:435": [
+  {
+   "from": " de la Mare (''ib''.} A Sir Thomas",
+   "to": " de la Mare (''ib''.) A Sir Thomas",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "38:453": [
+  {
+   "from": " March 1536 (''Pat. Rot''.} Of the son M",
+   "to": " March 1536 (''Pat. Rot''.) Of the son M",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:39": [
+  {
+   "from": "nd Monmouth ({sc|Phillips}}",
+   "to": "nd Monmouth ({{sc|Phillips}}",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "39:76": [
+  {
+   "from": "lay it aside {''Birch MS.''",
+   "to": "lay it aside (''Birch MS.''",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:79": [
+  {
+   "from": "96; and art. {sc|Hulls, Jon",
+   "to": "96; and art. {{sc|Hulls, Jon",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "39:107": [
+  {
+   "from": "se intimacy (cf. {{sc|Dr. George Smiths}}'s ''Life of Carey''}. Morris join",
+   "to": "se intimacy (cf. {{sc|Dr. George Smiths}}'s ''Life of Carey''). Morris join",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:128": [
+  {
+   "from": "nknown cause {Ann. Hen. IV.",
+   "to": "nknown cause (Ann. Hen. IV.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:135": [
+  {
+   "from": "cember 1705 ({sc|Thomson}},",
+   "to": "cember 1705 ({{sc|Thomson}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "39:145": [
+  {
+   "from": "on-on-Thames {''Ann. Paul.'",
+   "to": "on-on-Thames (''Ann. Paul.'",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:214": [
+  {
+   "from": "t a singer' (Professional Life}. The perform",
+   "to": "t a singer' (Professional Life). The perform",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:215": [
+  {
+   "from": "orn in 1791 (''Gent. Mag.''} \n\nMrs. Mount",
+   "to": "orn in 1791 (''Gent. Mag.'') \n\nMrs. Mount",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:234": [
+  {
+   "from": "ercian order {''Monast. Ang",
+   "to": "ercian order (''Monast. Ang",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:239": [
+  {
+   "from": "m (''ib.'' ; {sc|Adam of Us",
+   "to": "m (''ib.'' ; {{sc|Adam of Us",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "39:244": [
+  {
+   "from": "oubraiorum’ (''ib''.}, to have mar",
+   "to": "oubraiorum’ (''ib''.), to have mar",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:251": [
+  {
+   "from": "e order (cf. {sc|Bagwell}},",
+   "to": "e order (cf. {{sc|Bagwell}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "39:350": [
+  {
+   "from": "in the head ({sc|Macaulay}}",
+   "to": "in the head ({{sc|Macaulay}}",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "39:377": [
+  {
+   "from": "his friends] {''Papers'', i",
+   "to": "his friends] (''Papers'', i",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:387": [
+  {
+   "from": "onventicles (ib.}, and ultimat",
+   "to": "onventicles (ib.), and ultimat",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:390": [
+  {
+   "from": "f Queen Anne {Own Time, ed.",
+   "to": "f Queen Anne (Own Time, ed.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:403": [
+  {
+   "from": "edless boy' (Autobiography'}. Contrary to",
+   "to": "edless boy' (Autobiography'). Contrary to",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "39:420": [
+  {
+   "from": "rave in 1755 {Memoirs, p. 5",
+   "to": "rave in 1755 (Memoirs, p. 5",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "40:70": [
+  {
+   "from": "bourn [q. v.]] published 'T",
+   "to": "bourn [q. v.] published 'T",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "42:9": [
+  {
+   "from": " or Ecgberht {d. 839) [q. v",
+   "to": " or Ecgberht (d. 839) [q. v",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:35": [
+  {
+   "from": "essful issue {ih. passim). ",
+   "to": "essful issue (ih. passim). ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:97": [
+  {
+   "from": "lly outlawed {''Rot. Parl.'",
+   "to": "lly outlawed (''Rot. Parl.'",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "rnt hanging' {''Rot. Parl.'",
+   "to": "rnt hanging' (''Rot. Parl.'",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:105": [
+  {
+   "from": "esses. Swift {Journal to St",
+   "to": "esses. Swift (Journal to St",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:146": [
+  {
+   "from": "lliam in fee {''Acts of Par",
+   "to": "lliam in fee (''Acts of Par",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:149": [
+  {
+   "from": "s, ii., iii. {1838-9). The ",
+   "to": "s, ii., iii. (1838-9). The ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:153": [
+  {
+   "from": " in a window {now removed),",
+   "to": " in a window (now removed),",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:171": [
+  {
+   "from": "\nSiodhraidhe {d, 1487) succ",
+   "to": "\nSiodhraidhe (d, 1487) succ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:187": [
+  {
+   "from": "Rushworth}}, {sc|ii}}. ii. ",
+   "to": "Rushworth}}, {{sc|ii}}. ii. ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "42:293": [
+  {
+   "from": " and Germain {''Political M",
+   "to": " and Germain (''Political M",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:294": [
+  {
+   "from": " with France {''ib''. xxx. ",
+   "to": " with France (''ib''. xxx. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "our of peace {''ib''. xxx. ",
+   "to": "our of peace (''ib''. xxx. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:310": [
+  {
+   "from": "ck huntings' {''Lit. Anecd.",
+   "to": "ck huntings' (''Lit. Anecd.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:341": [
+  {
+   "from": "Peterborough {''Anglo-Saxon",
+   "to": "Peterborough (''Anglo-Saxon",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "42:359": [
+  {
+   "from": "Westminster (''ib.'' 1663-4, p. 23}, and in 1665",
+   "to": "Westminster (''ib.'' 1663-4, p. 23), and in 1665",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "43:74": [
+  {
+   "from": "enger, esq. ({sc|Wright}}, ",
+   "to": "enger, esq. ({{sc|Wright}}, ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "44:109": [
+  {
+   "from": "s untenable ({sc|Haddan}} a",
+   "to": "s untenable ({{sc|Haddan}} a",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "44:141": [
+  {
+   "from": "mathematics ({sc|Strype}}, ",
+   "to": "mathematics ({{sc|Strype}}, ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "44:331": [
+  {
+   "from": "1616–1679; {}{sc|Bulstrode,",
+   "to": "1616–1679; {}{{sc|Bulstrode,",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "44:402": [
+  {
+   "from": ", and Stent ({sc|Bromley}})",
+   "to": ", and Stent ({{sc|Bromley}})",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "45:363": [
+  {
+   "from": "e Pretender (''Parl. Hist''. xiii. 666-7, n.} His determin",
+   "to": "e Pretender (''Parl. Hist''. xiii. 666-7, n.) His determin",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "46:39": [
+  {
+   "from": " arrest him ({sc|Devon}}, '",
+   "to": " arrest him ({{sc|Devon}}, '",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "46:383": [
+  {
+   "from": "nconformity (1893}, v. 116 seq.",
+   "to": "nconformity (1893), v. 116 seq.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "49:39": [
+  {
+   "from": "SON''', MARY {''fl''. 1802)",
+   "to": "SON''', MARY (''fl''. 1802)",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "49:232": [
+  {
+   "from": " apprentice (''ib''. p. 121 ''n''.}, or a purser",
+   "to": " apprentice (''ib''. p. 121 ''n''.), or a purser",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "49:233": [
+  {
+   "from": " parliaments {''Annual Regi",
+   "to": " parliaments (''Annual Regi",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "49:300": [
+  {
+   "from": " St. Canice ({sc|Graves}} a",
+   "to": " St. Canice ({{sc|Graves}} a",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "49:321": [
+  {
+   "from": "Compostella ({sc|Ormerod}},",
+   "to": "Compostella ({{sc|Ormerod}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "49:420": [
+  {
+   "from": "riously ill ({sc|Pepys}}, D",
+   "to": "riously ill ({{sc|Pepys}}, D",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "50:291": [
+  {
+   "from": ", 1625–1672; {sc|Montagu, J",
+   "to": ", 1625–1672; {{sc|Montagu, J",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "51:22": [
+  {
+   "from": "smaller block[Scott's Memor",
+   "to": "smaller block|[Scott's Memor",
+   "why": "markup slip on Wikisource: a small-type template missing its bar"
+  }
+ ],
+ "51:40": [
+  {
+   "from": "cal friends ({sc|Luttrell}}",
+   "to": "cal friends ({{sc|Luttrell}}",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "51:312": [
+  {
+   "from": "chæologia'', {sc|xxx}}. 363",
+   "to": "chæologia'', {{sc|xxx}}. 363",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "52:72": [
+  {
+   "from": "rule. Strype {''Annals'', i",
+   "to": "rule. Strype (''Annals'', i",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "53:137": [
+  {
+   "from": "amson [q. v.]], one of the ",
+   "to": "amson [q. v.], one of the ",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "54:26": [
+  {
+   "from": "m a little' (''Parl. History''}. He died at ",
+   "to": "m a little' (''Parl. History''). He died at ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "54:403": [
+  {
+   "from": "srulla Khan ({sc|Kaye}}). R",
+   "to": "srulla Khan ({{sc|Kaye}}). R",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "55:11": [
+  {
+   "from": "ch records’ ({sc|Howes}}). ",
+   "to": "ch records’ ({{sc|Howes}}). ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "55:185": [
+  {
+   "from": "orwich. [See {sc|Suffeld}}.",
+   "to": "orwich. [See {{sc|Suffeld}}.",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "55:292": [
+  {
+   "from": "bruary 1696 (see {{sc|Luttrell}}, ''Diary''}. He is said ",
+   "to": "bruary 1696 (see {{sc|Luttrell}}, ''Diary''). He is said ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "55:311": [
+  {
+   "from": " statesman’ ({sc|Lecky}}, '",
+   "to": " statesman’ ({{sc|Lecky}}, '",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "55:457": [
+  {
+   "from": " the revels ({sc|Cunningham",
+   "to": " the revels ({{sc|Cunningham",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "56:367": [
+  {
+   "from": "2 Dec. 1711 (''Biogr. Britannica'', 1763, vi. 3732 n.}, and was bur",
+   "to": "2 Dec. 1711 (''Biogr. Britannica'', 1763, vi. 3732 n.), and was bur",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "57:173": [
+  {
+   "from": "smaller block[Boase and Cou",
+   "to": "smaller block|[Boase and Cou",
+   "why": "markup slip on Wikisource: a small-type template missing its bar"
+  }
+ ],
+ "57:187": [
+  {
+   "from": " April 1689 ({sc|Godwin}}, ",
+   "to": " April 1689 ({{sc|Godwin}}, ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "57:200": [
+  {
+   "from": ", 1887, 8vo ({{sc|Burke}}, ''Peerage'', s.v. 'Ashtown;' ''Army Lists''}.\n{{smaller b",
+   "to": ", 1887, 8vo ({{sc|Burke}}, ''Peerage'', s.v. 'Ashtown;' ''Army Lists'').\n{{smaller b",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "57:281": [
+  {
+   "from": "1685], 12mo ({sc|Halkett}} ",
+   "to": "1685], 12mo ({{sc|Halkett}} ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "57:406": [
+  {
+   "from": " and silver ({sc|Rymer}}, '",
+   "to": " and silver ({{sc|Rymer}}, '",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "58:22": [
+  {
+   "from": "mptory form ({sc|Réville}},",
+   "to": "mptory form ({{sc|Réville}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "58:251": [
+  {
+   "from": "s fundator’ ({sc|Camden}}, ",
+   "to": "s fundator’ ({{sc|Camden}}, ",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "58:275": [
+  {
+   "from": "n his favour {''ib.'' iv. 6",
+   "to": "n his favour (''ib.'' iv. 6",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "59:32": [
+  {
+   "from": "N''', THOMAS {''d''. 1430),",
+   "to": "N''', THOMAS (''d''. 1430),",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "59:102": [
+  {
+   "from": "bruary 1748 ({{sc|D'Argenson}}, ''Mem.''} to report pr",
+   "to": "bruary 1748 ({{sc|D'Argenson}}, ''Mem.'') to report pr",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "59:142": [
+  {
+   "from": "Albans. [See {sc|Richard}}.",
+   "to": "Albans. [See {{sc|Richard}}.",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "60:35": [
+  {
+   "from": " Dictionary' {1831, 8vo) ar",
+   "to": " Dictionary' (1831, 8vo) ar",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "60:243": [
+  {
+   "from": "-1851). [See {sc|Lord Moncr",
+   "to": "-1851). [See {{sc|Lord Moncr",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "60:317": [
+  {
+   "from": "ew no Greek ({sc|Hampson}},",
+   "to": "ew no Greek ({{sc|Hampson}},",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "61:376": [
+  {
+   "from": ", Cambridge ({sc|Wunderlich",
+   "to": ", Cambridge ({{sc|Wunderlich",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "62:163": [
+  {
+   "from": " confession ({sc|Birchingto",
+   "to": " confession ({{sc|Birchingto",
+   "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  }
+ ],
+ "63:75": [
+  {
+   "from": "rype's Works {general index",
+   "to": "rype's Works (general index",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "gia Cantiana {general index",
+   "to": "gia Cantiana (general index",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:101": [
+  {
+   "from": "len Paterson {b. 1848), eld",
+   "to": "len Paterson (b. 1848), eld",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:143": [
+  {
+   "from": "mma Dorothea {''d''. 1872),",
+   "to": "mma Dorothea (''d''. 1872),",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:151": [
+  {
+   "from": "ty of London {''Hansard'', ",
+   "to": "ty of London (''Hansard'', ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:153": [
+  {
+   "from": "ds published {''Memorials, ",
+   "to": "ds published (''Memorials, ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:157": [
+  {
+   "from": "nt of Ulster {''Cal. Fiants",
+   "to": "nt of Ulster (''Cal. Fiants",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:159": [
+  {
+   "from": "y in Ireland {''Acts P. C.'",
+   "to": "y in Ireland (''Acts P. C.'",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "e of Ulster' {''Cal. Fiants",
+   "to": "e of Ulster' (''Cal. Fiants",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "rrot's house {''Cal. State ",
+   "to": "rrot's house (''Cal. State ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:167": [
+  {
+   "from": "or a soldier {''True Tales ",
+   "to": "or a soldier (''True Tales ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:169": [
+  {
+   "from": "veral places {''Report of S",
+   "to": "veral places (''Report of S",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:170": [
+  {
+   "from": "h he evinced {London Gazett",
+   "to": "h he evinced (London Gazett",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "n despatches {''ib''. 16 Ja",
+   "to": "n despatches (''ib''. 16 Ja",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:171": [
+  {
+   "from": "of 500''l''. {''Times'', 3 ",
+   "to": "of 500''l''. (''Times'', 3 ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:186": [
+  {
+   "from": "d at Lincoln {''English Chr",
+   "to": "d at Lincoln (''English Chr",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "nd pardoned (''Chron.'', ed. Giles, p. 42}, but even Mr",
+   "to": "nd pardoned (''Chron.'', ed. Giles, p. 42), but even Mr",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:192": [
+  {
+   "from": "he low pitch {diapason norm",
+   "to": "he low pitch (diapason norm",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:231": [
+  {
+   "from": "t that place {Somerset and ",
+   "to": "t that place (Somerset and ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:273": [
+  {
+   "from": "n, 1872, 8vo {ajeu d'esprit",
+   "to": "n, 1872, 8vo (ajeu d'esprit",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:291": [
+  {
+   "from": " of English' {''English Dia",
+   "to": " of English' (''English Dia",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:300": [
+  {
+   "from": "t exhibition {facile prince",
+   "to": "t exhibition (facile prince",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:301": [
+  {
+   "from": "Steele Bowen {b. 1865), and",
+   "to": "Steele Bowen (b. 1865), and",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:366": [
+  {
+   "from": "riel Steward {d. 1792) of N",
+   "to": "riel Steward (d. 1792) of N",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:390": [
+  {
+   "from": "r. D. M. Fox {''Proc. Inst.",
+   "to": "r. D. M. Fox (''Proc. Inst.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "y Mr. F. Fox {''Proc. Inst.",
+   "to": "y Mr. F. Fox (''Proc. Inst.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": " Prevention' {''Proc. Inst.",
+   "to": " Prevention' (''Proc. Inst.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:423": [
+  {
+   "from": "his building {''ib.'' vii. ",
+   "to": "his building (''ib.'' vii. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:462": [
+  {
+   "from": "n refraction {Hist. MSS. Co",
+   "to": "n refraction (Hist. MSS. Co",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "64:483": [
+  {
+   "from": "12 June 1511 {''Cal. Letter",
+   "to": "12 June 1511 (''Cal. Letter",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "65:101": [
+  {
+   "from": "ounsellors ' {''Nicholas Pa",
+   "to": "ounsellors ' (''Nicholas Pa",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "65:140": [
+  {
+   "from": "hnical point {23 April 1857",
+   "to": "hnical point (23 April 1857",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "65:256": [
+  {
+   "from": ", 1881, 8vo (Men wort h Remembering}. 4. 'The Spe",
+   "to": ", 1881, 8vo (Men wort h Remembering). 4. 'The Spe",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "65:411": [
+  {
+   "from": "d in \n1893-5 {''Trans. Roy.",
+   "to": "d in \n1893-5 (''Trans. Roy.",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "65:412": [
+  {
+   "from": ".C.L. Oxon. (hon. causa} 1868, LL.D.,",
+   "to": ".C.L. Oxon. (hon. causa) 1868, LL.D.,",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "LL.D. Edin. (hon. causa} 1884, M.D. B",
+   "to": "LL.D. Edin. (hon. causa) 1884, M.D. B",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "66:260": [
+  {
+   "from": "ion in 1848 (''Life and Letters of Lord Sherbrooke''}.\n\nThe great ",
+   "to": "ion in 1848 (''Life and Letters of Lord Sherbrooke'').\n\nThe great ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "66:526": [
+  {
+   "from": "881 and 1882 {''Law Reports",
+   "to": "881 and 1882 (''Law Reports",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "68:29": [
+  {
+   "from": "v. Suppl. II]], and among t",
+   "to": "v. Suppl. II], and among t",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "68:37": [
+  {
+   "from": ", and Rogers {''Proc. Boy. ",
+   "to": ", and Rogers (''Proc. Boy. ",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "68:76": [
+  {
+   "from": "oration with {DNB lkpl|year",
+   "to": "oration with {{DNB lkpl|year",
+   "why": "markup slip on Wikisource: a link template opened with one brace"
+  }
+ ],
+ "68:112": [
+  {
+   "from": " on Sydenham {''St. Barthol",
+   "to": " on Sydenham (''St. Barthol",
+   "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "drew Marvell {''Athenæum'',",
+   "to": "drew Marvell (''Athenæum'',",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "68:614": [
+  {
+   "from": ". John Eyton {d. 1823), rec",
+   "to": ". John Eyton (d. 1823), rec",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "69:70": [
+  {
+   "from": "lar history' {Preface to se",
+   "to": "lar history' (Preface to se",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "69:243": [
+  {
+   "from": "v. Suppl. II]], who had see",
+   "to": "v. Suppl. II], who had see",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "69:323": [
+  {
+   "from": "omas Simmons {d. 1842), roy",
+   "to": "omas Simmons (d. 1842), roy",
+   "why": "scanning fault: a brace read for a parenthesis"
+  }
+ ],
+ "69:669": [
+  {
+   "from": "v. Suppl. II]], the Alpine ",
+   "to": "v. Suppl. II], the Alpine ",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "69:692": [
+  {
+   "from": "v. Suppl. II]], as much his",
+   "to": "v. Suppl. II], as much his",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  }
+ ],
+ "69:707": [
+  {
+   "from": " v. Suppl. I]], the new gov",
+   "to": " v. Suppl. I], the new gov",
+   "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
   }
  ]
 }
