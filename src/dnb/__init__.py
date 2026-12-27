@@ -8,6 +8,7 @@ its private ``.env``.
 from __future__ import annotations
 
 from wikikit.corpora import Corpus
+from wikikit.xrefs.cues import after, before
 
 from dnb.boundaries import article_starts
 from dnb.headings import heading_end
@@ -133,6 +134,8 @@ DNB = Corpus(
     # Who wrote what: each signature bound to its volume's LIST OF WRITERS
     # (dnb/contributors.py); the signatures render from data/signatures.json.
     bind_contributors=_bind_contributors,
+    # How it refers to its own entries.
+    reference_cues=(*before("(q.v.)"), *after("see", "see also", "cf.", "compare")),
     # Pages the book transcribes itself: the Wikisource DjVu, or an Archive
     # leaf where that file is poor (dnb/scans.py).
     page_scan=_page_scan,
