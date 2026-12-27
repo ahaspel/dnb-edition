@@ -1,40 +1,52 @@
-# dnb-edition
+# Dictionary of National Biography
 
-The *Dictionary of National Biography* — the original 63 volumes (1885-1900),
-the 1901, 1912 and 1927 supplements, and the 1904 Errata — as a faithful
-digital edition, built from its [Wikisource](https://en.wikisource.org/)
-transcription by [wikikit](https://github.com/ahaspel/wikikit).
+**Digital edition in preparation.** The project covers the original
+63 volumes (1885–1900), the supplements of 1901, 1912 and 1927, and the
+1904 *Errata*. The initial import brought together 33,824 pages across
+71 volumes from [Wikisource](https://en.wikisource.org/wiki/Dictionary_of_National_Biography).
 
-This repository is the BOOK: its profile (`src/dnb`), its data and its own
-tools.  The engine lives in wikikit, which never asks which book it is
-building.  A sister project to
-[britannica-edition](https://github.com/ahaspel/britannica-edition).
+## Who wrote each life?
 
-**Status:** the source is imported (33,824 pages, 71 volumes); building is
-next.  The plan and what has been measured are in
-[`docs/dnb_project.md`](docs/dnb_project.md).
+The initials at the foot of a biography refer to a list of writers in
+that volume. A signature such as *R. B.* has to be read against the right
+list. Some lists survive on Wikisource as tables, others as raw OCR,
+and some require a fresh reading of the scan.
 
-## Setup
+The [writer list parser](src/dnb/writers.py) recovers these local keys.
+The [contributor code](src/dnb/contributors.py) connects signatures to writers.
+See also the rules for [article boundaries](src/dnb/boundaries.py) and
+[headings](src/dnb/headings.py).
 
-wikikit is a local editable checkout beside this one:
+The [DNB profile](src/dnb/__init__.py) supplies the book’s conventions to
+[wikikit](https://github.com/ahaspel/wikikit), the shared publishing engine.
+The [project notes](docs/dnb_project.md) record the source survey, design
+decisions and measurements. When reporting an ambiguous signature, include
+the volume, article heading and printed page.
 
-    D:/work/wikikit        (or wherever — see [tool.uv.sources])
-    D:/work/dnb-edition
+## Run a first test
 
-Create `.env` (private, never committed) with the database URL:
+Use Git, [uv](https://docs.astral.sh/uv/) and Python 3.12 or later.
+Clone both repositories into the same parent directory. Skip the first
+clone if you already have `wikikit` there.
 
-    WIKIKIT_DATABASE_URL=postgresql+psycopg://USER:PASSWORD@HOST:PORT/dnb
+```sh
+git clone https://github.com/ahaspel/wikikit.git
+git clone https://github.com/ahaspel/dnb-edition.git
+cd dnb-edition
+uv sync
+uv run pytest -q tests/unit/test_profile.py
+```
 
-Then:
+Run commands from this directory so [book.env](book.env) selects the
+correct profile. The [project configuration](pyproject.toml) installs `../wikikit` in editable mode.
+The profile test runs without the imported corpus. For database operations,
+set the connection string in a private `.env` file.
 
-    uv sync
-    uv run pytest
+```dotenv
+WIKIKIT_DATABASE_URL=postgresql+psycopg://USER:PASSWORD@HOST:PORT/dnb
+```
 
 ## License
 
-The **code** in this repository is released under the [MIT License](LICENSE).
-
-The **text** is not. The Dictionary's text comes from
-[Wikisource](https://en.wikisource.org/) under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and everything
-derived from it stays under that license.
+The code is [MIT licensed](LICENSE). The Wikisource text and material derived
+from it are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
