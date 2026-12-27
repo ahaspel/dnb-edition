@@ -142,7 +142,8 @@ DNB = Corpus(
         *before("[q. v. Suppl. II]", volumes=(67, 68, 69)),
         *before("[q. v. Suppl. III]", volumes=(70,)),
         *before("[q. v. Suppl.]", volumes=(64, 65, 66, 67, 68, 69, 70)),
-        *after("see", "see also", "cf.", "compare")),
+        # "[See Maitland, Thomas]", as he is filed; its other "see"s cite books.
+        *after("[see", "(see", small_caps=True)),
     articles_are_people=True,
     # Pages the book transcribes itself: the Wikisource DjVu, or an Archive
     # leaf where that file is poor (dnb/scans.py).
