@@ -40,7 +40,7 @@ from wikikit.db.session import SessionLocal
 sys.stdout.reconfigure(encoding="utf-8")
 
 API = "https://en.wikisource.org/w/api.php"
-AGENT = "dnb-edition/0.1 (ahaspel@gmail.com)"
+AGENT = "wikikit/0.2 (DNB signatures)"
 OUT = Path("data/signatures.json")
 BATCH = 250
 # The page the expansions are rendered on: any DNB page — the templates do not

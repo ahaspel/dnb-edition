@@ -21,7 +21,7 @@ from wikikit.scan import wikisource
 SCANS = Path("data/scans")
 SOURCES = Path("data/scan_sources.json")
 ARCHIVE = "https://archive.org"
-AGENT = "dnb-edition/0.1 (ahaspel@gmail.com)"
+AGENT = "wikikit/0.2 (DNB scans)"
 
 
 def archive_leaf(volume: int, page: int) -> tuple[str, int] | None:
