@@ -135,7 +135,15 @@ DNB = Corpus(
     # (dnb/contributors.py); the signatures render from data/signatures.json.
     bind_contributors=_bind_contributors,
     # How it refers to its own entries.
-    reference_cues=(*before("(q.v.)"), *after("see", "see also", "cf.", "compare")),
+    # "William Maitland [q. v.]"; and, for a life in a supplement, "[q. v. Suppl. I]".
+    reference_cues=(
+        *before("[q. v.]"),
+        *before("[q. v. Suppl. I]", volumes=(64, 65, 66)),
+        *before("[q. v. Suppl. II]", volumes=(67, 68, 69)),
+        *before("[q. v. Suppl. III]", volumes=(70,)),
+        *before("[q. v. Suppl.]", volumes=(64, 65, 66, 67, 68, 69, 70)),
+        *after("see", "see also", "cf.", "compare")),
+    articles_are_people=True,
     # Pages the book transcribes itself: the Wikisource DjVu, or an Archive
     # leaf where that file is poor (dnb/scans.py).
     page_scan=_page_scan,
