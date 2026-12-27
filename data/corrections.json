@@ -243,13 +243,6 @@
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
   }
  ],
- "56:171": [
-  {
-   "from": "{{sc|Bale},",
-   "to": "{{sc|Bale}},",
-   "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
-  }
- ],
  "57:83": [
   {
    "from": "{{sc|Cobbett},",
