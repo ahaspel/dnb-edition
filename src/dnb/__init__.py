@@ -12,6 +12,7 @@ from wikikit.xrefs.cues import after, before
 
 from dnb.boundaries import article_starts
 from dnb.headings import heading_end
+from dnb.links import settle_link
 
 
 def _bind_contributors(session, payloads):
@@ -145,6 +146,7 @@ DNB = Corpus(
         # "[See Maitland, Thomas]", as he is filed; its other "see"s cite books.
         *after("[see", "(see", small_caps=True)),
     articles_are_people=True,
+    settle_link=settle_link,
     # Pages the book transcribes itself: the Wikisource DjVu, or an Archive
     # leaf where that file is poor (dnb/scans.py).
     page_scan=_page_scan,
@@ -164,6 +166,10 @@ DNB = Corpus(
     edition_label="1885–1927",
     monogram="DNB",
     contributor_example="Lee",
+    one_alphabet=True,
+    curly_quotes=True,
+    curly_singles=True,
+    text_face='"Greek Didot", "Latin Modern", Georgia',  # its files and face.css are in site/
     site_dir="site",
     search_index="dnb",
     # Not yet: no search key, no analytics site and no volume-scan address.

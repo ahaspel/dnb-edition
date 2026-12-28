@@ -191,7 +191,7 @@ def add_lives(entries: list[dict], payloads: dict, lives: list[dict]) -> None:
     filed = defaultdict(list)
     for d in payloads.values():
         for at in (d.get("stable_id", "")[:7], d.get("stable_id")):   # the whole of it for namesakes on one page
-            filed[f"{at} {d.get('title')}"].append(d["stable_id"])
+            filed[f"{at} {d.get('title')}".replace("’", "'")].append(d["stable_id"])
     for x in lives:
         e = by_slug.get(x["writer"])
         if e is None:

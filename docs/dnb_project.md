@@ -508,3 +508,11 @@ it.  An article's address keeps our page number and so did not change.
 their own in the DNB, and 152 are in Britannica's list of contributors, which is
 credited and linked.  Each match was judged by itself and the doubtful left out.
 The build stops if a writer or a life it names is gone.
+
+## One alphabet (2026-12-28)
+
+The supplements (vols 64-66, 67-69, 70) each begin again at A, so a life is where
+its subject's death put it.  The site browses all 33,669 as one alphabet:
+`dnb.alphabet` keeps the printed order of vols 1-63 and puts each later life where
+it disturbs that order least; `tools/alphabet.py` writes the place into the index
+as `order`, after every export.  Browsing by volume stays, second and closed.

@@ -1,0 +1,17 @@
+/* The DNB's text face, the user's choice of 2026-12-28: Latin Modern (GUST Font
+   License, beside it), which descends from the kind of Victorian "Modern" the
+   Dictionary is set in.  It is drawn smaller than Georgia, for which the engine's
+   pages are sized (size-adjust), and thinner than the printed page (the stroke).
+   It has no Greek: that is GFS Didot, as in the engine's own pages. */
+@font-face { font-family: "Latin Modern"; src: url("LatinModern-Regular.woff2") format("woff2"); size-adjust: 112%; font-display: swap; }
+@font-face { font-family: "Latin Modern"; src: url("LatinModern-Italic.woff2") format("woff2"); font-style: italic; size-adjust: 112%; font-display: swap; }
+@font-face { font-family: "Latin Modern"; src: url("LatinModern-Bold.woff2") format("woff2"); font-weight: 700; size-adjust: 112%; font-display: swap; }
+@font-face { font-family: "Latin Modern"; src: url("LatinModern-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; size-adjust: 112%; font-display: swap; }
+@font-face { font-family: "Greek Didot"; src: url("gfs-didot-regular.woff2") format("woff2"); unicode-range: U+0370-03FF, U+1F00-1FFF; font-display: swap; }
+@font-face { font-family: "Greek Didot"; src: url("gfs-didot-italic.woff2") format("woff2"); font-style: italic; unicode-range: U+0370-03FF, U+1F00-1FFF; font-display: swap; }
+@font-face { font-family: "Greek Didot"; src: url("gfs-didot-bold.woff2") format("woff2"); font-weight: 700; unicode-range: U+0370-03FF, U+1F00-1FFF; font-display: swap; }
+@font-face { font-family: "Greek Didot"; src: url("gfs-didot-bold-italic.woff2") format("woff2"); font-weight: 700; font-style: italic; unicode-range: U+0370-03FF, U+1F00-1FFF; font-display: swap; }
+body { -webkit-text-stroke: 0.018em; }
+/* what the article page sets in the system's own sans-serif */
+body .meta, body .contributors, body .controls, body .controls input, body .xref-item, body .message, body details summary
+  { font-family: "Greek Didot", "Latin Modern", Georgia, serif; }

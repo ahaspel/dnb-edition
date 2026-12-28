@@ -4145,6 +4145,11 @@
    "from": "bey, The Em/Hsh Church a",
    "to": "bey, The English Church a",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "iii. €2-6",
+   "to": "iii. 92-6",
+   "why": "misread; read from the scan"
   }
  ],
  "36:368": [
@@ -13758,6 +13763,11 @@
    "from": "f Montfort ({{sc|Shirley, ''Royal Letters'', ",
    "to": "f Montfort ({{sc|Shirley}}, ''Royal Letters'', ",
    "why": "markup slip in the transcription"
+  },
+  {
+   "from": "Saffron &€Valden",
+   "to": "Saffron Walden",
+   "why": "misread; read from the scan"
   }
  ],
  "10:274": [
@@ -23356,6 +23366,220 @@
    "from": "seijieants",
    "to": "serjeants",
    "why": "as the page prints it"
+  }
+ ],
+ "2:366": [
+  {
+   "from": "ёίδɯʎч",
+   "to": "εἴδωλα",
+   "why": "Greek word typed in lookalikes; read from the scan"
+  }
+ ],
+ "25:77": [
+  {
+   "from": "advanced этак!",
+   "to": "advanced guard",
+   "why": "misread; read from the scan"
+  }
+ ],
+ "34:239": [
+  {
+   "from": "Не then visited Spa",
+   "to": "He then visited Spa",
+   "why": "He typed in Cyrillic letters"
+  }
+ ],
+ "39:293": [
+  {
+   "from": "prove",
+   "to": "prove",
+   "why": "a control character in the word"
+  }
+ ],
+ "39:296": [
+  {
+   "from": "younger",
+   "to": "younger",
+   "why": "a control character before the word"
+  }
+ ],
+ "61:87": [
+  {
+   "from": "naturæ stœcheidea ߱E",
+   "to": "naturæ stœcheidea ′E",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": "sapientiæ, stœcheidea ߱E",
+   "to": "sapientiæ, stœcheidea ′E",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "66:179": [
+  {
+   "from": "ˑ42 bore",
+   "to": "·42 bore",
+   "why": "decimal point typed as a phonetic mark"
+  },
+  {
+   "from": "ˑ303 magazine",
+   "to": "·303 magazine",
+   "why": "decimal point typed as a phonetic mark"
+  }
+ ],
+ "70:43": [
+  {
+   "from": "'''BALFOUR''' or '''BURLEIGH'''",
+   "to": "'''BALFOUR OF BURLEIGH'''",
+   "why": "the scan prints BALFOUR of BURLEIGH"
+  }
+ ],
+ "9:169": [
+  {
+   "from": "\n��\n�",
+   "to": "",
+   "why": "stray characters after the article"
+  }
+ ],
+ "30:83": [
+  {
+   "from": "{{sc|Hope, James}}.]\n\n\n��\n�",
+   "to": "{{sc|Hope, James}}.]",
+   "why": "stray characters after the article"
+  }
+ ],
+ "14:171": [
+  {
+   "from": "corded, in lat. 12° 30߱ S. and",
+   "to": "corded, in lat. 12° 30′ S. and",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "18:93": [
+  {
+   "from": "the parallels of 18° 3߱ 15″, 24° 7߱ 11″, and 29° 30߱ 48″.’ ",
+   "to": "the parallels of 18° 3′ 15″, 24° 7′ 11″, and 29° 30′ 48″.’ ",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "20:200": [
+  {
+   "from": ", in longitude 149° 37߱′W. It ",
+   "to": ", in longitude 149° 37′ W. It ",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "20:202": [
+  {
+   "from": "the ice in lat. 70° 05߱′N., long. 98° 23߱ W. Hav",
+   "to": "the ice in lat. 70° 05′ N., long. 98° 23′ W. Hav",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": " Island in lat. 74° 43߱′28″ N., long. 91° 39߱′15″ W.",
+   "to": " Island in lat. 74° 43′28″ N., long. 91° 39′15″ W.",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": "ed here in lat. 69° 37߱ 42″ N., long. 98° 41߱ W. Sir",
+   "to": "ed here in lat. 69° 37′ 42″ N., long. 98° 41′ W. Sir",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "21:19": [
+  {
+   "from": "the Drapers, for 4,500ɭ. (''i",
+   "to": "the Drapers, for 4,500''l''. (''i",
+   "why": "the l. of pounds typed as a phonetic letter; the scan prints an italic l"
+  }
+ ],
+ "30:288": [
+  {
+   "from": "nonymous present of 25ɭ. from",
+   "to": "nonymous present of 25''l''. from",
+   "why": "the l. of pounds typed as a phonetic letter; the scan prints an italic l"
+  }
+ ],
+ "30:289": [
+  {
+   "from": "ed to upwards of 4,500ɭ.)  Ke",
+   "to": "ed to upwards of 4,500''l''.)  Ke",
+   "why": "the l. of pounds typed as a phonetic letter; the scan prints an italic l"
+  },
+  {
+   "from": "ad lent upwards of 200ɭ. in v",
+   "to": "ad lent upwards of 200''l''. in v",
+   "why": "the l. of pounds typed as a phonetic letter; the scan prints an italic l"
+  }
+ ],
+ "30:291": [
+  {
+   "from": "., taking with him 700ɭ., of ",
+   "to": "., taking with him 700''l''., of ",
+   "why": "the l. of pounds typed as a phonetic letter; the scan prints an italic l"
+  },
+  {
+   "from": "k to remit to John 200ɭ. as s",
+   "to": "k to remit to John 200''l''. as s",
+   "why": "the l. of pounds typed as a phonetic letter; the scan prints an italic l"
+  }
+ ],
+ "30:342": [
+  {
+   "from": " accomplished in 2h 43߱ 583/5″",
+   "to": " accomplished in 2h 43′ 583/5″",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "36:31": [
+  {
+   "from": "s extended from 62° 10߱ north to 33° 16߱ south.",
+   "to": "s extended from 62° 10′ north to 33° 16′ south.",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "43:399": [
+  {
+   "from": " was in latitude 81° 5߱ 30″ N.",
+   "to": " was in latitude 81° 5′ 30″ N.",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": "ay, in latitude 79° 55߱, on 2",
+   "to": "ay, in latitude 79° 55′, on 2",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": "th, in latitude 81° 31߱, the ",
+   "to": "th, in latitude 81° 31′, the ",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": "found to be but 82° 45߱, the ",
+   "to": "found to be but 82° 45′, the ",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": "s less than the 82° 45߱, whic",
+   "to": "s less than the 82° 45′, whic",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": "the latitude of 83° 20߱, over",
+   "to": "the latitude of 83° 20′, over",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  },
+  {
+   "from": "the latitude of 83° 24߱ was re",
+   "to": "the latitude of 83° 24′ was re",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "61:264": [
+  {
+   "from": "uried at sea in 36° 20߱ north latitude and 6° 42߱ west l",
+   "to": "uried at sea in 36° 20′ north latitude and 6° 42′ west l",
+   "why": "prime typed as an N'Ko letter; the scan prints ′"
   }
  ]
 }
