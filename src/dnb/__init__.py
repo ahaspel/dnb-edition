@@ -152,7 +152,8 @@ DNB = Corpus(
     # The lists of writers print two columns (dnb/scans.py).
     page_layout=_page_layout,
     # Transcription faults, corrected before anything reads the source.
-    data_files=frozenset({"corrections.json", "templates/scan_page.md", "signatures.json"}),
+    data_files=frozenset({"corrections.json", "templates/scan_page.md", "signatures.json",
+                          "hyphen_map.json"}),
     # Under this repository's root — a book of its own, so no other book's
     # outputs can share them.
     derived_dir="data/derived",

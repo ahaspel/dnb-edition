@@ -1,0 +1,151 @@
+{
+ "volume": 67,
+ "page_number": 588,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/588",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/588",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 918,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     176,
+     121,
+     1920,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     176,
+     213,
+     1017,
+     1145
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     176,
+     1145,
+     1017,
+     1605
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     176,
+     1605,
+     1018,
+     2618
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     176,
+     2618,
+     1017,
+     2788
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1009,
+     196,
+     1920,
+     1186
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1009,
+     1186,
+     1920,
+     2111
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1009,
+     2111,
+     1920,
+     2788
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|568|Edward VII}}",
+   "c1s1": "for a time in peril with the austere classes of the nation. The sensational press abounded in offensive scandal, and during the spring of 1870 the prince's presence at the theatre, and even on Derby racecourse, occasioned more or less inimical demonstrations. He faced the situation with characteristic courage and coolness. The public censure was reinforced by a wave of hostility to the principle of monarchy which, partly owing {{PT Shoulder Heading|Public criticism.}} to the republican triumph in France, was temporarily sweeping over the country. Enterprising writers sought to drive the moral home. At the end of 1870 there was published a clever parody of Tennyson's 'Idylls of the King' called 'The Coming K——,' which with much insolence purported to draw the veil from the prince's private life. The assault was pursued next year by the same authors in 'The Siliad,' and the series was",
+   "c1s2": "continued in 'The Fijiad' (1873), 'Faust and 'Phisto' (1874), 'Jon Duan' (1875), and finally in a prophetically named brochure, 'Edward VII; a play on the past and present times with a view to the future' (1876). All current politics and society came under the satirists' lash. But the burden of the indictment, phrased in various keys of scurrility, was that the prince's conduct was unfitting him for succession to the throne. The recru-",
+   "c1s3": "descence of Queen Victoria's popularity and the manifest good-nature and public spirit of the prince soon dissipated for the most part the satiric censure. Yet an undercurrent of resentment against reputed indulgences of the prince's private life never wholly disappeared.\n\nThere was never any serious ground for doubting the prince's desire to serve the public interest. On 13 July 1870 the queen's dread of public ceremonies imposed on him the important task of opening the Thames Embankment. The {{PT Shoulder Heading|The Thames Embankment, 13 July 1870.}} queen had promised to perform the ceremony, and her absence exposed her to adverse criticism. Three days later the prince illustrated his fixed resolve to conciliate democratic feeling and to encourage industrial progress by inaugurating the Workmen's International Exhibition at the Agricultural Hall. His attendance proved his native tolerance and broad-minded indifference to social prejudice. The trades-union leaders who",
+   "c1s4": "were the organisers existed on sufferance in the eye of the capitalist public, and Auberon Herbert [q. v. Suppl. II], who received the prince on behalf of the",
+   "c2s1": "promoters, was a leading advocate of republicanism. But it was the sturdy faith in the virtue of exhibitions which he had inherited from his father that chiefly brought him to the Agricultural Hall. Already on 4 April 1870 he had placed himself at the head of a movement for the organisation of annual international exhibitions at South Kensington in modest imitation of former efforts. He played an active part in preliminary arrangements, and he opened the first of the series on 1 May 1870. The experiment was not a success, but it was continued for four years. The prince was undaunted by the failure, and a few years later revived the scheme on a different plan.\n\nThe year 1871 was one of sadness in the prince's household. On 6 April his last child, a son, was born to the princess and died next day. In the autumn he went into camp with his regiment, the 10th hussars, at Bramshill, and commanded",
+   "c2s2": "the cavalry division in manœuvres in Hampshire. A private visit which he paid from the camp to his Cambridge lecturer Kingsley at Eversley illustrates his kindly memory for his early associates. Subsequently in October he stayed with the earl and countess of Londesborough at Londesborough Lodge near Scarborough. {{PT Shoulder Heading|Serious illness, Nov.-Dec. 1871.}} On returning to Sandringham early in November typhoid fever developed (19 Nov.), and a critical illness followed. Two of his companions at Londesborough Lodge, the eighth earl of Chesterfield and his own groom, Blegge, were also attacked, and both died, the earl on 1 Dec. and Blegge on 14 Dec. (cf. ''The Times'' 22 Jan. 1872). The gravest fears were entertained for the prince. His second sister, Alice, was staying at Sandringham, and she and the Princess of Wales were indefatigable in their attendance in the sick chamber. On 29 Nov.",
+   "c2s3": "Queen Victoria arrived for a few days, and a serious relapse on 6 Dec. brought her back on an eleven days' visit (8–19 Dec.). Sunday 10 Dec. was appointed as a day of intercession in the churches with a special form of prayer. Four days later, on the tenth anniversary of the prince consort's death, there were signs of recovery which proved true. The date was long thankfully remembered. Princess Alexandra presented to Sandringham church a brass eagle lectern inscribed 'A thanksgiving for His mercy, 14 Dec. 1871.'\n\nBy Christmas the danger was past, and rejoicing succeeded to sorrow. There was an elaborate national thanksgiving"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6537,
+    "output_tokens": 1733,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|568|Edward VII}}</noinclude>for a time in peril with the austere classes of the nation. The sensational press abounded in offensive scandal, and during the spring of 1870 the prince's presence at the theatre, and even on Derby racecourse, occasioned more or less inimical demonstrations. He faced the situation with characteristic courage and coolness. The public censure was reinforced by a wave of hostility to the principle of monarchy which, partly owing {{PT Shoulder Heading|Public criticism.}} to the republican triumph in France, was temporarily sweeping over the country. Enterprising writers sought to drive the moral home. At the end of 1870 there was published a clever parody of Tennyson's 'Idylls of the King' called 'The Coming K——,' which with much insolence purported to draw the veil from the prince's private life. The assault was pursued next year by the same authors in 'The Siliad,' and the series was continued in 'The Fijiad' (1873), 'Faust and 'Phisto' (1874), 'Jon Duan' (1875), and finally in a prophetically named brochure, 'Edward VII; a play on the past and present times with a view to the future' (1876). All current politics and society came under the satirists' lash. But the burden of the indictment, phrased in various keys of scurrility, was that the prince's conduct was unfitting him for succession to the throne. The recrudescence of Queen Victoria's popularity and the manifest good-nature and public spirit of the prince soon dissipated for the most part the satiric censure. Yet an undercurrent of resentment against reputed indulgences of the prince's private life never wholly disappeared.\n\nThere was never any serious ground for doubting the prince's desire to serve the public interest. On 13 July 1870 the queen's dread of public ceremonies imposed on him the important task of opening the Thames Embankment. The {{PT Shoulder Heading|The Thames Embankment, 13 July 1870.}} queen had promised to perform the ceremony, and her absence exposed her to adverse criticism. Three days later the prince illustrated his fixed resolve to conciliate democratic feeling and to encourage industrial progress by inaugurating the Workmen's International Exhibition at the Agricultural Hall. His attendance proved his native tolerance and broad-minded indifference to social prejudice. The trades-union leaders who were the organisers existed on sufferance in the eye of the capitalist public, and Auberon Herbert [q. v. Suppl. II], who received the prince on behalf of the promoters, was a leading advocate of republicanism. But it was the sturdy faith in the virtue of exhibitions which he had inherited from his father that chiefly brought him to the Agricultural Hall. Already on 4 April 1870 he had placed himself at the head of a movement for the organisation of annual international exhibitions at South Kensington in modest imitation of former efforts. He played an active part in preliminary arrangements, and he opened the first of the series on 1 May 1870. The experiment was not a success, but it was continued for four years. The prince was undaunted by the failure, and a few years later revived the scheme on a different plan.\n\nThe year 1871 was one of sadness in the prince's household. On 6 April his last child, a son, was born to the princess and died next day. In the autumn he went into camp with his regiment, the 10th hussars, at Bramshill, and commanded the cavalry division in manœuvres in Hampshire. A private visit which he paid from the camp to his Cambridge lecturer Kingsley at Eversley illustrates his kindly memory for his early associates. Subsequently in October he stayed with the earl and countess of Londesborough at Londesborough Lodge near Scarborough. {{PT Shoulder Heading|Serious illness, Nov.-Dec. 1871.}} On returning to Sandringham early in November typhoid fever developed (19 Nov.), and a critical illness followed. Two of his companions at Londesborough Lodge, the eighth earl of Chesterfield and his own groom, Blegge, were also attacked, and both died, the earl on 1 Dec. and Blegge on 14 Dec. (cf. ''The Times'' 22 Jan. 1872). The gravest fears were entertained for the prince. His second sister, Alice, was staying at Sandringham, and she and the Princess of Wales were indefatigable in their attendance in the sick chamber. On 29 Nov. Queen Victoria arrived for a few days, and a serious relapse on 6 Dec. brought her back on an eleven days' visit (8–19 Dec.). Sunday 10 Dec. was appointed as a day of intercession in the churches with a special form of prayer. Four days later, on the tenth anniversary of the prince consort's death, there were signs of recovery which proved true. The date was long thankfully remembered. Princess Alexandra presented to Sandringham church a brass eagle lectern inscribed 'A thanksgiving for His mercy, 14 Dec. 1871.'\n\nBy Christmas the danger was past, and rejoicing succeeded to sorrow. There was an elaborate national thanksgiving<noinclude><references/></noinclude>"
+}

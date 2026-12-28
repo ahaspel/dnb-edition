@@ -1,0 +1,156 @@
+{
+ "volume": 67,
+ "page_number": 591,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/591",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/591",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 925,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     1788,
+     182
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     182,
+     937,
+     1133
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1133,
+     940,
+     1773
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1773,
+     947,
+     2866
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     928,
+     180,
+     1788,
+     1218
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     929,
+     1218,
+     1788,
+     1599
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     931,
+     1599,
+     1788,
+     2451
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     936,
+     2451,
+     1788,
+     2866
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|571|Edward VII}}",
+   "c1s1": "of her official representative. That position was already held by the viceroy, and his temporary suspension was deemed impolitic. Consequently the prince went nominally as the guest of the viceroy. The {{PT Shoulder Heading|The prince's precedence in India.}} distinction was a fine one, and made little practical difference to the character of his reception. But the precedence of the viceroy was left in form unquestioned, and the queen's exclusive title to supremacy was freed of any apparent risk of qualification for the time being. The prince's suite was large. It included the chief officers of his household, Lord Suffield, Colonel (Sir) Arthur Ellis, and Mr. Francis (now Lord) Knollys, who had become private secretary on Herbert Fisher's retirement in 1870, and held that office till his master's death. Other members of the company were Sir Bartle Frere and General (Sir) Dighton Probyn, both of whom had seen much service in",
+   "c1s2": "India; Frere took with him Albert Grey (now Earl Grey) as his private secretary. Colonel (later General) Owen Williams and Lieutenant (now Admiral) Lord Charles Beresford acted as aides-de-camp; Canon Duckworth went as chaplain; (Sir) Joseph Fayrer as physician; (Sir) W. H. Russell as honorary private secretary (to write an account of the tour), and Sydney P. Hall as artist to sketch the chief incidents. Lord Alfred Paget, clerk marshal to Queen Victoria, was commissioned to go as her representative. Private friends invited by the Prince of Wales to be his guests were the duke of Sutherland, the earl of",
+   "c1s3": "Aylesford, and Lord Carrington. The tour was so planned as to combine a political demonstration of amity on the part of the English crown with opportunity of sport and recreation for the prince. In both regards the result was thoroughly successful. The prince showed keenness and courage as a big game sportsman, bearing easily and cheerfully the fatigue, while he performed all the ceremonial functions with unvarying bonhomie.\n\nThe prince started from London on 11 Oct. 1875, and embarked at Brindisi on H.M.S. Serapis, an Indian troopship, which had been converted into a royal convoy. He stayed at Athens with King George of Greece, visited the khedive and Cairo, and after passing through the Suez Canal landed for a few hours at Aden. He {{PT Shoulder Heading|At Bombay. 8 Nov. 1875.}} arrived off Bombay on 8 Nov., was received by the viceroy, Lord Northbrook, and was welcomed by the reigning princes. At Bombay he",
+   "c2s1": "stayed with the governor, Sir Philip Wodehouse, at Government House, where his birthday was celebrated next day. Having laid the foundation stone of the Elphinstone dock on 11 Nov. he picnicked at the caves of Elephanta (12 Nov.), and left on the 18th on a visit to the Gaekwar of Baroda. The Gaekwar provided him with his first opportunity of big game hunting. By his own special wish he came back to Bombay before the end of the month in order to proceed to Ceylon, where he engaged in some venturesome elephant shooting. Returning to the mainland, he reached Madras on 13 Dec., laid the first stone of a new harbour, and attended many festivities. Sailing for Calcutta on 18 Dec., he arrived on the 23rd. There the viceroy became his host, and he spent Christmas at the viceroy's suburban residence at Barakpore. On New Year's Day 1876 he held a chapter {{PT Shoulder Heading|At Calcutta, 1 Jan. 1876.}} of the order of the Star of India, and unveiled a statue",
+   "c2s2": "of Lord Mayo, the viceroy who had been assassinated in 1872. After receiving the honorary degree of D.C.L. from Calcutta University, he proceeded to North India, where he inspected scenes of the mutiny, and laid at Lucknow the first stone of a memorial to Sir Henry Lawrence and to those who fell in the defence of the city. On 11 Jan. he entered Delhi in formal",
+   "c2s3": "procession. Passing thence to Lahore, he later in the month went into camp in Cashmere as the guest of the Maharajah of the state. At Agra on 25 Jan. he visited the Taj Mahal. February was mainly devoted to big game shooting, chiefly tigers, at Moradabad and in Nepal. A visit to Allahabad early in March and to Jabalpur as a guest of the Maharajah preceded his embarkation at Bombay on the Serapis (13 March). Smallpox was raging in the town and his departure was hurried. In a farewell letter to the viceroy he bore testimony to the satisfaction with which he had realised a long cherished hope of seeing India and its historic monuments, and of becoming more intimately acquainted with the queen's Indian subjects.\n\nOn the return journey he showed many tactful attentions. At Suez he received",
+   "c2s4": "Lord Lytton, who was on his way out to succeed Lord Northbrook as viceroy. At Cairo he was again the guest of the khedive at the Ghezireh Palace. After leaving Alexandria he paused at two English possessions—Malta, where he met his brother, the duke of Connaught, and at Gibraltar. Subsequently he landed at Cadiz for the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6989,
+    "output_tokens": 1829,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "replaces": "marked proofread on Wikisource but full of scanning faults (Baifour, niovin, repea tedexpeditions); the rest of the Edward VII life is our reading",
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|571|Edward VII}}</noinclude>of her official representative. That position was already held by the viceroy, and his temporary suspension was deemed impolitic. Consequently the prince went nominally as the guest of the viceroy. The {{PT Shoulder Heading|The prince's precedence in India.}} distinction was a fine one, and made little practical difference to the character of his reception. But the precedence of the viceroy was left in form unquestioned, and the queen's exclusive title to supremacy was freed of any apparent risk of qualification for the time being. The prince's suite was large. It included the chief officers of his household, Lord Suffield, Colonel (Sir) Arthur Ellis, and Mr. Francis (now Lord) Knollys, who had become private secretary on Herbert Fisher's retirement in 1870, and held that office till his master's death. Other members of the company were Sir Bartle Frere and General (Sir) Dighton Probyn, both of whom had seen much service in India; Frere took with him Albert Grey (now Earl Grey) as his private secretary. Colonel (later General) Owen Williams and Lieutenant (now Admiral) Lord Charles Beresford acted as aides-de-camp; Canon Duckworth went as chaplain; (Sir) Joseph Fayrer as physician; (Sir) W. H. Russell as honorary private secretary (to write an account of the tour), and Sydney P. Hall as artist to sketch the chief incidents. Lord Alfred Paget, clerk marshal to Queen Victoria, was commissioned to go as her representative. Private friends invited by the Prince of Wales to be his guests were the duke of Sutherland, the earl of Aylesford, and Lord Carrington. The tour was so planned as to combine a political demonstration of amity on the part of the English crown with opportunity of sport and recreation for the prince. In both regards the result was thoroughly successful. The prince showed keenness and courage as a big game sportsman, bearing easily and cheerfully the fatigue, while he performed all the ceremonial functions with unvarying bonhomie.\n\nThe prince started from London on 11 Oct. 1875, and embarked at Brindisi on H.M.S. Serapis, an Indian troopship, which had been converted into a royal convoy. He stayed at Athens with King George of Greece, visited the khedive and Cairo, and after passing through the Suez Canal landed for a few hours at Aden. He {{PT Shoulder Heading|At Bombay. 8 Nov. 1875.}} arrived off Bombay on 8 Nov., was received by the viceroy, Lord Northbrook, and was welcomed by the reigning princes. At Bombay he stayed with the governor, Sir Philip Wodehouse, at Government House, where his birthday was celebrated next day. Having laid the foundation stone of the Elphinstone dock on 11 Nov. he picnicked at the caves of Elephanta (12 Nov.), and left on the 18th on a visit to the Gaekwar of Baroda. The Gaekwar provided him with his first opportunity of big game hunting. By his own special wish he came back to Bombay before the end of the month in order to proceed to Ceylon, where he engaged in some venturesome elephant shooting. Returning to the mainland, he reached Madras on 13 Dec., laid the first stone of a new harbour, and attended many festivities. Sailing for Calcutta on 18 Dec., he arrived on the 23rd. There the viceroy became his host, and he spent Christmas at the viceroy's suburban residence at Barakpore. On New Year's Day 1876 he held a chapter {{PT Shoulder Heading|At Calcutta, 1 Jan. 1876.}} of the order of the Star of India, and unveiled a statue of Lord Mayo, the viceroy who had been assassinated in 1872. After receiving the honorary degree of D.C.L. from Calcutta University, he proceeded to North India, where he inspected scenes of the mutiny, and laid at Lucknow the first stone of a memorial to Sir Henry Lawrence and to those who fell in the defence of the city. On 11 Jan. he entered Delhi in formal procession. Passing thence to Lahore, he later in the month went into camp in Cashmere as the guest of the Maharajah of the state. At Agra on 25 Jan. he visited the Taj Mahal. February was mainly devoted to big game shooting, chiefly tigers, at Moradabad and in Nepal. A visit to Allahabad early in March and to Jabalpur as a guest of the Maharajah preceded his embarkation at Bombay on the Serapis (13 March). Smallpox was raging in the town and his departure was hurried. In a farewell letter to the viceroy he bore testimony to the satisfaction with which he had realised a long cherished hope of seeing India and its historic monuments, and of becoming more intimately acquainted with the queen's Indian subjects.\n\nOn the return journey he showed many tactful attentions. At Suez he received Lord Lytton, who was on his way out to succeed Lord Northbrook as viceroy. At Cairo he was again the guest of the khedive at the Ghezireh Palace. After leaving Alexandria he paused at two English possessions—Malta, where he met his brother, the duke of Connaught, and at Gibraltar. Subsequently he landed at Cadiz for the<noinclude><references/></noinclude>"
+}

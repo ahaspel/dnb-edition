@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 589,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/589",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/589",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 914,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     105,
+     1765,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     184,
+     930,
+     1218
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1218,
+     932,
+     1939
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1939,
+     937,
+     2866
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     917,
+     184,
+     1765,
+     1176
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     922,
+     1176,
+     1765,
+     2191
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     924,
+     2191,
+     1765,
+     2866
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|569|Edward VII}}",
+   "c1s1": "at St. Paul's Cathedral on 27 Feb. 1872, when the prince accompanied the queen and the princess in public procession. The queen privately demurred to 'this public show' on the ground of 'the dreadful fatigue' for the prince, and of the incongruity of making religion 'a vehicle' for a display of popular feeling. But the whole nation had shared the anxiety of the royal family, and claimed a share in their elation.\n\nA visit to the Riviera completed the prince's convalescence. He left on a yachting expedition to Nice on 11 March, and afterwards voyaged down the coast to Italy. Before coming home he repeated an early experience which always {{PT Shoulder Heading|A third visit to Pope Pius.}} interested him. In full state he paid a third visit to Pope Pius IX. He was home again on 1 June ready for his public work. In the interests of health he made his headquarters at Chiswick House, which the duke of Devonshire lent him. There he",
+   "c1s2": "gave garden parties, which surprised many by the number and range of invited guests. His chief public engagement in London was a rare visit to the East End in behalf of the queen. On 24 June he opened the Bethnal Green Museum, to which Sir Richard Wallace [q. v.] had lent a portion of his great collection. The prince's appearance at Ascot in the same month was the occasion of a highly popular greeting.\n\n{{c|IV}}\n\nThe prince's illness evoked a new enthusiasm for the monarchy. The duke of Cambridge voiced the general sentiment, when he wrote to his mother that it had",
+   "c1s3": "'routed' the recent republican agitation. 'The republicans say their chances are up—thank God for this! Heaven has sent this dispensation to save us' ({{sc|Sheppard's}} ''Duke of Cambridge'', i. 310). Yet the mighty outbreak of popular sympathy, though it discredited and discouraged criticism of the prince, had not wholly silenced it, nor was the anti-monarchical agitation altogether extinguished. On 19 March 1872 Sir Charles Dilke [q. v. {{PT Shoulder Heading|Gladstone and the prince's position, 1872.}} Suppl. II], then a rising liberal politician, who had lately preached through the country republican doctrine, moved in the House of Commons for a full inquiry into Queen Victoria's expenditure, and the motion was seconded by Auberon Herbert, who shared Dilke's republican views. Gladstone, the prime minister,",
+   "c2s1": "who strenuously resisted the motion, impressively confessed his firm faith in the monarchy, amid the applause of the whole house. But at the same time Gladstone in private admitted the moment to be opportune to improve the prince's public position. With the prince Gladstone's relations were uninterruptedly happy. He often spoke with him on politics, thought well of his intelligence and pleasant manners, and treated him with punctilious courtesy. On 25 Jan. 1870 Gladstone spent an hour explaining to the prince the Irish land bill, and was gratified by the prince's patience. The prince was no party politician, and he cherished no rigid political principles. His interest lay in men rather than in measures, and his native tact enabled him to maintain the best personal terms with statesmen whose policy he viewed with indifference or disapproval. Gladstone's considerate treatment of him conciliated his self-",
+   "c2s2": "esteem without affecting materially his political opinions. The personal tie between the political leader and the heir-apparent was involuntarily strengthened, too, by the comprehensive differences which separated Queen Victoria from the liberal statesman.\n\nIn the summer of 1872, to Queen Victoria's barely concealed chagrin, Gladstone invited her attention to the delicate {{PT Shoulder Heading|The Queen and the prince's official employment.}} question of the prince's official status. The welfare of the prince and the strength and dignity of the crown required, Gladstone urged, that he should be regularly employed. At great length and with pertinacity Gladstone pressed his views in writing on the sovereign. He offered various suggestions. The prince might be associated with the rule of India and join the Indian council. With somewhat greater emphasis Ireland was recommended as a fit field for the prince's energies. Some of the duties of the lord-lieutenant",
+   "c2s3": "might be delegated to him, and a royal residence might be purchased for his occupation for several weeks each year. The Irish secretary, Lord Hartington, the prince's intimate friend, favoured the proposed Irish palace. But the queen was unconvinced. She doubted whether the duties of the Indian council were onerous enough to keep the prince employed. In Ireland the prince's intimacy with the family of the duke of Abercorn imbued him with Orangeism. She evasively allowed that increased occupation would be advantageous to the prince, and she gave vague"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6708,
+    "output_tokens": 1803,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|569|Edward VII}}</noinclude>at St. Paul's Cathedral on 27 Feb. 1872, when the prince accompanied the queen and the princess in public procession. The queen privately demurred to 'this public show' on the ground of 'the dreadful fatigue' for the prince, and of the incongruity of making religion 'a vehicle' for a display of popular feeling. But the whole nation had shared the anxiety of the royal family, and claimed a share in their elation.\n\nA visit to the Riviera completed the prince's convalescence. He left on a yachting expedition to Nice on 11 March, and afterwards voyaged down the coast to Italy. Before coming home he repeated an early experience which always {{PT Shoulder Heading|A third visit to Pope Pius.}} interested him. In full state he paid a third visit to Pope Pius IX. He was home again on 1 June ready for his public work. In the interests of health he made his headquarters at Chiswick House, which the duke of Devonshire lent him. There he gave garden parties, which surprised many by the number and range of invited guests. His chief public engagement in London was a rare visit to the East End in behalf of the queen. On 24 June he opened the Bethnal Green Museum, to which Sir Richard Wallace [q. v.] had lent a portion of his great collection. The prince's appearance at Ascot in the same month was the occasion of a highly popular greeting.\n\n{{c|IV}}\n\nThe prince's illness evoked a new enthusiasm for the monarchy. The duke of Cambridge voiced the general sentiment, when he wrote to his mother that it had 'routed' the recent republican agitation. 'The republicans say their chances are up—thank God for this! Heaven has sent this dispensation to save us' ({{sc|Sheppard's}} ''Duke of Cambridge'', i. 310). Yet the mighty outbreak of popular sympathy, though it discredited and discouraged criticism of the prince, had not wholly silenced it, nor was the anti-monarchical agitation altogether extinguished. On 19 March 1872 Sir Charles Dilke [q. v. {{PT Shoulder Heading|Gladstone and the prince's position, 1872.}} Suppl. II], then a rising liberal politician, who had lately preached through the country republican doctrine, moved in the House of Commons for a full inquiry into Queen Victoria's expenditure, and the motion was seconded by Auberon Herbert, who shared Dilke's republican views. Gladstone, the prime minister, who strenuously resisted the motion, impressively confessed his firm faith in the monarchy, amid the applause of the whole house. But at the same time Gladstone in private admitted the moment to be opportune to improve the prince's public position. With the prince Gladstone's relations were uninterruptedly happy. He often spoke with him on politics, thought well of his intelligence and pleasant manners, and treated him with punctilious courtesy. On 25 Jan. 1870 Gladstone spent an hour explaining to the prince the Irish land bill, and was gratified by the prince's patience. The prince was no party politician, and he cherished no rigid political principles. His interest lay in men rather than in measures, and his native tact enabled him to maintain the best personal terms with statesmen whose policy he viewed with indifference or disapproval. Gladstone's considerate treatment of him conciliated his selfesteem without affecting materially his political opinions. The personal tie between the political leader and the heir-apparent was involuntarily strengthened, too, by the comprehensive differences which separated Queen Victoria from the liberal statesman.\n\nIn the summer of 1872, to Queen Victoria's barely concealed chagrin, Gladstone invited her attention to the delicate {{PT Shoulder Heading|The Queen and the prince's official employment.}} question of the prince's official status. The welfare of the prince and the strength and dignity of the crown required, Gladstone urged, that he should be regularly employed. At great length and with pertinacity Gladstone pressed his views in writing on the sovereign. He offered various suggestions. The prince might be associated with the rule of India and join the Indian council. With somewhat greater emphasis Ireland was recommended as a fit field for the prince's energies. Some of the duties of the lord-lieutenant might be delegated to him, and a royal residence might be purchased for his occupation for several weeks each year. The Irish secretary, Lord Hartington, the prince's intimate friend, favoured the proposed Irish palace. But the queen was unconvinced. She doubted whether the duties of the Indian council were onerous enough to keep the prince employed. In Ireland the prince's intimacy with the family of the duke of Abercorn imbued him with Orangeism. She evasively allowed that increased occupation would be advantageous to the prince, and she gave vague<noinclude><references/></noinclude>"
+}

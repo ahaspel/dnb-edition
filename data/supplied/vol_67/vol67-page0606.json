@@ -1,0 +1,142 @@
+{
+ "volume": 67,
+ "page_number": 606,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/606",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/606",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 959,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     5,
+     1,
+     1915,
+     179
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     178,
+     984,
+     458
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     458,
+     990,
+     1295
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     1295,
+     994,
+     1715
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     1715,
+     1002,
+     2771
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     976,
+     179,
+     1915,
+     964
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     980,
+     964,
+     1915,
+     2059
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     989,
+     2059,
+     1915,
+     2771
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|586|Edward VII}}",
+   "c1s1": "conspicuously relieved the pecuniary strain on the chief London hospitals.\n\n{{c|VIII}}\n\nThree years and a half were to pass between the celebration of Queen Victoria's",
+   "c1s2": "sixty years of rule and the end of her prolonged reign. French caricaturists insolently depicted the extreme senility which would distinguish the prince when his time for kingship would arrive. But the prince as yet showed no loss of activity and no narrowing of interest. As soon as the diamond jubilee festivities ended the prince and princess proved their liking for modern music by attending the Wagner festival at Baireuth (Aug. 1897). Thence the prince went on his customary holiday to Homburg, and on his way home visited his {{PT Shoulder Heading|Difficulties with the German emperor.}} sister the Empress Frederick at Cronberg. One of those recurring seasons of coolness was dividing his nephew the German emperor and himself. Private and public events alike contributed to the disagreement. There was a renewal of differences",
+   "c1s3": "between the emperor and his mother, and the emperor had imprudently expressed by telegram his sympathy with President Kruger of the Transvaal Republic, who was resisting the demands of the British government in South Africa. The emperor disclaimed any intention of wounding English susceptibilities. He deemed himself misunderstood. The prince, however, for the time absented himself from Berlin",
+   "c1s4": "on his foreign travels, and did not recommend himself to German public favour by an emphatic declaration of unalterable personal devotion to France, at the moment that a period of estrangement menaced that country and England. In the spring of 1898, when the two governments were about to engage in a sharp diplomatic duel over their relations in north Africa, the prince laid the foundation stone of a new jetty at Cannes and pleaded in public the cause of peace.\n\nVaried anxieties and annoyances were accumulating. The ambiguity of his position at home was brought home to him in April, when he was requested to preside, for the first and only time in his career of heir-apparent, over the privy council. Since 1880, when Queen Victoria had made it her practice to spend the spring in the {{PT Shoulder Heading|The prince and the privy council.}} Riviera, a commission had been privately drafted empowering the prince and some of the ministers to act, in cases of extreme urgency, on her behalf in her absence from the council.",
+   "c2s1": "Hitherto the commission had lain dormant, and the prince merely learnt by accident that such a commission existed and that his name was included in it. The concealment caused him annoyance. Now in April 1898, on the outbreak of the Spanish-American war, it was necessary to issue a proclamation of neutrality, and he was called upon to fill the queen's place in the transaction.\n\nIn the summer an accidental fall while staying at Waddesdon with his friend Baron Ferdinand de Rothschild caused a fracture of his kneecap (18 July 1898), and disabled him for two months. The death on 6 Feb. 1899 of his next brother, Alfred, now become duke of Saxe-Coburg, was a serious grief. His relations with the duke had been close from boyhood,",
+   "c2s2": "and the wrench with the past was severe. At the end of the year the gloom was lightened by the arrival, after a four years' absence, of the German emperor on a friendly visit to Queen Victoria and the prince. The episode was an eloquent proof that there was no enduring enmity between the emperor and either his uncle or his uncle's country, whatever were the passing ebullitions of irritation. The {{PT Shoulder Heading|The German emperor's visit, Nov. 1899.}} emperor arrived just after the outbreak of the South African war, in the course of which the prince was to learn that even in France there were limits to the effective exercise of his personal charm.\n\nDuring 1899 and 1900 misrepresentations of England's aim in the war excited throughout Europe popular rancour which involved the prince, equally with his mother and the English ministers, in scurrilous attack. The war was denounced as a gross oppression on England's part of a weak and innocent people. The emperor's presence in England when the storm was breaking was a welcome disclaimer of approval of the abusive cam-",
+   "c2s3": "paign. But in the spring of 1900 the prince suffered practical experience of the danger which lurked in the continental outcry. On his way to Denmark, while he and the princess were seated in their train at the Gare du Nord, Brussels, a youth, Sipido, aged fifteen, fired two shots at them (4 April). {{PT Shoulder Heading|Attempt on the prince's life, 4 April 1900.}} They were unhurt, and the prince showed the utmost coolness. The act was an outcome of the attacks on England which were prompted by the Boer war. It was the only occasion on which any nefarious attempt was made on the prince's life. The sequel was not reassuring to British feeling. Sipido and three alleged accomplices were put on their trial at Brussels"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7256,
+    "output_tokens": 1650,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|586|Edward VII}}</noinclude>conspicuously relieved the pecuniary strain on the chief London hospitals.\n\n{{c|VIII}}\n\nThree years and a half were to pass between the celebration of Queen Victoria's sixty years of rule and the end of her prolonged reign. French caricaturists insolently depicted the extreme senility which would distinguish the prince when his time for kingship would arrive. But the prince as yet showed no loss of activity and no narrowing of interest. As soon as the diamond jubilee festivities ended the prince and princess proved their liking for modern music by attending the Wagner festival at Baireuth (Aug. 1897). Thence the prince went on his customary holiday to Homburg, and on his way home visited his {{PT Shoulder Heading|Difficulties with the German emperor.}} sister the Empress Frederick at Cronberg. One of those recurring seasons of coolness was dividing his nephew the German emperor and himself. Private and public events alike contributed to the disagreement. There was a renewal of differences between the emperor and his mother, and the emperor had imprudently expressed by telegram his sympathy with President Kruger of the Transvaal Republic, who was resisting the demands of the British government in South Africa. The emperor disclaimed any intention of wounding English susceptibilities. He deemed himself misunderstood. The prince, however, for the time absented himself from Berlin on his foreign travels, and did not recommend himself to German public favour by an emphatic declaration of unalterable personal devotion to France, at the moment that a period of estrangement menaced that country and England. In the spring of 1898, when the two governments were about to engage in a sharp diplomatic duel over their relations in north Africa, the prince laid the foundation stone of a new jetty at Cannes and pleaded in public the cause of peace.\n\nVaried anxieties and annoyances were accumulating. The ambiguity of his position at home was brought home to him in April, when he was requested to preside, for the first and only time in his career of heir-apparent, over the privy council. Since 1880, when Queen Victoria had made it her practice to spend the spring in the {{PT Shoulder Heading|The prince and the privy council.}} Riviera, a commission had been privately drafted empowering the prince and some of the ministers to act, in cases of extreme urgency, on her behalf in her absence from the council. Hitherto the commission had lain dormant, and the prince merely learnt by accident that such a commission existed and that his name was included in it. The concealment caused him annoyance. Now in April 1898, on the outbreak of the Spanish-American war, it was necessary to issue a proclamation of neutrality, and he was called upon to fill the queen's place in the transaction.\n\nIn the summer an accidental fall while staying at Waddesdon with his friend Baron Ferdinand de Rothschild caused a fracture of his kneecap (18 July 1898), and disabled him for two months. The death on 6 Feb. 1899 of his next brother, Alfred, now become duke of Saxe-Coburg, was a serious grief. His relations with the duke had been close from boyhood, and the wrench with the past was severe. At the end of the year the gloom was lightened by the arrival, after a four years' absence, of the German emperor on a friendly visit to Queen Victoria and the prince. The episode was an eloquent proof that there was no enduring enmity between the emperor and either his uncle or his uncle's country, whatever were the passing ebullitions of irritation. The {{PT Shoulder Heading|The German emperor's visit, Nov. 1899.}} emperor arrived just after the outbreak of the South African war, in the course of which the prince was to learn that even in France there were limits to the effective exercise of his personal charm.\n\nDuring 1899 and 1900 misrepresentations of England's aim in the war excited throughout Europe popular rancour which involved the prince, equally with his mother and the English ministers, in scurrilous attack. The war was denounced as a gross oppression on England's part of a weak and innocent people. The emperor's presence in England when the storm was breaking was a welcome disclaimer of approval of the abusive campaign. But in the spring of 1900 the prince suffered practical experience of the danger which lurked in the continental outcry. On his way to Denmark, while he and the princess were seated in their train at the Gare du Nord, Brussels, a youth, Sipido, aged fifteen, fired two shots at them (4 April). {{PT Shoulder Heading|Attempt on the prince's life, 4 April 1900.}} They were unhurt, and the prince showed the utmost coolness. The act was an outcome of the attacks on England which were prompted by the Boer war. It was the only occasion on which any nefarious attempt was made on the prince's life. The sequel was not reassuring to British feeling. Sipido and three alleged accomplices were put on their trial at Brussels<noinclude><references/></noinclude>"
+}

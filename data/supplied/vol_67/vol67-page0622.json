@@ -1,0 +1,163 @@
+{
+ "volume": 67,
+ "page_number": 622,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/622",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/622",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1722,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     187,
+     23,
+     1920,
+     215
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     187,
+     215,
+     1043,
+     912
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     187,
+     912,
+     1036,
+     1534
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     187,
+     1534,
+     1030,
+     2506
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     187,
+     2506,
+     1021,
+     2943
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1026,
+     207,
+     1920,
+     1207
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1022,
+     1207,
+     1920,
+     1541
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1013,
+     1541,
+     1920,
+     2425
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1012,
+     2425,
+     1920,
+     2943
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|602|Edward VII}}",
+   "c1s1": "royal enthusiasm. Mr. Lloyd George's speeches in the country often seemed to the king reckless and irresponsible. Mr. Churchill's father, Lord Randolph, had long been a close friend. Knowing the son from his cradle, the king found it difficult to reconcile himself to the fact that he was a grown man fitted for high office. With his new prime minister he was at once in easy intercourse, frankly and briefly expressing to him his views on current business, and suggesting or criticising appointments. While he abstained from examining closely legislative details, and while he continued to regard his ministers' actions as matters for their own discretion,",
+   "c1s2": "he found little in the ministerial proposals to command his personal approval. Especially did Mr. Lloyd George's budget of 1909, which imposed new burdens {{PT Shoulder Heading|Attitude to the budget of 1909.}} on landed and other property, cause him searchings of heart. But his tact did not permit him to forgo social courtesies to ministers whose policy seemed to him dangerous. In society he often gave those of them whose political conduct he least approved the fullest benefit of his charm of manner.\n\nXIII",
+   "c1s3": "¶\nDomestic politics in the last part of his reign brought the king face to face with a {{PT Shoulder Heading|Conflict with the House of Lords.}} constitutional problem for which he had an involuntary distaste. All disturbance of the existing constitution was repugnant to him. In view of the active hostility of the upper chamber to liberal legislation, the liberal government was long committed to a revision of the powers of the House of Lords. The king demurred to any alteration in the status or composition of the upper house, which in his view, as in that of his mother, was a bulwark of the hereditary principle of monarchy. A proposal on the part of conservative peers to meet the outcry against the House of Lords by converting it partly or wholly into an elective body conflicted as directly with the king's predilection as the scheme for restricting its veto. The king deprecated the raising of the question in any form.",
+   "c1s4": "¶\nIn the autumn of 1909 a very practical turn was given to the controversy by the lords' threats to carry their antagonism to the year's budget to the length of rejecting it. Despite his dislike of the budget, the king believed the lords were herein meditating a tactical error. He resolved for",
+   "c2s1": "the first time to exert his personal influence to prevent what he judged to be a political disaster. He hoped to exert the reconciling {{PT Shoulder Heading|The king's desire for a peaceful solution.}} power which his mother employed in 1870 and again in 1884, when the two houses of parliament were in collision: in the first year over the Irish church disestablishment bill, in the second year over the extension of the franchise. The circumstances differed. In neither of the earlier crises was the commons' control of finance in question. Nor was the king's habit of mind as well fitted as his mother's for the persuasive patience essential to success in a difficult arbitration. The conservative peers felt that the king was in no position, whatever happened, to give their house protection from attack, and that he was prone by temperament to unquestioning assent to ministerial advice, which was the path of least resistance. Early in October 1909 he invited to Balmoral Lord Cawdor, one of",
+   "c2s2": "the most strenuous champions of the uncompromising policy of the peers. The interview produced no result. A like fate attended the king's conversation, on his arrival at Buckingham Palace later in the month (12 Oct.), with the leaders of the conservative opposition in the two houses, Lord Lansdowne and Mr. Balfour. Al-",
+   "c2s3": "though these negotiations could only be strictly justified by the emergency, there was no overstepping of the limits of the royal power. Mr. Asquith was willing that the interviews should take place. The conversations were in each case immediately communicated by the king to the prime minister in personal audience.\n\nThe king's proved inability to qualify the course of events was a disappointment. The finance bill, which finally passed the House of Commons on 5 November by a majority of 379 to 149, was rejected by the lords on 30 November by 350 to 75. War to the knife was thereupon inevitable between the liberal party and the House of {{PT Shoulder Heading|Passive acquiescence in the government's plans.}} Lords, and the king at once acquiesced in the first steps of his government's plan of campaign. On 15 Dec. by the prime minister's advice he dissolved",
+   "c2s4": "parliament, for the second time in his reign. The general election gave the government a majority which was quite adequate for their purpose. They lost on the balance seventy-five seats, and their former numerical superiority to any combination of other parties disappeared. But with nationalists and labour members they still were 124 in excess of their unionist oppo-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 6948,
+    "output_tokens": 1805,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 24309
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|602|Edward VII}}</noinclude>royal enthusiasm. Mr. Lloyd George's speeches in the country often seemed to the king reckless and irresponsible. Mr. Churchill's father, Lord Randolph, had long been a close friend. Knowing the son from his cradle, the king found it difficult to reconcile himself to the fact that he was a grown man fitted for high office. With his new prime minister he was at once in easy intercourse, frankly and briefly expressing to him his views on current business, and suggesting or criticising appointments. While he abstained from examining closely legislative details, and while he continued to regard his ministers' actions as matters for their own discretion, he found little in the ministerial proposals to command his personal approval. Especially did Mr. Lloyd George's budget of 1909, which imposed new burdens {{PT Shoulder Heading|Attitude to the budget of 1909.}} on landed and other property, cause him searchings of heart. But his tact did not permit him to forgo social courtesies to ministers whose policy seemed to him dangerous. In society he often gave those of them whose political conduct he least approved the fullest benefit of his charm of manner.\n\nXIII\n\nDomestic politics in the last part of his reign brought the king face to face with a {{PT Shoulder Heading|Conflict with the House of Lords.}} constitutional problem for which he had an involuntary distaste. All disturbance of the existing constitution was repugnant to him. In view of the active hostility of the upper chamber to liberal legislation, the liberal government was long committed to a revision of the powers of the House of Lords. The king demurred to any alteration in the status or composition of the upper house, which in his view, as in that of his mother, was a bulwark of the hereditary principle of monarchy. A proposal on the part of conservative peers to meet the outcry against the House of Lords by converting it partly or wholly into an elective body conflicted as directly with the king's predilection as the scheme for restricting its veto. The king deprecated the raising of the question in any form.\n\nIn the autumn of 1909 a very practical turn was given to the controversy by the lords' threats to carry their antagonism to the year's budget to the length of rejecting it. Despite his dislike of the budget, the king believed the lords were herein meditating a tactical error. He resolved for the first time to exert his personal influence to prevent what he judged to be a political disaster. He hoped to exert the reconciling {{PT Shoulder Heading|The king's desire for a peaceful solution.}} power which his mother employed in 1870 and again in 1884, when the two houses of parliament were in collision: in the first year over the Irish church disestablishment bill, in the second year over the extension of the franchise. The circumstances differed. In neither of the earlier crises was the commons' control of finance in question. Nor was the king's habit of mind as well fitted as his mother's for the persuasive patience essential to success in a difficult arbitration. The conservative peers felt that the king was in no position, whatever happened, to give their house protection from attack, and that he was prone by temperament to unquestioning assent to ministerial advice, which was the path of least resistance. Early in October 1909 he invited to Balmoral Lord Cawdor, one of the most strenuous champions of the uncompromising policy of the peers. The interview produced no result. A like fate attended the king's conversation, on his arrival at Buckingham Palace later in the month (12 Oct.), with the leaders of the conservative opposition in the two houses, Lord Lansdowne and Mr. Balfour. Although these negotiations could only be strictly justified by the emergency, there was no overstepping of the limits of the royal power. Mr. Asquith was willing that the interviews should take place. The conversations were in each case immediately communicated by the king to the prime minister in personal audience.\n\nThe king's proved inability to qualify the course of events was a disappointment. The finance bill, which finally passed the House of Commons on 5 November by a majority of 379 to 149, was rejected by the lords on 30 November by 350 to 75. War to the knife was thereupon inevitable between the liberal party and the House of {{PT Shoulder Heading|Passive acquiescence in the government's plans.}} Lords, and the king at once acquiesced in the first steps of his government's plan of campaign. On 15 Dec. by the prime minister's advice he dissolved parliament, for the second time in his reign. The general election gave the government a majority which was quite adequate for their purpose. They lost on the balance seventy-five seats, and their former numerical superiority to any combination of other parties disappeared. But with nationalists and labour members they still were 124 in excess of their unionist oppo-<noinclude><references/></noinclude>"
+}

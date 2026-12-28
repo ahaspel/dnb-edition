@@ -1,0 +1,143 @@
+{
+ "volume": 67,
+ "page_number": 614,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/614",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/614",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 872,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     195,
+     15,
+     1920,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     162,
+     1033,
+     1198
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     1198,
+     1039,
+     1916
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     1916,
+     1044,
+     2865
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1018,
+     184,
+     1920,
+     988
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1025,
+     988,
+     1920,
+     1955
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1031,
+     1955,
+     1920,
+     2865
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|594|Edward VII}}",
+   "c1s1": "Penshurst in 1910, served as British ambassador at St. Petersburg from 1904 to 1906 and was permanent under-secretary at the foreign office from 1906 till the king's death. While he was attached to the foreign office, he usually accompanied the king on his foreign tours, and the precise capacity in which he travelled with the sovereign occasionally raised a constitutional controversy, which the true facts deprived of genuine substance. The presence of the foreign minister or at any rate of a cabinet minister was necessary to bring any effective diplomatic negotiation within the range of the king's intercourse with his foreign hosts. Mr. Hardinge was personally agreeable to the king. He was well fitted to offer advice or information which might be of service in those talks with foreign rulers or statesmen on political themes in which the sovereign occasionally indulged. He could also record suggestions if the need arose for the perusal of the foreign minister. In debates in the House of Commons some",
+   "c1s2": "ambiguity and constitutional irregularity were imputed to Mr. Hardinge's status in the king's suite, but it was made clear that no ministerial responsibilities devolved either on the king or on him during the foreign tours, and that the foreign policy of the country was unaffected by the royal progresses (''Hansard'', 23 July 1903 and 4 June 1908).\n\nThe king's route of 1903 was one with which he was familiar. His first {{PT Shoulder Heading|At Lisbon.}} landing-place was Lisbon, where he was the guest of King Carlos. The two monarchs complimented each other on their lineal ties and on the ancient alliance between their two countries. After short visits to Gibraltar and Malta,",
+   "c1s3": "the king disembarked at Naples on 23 April, and four days later reached Rome. The {{PT Shoulder Heading|At Rome.}} good relations which had always subsisted between England and Italy had been little disturbed by pro-Boer prejudice. The Roman populace received King Edward with enthusiasm, and he exchanged with King Victor Emanuel professions of warm friendship. With characteristic tact the king visited Pope Leo XIII at the Vatican, where he had thrice before greeted Pope Pius IX. From Rome the king passed with no small gratification to his favourite city {{PT Shoulder Heading|At Paris.}} of Paris for the first time after more than three years. He came at an opportune moment. The French foreign minister, M. Delcassé, had for some time been seeking a diplomatic understanding with England, which",
+   "c2s1": "should remove the numerous points of friction between the two countries in Egypt, Morocco, and elsewhere. The king's ministers were responsive, and his visit to Paris, although it was paid independently {{PT Shoulder Heading|England's diplomatic relations with France.}} of the diplomatic issue, was well calculated to conciliate French public opinion, which was slow in shedding its pro-Boer venom. On the king's arrival the temper of the Parisian populace looked doubtful (1 May), but the king's demeanour had the best effect, and in his reply to an address from the British chamber of commerce on his first morning in Paris he spoke so aptly of the importance of developing good relations between the two countries that there was an immediate renewal of the traditional friendliness which had linked",
+   "c2s2": "him to the Parisians for near half a century. {{PT Shoulder Heading|The king and President Loubet.}} The president, M. Loubet, and M. Delcassé did everything to enhance the cordiality of the welcome. The president entertained the king at a state banquet at the Elysée and the speeches of both host and guest gave voice to every harmonious sentiment. The king accompanied the president to the Théâtre Français, to a military review at Vincennes, and to the races at Longchamps. He did not neglect friends of the old régime, and everywhere he declared his happiness in strengthening old ties. His words and actions closely resembled those which marked his visit to Paris under Marshal MacMahon's auspices in 1878. But, in view of his new rank and the recent political discord, the episode was generally regarded as the propitious heralding of a new departure. On 5 May he returned to London and was warmly received.",
+   "c2s3": "¶\nThe king lost no time in returning the hospitalities of his foreign hosts. On 6 July {{PT Shoulder Heading|President Loubet in London, 6 July 1903.}} President Loubet came to London to stay at St. James's Palace as the king's guest, and M. Delcassé was his companion. Friendly negotiations between the two governments took a step forward. On {{PT Shoulder Heading|The king's royal guests.}} 17 Nov. the king and queen of Italy were royal guests at Windsor, and were followed just a year later by the king and queen of Portugal. There was nothing in the visits of the foreign sovereigns to distinguish them from the ordinary routine of courtesy. The visit of the president of the French republic was unprecedented. It was proof of the desire of France to make friends with England and of the king's sympathy"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6717,
+    "output_tokens": 1932,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|594|Edward VII}}</noinclude>Penshurst in 1910, served as British ambassador at St. Petersburg from 1904 to 1906 and was permanent under-secretary at the foreign office from 1906 till the king's death. While he was attached to the foreign office, he usually accompanied the king on his foreign tours, and the precise capacity in which he travelled with the sovereign occasionally raised a constitutional controversy, which the true facts deprived of genuine substance. The presence of the foreign minister or at any rate of a cabinet minister was necessary to bring any effective diplomatic negotiation within the range of the king's intercourse with his foreign hosts. Mr. Hardinge was personally agreeable to the king. He was well fitted to offer advice or information which might be of service in those talks with foreign rulers or statesmen on political themes in which the sovereign occasionally indulged. He could also record suggestions if the need arose for the perusal of the foreign minister. In debates in the House of Commons some ambiguity and constitutional irregularity were imputed to Mr. Hardinge's status in the king's suite, but it was made clear that no ministerial responsibilities devolved either on the king or on him during the foreign tours, and that the foreign policy of the country was unaffected by the royal progresses (''Hansard'', 23 July 1903 and 4 June 1908).\n\nThe king's route of 1903 was one with which he was familiar. His first {{PT Shoulder Heading|At Lisbon.}} landing-place was Lisbon, where he was the guest of King Carlos. The two monarchs complimented each other on their lineal ties and on the ancient alliance between their two countries. After short visits to Gibraltar and Malta, the king disembarked at Naples on 23 April, and four days later reached Rome. The {{PT Shoulder Heading|At Rome.}} good relations which had always subsisted between England and Italy had been little disturbed by pro-Boer prejudice. The Roman populace received King Edward with enthusiasm, and he exchanged with King Victor Emanuel professions of warm friendship. With characteristic tact the king visited Pope Leo XIII at the Vatican, where he had thrice before greeted Pope Pius IX. From Rome the king passed with no small gratification to his favourite city {{PT Shoulder Heading|At Paris.}} of Paris for the first time after more than three years. He came at an opportune moment. The French foreign minister, M. Delcassé, had for some time been seeking a diplomatic understanding with England, which should remove the numerous points of friction between the two countries in Egypt, Morocco, and elsewhere. The king's ministers were responsive, and his visit to Paris, although it was paid independently {{PT Shoulder Heading|England's diplomatic relations with France.}} of the diplomatic issue, was well calculated to conciliate French public opinion, which was slow in shedding its pro-Boer venom. On the king's arrival the temper of the Parisian populace looked doubtful (1 May), but the king's demeanour had the best effect, and in his reply to an address from the British chamber of commerce on his first morning in Paris he spoke so aptly of the importance of developing good relations between the two countries that there was an immediate renewal of the traditional friendliness which had linked him to the Parisians for near half a century. {{PT Shoulder Heading|The king and President Loubet.}} The president, M. Loubet, and M. Delcassé did everything to enhance the cordiality of the welcome. The president entertained the king at a state banquet at the Elysée and the speeches of both host and guest gave voice to every harmonious sentiment. The king accompanied the president to the Théâtre Français, to a military review at Vincennes, and to the races at Longchamps. He did not neglect friends of the old régime, and everywhere he declared his happiness in strengthening old ties. His words and actions closely resembled those which marked his visit to Paris under Marshal MacMahon's auspices in 1878. But, in view of his new rank and the recent political discord, the episode was generally regarded as the propitious heralding of a new departure. On 5 May he returned to London and was warmly received.\n\nThe king lost no time in returning the hospitalities of his foreign hosts. On 6 July {{PT Shoulder Heading|President Loubet in London, 6 July 1903.}} President Loubet came to London to stay at St. James's Palace as the king's guest, and M. Delcassé was his companion. Friendly negotiations between the two governments took a step forward. On {{PT Shoulder Heading|The king's royal guests.}} 17 Nov. the king and queen of Italy were royal guests at Windsor, and were followed just a year later by the king and queen of Portugal. There was nothing in the visits of the foreign sovereigns to distinguish them from the ordinary routine of courtesy. The visit of the president of the French republic was unprecedented. It was proof of the desire of France to make friends with England and of the king's sympathy<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 626,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/626",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/626",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 944,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     154,
+     3,
+     1920,
+     146
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     154,
+     146,
+     989,
+     1219
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     154,
+     1219,
+     999,
+     2311
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     154,
+     2311,
+     1001,
+     2733
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     978,
+     140,
+     1920,
+     961
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     981,
+     961,
+     1920,
+     2060
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     989,
+     2060,
+     1920,
+     2733
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|606|Edward VII}}",
+   "c1s1": "their observance. For any defect in costume or uniform he had an eagle eye and was plainspoken in rebuke.\n\nKing Edward cannot be credited with the greatness that comes of statesmanship and makes for the moulding of history. {{PT Shoulder Heading|His relations with politics.}} Neither the constitutional checks on his power nor his discursive tastes and training left him much opportunity of influencing effectually political affairs. No originating political faculty can be assigned him. For the most part he stood with constitutional correctness aloof from the political arena at home. On questions involving large principles he held no very definite views. He preferred things to remain as they were. But he regarded all party programmes with a cheerful optimism, sanguinely believing that sweeping proposals for reform would not go very far. From youth he followed with close attention the course of foreign politics, and it was not only during his reign that he sought in tours abroad and in hospitalities at home to keep in personal touch",
+   "c1s2": "with foreign rulers and statesmen. His main aim as a traveller was pleasurable recreation and the exchange of social courtesies. But he rarely missed {{PT Shoulder Heading|His love of peace.}} an occasion of attesting his love of peace among the nations. Not that he was averse from strong measures, if he thought them necessary to the due assertion of his country's rights. But in his later years he grew keenly alive to the sinfulness of provoking war lightly, and to the obligation that lay on rulers of only appealing to its arbitrament in the last resort. He was a peacemaker, not through the exercise of any diplomatic initiative or ingenuity, but by force of his faith in the blessing of peace and by virtue of the influence which passively attached to his high station and to his temperament. His frequent absences from his dominions remotely involved his position in a certain element of danger. There was a specious ground for the suggestion that in home affairs he did too little and in foreign affairs too much. The external show of personal control which belongs to the crown at home seemed at times",
+   "c1s3": "to be obscured by his long sojourns in foreign countries. The impression was at times encouraged, too, that the king was exerting abroad diplomatic powers which under the constitution belonged to his ministers alone. He grew conscious of the exaggerated importance which the foreign public attached to his foreign movements, and he confessed at times to some embarrassment. But he fully realised the futility of encroaching on",
+   "c2s1": "ministerial responsibilities, and in his intercourse with foreign rulers and diplomatists, so far as politics came within the range of the conversation, he confined himself to general avowals of loyal support of ministerial policy.\n\nHis sociability, his love of pleasure, and the breadth of his human interests stood him in good stead in all relations {{PT Shoulder Heading|His social instincts.}} of life. He had an unaffected desire for others' happiness, and the sport and amusements in which he openly indulged were such as the mass of his subjects could appreciate and share. The austere looked askance on his recreations or deemed that the attention he paid them was excessive. But his readiness to support actively causes of philanthropy and social beneficence almost silenced articulate",
+   "c2s2": "criticism. His compassion for suffering was never in question. He valued his people's approbation, and welcomed suggestions for giving every class opportunities of greeting him in person. Many times he cheerfully responded to a schoolmaster's request that in passing a schoolhouse on a private or public journey he should pause and exchange salutations with the schoolchildren. With the promptitude of an expert man of business, he was able to distribute his energies over a very wide field with small detriment to any of the individual calls on his time. He had a passion for punctuality. The clocks at Sandringham were always kept half an hour fast. He gave every encouragement to the progress of mechanical invention for the economising of time which distinguished his reign. He became an ardent devotee of motoring, in which he first experimented in 1899, and which during his last years formed his ordinary mode of locomotion at home and abroad. In the development of wireless telegraphy he also showed much interest, exchanging some of the earliest wireless messages across the Atlantic with Lord Minto,",
+   "c2s3": "governor-general of Canada (21 Dec. 1902), and with President Roosevelt (19 Jan. 1903).\n\nHe had a strong sense of ownership and was proud of his possessions. Though his attitude to art was largely that of a rich owner of a great collection, he had a keen eye for the fit arrangement of his treasures, and knew much of their history. He disliked wasteful expenditure, but personally made careful provision for his own and his friends' comfort. No pride of rank limited {{PT Shoulder Heading|His hospitality.}} his acquaintance, and he always practised hospitality on a generous scale. If he had a predilection for men of wealth, his catholic favour embraced every kind of faculty and fortune."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6669,
+    "output_tokens": 1742,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|606|Edward VII}}</noinclude>their observance. For any defect in costume or uniform he had an eagle eye and was plainspoken in rebuke.\n\nKing Edward cannot be credited with the greatness that comes of statesmanship and makes for the moulding of history. {{PT Shoulder Heading|His relations with politics.}} Neither the constitutional checks on his power nor his discursive tastes and training left him much opportunity of influencing effectually political affairs. No originating political faculty can be assigned him. For the most part he stood with constitutional correctness aloof from the political arena at home. On questions involving large principles he held no very definite views. He preferred things to remain as they were. But he regarded all party programmes with a cheerful optimism, sanguinely believing that sweeping proposals for reform would not go very far. From youth he followed with close attention the course of foreign politics, and it was not only during his reign that he sought in tours abroad and in hospitalities at home to keep in personal touch with foreign rulers and statesmen. His main aim as a traveller was pleasurable recreation and the exchange of social courtesies. But he rarely missed {{PT Shoulder Heading|His love of peace.}} an occasion of attesting his love of peace among the nations. Not that he was averse from strong measures, if he thought them necessary to the due assertion of his country's rights. But in his later years he grew keenly alive to the sinfulness of provoking war lightly, and to the obligation that lay on rulers of only appealing to its arbitrament in the last resort. He was a peacemaker, not through the exercise of any diplomatic initiative or ingenuity, but by force of his faith in the blessing of peace and by virtue of the influence which passively attached to his high station and to his temperament. His frequent absences from his dominions remotely involved his position in a certain element of danger. There was a specious ground for the suggestion that in home affairs he did too little and in foreign affairs too much. The external show of personal control which belongs to the crown at home seemed at times to be obscured by his long sojourns in foreign countries. The impression was at times encouraged, too, that the king was exerting abroad diplomatic powers which under the constitution belonged to his ministers alone. He grew conscious of the exaggerated importance which the foreign public attached to his foreign movements, and he confessed at times to some embarrassment. But he fully realised the futility of encroaching on ministerial responsibilities, and in his intercourse with foreign rulers and diplomatists, so far as politics came within the range of the conversation, he confined himself to general avowals of loyal support of ministerial policy.\n\nHis sociability, his love of pleasure, and the breadth of his human interests stood him in good stead in all relations {{PT Shoulder Heading|His social instincts.}} of life. He had an unaffected desire for others' happiness, and the sport and amusements in which he openly indulged were such as the mass of his subjects could appreciate and share. The austere looked askance on his recreations or deemed that the attention he paid them was excessive. But his readiness to support actively causes of philanthropy and social beneficence almost silenced articulate criticism. His compassion for suffering was never in question. He valued his people's approbation, and welcomed suggestions for giving every class opportunities of greeting him in person. Many times he cheerfully responded to a schoolmaster's request that in passing a schoolhouse on a private or public journey he should pause and exchange salutations with the schoolchildren. With the promptitude of an expert man of business, he was able to distribute his energies over a very wide field with small detriment to any of the individual calls on his time. He had a passion for punctuality. The clocks at Sandringham were always kept half an hour fast. He gave every encouragement to the progress of mechanical invention for the economising of time which distinguished his reign. He became an ardent devotee of motoring, in which he first experimented in 1899, and which during his last years formed his ordinary mode of locomotion at home and abroad. In the development of wireless telegraphy he also showed much interest, exchanging some of the earliest wireless messages across the Atlantic with Lord Minto, governor-general of Canada (21 Dec. 1902), and with President Roosevelt (19 Jan. 1903).\n\nHe had a strong sense of ownership and was proud of his possessions. Though his attitude to art was largely that of a rich owner of a great collection, he had a keen eye for the fit arrangement of his treasures, and knew much of their history. He disliked wasteful expenditure, but personally made careful provision for his own and his friends' comfort. No pride of rank limited {{PT Shoulder Heading|His hospitality.}} his acquaintance, and he always practised hospitality on a generous scale. If he had a predilection for men of wealth, his catholic favour embraced every kind of faculty and fortune.<noinclude><references/></noinclude>"
+}

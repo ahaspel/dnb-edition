@@ -1,0 +1,155 @@
+{
+ "volume": 67,
+ "page_number": 571,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/571",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/571",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 842,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     121,
+     84,
+     1794,
+     175
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     162,
+     957,
+     1154
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     1154,
+     961,
+     2003
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     2003,
+     967,
+     2770
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     945,
+     175,
+     1794,
+     477
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     945,
+     477,
+     1794,
+     1282
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     951,
+     1282,
+     1794,
+     2128
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     954,
+     2128,
+     1794,
+     2770
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|551|Edward VII}}",
+   "c1s1": "Königswinter near Bonn on the Rhine. {{PT Shoulder Heading|At Königswinter, 1857.}} The same company of boys went with him and the suite was joined by Prince Albert's equerries, Col. Grey and Col. Ponsonby, as well as Charles Tarver, afterwards canon of Chester, who was appointed to act as classical tutor. No very serious study was pursued, but the experiences were varied. On the journey down the Rhine, the party met the ill-fated Archduke and Archduchess Maximilian of Austria, who were on their honeymoon. From Germany the prince and his companions went on to Switzerland. At Chamonix Albert Smith acted as guide. The prince walked over the Great Scheidegg, and Roundell Palmer (afterwards Earl Selborne), who was traversing the same pass, wrote with enthusiasm in his diary of 'the slender fair boy' and of his 'frank open countenance,' judging him to be 'everything which we could have wished the heir to the British",
+   "c1s2": "throne at that age to be' ({{sc|Selborne}}, ''Memorials'', ii. 327). The prince also visited at the castle of Johannisburg the old statesman Prince Metternich, who reported to Guizot that 'le jeune prince plaisait à tout le monde, mais avait l'air embarrassé et très triste' ({{sc|Reid}}, ''Life of Lord Houghton'').\n\nHome again at the end of October, he enjoyed in the winter his first experience of hunting, going out with the royal buckhounds near Windsor. He found the sport exhilarating, and soon afterwards tried his hand at deer-stalking in Scotland. In January 1858 the festivities in honour of his elder sister's marriage with Prince {{PT Shoulder Heading|The Princess Royal's marriage, 25 Jan. 1858.}} Frederick of Prussia absorbed the attention of his family. The prince attended the ceremony at St. James's Palace dressed",
+   "c1s3": "in highland costume (25 Jan.). He felt the parting with the chief companion of his childhood, but corresponded incessantly with his sister and paid her repeated visits in her new home. The close relations with the Prussian royal family which had begun with his baptism were thus greatly strengthened. On 1 April 1858 he was confirmed at Windsor by the archbishop of Canterbury, John Bird Sumner. 'Bertie,' wrote {{PT Shoulder Heading|Confirmation, 1 April 1858.}} his father, 'acquitted himself extremely well,' in the preliminary examination by Gerald Wellesley, dean of Windsor. His mother described 'his whole manner' as 'gentle, good and proper,' epithets which well expressed his attitude towards religion",
+   "c2s1": "through life. A few days later he made a short pleasure tour with his tutor to Ireland. It was his third visit to that country. He now extended his knowledge of it by going south to Killarney and leaving by way of Cork.\n\nA further trial of the effect of absence",
+   "c2s2": "from home was made in May. It was decided that he should join the army, and on 5 May 1858, with a view to preparing him for military service, he was sent to stay at {{PT Shoulder Heading|In residence at White Lodge, 1858.}} White Lodge in Richmond Park, the unoccupied residence of the ranger, the duke of Cambridge. A sort of independent household was there first provided for him. In view of the approach of manhood, his parents redoubled their precautions against undesirable acquaintances, but after careful investigation three young officers, Lord Valletort (the earl of Mount Edgcumbe's son), Major Christopher Teesdale [q. v.], and Major Lindsay, afterwards Lord Wantage [q. v. Suppl. II], were appointed to be the prince's first equerries. For their confidential instruction, Prince Albert",
+   "c2s3": "elaborated rules whereby they might encourage in the prince minute care of his 'appearance, deportment, and dress,' and foster in him good 'manners and conduct towards others' and the 'power to acquit himself creditably in conversation or whatever may be the occupation of society.'\n\nAlready at fifteen he had been given a small allowance for the purchase of hats and ties, for which he carefully accounted to his mother. Now he was advanced to the privilege of choosing his own dress, and the queen sent him a formal minute on the sober principles which should govern his choice of material. To neatness of dress he always attached importance, and he insisted on a reasonable adherence to laws of fashion on the part of those about him. To the formalities of official costume",
+   "c2s4": "he paid through life an almost exexaggerated attention. This quality was partly inherited from his grandfather, the duke of Kent, but was greatly stimulated by his parents' counsel. Gibbs was in chief charge at White Lodge, and intellectual society was encouraged. Richard Owen the naturalist was several times invited to dine, and Lord John Russell, who was residing at Pembroke Lodge, was an occasional guest. The talk ranged over many topics, but was hardly calculated to interest very deeply a boy under seventeen (''Life of R. Owen''). He spent some time rowing on the river, and attended his first"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6214,
+    "output_tokens": 2445,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|551|Edward VII}}</noinclude>Königswinter near Bonn on the Rhine. {{PT Shoulder Heading|At Königswinter, 1857.}} The same company of boys went with him and the suite was joined by Prince Albert's equerries, Col. Grey and Col. Ponsonby, as well as Charles Tarver, afterwards canon of Chester, who was appointed to act as classical tutor. No very serious study was pursued, but the experiences were varied. On the journey down the Rhine, the party met the ill-fated Archduke and Archduchess Maximilian of Austria, who were on their honeymoon. From Germany the prince and his companions went on to Switzerland. At Chamonix Albert Smith acted as guide. The prince walked over the Great Scheidegg, and Roundell Palmer (afterwards Earl Selborne), who was traversing the same pass, wrote with enthusiasm in his diary of 'the slender fair boy' and of his 'frank open countenance,' judging him to be 'everything which we could have wished the heir to the British throne at that age to be' ({{sc|Selborne}}, ''Memorials'', ii. 327). The prince also visited at the castle of Johannisburg the old statesman Prince Metternich, who reported to Guizot that 'le jeune prince plaisait à tout le monde, mais avait l'air embarrassé et très triste' ({{sc|Reid}}, ''Life of Lord Houghton'').\n\nHome again at the end of October, he enjoyed in the winter his first experience of hunting, going out with the royal buckhounds near Windsor. He found the sport exhilarating, and soon afterwards tried his hand at deer-stalking in Scotland. In January 1858 the festivities in honour of his elder sister's marriage with Prince {{PT Shoulder Heading|The Princess Royal's marriage, 25 Jan. 1858.}} Frederick of Prussia absorbed the attention of his family. The prince attended the ceremony at St. James's Palace dressed in highland costume (25 Jan.). He felt the parting with the chief companion of his childhood, but corresponded incessantly with his sister and paid her repeated visits in her new home. The close relations with the Prussian royal family which had begun with his baptism were thus greatly strengthened. On 1 April 1858 he was confirmed at Windsor by the archbishop of Canterbury, John Bird Sumner. 'Bertie,' wrote {{PT Shoulder Heading|Confirmation, 1 April 1858.}} his father, 'acquitted himself extremely well,' in the preliminary examination by Gerald Wellesley, dean of Windsor. His mother described 'his whole manner' as 'gentle, good and proper,' epithets which well expressed his attitude towards religion through life. A few days later he made a short pleasure tour with his tutor to Ireland. It was his third visit to that country. He now extended his knowledge of it by going south to Killarney and leaving by way of Cork.\n\nA further trial of the effect of absence from home was made in May. It was decided that he should join the army, and on 5 May 1858, with a view to preparing him for military service, he was sent to stay at {{PT Shoulder Heading|In residence at White Lodge, 1858.}} White Lodge in Richmond Park, the unoccupied residence of the ranger, the duke of Cambridge. A sort of independent household was there first provided for him. In view of the approach of manhood, his parents redoubled their precautions against undesirable acquaintances, but after careful investigation three young officers, Lord Valletort (the earl of Mount Edgcumbe's son), Major Christopher Teesdale [q. v.], and Major Lindsay, afterwards Lord Wantage [q. v. Suppl. II], were appointed to be the prince's first equerries. For their confidential instruction, Prince Albert elaborated rules whereby they might encourage in the prince minute care of his 'appearance, deportment, and dress,' and foster in him good 'manners and conduct towards others' and the 'power to acquit himself creditably in conversation or whatever may be the occupation of society.'\n\nAlready at fifteen he had been given a small allowance for the purchase of hats and ties, for which he carefully accounted to his mother. Now he was advanced to the privilege of choosing his own dress, and the queen sent him a formal minute on the sober principles which should govern his choice of material. To neatness of dress he always attached importance, and he insisted on a reasonable adherence to laws of fashion on the part of those about him. To the formalities of official costume he paid through life an almost exexaggerated attention. This quality was partly inherited from his grandfather, the duke of Kent, but was greatly stimulated by his parents' counsel. Gibbs was in chief charge at White Lodge, and intellectual society was encouraged. Richard Owen the naturalist was several times invited to dine, and Lord John Russell, who was residing at Pembroke Lodge, was an occasional guest. The talk ranged over many topics, but was hardly calculated to interest very deeply a boy under seventeen (''Life of R. Owen''). He spent some time rowing on the river, and attended his first<noinclude><references/></noinclude>"
+}

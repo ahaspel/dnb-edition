@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 600,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/600",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/600",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 908,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     186,
+     21,
+     1920,
+     221
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     186,
+     199,
+     1027,
+     1238
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     186,
+     1238,
+     1025,
+     2119
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     186,
+     2119,
+     1024,
+     2993
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1017,
+     221,
+     1920,
+     1278
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1015,
+     1278,
+     1920,
+     2326
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1015,
+     2326,
+     1920,
+     2993
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|580|Edward VII}}",
+   "c1s1": "complacent than that of his rough-spoken father, but the prince's social tact enabled him to meet the older man with a perfect grace and to extend a courteous greeting to Count Herbert Bismarck on his private visits to England.\n\nNo lack of cordiality marked the first meetings of uncle and nephew after the emperor's accession. The emperor arrived at Spithead on 2 Aug. 1889 in order to present himself to his grandmother in his new dignity; the prince met him on landing and welcomed him with warmth. Next year the prince and his second son, George, were the emperor's guests at Berlin (April 1890), just after Bismarck's dismissal. The emperor attested his friendly inclinations by investing Prince George with the distinguished order of the Black Eagle.\n\nIn 1889 a new factor was introduced into the prince's domestic history. The first marriage in his family took place. On 27 July 1889 his eldest daughter, Princess Louise, married the sixth earl of",
+   "c1s2": "{{PT Shoulder Heading|His eldest daughter's marriage, 27 July 1889.}} Fife, then created first duke. The prince's son-in-law, who was eighteen years senior to his wife, belonged to his most intimate circle of friends. Objection was raised in some quarters on the ground of the bridegroom's age and of his place in the prince's social coterie, and in other quarters owing to his lack of royal status. But the union proved thoroughly happy, and it made opportune a review of the financial provision for the prince's children. The prince's family was growing up, and his domestic expenses caused him some anxiety. His income had undergone no change since his marriage, and he deemed it fitting to raise the question of parliamentary grants to his children. The prince's income was not exorbitant in view of the position that he had long been called on to fill, now that Queen Victoria",
+   "c1s3": "had ceased to play her part in society.\n\nEarly in 1885, when his elder son came of age, the prince discussed the matter {{PT Shoulder Heading|Pecuniary provision for the prince's family.}} with the queen with the knowledge of the liberal ministry. There was no unwillingness on any side to treat his wishes considerately, but neither the queen nor her ministers showed undue haste in coming to close quarters with the delicate issue.\n\nLord Salisbury was now prime minister, but the conservative government was as reluctant as any liberal government to lay a large fresh burden on the revenues of the state in the interests of the royal family. The queen sent a message to the House",
+   "c2s1": "of Commons, asking provision for the prince's two eldest children (July 1889). A committee of inquiry representative of all parties in the House of Commons was thereupon appointed. Mr. Bradlaugh opposed the appointment on the ground that the queen should make the necessary provision out of her savings. The government proposed, with the approval of the queen, that the eldest son of the Prince of Wales should receive an annuity of 10,000''l.'', to be increased to 15,000''l.'' on his marriage. The second son was to receive, on coming of age, an annuity of 8000''l.'', to be increased on his marriage to 15,000''l.'' Each of the three daughters was to receive on coming of age an annuity of 3000''l.'', with a dowry of 10,000''l.'' on marriage. There would thus fall due immediately 21,000''l.'' a year, with 10,000''l.'' for Princess Louise. But signs of discontent were apparent in the committee, and Gladstone, who deprecated any weakening of the monarchy by a prolonged controversy over its cost, recommended the com-",
+   "c2s2": "promise that the prince should receive a fixed additional annual sum of 36,000''l.'' for his children's support, and that the new provision should terminate six months' after Queen Victoria's death. The proposal was adopted by the committee, but was severely criticised in the House of Commons. Henry Labouchere bluntly moved a peremptory refusal of any grant to the queen's grandchildren. His motion was rejected by 398 votes to 116. Mr. John Morley moved an amendment complaining that room was left for future applications from the crown for further grants to the queen's grandchildren, and that the proposed arrangement ought to be made final. Most of Gladstone's colleagues supported Mr. Morley; but his amendment was defeated by 355 votes to 134 and the grant of 36,000''l.'' a year was secured.\n\nOn 17 May 1891 the prince enjoyed the new experience of becoming a grandfather {{PT Shoulder Heading|First grandchild, 17 May 1891.}} on the birth of the duchess of Fife's first daughter. But a severe blow was to befall his",
+   "c2s3": "domestic circle within a year. In December his second son, George, fell ill of enteric fever, from which he recovered; but early in the next year Albert Victor, his elder son, who had been created duke of Clarence (24 May 1890), was seized by influenza, {{PT Shoulder Heading|Death of elder son, 14 Jan. 1892.}} which turned to pneumonia and proved fatal (14 Jan. 1892). The calamity was for the moment crushing to both parents. But the sympathy of the nation was abundant,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7074,
+    "output_tokens": 1725,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|580|Edward VII}}</noinclude>complacent than that of his rough-spoken father, but the prince's social tact enabled him to meet the older man with a perfect grace and to extend a courteous greeting to Count Herbert Bismarck on his private visits to England.\n\nNo lack of cordiality marked the first meetings of uncle and nephew after the emperor's accession. The emperor arrived at Spithead on 2 Aug. 1889 in order to present himself to his grandmother in his new dignity; the prince met him on landing and welcomed him with warmth. Next year the prince and his second son, George, were the emperor's guests at Berlin (April 1890), just after Bismarck's dismissal. The emperor attested his friendly inclinations by investing Prince George with the distinguished order of the Black Eagle.\n\nIn 1889 a new factor was introduced into the prince's domestic history. The first marriage in his family took place. On 27 July 1889 his eldest daughter, Princess Louise, married the sixth earl of {{PT Shoulder Heading|His eldest daughter's marriage, 27 July 1889.}} Fife, then created first duke. The prince's son-in-law, who was eighteen years senior to his wife, belonged to his most intimate circle of friends. Objection was raised in some quarters on the ground of the bridegroom's age and of his place in the prince's social coterie, and in other quarters owing to his lack of royal status. But the union proved thoroughly happy, and it made opportune a review of the financial provision for the prince's children. The prince's family was growing up, and his domestic expenses caused him some anxiety. His income had undergone no change since his marriage, and he deemed it fitting to raise the question of parliamentary grants to his children. The prince's income was not exorbitant in view of the position that he had long been called on to fill, now that Queen Victoria had ceased to play her part in society.\n\nEarly in 1885, when his elder son came of age, the prince discussed the matter {{PT Shoulder Heading|Pecuniary provision for the prince's family.}} with the queen with the knowledge of the liberal ministry. There was no unwillingness on any side to treat his wishes considerately, but neither the queen nor her ministers showed undue haste in coming to close quarters with the delicate issue.\n\nLord Salisbury was now prime minister, but the conservative government was as reluctant as any liberal government to lay a large fresh burden on the revenues of the state in the interests of the royal family. The queen sent a message to the House of Commons, asking provision for the prince's two eldest children (July 1889). A committee of inquiry representative of all parties in the House of Commons was thereupon appointed. Mr. Bradlaugh opposed the appointment on the ground that the queen should make the necessary provision out of her savings. The government proposed, with the approval of the queen, that the eldest son of the Prince of Wales should receive an annuity of 10,000''l.'', to be increased to 15,000''l.'' on his marriage. The second son was to receive, on coming of age, an annuity of 8000''l.'', to be increased on his marriage to 15,000''l.'' Each of the three daughters was to receive on coming of age an annuity of 3000''l.'', with a dowry of 10,000''l.'' on marriage. There would thus fall due immediately 21,000''l.'' a year, with 10,000''l.'' for Princess Louise. But signs of discontent were apparent in the committee, and Gladstone, who deprecated any weakening of the monarchy by a prolonged controversy over its cost, recommended the compromise that the prince should receive a fixed additional annual sum of 36,000''l.'' for his children's support, and that the new provision should terminate six months' after Queen Victoria's death. The proposal was adopted by the committee, but was severely criticised in the House of Commons. Henry Labouchere bluntly moved a peremptory refusal of any grant to the queen's grandchildren. His motion was rejected by 398 votes to 116. Mr. John Morley moved an amendment complaining that room was left for future applications from the crown for further grants to the queen's grandchildren, and that the proposed arrangement ought to be made final. Most of Gladstone's colleagues supported Mr. Morley; but his amendment was defeated by 355 votes to 134 and the grant of 36,000''l.'' a year was secured.\n\nOn 17 May 1891 the prince enjoyed the new experience of becoming a grandfather {{PT Shoulder Heading|First grandchild, 17 May 1891.}} on the birth of the duchess of Fife's first daughter. But a severe blow was to befall his domestic circle within a year. In December his second son, George, fell ill of enteric fever, from which he recovered; but early in the next year Albert Victor, his elder son, who had been created duke of Clarence (24 May 1890), was seized by influenza, {{PT Shoulder Heading|Death of elder son, 14 Jan. 1892.}} which turned to pneumonia and proved fatal (14 Jan. 1892). The calamity was for the moment crushing to both parents. But the sympathy of the nation was abundant,<noinclude><references/></noinclude>"
+}

@@ -51,10 +51,14 @@ def _list_pages(volume: int) -> frozenset[int]:
 
 
 def page_layout(volume: int, page: int):
-    """A volume's LIST OF WRITERS prints two columns, whose leader dots
-    mislead the gutter finder; every other page the ink decides."""
+    """The lives, and a volume's LIST OF WRITERS, print two columns — said
+    here because leader dots, or a gutter in shadow, mislead the finder; on
+    the title pages the ink decides."""
     from wikikit.scan.layout import PageLayout
-    return PageLayout(columns=2 if page in _list_pages(volume) else None)
+    from wikikit.volumes import article_ws_range
+    lives = article_ws_range(volume)
+    two = page in _list_pages(volume) or (lives and lives[0] <= page <= lives[1])
+    return PageLayout(columns=2 if two else None)
 
 
 def scan(volume: int, page: int) -> Image.Image:

@@ -1,0 +1,143 @@
+{
+ "volume": 67,
+ "page_number": 620,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/620",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/620",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 935,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     165,
+     1,
+     1920,
+     201
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     187,
+     1001,
+     1051
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     1051,
+     999,
+     1892
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     1892,
+     1002,
+     2778
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     989,
+     201,
+     1920,
+     1049
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     989,
+     1049,
+     1920,
+     2018
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     991,
+     2018,
+     1920,
+     2778
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|600|Edward VII}}",
+   "c1s1": "round the west coast, making inland excursions by motor. Coming south, he inspected the exhibition at Cork, and on leaving Queenstown on 1 August issued an address of thanks to the Irish people for his reception. He expressed a sanguine belief that a brighter day was dawning upon Ireland. There was good ground for the anticipation, for the Land Purchase Act which was passed during the year gave promise of increased prosperity.\n\nA second visit to Ireland of a more private character followed in the spring of 1904 and confirmed the good impression of the first visit. Two visits of the sovereign in such rapid succession were unknown to recent Irish history. The king was now the guest of the duke of Devonshire at Lismore Castle, and of the marquis of Ormonde at Kilkenny Castle, and he attended both the Punches-",
+   "c1s2": "town and Leopardstown races. His chief public engagement was the laying the foundation stone of the new buildings of the Royal College of Science at Dublin (25 April–4 May). A third and last visit to Ireland took place in July 1907, when the king and queen opened at Dublin the International Exhibition (10 July). The popular reception was as enthusiastic as before.\n\nIn his relations with the army and the navy he did all that was required of their {{PT Shoulder Heading|Relations with the army and navy.}} titular head. Like his mother he was prouder of his association with the army than with the navy, but he acknowledged the need of efficiency in both services, and attached vast importance to details of etiquette and costume. He was an annual visitor at Aldershot, and was",
+   "c1s3": "indefatigable in the distribution of war medals and new regimental colours. He did not study closely the principles or practice of army or navy organisation and he deprecated breaches with tradition. But he put no real obstacles in the way of the effective application of expert advice. He received daily reports of the army commission inquiry at the close of the South African war (1902–3), which led to extensive changes. The chief military reform of his reign was the formation in 1907 by Mr. (afterwards Viscount) Haldane of a territorial army. The king shared Queen Victoria's dislike of any plan that recalled Cromwell's régime, and he mildly demurred to the employment of Cromwell's term, 'County Association,' in the territorial scheme. But he was flattered by the request to inaugurate personally the new system. On 26 Oct. 1907 he summoned the",
+   "c2s1": "lord-lieutenants of the United Kingdom to Buckingham Palace, and addressed them on the new duties that {{PT Shoulder Heading|The territorial army.}} had been imposed on them as officers of the new territorial army. Twice in 1909—on 19 June at Windsor and on 5 July at Knowsley—he presented colours to territorial regiments. His attitude to measures was always conditioned to a large extent by his interest in the men who framed them, and his liking for Mr. Haldane, the war minister who created the territorial army, mainly inspired his personal patronage of the movement. In the navy the same sentiment {{PT Shoulder Heading|His faith in Lord Fisher.}} was at work. His faith in Lord Fisher, who played a leading part in the re-organisation of the navy during the reign, reconciled him to alterations which often conflicted with his",
+   "c2s2": "conservative predilections. A large increase in the navy took place while he was king, and one of his last public acts was to review in the Solent on 31 July 1909 an imposing assembly of naval vessels by way of a royal benediction on recent naval policy.\n\nIn home politics the king was for the most part content with the rôle of onlooker. {{PT Shoulder Heading|His position in home politics.}} He realised early that the constitution afforded him mere formalities of supervision which required no close application. He failed to persuade his ministers to deal with the housing question. Few other problems of domestic legislation interested him deeply, and he accepted without searching comment his ministers' proposals. To complicated legislative details he paid small heed, and although he could offer shrewd criticism on a subsidiary point which casually caught his eye or ear, he did not invite elaborate explanation. His conservative instinct enabled him to detect",
+   "c2s3": "intuitively the dangers underlying political innovations, but he viewed detachedly the programmes of all parties.\n\nWhen the tariff reform controversy arose in 1903 he read in the press the chief pleas of the tariff reformers, and remarked that it would be difficult to obtain popular assent to a tax on bread. He deprecated licensing reform which pressed unduly on the brewer and he was displeased with political oratory which appealed to class prejudice and excited in the poor unwarranted hopes. He was unmoved by the outcry against Chinese labour in south Africa. He was not in favour of woman's suffrage.\n\nDisapproval of political action usually took the shape of a general warning addressed to the prime minister. In filling all"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6700,
+    "output_tokens": 2102,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|600|Edward VII}}</noinclude>round the west coast, making inland excursions by motor. Coming south, he inspected the exhibition at Cork, and on leaving Queenstown on 1 August issued an address of thanks to the Irish people for his reception. He expressed a sanguine belief that a brighter day was dawning upon Ireland. There was good ground for the anticipation, for the Land Purchase Act which was passed during the year gave promise of increased prosperity.\n\nA second visit to Ireland of a more private character followed in the spring of 1904 and confirmed the good impression of the first visit. Two visits of the sovereign in such rapid succession were unknown to recent Irish history. The king was now the guest of the duke of Devonshire at Lismore Castle, and of the marquis of Ormonde at Kilkenny Castle, and he attended both the Punchestown and Leopardstown races. His chief public engagement was the laying the foundation stone of the new buildings of the Royal College of Science at Dublin (25 April–4 May). A third and last visit to Ireland took place in July 1907, when the king and queen opened at Dublin the International Exhibition (10 July). The popular reception was as enthusiastic as before.\n\nIn his relations with the army and the navy he did all that was required of their {{PT Shoulder Heading|Relations with the army and navy.}} titular head. Like his mother he was prouder of his association with the army than with the navy, but he acknowledged the need of efficiency in both services, and attached vast importance to details of etiquette and costume. He was an annual visitor at Aldershot, and was indefatigable in the distribution of war medals and new regimental colours. He did not study closely the principles or practice of army or navy organisation and he deprecated breaches with tradition. But he put no real obstacles in the way of the effective application of expert advice. He received daily reports of the army commission inquiry at the close of the South African war (1902–3), which led to extensive changes. The chief military reform of his reign was the formation in 1907 by Mr. (afterwards Viscount) Haldane of a territorial army. The king shared Queen Victoria's dislike of any plan that recalled Cromwell's régime, and he mildly demurred to the employment of Cromwell's term, 'County Association,' in the territorial scheme. But he was flattered by the request to inaugurate personally the new system. On 26 Oct. 1907 he summoned the lord-lieutenants of the United Kingdom to Buckingham Palace, and addressed them on the new duties that {{PT Shoulder Heading|The territorial army.}} had been imposed on them as officers of the new territorial army. Twice in 1909—on 19 June at Windsor and on 5 July at Knowsley—he presented colours to territorial regiments. His attitude to measures was always conditioned to a large extent by his interest in the men who framed them, and his liking for Mr. Haldane, the war minister who created the territorial army, mainly inspired his personal patronage of the movement. In the navy the same sentiment {{PT Shoulder Heading|His faith in Lord Fisher.}} was at work. His faith in Lord Fisher, who played a leading part in the re-organisation of the navy during the reign, reconciled him to alterations which often conflicted with his conservative predilections. A large increase in the navy took place while he was king, and one of his last public acts was to review in the Solent on 31 July 1909 an imposing assembly of naval vessels by way of a royal benediction on recent naval policy.\n\nIn home politics the king was for the most part content with the rôle of onlooker. {{PT Shoulder Heading|His position in home politics.}} He realised early that the constitution afforded him mere formalities of supervision which required no close application. He failed to persuade his ministers to deal with the housing question. Few other problems of domestic legislation interested him deeply, and he accepted without searching comment his ministers' proposals. To complicated legislative details he paid small heed, and although he could offer shrewd criticism on a subsidiary point which casually caught his eye or ear, he did not invite elaborate explanation. His conservative instinct enabled him to detect intuitively the dangers underlying political innovations, but he viewed detachedly the programmes of all parties.\n\nWhen the tariff reform controversy arose in 1903 he read in the press the chief pleas of the tariff reformers, and remarked that it would be difficult to obtain popular assent to a tax on bread. He deprecated licensing reform which pressed unduly on the brewer and he was displeased with political oratory which appealed to class prejudice and excited in the poor unwarranted hopes. He was unmoved by the outcry against Chinese labour in south Africa. He was not in favour of woman's suffrage.\n\nDisapproval of political action usually took the shape of a general warning addressed to the prime minister. In filling all<noinclude><references/></noinclude>"
+}

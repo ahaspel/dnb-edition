@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 595,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/595",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/595",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 898,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     1748,
+     167
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     167,
+     910,
+     1232
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1232,
+     915,
+     2288
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2288,
+     917,
+     2757
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     902,
+     163,
+     1748,
+     1101
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     902,
+     1101,
+     1748,
+     2200
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     906,
+     2200,
+     1748,
+     2757
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|575|Edward VII}}",
+   "c1s1": "between Gladstone and Lord Salisbury, the leader of the opposition. But the friendly suggestion was not seriously entertained. The prince shared the queen's habitual anxiety concerning warfare between lords and commons, but his proffered intervention probably reflected nothing beyond a wish to figure in political affairs.\n\nFriendliness with members of the liberal government did not always imply acquiescence in their policy. Of the liberal {{PT Shoulder Heading|Dissent from the liberal government, 1881-4.}} government's attitude to many of the problems which South Africa and Egypt presented, the prince openly disapproved. He was frank in private expression of dissatisfaction alike with the recall from the Cape in 1880 of Sir Bartle Frere, his companion in India, and with the treaty of peace made with the Boers after the defeat of Majuba in 1881. He was president of the committee for erecting a statue of Frere on his death, and unveiled it on the Thames Embankment on 5 June 1888, when he",
+   "c1s2": "{{PT Shoulder Heading|Sir Bartle Frere.}} called Frere 'a highly esteemed and dear friend of myself.'\n\nNext year (1 Aug. 1889), when he presided at the Guildhall over a memorable meeting to celebrate the jubilee of the abolition of slavery in the British colonies, he paid in a stirring speech a further tribute to the services of his friend Sir Bartle Frere. Of the pusillanimity which seemed to him to characterise the liberal party's treatment of the Soudan in 1884 he spoke with impatience, and he earnestly deplored the sacrifice of General Gordon. When Lord Salisbury moved a vote of censure on the government for their vacillating policy he was in his place in the House of Lords on 25 Feb. 1885. He was present at the memorial service in St. Paul's Cathedral on the day of mourning for Gordon's death (13 March 1885). He actively interested himself in the movement for commemorating Gordon's heroism. He attended the first meeting for the purpose at the Mansion House on 30 May 1885, and moved the first resolution. He summoned another",
+   "c1s3": "meeting at Marlborough House on 12 Jan. 1886, when the scheme of the Gordon boys' memorial home (now at Chobham) was inaugurated. On 19 May 1890 he unveiled Gordon's statue at Chatham.\n\nOn 8 Feb. 1884 the government decided to appoint a commission {{PT Shoulder Heading|A royal commission on housing, 8 Feb. 1884.}} on the housing of the working classes. The prince's friend Dilke, now president of the local government board, was made chair-",
+   "c2s1": "man, and the prince expressed a desire to serve. Gladstone at once acceded to his request. The matter was referred to the queen, who raised no objection (13 Feb.). The subject interested him deeply. As duke of Cornwall he was owner of many small houses in south London, and as the leases fell in he was proposing to retain the buildings in his own hands, with a view to converting them into better habitations. The change in tenure improved the profits of the estate as well as the character of the dwellings. On 22 Feb. 1884 Lord Salisbury moved an address to the crown for the appointment of the commission. The prince supported the motion, making on the occasion his first and only speech as a peer in the House of Lords. 'I take the keenest and liveliest interest in this great question,' he said. He was flattered at having been appointed a member of the commission. He had",
+   "c2s2": "greatly improved the dwellings on his Sandringham estate; he had 'visited a few days ago two of the poorest courts in the district of St. Pancras and Holborn, and had found the conditions perfectly disgraceful.' He hoped measures of a drastic kind would follow the inquiry.\n\nThe commissioners formed an interesting but hardly homogeneous assembly. Cardinal Manning had accepted a seat, and difficulties arose as to his precedence. The prince's opinion was invited. He thought that Manning, being a cardinal, ranked as a foreign prince next to himself. Among the other members of the commission, the marquis of Salisbury held highest rank. The queen with certain qualifications took the prince's view, which was finally adopted, but not without some heart-burnings. The commissioners included, too, Henry Broadhurst, a labour member of parliament, and Mr. Joseph Arch, a leader of agricultural labourers. The prince attended the meetings with regularity, and abridged his holiday at Royat in May 1884 in order to be present at one of the early",
+   "c2s3": "sittings. On 16 Nov. he entertained many of the members at Sandringham. With all his colleagues he established very cordial {{PT Shoulder Heading|Friendliness with Mr. Joseph Arch.}} relations. With Mr. Arch, who lived in Warwickshire, at Barford Cottage, he was especially friendly, and the liking for him never waned. When Mr. Arch sat in the House of Commons (1885–6, 1892–1900) for the division of North West Norfolk in which Sandringham stands, the prince greeted him as his own representative and visited him at his home in the summer of 1898."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6574,
+    "output_tokens": 2062,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|575|Edward VII}}</noinclude>between Gladstone and Lord Salisbury, the leader of the opposition. But the friendly suggestion was not seriously entertained. The prince shared the queen's habitual anxiety concerning warfare between lords and commons, but his proffered intervention probably reflected nothing beyond a wish to figure in political affairs.\n\nFriendliness with members of the liberal government did not always imply acquiescence in their policy. Of the liberal {{PT Shoulder Heading|Dissent from the liberal government, 1881-4.}} government's attitude to many of the problems which South Africa and Egypt presented, the prince openly disapproved. He was frank in private expression of dissatisfaction alike with the recall from the Cape in 1880 of Sir Bartle Frere, his companion in India, and with the treaty of peace made with the Boers after the defeat of Majuba in 1881. He was president of the committee for erecting a statue of Frere on his death, and unveiled it on the Thames Embankment on 5 June 1888, when he {{PT Shoulder Heading|Sir Bartle Frere.}} called Frere 'a highly esteemed and dear friend of myself.'\n\nNext year (1 Aug. 1889), when he presided at the Guildhall over a memorable meeting to celebrate the jubilee of the abolition of slavery in the British colonies, he paid in a stirring speech a further tribute to the services of his friend Sir Bartle Frere. Of the pusillanimity which seemed to him to characterise the liberal party's treatment of the Soudan in 1884 he spoke with impatience, and he earnestly deplored the sacrifice of General Gordon. When Lord Salisbury moved a vote of censure on the government for their vacillating policy he was in his place in the House of Lords on 25 Feb. 1885. He was present at the memorial service in St. Paul's Cathedral on the day of mourning for Gordon's death (13 March 1885). He actively interested himself in the movement for commemorating Gordon's heroism. He attended the first meeting for the purpose at the Mansion House on 30 May 1885, and moved the first resolution. He summoned another meeting at Marlborough House on 12 Jan. 1886, when the scheme of the Gordon boys' memorial home (now at Chobham) was inaugurated. On 19 May 1890 he unveiled Gordon's statue at Chatham.\n\nOn 8 Feb. 1884 the government decided to appoint a commission {{PT Shoulder Heading|A royal commission on housing, 8 Feb. 1884.}} on the housing of the working classes. The prince's friend Dilke, now president of the local government board, was made chairman, and the prince expressed a desire to serve. Gladstone at once acceded to his request. The matter was referred to the queen, who raised no objection (13 Feb.). The subject interested him deeply. As duke of Cornwall he was owner of many small houses in south London, and as the leases fell in he was proposing to retain the buildings in his own hands, with a view to converting them into better habitations. The change in tenure improved the profits of the estate as well as the character of the dwellings. On 22 Feb. 1884 Lord Salisbury moved an address to the crown for the appointment of the commission. The prince supported the motion, making on the occasion his first and only speech as a peer in the House of Lords. 'I take the keenest and liveliest interest in this great question,' he said. He was flattered at having been appointed a member of the commission. He had greatly improved the dwellings on his Sandringham estate; he had 'visited a few days ago two of the poorest courts in the district of St. Pancras and Holborn, and had found the conditions perfectly disgraceful.' He hoped measures of a drastic kind would follow the inquiry.\n\nThe commissioners formed an interesting but hardly homogeneous assembly. Cardinal Manning had accepted a seat, and difficulties arose as to his precedence. The prince's opinion was invited. He thought that Manning, being a cardinal, ranked as a foreign prince next to himself. Among the other members of the commission, the marquis of Salisbury held highest rank. The queen with certain qualifications took the prince's view, which was finally adopted, but not without some heart-burnings. The commissioners included, too, Henry Broadhurst, a labour member of parliament, and Mr. Joseph Arch, a leader of agricultural labourers. The prince attended the meetings with regularity, and abridged his holiday at Royat in May 1884 in order to be present at one of the early sittings. On 16 Nov. he entertained many of the members at Sandringham. With all his colleagues he established very cordial {{PT Shoulder Heading|Friendliness with Mr. Joseph Arch.}} relations. With Mr. Arch, who lived in Warwickshire, at Barford Cottage, he was especially friendly, and the liking for him never waned. When Mr. Arch sat in the House of Commons (1885–6, 1892–1900) for the division of North West Norfolk in which Sandringham stands, the prince greeted him as his own representative and visited him at his home in the summer of 1898.<noinclude><references/></noinclude>"
+}

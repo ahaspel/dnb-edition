@@ -1,0 +1,140 @@
+{
+ "volume": 67,
+ "page_number": 618,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/618",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/618",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 878,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     203,
+     11,
+     1915,
+     249
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     203,
+     249,
+     1041,
+     986
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     203,
+     986,
+     1048,
+     1996
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     203,
+     1996,
+     1051,
+     2839
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1029,
+     246,
+     1915,
+     1196
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1035,
+     1196,
+     1915,
+     2163
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1041,
+     2163,
+     1915,
+     2839
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|598|Edward VII}}",
+   "c1s1": "(20 June) of three members of parliament, who had questioned his prudence. His irritation soon passed away, but his mode of avowing annoyance was denounced by the labour party 'as an attempt by the court to influence members of parliament.' It was the only occasion during the reign on which the king invited any public suspicion of misinterpreting his constitutional position. The criticism to which he was subjected was due to a misunderstanding of the character of his foreign tours, but the interpellation was no infringement of public right.\n\nHe was hardly conscious of the deep-seated feeling which the alleged tyranny of the Russian government had excited in",
+   "c1s2": "many quarters in England. When in the customary course of etiquette {{PT Shoulder Heading|Protest against the king's friendliness with the tsar.}} the king received the tsar as his guest at Cowes in August 1909 a fresh protest against his friendly attitude took the form of an influentially signed letter to the foreign secretary. But politics did not influence the king's relations with the tsar. The tsar was accompanied at Cowes by his foreign minister, M. Isvolsky; but as far as the king was concerned, the visit was solely a confirmation of old personal ties with the Russian sovereign, and lengthened impressively the roll of European rulers whom he sought to embrace in his comprehensive hospitality.\n\nWith the perilous vicissitudes of royalty the king naturally had a lively sympathy, and he suffered a severe shock on learning of the assassination of his friend and cousin and recent guest, King Carlos of Portugal, and of his son the crown prince {{PT Shoulder Heading|The assassination of the king of Portugal, 2 Feb. 1908.}} in Lisbon on 2 Feb. 1908. Queen",
+   "c1s3": "Amélie of Portugal had been a prominent figure in the great assembly of royal personages at Windsor less than three months before. By way of emphasising their intense sorrow the king and queen and other members of the royal family defied precedent by attending a requiem mass at St. James's church, Spanish Place, near Manchester Square, on 8 Feb. in memory of the murdered monarch. It was the first time that an English sovereign had attended a Roman catholic service in Great Britain since the Reformation. By the king's wish, too, a memorial service was held next day in St. Paul's cathedral, which he and his family also attended. Both houses of parliament presented an address to the crown expressing indignation and deep concern at the outrages. The king's heartfelt sympathy",
+   "c2s1": "went out to the new king of Portugal, the late king's younger son, Manoel, and in November next year he entertained the young monarch at Windsor, investing him with the order of the Garter, and greeting him at a state banquet on 16 Nov. as 'the heir of our oldest ally in history.' King Manoel was King Edward's last royal guest. There was some irony in the circumstance. King Manoel's royal career was destined to be brief, and within five months of King Edward's death his subjects established a republic and drove him from his throne to seek an asylum in England.\n\n{{c|XII}}\n\nAlthough so substantial a part of his reign was passed abroad, the king manifested activity in numberless directions when he was at home. From London, which was",
+   "c2s2": "his headquarters, he made {{PT Shoulder Heading|The king's life at home.}} repeated expeditions into the country. As of old he was regular in attendance at Newmarket and other race meetings. Although he did not repeat during the reign his early triumphs on the turf, the successes of his horse Minoru, who won the Derby in 1909, greatly delighted the sporting public. He encouraged the opera and the theatres by frequent attendance. He was lavish in entertainment at Buckingham Palace and freely accepted hospitalities at the London houses of his friends. He was indefatigable in paying attention to foreign visitors to the capital, especially those of royal rank. When the duke of Abruzzi came at the end of 1906 to lecture to the Royal Geographical Society on his explorations of the Ruwenzori mountains in east Africa, the king was present and with impromptu grace and manifest desire to prove his interest in foreign policy moved a vote of thanks to the lecturer, whom he hailed as a",
+   "c2s3": "kinsman of his ally the king of Italy (2 Jan. 1907). At stated seasons he was the guest for shooting or merely social recreation at many country houses, where he met at ease his unchanging social circle. From 1904 to 1907 he spent a week each January with the duke of Devonshire at Chatsworth. In the autumn he went a round of Scottish mansions.\n\nWhile unremitting in his devotion to social pleasures, he neglected few of the philanthropic or other public movements with which he had already identified himself. Occasionally his foreign tours withdrew him from functions which could only be performed effectively at"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6664,
+    "output_tokens": 2130,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "replaces": "marked proofread on Wikisource but full of scanning faults (Baifour, niovin, repea tedexpeditions); the rest of the Edward VII life is our reading",
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|598|Edward VII}}</noinclude>(20 June) of three members of parliament, who had questioned his prudence. His irritation soon passed away, but his mode of avowing annoyance was denounced by the labour party 'as an attempt by the court to influence members of parliament.' It was the only occasion during the reign on which the king invited any public suspicion of misinterpreting his constitutional position. The criticism to which he was subjected was due to a misunderstanding of the character of his foreign tours, but the interpellation was no infringement of public right.\n\nHe was hardly conscious of the deep-seated feeling which the alleged tyranny of the Russian government had excited in many quarters in England. When in the customary course of etiquette {{PT Shoulder Heading|Protest against the king's friendliness with the tsar.}} the king received the tsar as his guest at Cowes in August 1909 a fresh protest against his friendly attitude took the form of an influentially signed letter to the foreign secretary. But politics did not influence the king's relations with the tsar. The tsar was accompanied at Cowes by his foreign minister, M. Isvolsky; but as far as the king was concerned, the visit was solely a confirmation of old personal ties with the Russian sovereign, and lengthened impressively the roll of European rulers whom he sought to embrace in his comprehensive hospitality.\n\nWith the perilous vicissitudes of royalty the king naturally had a lively sympathy, and he suffered a severe shock on learning of the assassination of his friend and cousin and recent guest, King Carlos of Portugal, and of his son the crown prince {{PT Shoulder Heading|The assassination of the king of Portugal, 2 Feb. 1908.}} in Lisbon on 2 Feb. 1908. Queen Amélie of Portugal had been a prominent figure in the great assembly of royal personages at Windsor less than three months before. By way of emphasising their intense sorrow the king and queen and other members of the royal family defied precedent by attending a requiem mass at St. James's church, Spanish Place, near Manchester Square, on 8 Feb. in memory of the murdered monarch. It was the first time that an English sovereign had attended a Roman catholic service in Great Britain since the Reformation. By the king's wish, too, a memorial service was held next day in St. Paul's cathedral, which he and his family also attended. Both houses of parliament presented an address to the crown expressing indignation and deep concern at the outrages. The king's heartfelt sympathy went out to the new king of Portugal, the late king's younger son, Manoel, and in November next year he entertained the young monarch at Windsor, investing him with the order of the Garter, and greeting him at a state banquet on 16 Nov. as 'the heir of our oldest ally in history.' King Manoel was King Edward's last royal guest. There was some irony in the circumstance. King Manoel's royal career was destined to be brief, and within five months of King Edward's death his subjects established a republic and drove him from his throne to seek an asylum in England.\n\n{{c|XII}}\n\nAlthough so substantial a part of his reign was passed abroad, the king manifested activity in numberless directions when he was at home. From London, which was his headquarters, he made {{PT Shoulder Heading|The king's life at home.}} repeated expeditions into the country. As of old he was regular in attendance at Newmarket and other race meetings. Although he did not repeat during the reign his early triumphs on the turf, the successes of his horse Minoru, who won the Derby in 1909, greatly delighted the sporting public. He encouraged the opera and the theatres by frequent attendance. He was lavish in entertainment at Buckingham Palace and freely accepted hospitalities at the London houses of his friends. He was indefatigable in paying attention to foreign visitors to the capital, especially those of royal rank. When the duke of Abruzzi came at the end of 1906 to lecture to the Royal Geographical Society on his explorations of the Ruwenzori mountains in east Africa, the king was present and with impromptu grace and manifest desire to prove his interest in foreign policy moved a vote of thanks to the lecturer, whom he hailed as a kinsman of his ally the king of Italy (2 Jan. 1907). At stated seasons he was the guest for shooting or merely social recreation at many country houses, where he met at ease his unchanging social circle. From 1904 to 1907 he spent a week each January with the duke of Devonshire at Chatsworth. In the autumn he went a round of Scottish mansions.\n\nWhile unremitting in his devotion to social pleasures, he neglected few of the philanthropic or other public movements with which he had already identified himself. Occasionally his foreign tours withdrew him from functions which could only be performed effectively at<noinclude><references/></noinclude>"
+}

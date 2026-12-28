@@ -1,0 +1,151 @@
+{
+ "volume": 67,
+ "page_number": 579,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/579",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/579",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 935,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     84,
+     1793,
+     177
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     177,
+     948,
+     818
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     818,
+     952,
+     1537
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1537,
+     958,
+     2550
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2550,
+     959,
+     2992
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     938,
+     175,
+     1793,
+     1243
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     941,
+     1243,
+     1793,
+     2301
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     949,
+     2301,
+     1793,
+     2992
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|559|Edward VII}}",
+   "c1s1": "dor, and was formally entertained in his rank of Prince of Wales by the sultan. He saw the sights of the city. His host {{PT Shoulder Heading|At Constantinople.}} reported favourably of his tact and manner, and while he did not anticipate that he would learn much from books, he discerned powers of observation which would well supply the place of study. But he detected a certain danger in an ease of demeanour which at times challenged his dignity and in the desire for amusement. A first sojourn in Athens, where he was to be a frequent visitor, and a landing at Cephallonia brought him to Marseilles. At Fontainebleau he was",
+   "c1s2": "welcomed hospitably by the Emperor Napoleon III and the Empress Eugénie, and on 13 June he rejoined his mother at Windsor. One unhappy incident of the highly interesting journey was the serious illness contracted by General Bruce in the marshes of the upper Jordan. He managed with difficulty to reach London, but there he died on 27 June 1862. The prince was thus deprived finally of the close surveillance which his father had deemed needful to his welfare.\n\nWhile the court was still in deep mourning the marriage of his second sister, Princess Alice, to Prince Louis of Hesse-Darmstadt took place at Windsor on 1 July 1862.\n\nThe International Exhibition of 1862,",
+   "c1s3": "which the prince consort had designed, had been duly opened in May by the duke of Cambridge, to whom much court ceremonial was for the time delegated by Queen Victoria. The prince inspected the exhibition in the summer and received with charming grace the foreign visitors—to one of whom, General de Galliffet, he formed a lifelong attachment. But the queen's chief preoccupation was the scheme for the prince's {{PT Shoulder Heading|The coming marriage.}} marriage which King Leopold and the prince consort had inaugurated the previous year. In the summer the queen wrote to Prince Christian, formally soliciting the hand of his daughter, Princess Alexandra, for her eldest son. Assent was readily given. At the end of August Queen Victoria left England to revisit Coburg, her late husband's home. On the journey she stayed with her uncle Leopold at his palace of Laeken, near Brussels. Her future daughter-in-law was with her father on a visit to Ostend, and Princess Alexandra came over to Laeken",
+   "c1s4": "to meet Queen Victoria for the first time. The queen left for Coburg on 4 Sept. On the same date the prince set out to meet his mother and to begin what proved another long continental tour. On the 7th he",
+   "c2s1": "arrived at Brussels, and paid his respects to Princess Alexandra at Ostend. Both were summoned by King Leopold to the palace of Laeken, and there on {{PT Shoulder Heading|The betrothal at Laeken, 9 Sept. 1862.}} 9 Sept. 1862 they were formally betrothed. Next day they went over the battlefield of Waterloo together, and in the evening they attended a court banquet which King Leopold gave in their honour. They travelled together to Cologne, where they parted, and the prince joined his mother at Coburg.\n\nThe engagement was made public on 16 Sept. in a communication to the press drafted by Queen Victoria. It was stated that the marriage 'privately settled at Brussels' was 'based entirely upon mutual affection and the personal merits of the princess,' and was 'in no way connected with political considerations.' 'The revered Prince Consort, whose sole object was the education and welfare of his children, had,' the message continued, 'been long convinced that this was a most desirable marriage.' On 1 Nov. 1862 the queen",
+   "c2s2": "gave her formal assent to the union at a meeting of the privy council. The announcement was received in England with enthusiasm. The youth and beauty of the princess and her association with Denmark appealed to popular sympathies. 'I like the idea of the Danish connection; we have had too much of Germany and Berlin and Coburgs,' wrote Lady Palmerston ({{sc|Reid}}, ''Lord Houghton'', ii. 83). In spite of the queen's warning, a political colour was given to the match in diplomatic circles. Prussia and Austria were steadily pushing forward their designs on the Schleswig-Holstein provinces which Denmark claimed. Public feeling in England, which favoured the Danish pretensions, was stimulated. In Germany it was openly argued that the queen and prince consort had betrayed the German cause.\n\nAlthough the match was wholly arranged by their kindred, it roused a mutual affection in the prince and princess. But they saw little of each other before their marriage. On 8 Nov. Princess Alex-",
+   "c2s3": "andra paid her first visit to {{PT Shoulder Heading|Princess Alexandra in England, Nov. 1862.}} England, coming with her father to Osborne as the guest of the queen. There and at Windsor she remained three weeks, spending much of her time alone with the queen.\n\nBy Queen Victoria's wish the prince was out of the country during his bride's stay. On leaving Coburg he had invited his sister and her husband, the crown prince and princess of Prussia, to"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7148,
+    "output_tokens": 1736,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|559|Edward VII}}</noinclude>dor, and was formally entertained in his rank of Prince of Wales by the sultan. He saw the sights of the city. His host {{PT Shoulder Heading|At Constantinople.}} reported favourably of his tact and manner, and while he did not anticipate that he would learn much from books, he discerned powers of observation which would well supply the place of study. But he detected a certain danger in an ease of demeanour which at times challenged his dignity and in the desire for amusement. A first sojourn in Athens, where he was to be a frequent visitor, and a landing at Cephallonia brought him to Marseilles. At Fontainebleau he was welcomed hospitably by the Emperor Napoleon III and the Empress Eugénie, and on 13 June he rejoined his mother at Windsor. One unhappy incident of the highly interesting journey was the serious illness contracted by General Bruce in the marshes of the upper Jordan. He managed with difficulty to reach London, but there he died on 27 June 1862. The prince was thus deprived finally of the close surveillance which his father had deemed needful to his welfare.\n\nWhile the court was still in deep mourning the marriage of his second sister, Princess Alice, to Prince Louis of Hesse-Darmstadt took place at Windsor on 1 July 1862.\n\nThe International Exhibition of 1862, which the prince consort had designed, had been duly opened in May by the duke of Cambridge, to whom much court ceremonial was for the time delegated by Queen Victoria. The prince inspected the exhibition in the summer and received with charming grace the foreign visitors—to one of whom, General de Galliffet, he formed a lifelong attachment. But the queen's chief preoccupation was the scheme for the prince's {{PT Shoulder Heading|The coming marriage.}} marriage which King Leopold and the prince consort had inaugurated the previous year. In the summer the queen wrote to Prince Christian, formally soliciting the hand of his daughter, Princess Alexandra, for her eldest son. Assent was readily given. At the end of August Queen Victoria left England to revisit Coburg, her late husband's home. On the journey she stayed with her uncle Leopold at his palace of Laeken, near Brussels. Her future daughter-in-law was with her father on a visit to Ostend, and Princess Alexandra came over to Laeken to meet Queen Victoria for the first time. The queen left for Coburg on 4 Sept. On the same date the prince set out to meet his mother and to begin what proved another long continental tour. On the 7th he arrived at Brussels, and paid his respects to Princess Alexandra at Ostend. Both were summoned by King Leopold to the palace of Laeken, and there on {{PT Shoulder Heading|The betrothal at Laeken, 9 Sept. 1862.}} 9 Sept. 1862 they were formally betrothed. Next day they went over the battlefield of Waterloo together, and in the evening they attended a court banquet which King Leopold gave in their honour. They travelled together to Cologne, where they parted, and the prince joined his mother at Coburg.\n\nThe engagement was made public on 16 Sept. in a communication to the press drafted by Queen Victoria. It was stated that the marriage 'privately settled at Brussels' was 'based entirely upon mutual affection and the personal merits of the princess,' and was 'in no way connected with political considerations.' 'The revered Prince Consort, whose sole object was the education and welfare of his children, had,' the message continued, 'been long convinced that this was a most desirable marriage.' On 1 Nov. 1862 the queen gave her formal assent to the union at a meeting of the privy council. The announcement was received in England with enthusiasm. The youth and beauty of the princess and her association with Denmark appealed to popular sympathies. 'I like the idea of the Danish connection; we have had too much of Germany and Berlin and Coburgs,' wrote Lady Palmerston ({{sc|Reid}}, ''Lord Houghton'', ii. 83). In spite of the queen's warning, a political colour was given to the match in diplomatic circles. Prussia and Austria were steadily pushing forward their designs on the Schleswig-Holstein provinces which Denmark claimed. Public feeling in England, which favoured the Danish pretensions, was stimulated. In Germany it was openly argued that the queen and prince consort had betrayed the German cause.\n\nAlthough the match was wholly arranged by their kindred, it roused a mutual affection in the prince and princess. But they saw little of each other before their marriage. On 8 Nov. Princess Alexandra paid her first visit to {{PT Shoulder Heading|Princess Alexandra in England, Nov. 1862.}} England, coming with her father to Osborne as the guest of the queen. There and at Windsor she remained three weeks, spending much of her time alone with the queen.\n\nBy Queen Victoria's wish the prince was out of the country during his bride's stay. On leaving Coburg he had invited his sister and her husband, the crown prince and princess of Prussia, to<noinclude><references/></noinclude>"
+}

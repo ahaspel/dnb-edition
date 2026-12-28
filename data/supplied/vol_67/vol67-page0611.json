@@ -1,0 +1,140 @@
+{
+ "volume": 67,
+ "page_number": 611,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/611",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/611",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 896,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     70,
+     1747,
+     149
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     149,
+     911,
+     1139
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1139,
+     911,
+     2198
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2198,
+     912,
+     2749
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     902,
+     143,
+     1747,
+     675
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     903,
+     675,
+     1747,
+     1773
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     903,
+     1773,
+     1747,
+     2749
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|591|Edward VII}}",
+   "c1s1": "clouded. Not only was the war in South Africa still in progress, but the alienation of foreign public opinion, which was a fruit of the conflict, continued to embarrass England's foreign relations. Neither in France nor Germany had scurrilous caricature of the king ceased. The king had always shown the liveliest sympathy with the British army in the field, and he did not conceal his resentment at the attacks made in England by members of the liberal party {{PT Shoulder Heading|The close of the South African war, 31 May 1902.}} during 1901 on the methods of the military operations. On 12 June he presented medals to South African soldiers, and then conferred the same distinction on both Lord Roberts and Lord Milner, who was on leave in England discussing the situation. The king, though he did not interfere with the negotiations, was frank in his expressions of anxiety for peace. It was therefore with immense relief that he received the news that the",
+   "c1s2": "pacification was signed in South Africa on 31 May 1902. He at once sent messages of thanks to the English plenipotentiaries, Lord Milner, high commissioner for South Africa, and Lord Kitchener, who had lately been in chief military command, and to all the forces who had been actively engaged in the war. On 8 June the king and queen attended a thanksgiving service in St. Paul's.\n\n{{c|X}}\n\nThe peace seemed an auspicious prelude to the solemn function of the coronation, which had been appointed for {{PT Shoulder Heading|Plans for coronation.}} 26 June 1902. The king warmly approved proposals to give the formality exceptional magnificence. Since the last coronation sixty-four years ago the conception of the monarchy had broadened with the growth of the colonial empire. The strength of the crown now lay in its symbolic representation of the idea of imperial unity. There were anachronisms in the ritual, but the central",
+   "c1s3": "purpose well served the present and the future. Representatives were invited not only from all the colonies but, for the first time, from all manner of administrative institutions—county councils, borough councils, learned societies, friendly societies, and railway companies. The king desired to render the event memorable for the poor no less than for the well-to-do. He gave the sum of 30,000''l.'' for a commemorative dinner to 500,000 poor persons of London, while the queen undertook to entertain the humble",
+   "c2s1": "class of general servants in the metropolis. Two other episodes lent fresh grace to the ceremony. The king announced his gift of Osborne House to the nation, and he instituted a new order of merit to be bestowed on men of high distinction in the army, navy, science, literature, and art. The order was fashioned on the lines of the Prussian 'pour le mérite' and was a more comprehensive recognition of ability than was known officially in England before. The total official cost of the coronation",
+   "c2s2": "amounted to the large sum of 359,289''l.'' 5''s.'', a sum greatly in excess of the 200,000''l.'' voted by parliament for Queen Victoria's coronation (cf. ''Blue Book'' (382), 1909).\n\nA few days before the date appointed for the great ceremony rumours of the {{PT Shoulder Heading|The king's illness, 24 June 1902.}} king's ill-health gained currency and were denied. But on 24 June, two days before Coronation Day, it was announced, to the public consternation, that the king was suffering from perityphlitis. An operation was performed the same morning with happy results, and during the next few weeks the king made a steady recovery.\n\nWhile still convalescent he had his first experience of a change of ministry. Lord Salisbury, whose failing health {{PT Shoulder Heading|Lord Salisbury's resignation, 11 July 1902. Mr. Balfour prime minister.}} counselled retirement from the office of prime minister, had long since decided to resign as soon as peace in South Africa was proclaimed. But when that happy incident arrived, he looked forward to retaining his post for the six weeks which intervened before the corona-",
+   "c2s3": "tion. The somewhat indefinite postponement of the ceremony led him to carry out his original purpose on 11 July 1902. On his recommendation his place was taken by Lord Salisbury's nephew, Mr. Balfour, who was already leader of the House of Commons. There was no immediate change in the complexion or the policy of the government, and no call for the sovereign's exertion. Although there was little in common between the temperament and training of the king and his first prime minister, the king was sensible of the value of Lord Salisbury's experience and wisdom, and the minister, whose faith in the monarchical principle was strong, showed him on his part a personal deference which he appreciated. The intellectual brillance of Lord Salisbury's successor often dazzled the king, but a thoroughly constitutional conception on each side of their respective responsibilities kept a good understanding alive between them."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6385,
+    "output_tokens": 1607,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "replaces": "marked proofread on Wikisource but full of scanning faults (Baifour, niovin, repea tedexpeditions); the rest of the Edward VII life is our reading",
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|591|Edward VII}}</noinclude>clouded. Not only was the war in South Africa still in progress, but the alienation of foreign public opinion, which was a fruit of the conflict, continued to embarrass England's foreign relations. Neither in France nor Germany had scurrilous caricature of the king ceased. The king had always shown the liveliest sympathy with the British army in the field, and he did not conceal his resentment at the attacks made in England by members of the liberal party {{PT Shoulder Heading|The close of the South African war, 31 May 1902.}} during 1901 on the methods of the military operations. On 12 June he presented medals to South African soldiers, and then conferred the same distinction on both Lord Roberts and Lord Milner, who was on leave in England discussing the situation. The king, though he did not interfere with the negotiations, was frank in his expressions of anxiety for peace. It was therefore with immense relief that he received the news that the pacification was signed in South Africa on 31 May 1902. He at once sent messages of thanks to the English plenipotentiaries, Lord Milner, high commissioner for South Africa, and Lord Kitchener, who had lately been in chief military command, and to all the forces who had been actively engaged in the war. On 8 June the king and queen attended a thanksgiving service in St. Paul's.\n\n{{c|X}}\n\nThe peace seemed an auspicious prelude to the solemn function of the coronation, which had been appointed for {{PT Shoulder Heading|Plans for coronation.}} 26 June 1902. The king warmly approved proposals to give the formality exceptional magnificence. Since the last coronation sixty-four years ago the conception of the monarchy had broadened with the growth of the colonial empire. The strength of the crown now lay in its symbolic representation of the idea of imperial unity. There were anachronisms in the ritual, but the central purpose well served the present and the future. Representatives were invited not only from all the colonies but, for the first time, from all manner of administrative institutions—county councils, borough councils, learned societies, friendly societies, and railway companies. The king desired to render the event memorable for the poor no less than for the well-to-do. He gave the sum of 30,000''l.'' for a commemorative dinner to 500,000 poor persons of London, while the queen undertook to entertain the humble class of general servants in the metropolis. Two other episodes lent fresh grace to the ceremony. The king announced his gift of Osborne House to the nation, and he instituted a new order of merit to be bestowed on men of high distinction in the army, navy, science, literature, and art. The order was fashioned on the lines of the Prussian 'pour le mérite' and was a more comprehensive recognition of ability than was known officially in England before. The total official cost of the coronation amounted to the large sum of 359,289''l.'' 5''s.'', a sum greatly in excess of the 200,000''l.'' voted by parliament for Queen Victoria's coronation (cf. ''Blue Book'' (382), 1909).\n\nA few days before the date appointed for the great ceremony rumours of the {{PT Shoulder Heading|The king's illness, 24 June 1902.}} king's ill-health gained currency and were denied. But on 24 June, two days before Coronation Day, it was announced, to the public consternation, that the king was suffering from perityphlitis. An operation was performed the same morning with happy results, and during the next few weeks the king made a steady recovery.\n\nWhile still convalescent he had his first experience of a change of ministry. Lord Salisbury, whose failing health {{PT Shoulder Heading|Lord Salisbury's resignation, 11 July 1902. Mr. Balfour prime minister.}} counselled retirement from the office of prime minister, had long since decided to resign as soon as peace in South Africa was proclaimed. But when that happy incident arrived, he looked forward to retaining his post for the six weeks which intervened before the coronation. The somewhat indefinite postponement of the ceremony led him to carry out his original purpose on 11 July 1902. On his recommendation his place was taken by Lord Salisbury's nephew, Mr. Balfour, who was already leader of the House of Commons. There was no immediate change in the complexion or the policy of the government, and no call for the sovereign's exertion. Although there was little in common between the temperament and training of the king and his first prime minister, the king was sensible of the value of Lord Salisbury's experience and wisdom, and the minister, whose faith in the monarchical principle was strong, showed him on his part a personal deference which he appreciated. The intellectual brillance of Lord Salisbury's successor often dazzled the king, but a thoroughly constitutional conception on each side of their respective responsibilities kept a good understanding alive between them.<noinclude><references/></noinclude>"
+}

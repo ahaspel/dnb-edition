@@ -1,0 +1,155 @@
+{
+ "volume": 67,
+ "page_number": 590,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/590",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/590",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 906,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     185,
+     115,
+     1920,
+     207
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     193,
+     1033,
+     1015
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     1015,
+     1028,
+     1564
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     1564,
+     1026,
+     2577
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     2577,
+     1022,
+     2791
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1019,
+     207,
+     1920,
+     1227
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1015,
+     1227,
+     1920,
+     2153
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1014,
+     2153,
+     1920,
+     2791
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|570|Edward VII}}",
+   "c1s1": "assurances of assent to Gladstone's general proposition. But her unwillingness to pursue the matter in detail brought the negotiation to an end.\n\nThe prince's career underwent no essential change, although there was a steady widening of experience on the accepted lines. New titular honours were from time to time bestowed on him. On 29 June 1875 he was, much to his satisfaction, made a field-marshal. The distinction stimulated his interest in the army, which was in name at least his profession. Foreign tours abroad became more frequent, alike in France, Germany, and Austria. The great International Exhibition at Vienna in 1873 gave him opportunity of assiduous work. He was president of the royal commission for the British section,",
+   "c1s2": "and took an active share in its organisation. At the opening ceremonies in Vienna in May he was the guest of the Emperor Francis Joseph, and played his part with his accustomed grace. At the {{PT Shoulder Heading|In Russia, Jan. 1874.}} beginning of 1874 he went for a second time to St. Petersburg, again as a wedding guest, now to attend the marriage of his next brother, Alfred, the duke of Edinburgh, to the Duchess Marie. The bride was Tsar Alexander II's daughter, and her sister-in-law, the tsarevna, was",
+   "c1s3": "the Princess of Wales's sister. The prince's amiability won him fresh laurels at the Russian court. On his way home he stayed once more in Berlin with the old German Emperor William I, and then with the crown prince and princess at Potsdam, joining his brother-in-law in a boar-hunt. In July 1874 the prince and princess gave evidence of their earnest wish to play with brilliance their part at home at the head of London society. They then gave at Marlborough House a fancy dress ball on a more splendid scale of entertainment than any they had yet attempted. The prince wore a Van Dyck costume, with doublet cloak of light maroon satin embroidered in gold. The only guests who were excused fancy dress were the duke of Cambridge and Disraeli. Two days later the duke of Wellington acknowledged the force of the example by offering the prince a similar festivity at Apsley House, where the prince appeared in the same dress.",
+   "c1s4": "¶\nAn experience a few months later illustrated the good-humour and cool conciliatory temper in which the prince faced public affairs. The prince and princess decided to pay a first visit to the city of Birmingham.",
+   "c2s1": "The mayor, Mr. Joseph Chamberlain, a friend of Sir Charles Dilke, was acquiring a general reputation as an advocate of extreme radicalism, and had in articles {{PT Shoulder Heading|At Birmingham, 3 Nov. 1874.}} in the 'Fortnightly Review' shown republican leanings. The programme included a procession of the royal party through the streets of the city, the reception of an address in the town hall, an entertainment at lunch by the mayor, and visits to leading manufactories. All anticipations of constraint or unpleasantness between the prince and the mayor were belied. With a tact which the prince himself could not excel, Mr. Chamberlain proposed his guest's health in the words: 'Here in England the throne is recognised and respected as the symbol of all constituted authority and settled government.' The prince was as discreet in reply (3 Nov.). (Sir) John Tenniel's cartoon in 'Punch' (14 Nov. 1874), entitled 'A Brummagem Lion,' showed Mr. Chamberlain as a lion",
+   "c2s2": "gently kneeling before the prince and princess, and the accompanying verses congratulated him on concealing his 'red republican claws and teeth,' and on comporting himself as 'a gentleman' in the glare of the princely sun. The episode merely served to illustrate the natural felicity with which both the chief actors in it could adapt themselves to circumstance.\n\nIn spite of the queen's qualms a more important public duty was laid on the prince than had yet been assigned him. Even in his father's lifetime a tour in India {{PT Shoulder Heading|Tour in India.}} had been suggested, and Gladstone had considered a plan for associating the prince with the government of India at home. Early in 1875 Disraeli's government decided that the prince should make a tour through India, with a view to proving the sovereign's interest in her Indian subjects' welfare (20 March). The unrest from which native India",
+   "c2s3": "was never wholly free seemed to involve the project in some peril, and at the outset controversial issues were raised by politicians at home. The expenses were estimated at a sum approaching 200,000''l.'', although in the result they did not exceed 112,000''l.'' The government decided to debit the amount to the Indian exchequer, and radical members of parliament raised a cry of injustice. The prince's status in India also raised a perplexing problem of a more academic kind. The unofficial position of the prince in England seemed to the queen and her advisers a just ground for denying him in India the formal rank"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6492,
+    "output_tokens": 1663,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|570|Edward VII}}</noinclude>assurances of assent to Gladstone's general proposition. But her unwillingness to pursue the matter in detail brought the negotiation to an end.\n\nThe prince's career underwent no essential change, although there was a steady widening of experience on the accepted lines. New titular honours were from time to time bestowed on him. On 29 June 1875 he was, much to his satisfaction, made a field-marshal. The distinction stimulated his interest in the army, which was in name at least his profession. Foreign tours abroad became more frequent, alike in France, Germany, and Austria. The great International Exhibition at Vienna in 1873 gave him opportunity of assiduous work. He was president of the royal commission for the British section, and took an active share in its organisation. At the opening ceremonies in Vienna in May he was the guest of the Emperor Francis Joseph, and played his part with his accustomed grace. At the {{PT Shoulder Heading|In Russia, Jan. 1874.}} beginning of 1874 he went for a second time to St. Petersburg, again as a wedding guest, now to attend the marriage of his next brother, Alfred, the duke of Edinburgh, to the Duchess Marie. The bride was Tsar Alexander II's daughter, and her sister-in-law, the tsarevna, was the Princess of Wales's sister. The prince's amiability won him fresh laurels at the Russian court. On his way home he stayed once more in Berlin with the old German Emperor William I, and then with the crown prince and princess at Potsdam, joining his brother-in-law in a boar-hunt. In July 1874 the prince and princess gave evidence of their earnest wish to play with brilliance their part at home at the head of London society. They then gave at Marlborough House a fancy dress ball on a more splendid scale of entertainment than any they had yet attempted. The prince wore a Van Dyck costume, with doublet cloak of light maroon satin embroidered in gold. The only guests who were excused fancy dress were the duke of Cambridge and Disraeli. Two days later the duke of Wellington acknowledged the force of the example by offering the prince a similar festivity at Apsley House, where the prince appeared in the same dress.\n\nAn experience a few months later illustrated the good-humour and cool conciliatory temper in which the prince faced public affairs. The prince and princess decided to pay a first visit to the city of Birmingham. The mayor, Mr. Joseph Chamberlain, a friend of Sir Charles Dilke, was acquiring a general reputation as an advocate of extreme radicalism, and had in articles {{PT Shoulder Heading|At Birmingham, 3 Nov. 1874.}} in the 'Fortnightly Review' shown republican leanings. The programme included a procession of the royal party through the streets of the city, the reception of an address in the town hall, an entertainment at lunch by the mayor, and visits to leading manufactories. All anticipations of constraint or unpleasantness between the prince and the mayor were belied. With a tact which the prince himself could not excel, Mr. Chamberlain proposed his guest's health in the words: 'Here in England the throne is recognised and respected as the symbol of all constituted authority and settled government.' The prince was as discreet in reply (3 Nov.). (Sir) John Tenniel's cartoon in 'Punch' (14 Nov. 1874), entitled 'A Brummagem Lion,' showed Mr. Chamberlain as a lion gently kneeling before the prince and princess, and the accompanying verses congratulated him on concealing his 'red republican claws and teeth,' and on comporting himself as 'a gentleman' in the glare of the princely sun. The episode merely served to illustrate the natural felicity with which both the chief actors in it could adapt themselves to circumstance.\n\nIn spite of the queen's qualms a more important public duty was laid on the prince than had yet been assigned him. Even in his father's lifetime a tour in India {{PT Shoulder Heading|Tour in India.}} had been suggested, and Gladstone had considered a plan for associating the prince with the government of India at home. Early in 1875 Disraeli's government decided that the prince should make a tour through India, with a view to proving the sovereign's interest in her Indian subjects' welfare (20 March). The unrest from which native India was never wholly free seemed to involve the project in some peril, and at the outset controversial issues were raised by politicians at home. The expenses were estimated at a sum approaching 200,000''l.'', although in the result they did not exceed 112,000''l.'' The government decided to debit the amount to the Indian exchequer, and radical members of parliament raised a cry of injustice. The prince's status in India also raised a perplexing problem of a more academic kind. The unofficial position of the prince in England seemed to the queen and her advisers a just ground for denying him in India the formal rank<noinclude><references/></noinclude>"
+}

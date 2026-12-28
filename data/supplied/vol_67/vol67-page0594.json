@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 594,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/594",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/594",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 835,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     195,
+     96,
+     1858,
+     188
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     188,
+     1035,
+     1249
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     1249,
+     1029,
+     2004
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     2004,
+     1026,
+     2775
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1021,
+     185,
+     1858,
+     1242
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1018,
+     1242,
+     1858,
+     2047
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1017,
+     2047,
+     1858,
+     2775
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|574|Edward VII}}",
+   "c1s1": "to gratify his request for the regular communication to him of the confidential despatches, but Queen Victoria was still unwilling to assent, save on terms of rigorous selection by herself, which the prince deemed humiliating. He let it be known that he asked for all the confidential papers or none. But Gladstone encouraged his thirst for political knowledge, although it could only be partially and informally satisfied.\n\nWith Dilke, who became under-secretary for foreign affairs in Gladstone's administration in May 1880, the prince rapidly developed a close intimacy, and through him apparently hoped to play a part on the political stage. The prince anxiously appealed to the under-secretary 'to be {{PT Shoulder Heading|Intimacy with Sir Charles Dilke.}} kept informed of foreign affairs.' Dilke perceived that the prince's views of modern history were somewhat vitiated by the habitual refusal to him of official knowledge. But in Feb. 1881 Dilke willingly assented to the prince's proposal that while in Paris next",
+   "c1s2": "month he should see M. Jules Ferry, the premier, and endeavour to overcome his unreadiness to negotiate promptly a new Anglo-French treaty of commerce. Dilke prepared a note of what the prince should say. In March he satisfactorily performed his mission, which was a new and pleasing experience. Gambetta, who was Dilke's personal friend, wrote that the prince 'had made some impression.' But the general negotiation moved forward slowly. In the autumn Dilke arrived in Paris. The prince was there again at the time, and once more offered to use his influence, both with M. Ferry and with M. Tirard, minister of commerce. The prince showed himself anxious to become better acquainted with Gambetta, and Dilke invited the two to meet at",
+   "c1s3": "'déjeuner' (24 Oct. 1881). A day or two later (on a suggestion from the prince made through Dilke) Gambetta sent him his photograph, which he signed thus: 'Au plus aimable des princes. L. Gambetta, un ami de l'Angleterre.'\n\nThe cordiality of the relations between Gambetta and the prince forms an interesting episode in the career of both men. Gambetta was clearly impressed by the width of the prince's interest in European affairs. The prince in the Frenchman's eyes was far more than 'un festoyeur'; he loved France 'à la fois gaîment et sérieusement,' and his dream was of an Anglo-French entente. According to Madame Adam, Gambetta's confidante, the prince, by disclosing to the states-",
+   "c2s1": "man at an early meeting secret negotiations between Bismarck and Lord Beaconsfield, led Gambetta to qualify the encouragement which he was proposing to offer Greek ambitions for territorial expansion. But Madame Adam seems here to exaggerate the influence of the prince ({{sc|Adam}}, ''Mes Souvenirs'', vii. 15 seq.).\n\nIn March 1881 the royal family was greatly shocked by the assassination of the Tsar Alexander II in St. Petersburg. Lord Dufferin, the English ambassador, promptly advised, on grounds of humanity {{PT Shoulder Heading|In St. Petersburg, March 1881.}} and policy, that the prince and princess, whose sister was the tsarevitch's wife, should come to Russia for the funeral of the murdered sovereign. Queen Victoria deemed the risk almost prohibitive, and warned Lord Dufferin that the responsibility for any untoward result would rest on him ({{sc|Lyall}}'s ''Life of Lord Dufferin''). But neither prince nor princess hesitated for a moment. They attended the funeral, and the prince invested the new tsar with",
+   "c2s2": "the order of the Garter. Their presence proved an immense consolation to the Russian royal family and lightened the heavy gloom of the Russian court and capital. Courage was never lacking in the prince. In the summer of 1882 the outbreak of rebellion in Egypt, and the resolve of the English government to suppress it {{PT Shoulder Heading|Volunteers for the war in Egypt. July 1882.}} by force of arms, deeply stirred his patriotic feeling. He at once offered to serve in the campaign. The duke of Cambridge, the commander-in-chief, to whom he addressed his proposal, forwarded it to the government, and Lord Granville, the foreign minister, replied to the duke on 30 July 1882, 'It is highly creditable to the pluck and spirit of the prince to wish to run the risks, both to health and to",
+   "c2s3": "life, which the campaign offers, but it is clearly undesirable H.R.H. should go' ({{sc|Verner}}, ''Duke of Cambridge'', 1901, ii. 234–5). Precedents for the appearance of the heir-apparent on the field of battle abounded in English and foreign history, but they were held to be inapplicable.\n\nA desire to be useful to the state, in spite of his lack of official position, {{PT Shoulder Heading|The franchise bill, Nov. 1884.}} repeatedly found expression during Gladstone's second administration. In the struggle between the two houses over the franchise bill (November 1884), the prince offered his services in negotiating a settlement. He asked Lord Rowton to let it be known that he was willing to act as intermediary"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6026,
+    "output_tokens": 1810,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|574|Edward VII}}</noinclude>to gratify his request for the regular communication to him of the confidential despatches, but Queen Victoria was still unwilling to assent, save on terms of rigorous selection by herself, which the prince deemed humiliating. He let it be known that he asked for all the confidential papers or none. But Gladstone encouraged his thirst for political knowledge, although it could only be partially and informally satisfied.\n\nWith Dilke, who became under-secretary for foreign affairs in Gladstone's administration in May 1880, the prince rapidly developed a close intimacy, and through him apparently hoped to play a part on the political stage. The prince anxiously appealed to the under-secretary 'to be {{PT Shoulder Heading|Intimacy with Sir Charles Dilke.}} kept informed of foreign affairs.' Dilke perceived that the prince's views of modern history were somewhat vitiated by the habitual refusal to him of official knowledge. But in Feb. 1881 Dilke willingly assented to the prince's proposal that while in Paris next month he should see M. Jules Ferry, the premier, and endeavour to overcome his unreadiness to negotiate promptly a new Anglo-French treaty of commerce. Dilke prepared a note of what the prince should say. In March he satisfactorily performed his mission, which was a new and pleasing experience. Gambetta, who was Dilke's personal friend, wrote that the prince 'had made some impression.' But the general negotiation moved forward slowly. In the autumn Dilke arrived in Paris. The prince was there again at the time, and once more offered to use his influence, both with M. Ferry and with M. Tirard, minister of commerce. The prince showed himself anxious to become better acquainted with Gambetta, and Dilke invited the two to meet at 'déjeuner' (24 Oct. 1881). A day or two later (on a suggestion from the prince made through Dilke) Gambetta sent him his photograph, which he signed thus: 'Au plus aimable des princes. L. Gambetta, un ami de l'Angleterre.'\n\nThe cordiality of the relations between Gambetta and the prince forms an interesting episode in the career of both men. Gambetta was clearly impressed by the width of the prince's interest in European affairs. The prince in the Frenchman's eyes was far more than 'un festoyeur'; he loved France 'à la fois gaîment et sérieusement,' and his dream was of an Anglo-French entente. According to Madame Adam, Gambetta's confidante, the prince, by disclosing to the statesman at an early meeting secret negotiations between Bismarck and Lord Beaconsfield, led Gambetta to qualify the encouragement which he was proposing to offer Greek ambitions for territorial expansion. But Madame Adam seems here to exaggerate the influence of the prince ({{sc|Adam}}, ''Mes Souvenirs'', vii. 15 seq.).\n\nIn March 1881 the royal family was greatly shocked by the assassination of the Tsar Alexander II in St. Petersburg. Lord Dufferin, the English ambassador, promptly advised, on grounds of humanity {{PT Shoulder Heading|In St. Petersburg, March 1881.}} and policy, that the prince and princess, whose sister was the tsarevitch's wife, should come to Russia for the funeral of the murdered sovereign. Queen Victoria deemed the risk almost prohibitive, and warned Lord Dufferin that the responsibility for any untoward result would rest on him ({{sc|Lyall}}'s ''Life of Lord Dufferin''). But neither prince nor princess hesitated for a moment. They attended the funeral, and the prince invested the new tsar with the order of the Garter. Their presence proved an immense consolation to the Russian royal family and lightened the heavy gloom of the Russian court and capital. Courage was never lacking in the prince. In the summer of 1882 the outbreak of rebellion in Egypt, and the resolve of the English government to suppress it {{PT Shoulder Heading|Volunteers for the war in Egypt. July 1882.}} by force of arms, deeply stirred his patriotic feeling. He at once offered to serve in the campaign. The duke of Cambridge, the commander-in-chief, to whom he addressed his proposal, forwarded it to the government, and Lord Granville, the foreign minister, replied to the duke on 30 July 1882, 'It is highly creditable to the pluck and spirit of the prince to wish to run the risks, both to health and to life, which the campaign offers, but it is clearly undesirable H.R.H. should go' ({{sc|Verner}}, ''Duke of Cambridge'', 1901, ii. 234–5). Precedents for the appearance of the heir-apparent on the field of battle abounded in English and foreign history, but they were held to be inapplicable.\n\nA desire to be useful to the state, in spite of his lack of official position, {{PT Shoulder Heading|The franchise bill, Nov. 1884.}} repeatedly found expression during Gladstone's second administration. In the struggle between the two houses over the franchise bill (November 1884), the prince offered his services in negotiating a settlement. He asked Lord Rowton to let it be known that he was willing to act as intermediary<noinclude><references/></noinclude>"
+}

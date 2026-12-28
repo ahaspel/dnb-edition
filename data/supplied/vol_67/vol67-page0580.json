@@ -1,0 +1,135 @@
+{
+ "volume": 67,
+ "page_number": 580,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/580",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/580",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 830,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     196,
+     94,
+     1859,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     196,
+     185,
+     1032,
+     1242
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     196,
+     1242,
+     1031,
+     2294
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     196,
+     2294,
+     1031,
+     2751
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1023,
+     186,
+     1859,
+     1243
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1022,
+     1243,
+     1859,
+     1998
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1022,
+     1998,
+     1859,
+     2751
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|560|Edward VII}}",
+   "c1s1": "accompany him on a Mediterranean tour on the yacht Osborne. They embarked at Marseilles on 22 Oct. 1862. A most interesting itinerary was followed. A first experience of the Riviera was obtained by a {{PT Shoulder Heading|The prince's foreign tour, Nov. 1862.}} landing at Hyères. Palermo, the capital of Sicily, was visited, and thence a passage was made to Tunis, where the ruins of Carthage were explored. Owing to an accident to the paddle-wheel of the royal yacht, the vessel was towed by the frigate Doris from the African coast to Malta. On 5 Nov. the party reached Naples, and there the prince's twenty-first birthday was passed without ceremony. There was some incongruity in celebrating so interesting an anniversary in a foreign country. Yet the experience was not out of harmony with the zest for travel and for foreign society which was born of the extended and varied wanderings of his youth. Before leaving southern Italy he ascended Vesuvius, and on the return journey to England he revisited Rome. From Florence",
+   "c1s2": "he made his way through Germany by slow stages. At Lille on 3 Dec. he met Princess Alexandra on her way from England. He reached home on 13 Dec. By far the greater part of the year had been spent abroad on three continents—America, Asia, and Europe. Although he was barely turned one and twenty, the prince was probably the best travelled man in the world. There was small chance that he should cultivate in adult life any narrow insularity.\n\nA separate establishment was already in course of formation at home. On reaching his majority he had come {{PT Shoulder Heading|The prince's income.}} into a substantial fortune. The duchy of Cornwall was his appanage, and provided a large revenue. Owing to the careful administration of the prince consort the income of the duchy had risen from 16,000''l.'' a year at the time of his son's birth to 60,000''l.'' in 1862. The receipts had been allowed to accumulate during his minority, and these were now reckoned to amount to 700,000''l.'' Out of",
+   "c1s3": "these savings, the sum of 220,000''l.'' was bestowed with the prince consort's approval on the purchase for his son from Spencer Cowper of the country residence and estate of Sandringham in Norfolk. The transaction was carried out in 1861. The estate covered 7000 acres, which the prince subsequently extended to 11,000; and the rental was estimated at 7000''l.'' a year. The existing house proved unsuitable and was soon rebuilt. A London house was",
+   "c2s1": "provided officially. Marlborough House had reverted to the crown in 1817 on the lapse of the great duke of Marlborough's long lease. It had since been lent to the Dowager Queen Adelaide, widow of William IV, on whose death in 1849 it was employed as a government art school and picture gallery. In 1859 it was decided to fit it up as a residence for the Prince of Wales. During 1861 it was thoroughly remodelled, and in 1862 was ready for his occupation.\n\nFor the next three months preparations for his marriage absorbed his own and the country's attention. Simultaneously with his return to England the {{PT Shoulder Heading|The first household.}} 'London Gazette' published an official list of his first household. General Sir William Knollys, the prince consort's close friend, became comptroller and treasurer and practically chief of the establishment; Earl Spencer was made groom of the stole; the Earl of Mount Edgcumbe and Lord Alfred Hervey lords of the bedchamber; Robert Henry Meade and Charles Wood, afterwards Lord",
+   "c2s2": "Halifax, grooms of the bedchamber; and Major Teesdale, Captain G. H. Grey, and Lieut.-colonel Keppel equerries. Herbert Fisher, his Oxford tutor, who had resumed his work at the bar, was recalled to act as private secretary, and he held the office till 1870. Mr. Wood was a very early companion, and all save Earl Spencer, General Knollys, and Lord Alfred Hervey had been closely associated with the prince already.\n\nOn 14 Dec. 1862 the prince was at Windsor, celebrating with his mother the first anniversary of his father's death. The queen refused to relax her habit of seclusion, and on 25 Feb. 1863 the prince took her place for the first time at a ceremonial function. He held a levee in her behalf at St. James's Palace. The",
+   "c2s3": "presentations exceeded 1000, and severely tested his capacity for the fatigue of court routine. At a drawing-room which followed at Buckingham Palace (28 Feb.) the prince was again present; but his sister, the crown princess of Prussia, represented the sovereign.\n\nParliament opened on 5 Feb. 1863, and the prince took his seat for the first time {{PT Shoulder Heading|In the House of Lords, 5 Feb. 1863.}} in the House of Lords with due formality as a peer of the realm. He was introduced by the dukes of Cambridge and Newcastle. He showed his interest in the proceedings by staying till half-past nine at night to listen to the debate, which chiefly dealt with the cession of the Ionian islands to Greece."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 5970,
+    "output_tokens": 1760,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|560|Edward VII}}</noinclude>accompany him on a Mediterranean tour on the yacht Osborne. They embarked at Marseilles on 22 Oct. 1862. A most interesting itinerary was followed. A first experience of the Riviera was obtained by a {{PT Shoulder Heading|The prince's foreign tour, Nov. 1862.}} landing at Hyères. Palermo, the capital of Sicily, was visited, and thence a passage was made to Tunis, where the ruins of Carthage were explored. Owing to an accident to the paddle-wheel of the royal yacht, the vessel was towed by the frigate Doris from the African coast to Malta. On 5 Nov. the party reached Naples, and there the prince's twenty-first birthday was passed without ceremony. There was some incongruity in celebrating so interesting an anniversary in a foreign country. Yet the experience was not out of harmony with the zest for travel and for foreign society which was born of the extended and varied wanderings of his youth. Before leaving southern Italy he ascended Vesuvius, and on the return journey to England he revisited Rome. From Florence he made his way through Germany by slow stages. At Lille on 3 Dec. he met Princess Alexandra on her way from England. He reached home on 13 Dec. By far the greater part of the year had been spent abroad on three continents—America, Asia, and Europe. Although he was barely turned one and twenty, the prince was probably the best travelled man in the world. There was small chance that he should cultivate in adult life any narrow insularity.\n\nA separate establishment was already in course of formation at home. On reaching his majority he had come {{PT Shoulder Heading|The prince's income.}} into a substantial fortune. The duchy of Cornwall was his appanage, and provided a large revenue. Owing to the careful administration of the prince consort the income of the duchy had risen from 16,000''l.'' a year at the time of his son's birth to 60,000''l.'' in 1862. The receipts had been allowed to accumulate during his minority, and these were now reckoned to amount to 700,000''l.'' Out of these savings, the sum of 220,000''l.'' was bestowed with the prince consort's approval on the purchase for his son from Spencer Cowper of the country residence and estate of Sandringham in Norfolk. The transaction was carried out in 1861. The estate covered 7000 acres, which the prince subsequently extended to 11,000; and the rental was estimated at 7000''l.'' a year. The existing house proved unsuitable and was soon rebuilt. A London house was provided officially. Marlborough House had reverted to the crown in 1817 on the lapse of the great duke of Marlborough's long lease. It had since been lent to the Dowager Queen Adelaide, widow of William IV, on whose death in 1849 it was employed as a government art school and picture gallery. In 1859 it was decided to fit it up as a residence for the Prince of Wales. During 1861 it was thoroughly remodelled, and in 1862 was ready for his occupation.\n\nFor the next three months preparations for his marriage absorbed his own and the country's attention. Simultaneously with his return to England the {{PT Shoulder Heading|The first household.}} 'London Gazette' published an official list of his first household. General Sir William Knollys, the prince consort's close friend, became comptroller and treasurer and practically chief of the establishment; Earl Spencer was made groom of the stole; the Earl of Mount Edgcumbe and Lord Alfred Hervey lords of the bedchamber; Robert Henry Meade and Charles Wood, afterwards Lord Halifax, grooms of the bedchamber; and Major Teesdale, Captain G. H. Grey, and Lieut.-colonel Keppel equerries. Herbert Fisher, his Oxford tutor, who had resumed his work at the bar, was recalled to act as private secretary, and he held the office till 1870. Mr. Wood was a very early companion, and all save Earl Spencer, General Knollys, and Lord Alfred Hervey had been closely associated with the prince already.\n\nOn 14 Dec. 1862 the prince was at Windsor, celebrating with his mother the first anniversary of his father's death. The queen refused to relax her habit of seclusion, and on 25 Feb. 1863 the prince took her place for the first time at a ceremonial function. He held a levee in her behalf at St. James's Palace. The presentations exceeded 1000, and severely tested his capacity for the fatigue of court routine. At a drawing-room which followed at Buckingham Palace (28 Feb.) the prince was again present; but his sister, the crown princess of Prussia, represented the sovereign.\n\nParliament opened on 5 Feb. 1863, and the prince took his seat for the first time {{PT Shoulder Heading|In the House of Lords, 5 Feb. 1863.}} in the House of Lords with due formality as a peer of the realm. He was introduced by the dukes of Cambridge and Newcastle. He showed his interest in the proceedings by staying till half-past nine at night to listen to the debate, which chiefly dealt with the cession of the Ionian islands to Greece.<noinclude><references/></noinclude>"
+}

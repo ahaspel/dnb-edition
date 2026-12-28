@@ -23,8 +23,16 @@ elapsed() { local s=$(( $(date +%s) - START )); printf "%d:%02d" $((s / 60)) $((
 echo "=== DNB build started $(date '+%Y-%m-%d %H:%M:%S')"
 uv run python -m wikikit.db.check_connection
 
+# Which words broken over a page close up, and which keep their hyphen.
+echo "=== Hyphen table [$(elapsed)]"
+uv run python tools/build_hyphen_map.py
+
 echo "=== Clearing built articles (source pages kept) [$(elapsed)]"
 uv run python -m wikikit.db.truncate_all --keep-source-pages
+# ... and their exported files: the export writes what the book now holds and
+# removes nothing, so an entry that has moved left its old file behind, and the
+# post-export pass took it up again (six doubled lives, 2026-12-27).
+find data/derived/articles -maxdepth 1 -name '*.json' -delete
 
 echo "=== Detecting entries, volumes 1-70 [$(elapsed)]"
 for vol in $(seq 1 70); do

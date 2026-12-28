@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 605,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/605",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/605",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 845,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     54,
+     81,
+     1736,
+     161
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     54,
+     159,
+     893,
+     770
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     54,
+     770,
+     896,
+     1744
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     54,
+     1744,
+     899,
+     2768
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     885,
+     161,
+     1736,
+     1241
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     886,
+     1241,
+     1736,
+     2209
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     889,
+     2209,
+     1736,
+     2768
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|585|Edward VII}}",
+   "c1s1": "range of knowledge, saw imprudence in Queen Victoria's denial to him of all political responsibility.\n\nOn the fall of Lord Rosebery's ministry and the accession to office of Lord Salisbury, the prince illustrated his attitude to the party strife by inviting the out-going and the in-coming ministers to meet at dinner at Marlborough House. Other men of distinction were there, including the shahzada, second son of the amir of Afghanistan, who was visiting this country. The entertainment proved thoroughly harmonious under the cheerful influence of the",
+   "c1s2": "prince. A little later, when Lord Salisbury's administration was firmly installed, the prince's right to receive as matter of course all foreign despatches was at length formally conceded. Like the members of {{PT Shoulder Heading|The concession of the 'cabinet' key, 1895.}} the cabinet he was now invested with a 'cabinet' key to the official pouches in which private information is daily circulated among ministers by the foreign office. The privilege came too tardily to have much educational effect, but it gave the prince a better opportunity than he had yet enjoyed of observing the inner routine of government, and it diminished a veteran grievance. Yet his main energies were, even more conspicuously than of old, distributed over society, sport, and philanthropy, and in spite of his new privileges he remained an unofficial onlooker in the political arena.\n\nIn some directions his philanthropic interest seemed to widen. The ardour and",
+   "c1s3": "{{PT Shoulder Heading|Interest in medical science.}} energy with which at the end of the nineteenth century the problems of disease were pursued caught his alert attention, and he gave many proofs of his care for medical research. He regularly performed the duties of president of St. Bartholomew's Hospital, and learned much of hospital management there and elsewhere. He did what he could to encourage the study of consumption, and the investigation of cancer interested him. When he laid the foundation stone of the new wing of Brompton Consumption Hospital in 1881, he asked, if the disease were preventable, why it was not prevented. On 21 Dec. 1888 he called a meeting at Marlborough House to found the National Society for the Prevention of Consumption. It was, too, under his personal auspices that the fund was formed on 18 June 1889 to commemorate the heroism of Father Damien, the Belgian missionary who heroically sacrificed his life to the lepers of the Sandwich Islands. A",
+   "c2s1": "statue of Father Damien which was set up at Kalawayo was one result of the movement. Another was the National Leprosy Fund for the treatment and study of the disease, especially in India. On 13 Jan. 1890 the prince presided at a subscription dinner in London in support of this fund, and to his activity was in part attributable the foundation of the Albert Victor Hospital for leprosy at Calcutta. He was always on good terms with doctors. Through his friendship with Sir Joseph Fayrer, who had accompanied him to India, he was offered and accepted the unusual compliment of being made honorary fellow of the Royal College of Physicians on 19 July 1897. He received not only the diploma but a model of the gold-headed cane in possession of the college, whose line of successive owners included Radcliffe and the chief physicians of the eighteenth century.\n\nIn the summer of 1897 the prince took an active part in the celebration of Queen {{PT Shoulder Heading|Queen Victoria's diamond jubilee, 1897.}} Victoria's diamond jubilee. The queen gave public expression",
+   "c2s2": "of her maternal regard, which no differences on political or private matters effectually diminished, by creating in his behalf a new dignity—that of Grand Master and Principal Grand Cross of the Order of the Bath. In all the public festivities the prince filled a chief part. Among the most elaborate private entertainments which he attended was a fancy dress ball given by his friends the duke and duchess of Devonshire at Devonshire House, where the splendours recalled the prince's own effort of the same kind at Marlborough House in 1874.\n\nBut the prince was responsible for a lasting memorial of Queen Victoria's diamond jubilee in the form of a scheme for permanently helping the London hospitals to lessen their burden of debt. On 5 Feb. 1897 the prince in honour of the jubilee inaugurated a fund for {{PT Shoulder Heading|The prince's hospital fund.}} the support of London hospitals to which would be received",
+   "c2s3": "subscriptions from a shilling upwards. The prince became president of the general council, and a meeting at Marlborough House christened the fund 'The Prince of Wales's Hospital Fund for London.' Success was at once achieved. Within a year the donations amounted to 187,000''l.'', and the annual subscriptions to 22,050''l.'' The fund continued to flourish under the prince's and his friends' guidance until his accession to the throne, when it was renamed 'King Edward VII Hospital Fund,' and his son took his place as president. The effort has"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6169,
+    "output_tokens": 1996,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|585|Edward VII}}</noinclude>range of knowledge, saw imprudence in Queen Victoria's denial to him of all political responsibility.\n\nOn the fall of Lord Rosebery's ministry and the accession to office of Lord Salisbury, the prince illustrated his attitude to the party strife by inviting the out-going and the in-coming ministers to meet at dinner at Marlborough House. Other men of distinction were there, including the shahzada, second son of the amir of Afghanistan, who was visiting this country. The entertainment proved thoroughly harmonious under the cheerful influence of the prince. A little later, when Lord Salisbury's administration was firmly installed, the prince's right to receive as matter of course all foreign despatches was at length formally conceded. Like the members of {{PT Shoulder Heading|The concession of the 'cabinet' key, 1895.}} the cabinet he was now invested with a 'cabinet' key to the official pouches in which private information is daily circulated among ministers by the foreign office. The privilege came too tardily to have much educational effect, but it gave the prince a better opportunity than he had yet enjoyed of observing the inner routine of government, and it diminished a veteran grievance. Yet his main energies were, even more conspicuously than of old, distributed over society, sport, and philanthropy, and in spite of his new privileges he remained an unofficial onlooker in the political arena.\n\nIn some directions his philanthropic interest seemed to widen. The ardour and {{PT Shoulder Heading|Interest in medical science.}} energy with which at the end of the nineteenth century the problems of disease were pursued caught his alert attention, and he gave many proofs of his care for medical research. He regularly performed the duties of president of St. Bartholomew's Hospital, and learned much of hospital management there and elsewhere. He did what he could to encourage the study of consumption, and the investigation of cancer interested him. When he laid the foundation stone of the new wing of Brompton Consumption Hospital in 1881, he asked, if the disease were preventable, why it was not prevented. On 21 Dec. 1888 he called a meeting at Marlborough House to found the National Society for the Prevention of Consumption. It was, too, under his personal auspices that the fund was formed on 18 June 1889 to commemorate the heroism of Father Damien, the Belgian missionary who heroically sacrificed his life to the lepers of the Sandwich Islands. A statue of Father Damien which was set up at Kalawayo was one result of the movement. Another was the National Leprosy Fund for the treatment and study of the disease, especially in India. On 13 Jan. 1890 the prince presided at a subscription dinner in London in support of this fund, and to his activity was in part attributable the foundation of the Albert Victor Hospital for leprosy at Calcutta. He was always on good terms with doctors. Through his friendship with Sir Joseph Fayrer, who had accompanied him to India, he was offered and accepted the unusual compliment of being made honorary fellow of the Royal College of Physicians on 19 July 1897. He received not only the diploma but a model of the gold-headed cane in possession of the college, whose line of successive owners included Radcliffe and the chief physicians of the eighteenth century.\n\nIn the summer of 1897 the prince took an active part in the celebration of Queen {{PT Shoulder Heading|Queen Victoria's diamond jubilee, 1897.}} Victoria's diamond jubilee. The queen gave public expression of her maternal regard, which no differences on political or private matters effectually diminished, by creating in his behalf a new dignity—that of Grand Master and Principal Grand Cross of the Order of the Bath. In all the public festivities the prince filled a chief part. Among the most elaborate private entertainments which he attended was a fancy dress ball given by his friends the duke and duchess of Devonshire at Devonshire House, where the splendours recalled the prince's own effort of the same kind at Marlborough House in 1874.\n\nBut the prince was responsible for a lasting memorial of Queen Victoria's diamond jubilee in the form of a scheme for permanently helping the London hospitals to lessen their burden of debt. On 5 Feb. 1897 the prince in honour of the jubilee inaugurated a fund for {{PT Shoulder Heading|The prince's hospital fund.}} the support of London hospitals to which would be received subscriptions from a shilling upwards. The prince became president of the general council, and a meeting at Marlborough House christened the fund 'The Prince of Wales's Hospital Fund for London.' Success was at once achieved. Within a year the donations amounted to 187,000''l.'', and the annual subscriptions to 22,050''l.'' The fund continued to flourish under the prince's and his friends' guidance until his accession to the throne, when it was renamed 'King Edward VII Hospital Fund,' and his son took his place as president. The effort has<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,151 @@
+{
+ "volume": 67,
+ "page_number": 585,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/585",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/585",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 942,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     12,
+     1769,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     186,
+     936,
+     1179
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1179,
+     935,
+     2276
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2276,
+     935,
+     2866
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     927,
+     186,
+     1769,
+     1093
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     927,
+     1093,
+     1769,
+     1728
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     926,
+     1728,
+     1769,
+     2447
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     926,
+     2447,
+     1769,
+     2866
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|565|Edward VII}}",
+   "c1s1": "prince's conversation. If the prince was careful to prevent Count von Beust, the Austrian ambassador, whose hostility to Denmark was admitted, from even approaching the princess, he succeeded in establishing the best social relations between himself and the count. A passion for direct personal intercourse with all who dominated great events tended to override personal sentiment and prejudice. In April 1864 he drew on himself a severe rebuke in the royal circle by visiting Garibaldi, who was staying with the prince's friend, the duke of Sutherland, at Stafford House. He sought out first-hand intelligence of all that was passing abroad. In July of the same year, when he dined with Lord Palmerston, Sir Horace Rumbold, who was then secretary of legation at Athens, was of the company. The prince at once sent for him to learn the exact position of affairs in Greece, where his wife's brother, Prince William of Denmark,",
+   "c1s2": "had just been elected king as George I.\n\nIt was, too, never his practice to depend for his knowledge of foreign complications on those whom he met at home. Scarcely a year passed without a foreign tour which combined amusement with political discussions. In September 1864 the prince paid a visit to his wife's family in Denmark, crossing {{PT Shoulder Heading|In Denmark and Sweden, Sept. 1864.}} from Dundee to Copenhagen. He extended his tour to Stockholm, where he was entertained by King Charles XV and had a first experience of elk-shooting. He freely discussed the political situation from various points of view. The expedition extended his intimacy among the royal families of Europe. Not only did he make a lasting acquaintance with the cultured Swedish ruler, King Charles XV, who as the grandson of General Bernadotte had a warm affection for France and a keen suspicion of Prussia, but he then inaugurated a long and cordial intimacy with the Russian dynasty. During his visit to Copenhagen the Princess of Wales's sister Dagmar was betrothed to the Grand Duke Nicholas",
+   "c1s3": "of Russia, the heir of the Tsar Alexander II. The grand duke's death next year annulled the match, but the princess transferred her hand to the grand duke's next brother, Alexander, afterwards Tsar Alexander III, and a first link between the royal families of England and Russia was thereby forged.\n\nFrom Denmark the prince proceeded to Hanover and thence visited his sister Alice in Darmstadt. On the return journey he was the guest at Brussels of his grand-uncle King Leopold, who was fertile in political",
+   "c2s1": "counsel. The prince was home again on 6 Nov. The visit to Germany was repeated in 1865, when Queen Victoria unveiled a statue of the prince consort at Coburg. The prince there saw much of his German and Prussian relatives, with some of whom he stalked and shot bustards.\n\nHis foreign engagements in 1866 brought him for the first time to Russia. On the journey he stayed for a few days at Berlin, where his sister and her husband gave in his honour a banquet which the king of Prussia attended. On 9 Nov., his twenty-fifth birthday, he reached St. Petersburg to attend the wedding of his wife's sister Dagmar with the tsarevitch Alexander. {{PT Shoulder Heading|A first visit to Russia, Nov. 1866.}} The ceremony took place at the Winter palace. A visit to Moscow preceded his return to Berlin on the way home. On the Russian court he exerted all his habitual",
+   "c2s2": "charm. Indeed throughout Europe his personal fascination was already acknowledged. Lord Augustus Loftus, the English ambassador in Berlin, noted on his leaving Berlin that the golden opinions he was winning in every country and every court of Europe had an 'intrinsic value' in England's international relations. On the affection of Parisians he had long since established a hold. France welcomed him with marked cordiality when, as the guest of Napoleon III, he visited the International Exhibition in Paris in June 1867. He served on the royal commission for the British section—a first taste of a common later",
+   "c2s3": "experience. A fellow guest in Paris was Abdul Aziz, the sultan of Turkey, whose acquaintance he had made at Constantinople in 1862. The sultan reached England next month, and the prince was active in hospitalities on the queen's behalf.\n\nThe prince's family was growing. A second son, George, who ultimately succeeded him on the throne as George V, was born to him at Marlborough House on 3 June 1865. Their first daughter, Princess Louise (afterwards Princess Royal), was {{PT Shoulder Heading|The prince's children.}} born at Marlborough House on 20 Feb. 1867. A second daughter, Princess Victoria, was born on 6 July 1868, and a third daughter, Princess Maud, on 26 Nov. 1869. Visitors at Sand-",
+   "c2s4": "ringham or Marlborough House were invariably introduced to the children without ceremony and with parental pride. After the birth of Prince George in 1865, the princess accompanied the prince on a yachting cruise off Devonshire and Cornwall, in the course of which they visited the Scilly Islands and descended the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6992,
+    "output_tokens": 1744,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|565|Edward VII}}</noinclude>prince's conversation. If the prince was careful to prevent Count von Beust, the Austrian ambassador, whose hostility to Denmark was admitted, from even approaching the princess, he succeeded in establishing the best social relations between himself and the count. A passion for direct personal intercourse with all who dominated great events tended to override personal sentiment and prejudice. In April 1864 he drew on himself a severe rebuke in the royal circle by visiting Garibaldi, who was staying with the prince's friend, the duke of Sutherland, at Stafford House. He sought out first-hand intelligence of all that was passing abroad. In July of the same year, when he dined with Lord Palmerston, Sir Horace Rumbold, who was then secretary of legation at Athens, was of the company. The prince at once sent for him to learn the exact position of affairs in Greece, where his wife's brother, Prince William of Denmark, had just been elected king as George I.\n\nIt was, too, never his practice to depend for his knowledge of foreign complications on those whom he met at home. Scarcely a year passed without a foreign tour which combined amusement with political discussions. In September 1864 the prince paid a visit to his wife's family in Denmark, crossing {{PT Shoulder Heading|In Denmark and Sweden, Sept. 1864.}} from Dundee to Copenhagen. He extended his tour to Stockholm, where he was entertained by King Charles XV and had a first experience of elk-shooting. He freely discussed the political situation from various points of view. The expedition extended his intimacy among the royal families of Europe. Not only did he make a lasting acquaintance with the cultured Swedish ruler, King Charles XV, who as the grandson of General Bernadotte had a warm affection for France and a keen suspicion of Prussia, but he then inaugurated a long and cordial intimacy with the Russian dynasty. During his visit to Copenhagen the Princess of Wales's sister Dagmar was betrothed to the Grand Duke Nicholas of Russia, the heir of the Tsar Alexander II. The grand duke's death next year annulled the match, but the princess transferred her hand to the grand duke's next brother, Alexander, afterwards Tsar Alexander III, and a first link between the royal families of England and Russia was thereby forged.\n\nFrom Denmark the prince proceeded to Hanover and thence visited his sister Alice in Darmstadt. On the return journey he was the guest at Brussels of his grand-uncle King Leopold, who was fertile in political counsel. The prince was home again on 6 Nov. The visit to Germany was repeated in 1865, when Queen Victoria unveiled a statue of the prince consort at Coburg. The prince there saw much of his German and Prussian relatives, with some of whom he stalked and shot bustards.\n\nHis foreign engagements in 1866 brought him for the first time to Russia. On the journey he stayed for a few days at Berlin, where his sister and her husband gave in his honour a banquet which the king of Prussia attended. On 9 Nov., his twenty-fifth birthday, he reached St. Petersburg to attend the wedding of his wife's sister Dagmar with the tsarevitch Alexander. {{PT Shoulder Heading|A first visit to Russia, Nov. 1866.}} The ceremony took place at the Winter palace. A visit to Moscow preceded his return to Berlin on the way home. On the Russian court he exerted all his habitual charm. Indeed throughout Europe his personal fascination was already acknowledged. Lord Augustus Loftus, the English ambassador in Berlin, noted on his leaving Berlin that the golden opinions he was winning in every country and every court of Europe had an 'intrinsic value' in England's international relations. On the affection of Parisians he had long since established a hold. France welcomed him with marked cordiality when, as the guest of Napoleon III, he visited the International Exhibition in Paris in June 1867. He served on the royal commission for the British section—a first taste of a common later experience. A fellow guest in Paris was Abdul Aziz, the sultan of Turkey, whose acquaintance he had made at Constantinople in 1862. The sultan reached England next month, and the prince was active in hospitalities on the queen's behalf.\n\nThe prince's family was growing. A second son, George, who ultimately succeeded him on the throne as George V, was born to him at Marlborough House on 3 June 1865. Their first daughter, Princess Louise (afterwards Princess Royal), was {{PT Shoulder Heading|The prince's children.}} born at Marlborough House on 20 Feb. 1867. A second daughter, Princess Victoria, was born on 6 July 1868, and a third daughter, Princess Maud, on 26 Nov. 1869. Visitors at Sandringham or Marlborough House were invariably introduced to the children without ceremony and with parental pride. After the birth of Prince George in 1865, the princess accompanied the prince on a yachting cruise off Devonshire and Cornwall, in the course of which they visited the Scilly Islands and descended the<noinclude><references/></noinclude>"
+}

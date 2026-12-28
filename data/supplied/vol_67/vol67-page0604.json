@@ -1,0 +1,148 @@
+{
+ "volume": 67,
+ "page_number": 604,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/604",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/604",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 931,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     173,
+     10,
+     1920,
+     200
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     173,
+     198,
+     1008,
+     1278
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     173,
+     1278,
+     1002,
+     2032
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     173,
+     2032,
+     1002,
+     2989
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     997,
+     200,
+     1920,
+     691
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     994,
+     691,
+     1920,
+     1740
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     993,
+     1740,
+     1920,
+     2328
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     993,
+     2328,
+     1920,
+     2989
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|584|Edward VII}}",
+   "c1s1": "¶\nRussia throughout this period was the diplomatic foe of England, and the prince vaguely harboured the common English suspicion of Russian intrigues. But he lost no opportunity of confirming his knowledge of the country. Substantially Russia meant to him the home of close connections of his wife and of the wife {{PT Shoulder Heading|In Russia, 1894.}} of his brother Alfred. He signally proved how closely he was drawn to the land by ties of kindred in 1894, when he twice within a few months visited it at the call of family duty. In July 1894 he went to St. Petersburg to attend the wedding at Peterhof of the Grand Duchess Xenia, the daughter of Tsar Alexander III (the Princess of Wales's niece), to the Grand Duke Alexander Michaïlovitch. At the end of October 1894 he hurried to Livadia to the deathbed of his wife's brother-in-law, Tsar Alexander III. He arrived when all was over, but he attended the funeral ceremonies and greeted the accession of his wife's nephew, Tsar Nicholas II, who soon married a niece of",
+   "c1s2": "his own. The old link between the prince and the Russian throne was thereby strengthened, but its strength owed nothing to diplomatic influences or to considerations of policy.\n\nWhen Gladstone became prime minister in 1892, the problem of the prince's access to state business received a more promising solution than before. Gladstone {{PT Shoulder Heading|Confidential relations with Gladstone's ministry, 1892–4.}} sought to gratify the prince's wish that information of the cabinet's proceedings should be placed at his disposal. The queen's assent was not given very readily. She suggested that she herself should decide what official news should be passed on to her son. She deprecated the discussion of national secrets over",
+   "c1s3": "country-house dinner-tables. But she finally yielded, and thenceforth the prince was regularly supplied by the prime minister's confidential secretary, Sir Algernon West, with much private intelligence. The privilege which the prince had long sought was thus granted on somewhat exceptional terms. The prince freely commented in writing on what was communicated to him. His interest was chiefly in persons, and he frankly criticised appointments or honours, and made recommendations of his own. He avoided intricate matters of general policy, but on minor issues he offered constant remark. Of the common prejudice of rank he gave no sign. Royal commissions of inquiry into social reforms continued to appeal to",
+   "c2s1": "him. In 1891 he had sought Lord Salisbury's permission to serve on the labour commission, but his presence was deemed impolitic. When the agricultural commission was in process of formation in 1893, he urged the nomination of Mr. Joseph Arch, his colleague on the housing commission. The queen protested, but Arch owed to the prince an invitation to sit. In the same year another royal commission was constituted to inquire",
+   "c2s2": "into the question of old age pensions, under the chairmanship of Lord Aberdare. Of this body the prince was a member; he attended regularly, put pertinent questions to witnesses, and showed sympathy with the principle at stake. Gladstone informed the prince of his impending resignation in February 1894, and thanked him for unbounded kindness. The prince replied that he valued their long friendship. When Lord Rosebery formed a government in succession to Gladstone, the prince had for the only time in his life a close personal ally in the prime minister. But his influence on public business saw no increase. Lord Rosebery's administration chiefly impressed him by the internal dissensions which made its life precarious.\n\nGladstone and the prince continued to the last to exchange marks of mutual deference. When on 26 June 1896 the prince opened at Aberystwyth the new University of Wales, of which he had become {{PT Shoulder Heading|Final relations with Gladstone, 1896–7.}} chancellor, Gladstone in spite of his infirmities came over from",
+   "c2s3": "Hawarden to attend the ceremony, and at the lunch which followed it the old statesman proposed the prince's health. They met again at Cimiez next year, when Gladstone took his last farewell of Queen Victoria. On 25 May 1898 the prince and his son George acted as pall-bearers at the funeral of Gladstone in Westminster Abbey. So emphatic an attention caused among conservatives some resentment, which was hardly dissipated by the prince's acceptance of the place of president of the committee formed to erect a national",
+   "c2s4": "memorial to Gladstone (1 July 1898). But it was not in a spirit of political partisanship that the prince publicly avowed his admiration of Gladstone. The prince acknowledged Gladstone's abilities, but he was chiefly grateful for the cordial confidence which had distinguished Gladstone's relations with him. Gladstone, who respected his royal station and deemed him the superior in tact and charm of any other royal personage within his"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7092,
+    "output_tokens": 1761,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "replaces": "marked proofread on Wikisource but full of scanning faults (Baifour, niovin, repea tedexpeditions); the rest of the Edward VII life is our reading",
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|584|Edward VII}}</noinclude>{{nop}}Russia throughout this period was the diplomatic foe of England, and the prince vaguely harboured the common English suspicion of Russian intrigues. But he lost no opportunity of confirming his knowledge of the country. Substantially Russia meant to him the home of close connections of his wife and of the wife {{PT Shoulder Heading|In Russia, 1894.}} of his brother Alfred. He signally proved how closely he was drawn to the land by ties of kindred in 1894, when he twice within a few months visited it at the call of family duty. In July 1894 he went to St. Petersburg to attend the wedding at Peterhof of the Grand Duchess Xenia, the daughter of Tsar Alexander III (the Princess of Wales's niece), to the Grand Duke Alexander Michaïlovitch. At the end of October 1894 he hurried to Livadia to the deathbed of his wife's brother-in-law, Tsar Alexander III. He arrived when all was over, but he attended the funeral ceremonies and greeted the accession of his wife's nephew, Tsar Nicholas II, who soon married a niece of his own. The old link between the prince and the Russian throne was thereby strengthened, but its strength owed nothing to diplomatic influences or to considerations of policy.\n\nWhen Gladstone became prime minister in 1892, the problem of the prince's access to state business received a more promising solution than before. Gladstone {{PT Shoulder Heading|Confidential relations with Gladstone's ministry, 1892–4.}} sought to gratify the prince's wish that information of the cabinet's proceedings should be placed at his disposal. The queen's assent was not given very readily. She suggested that she herself should decide what official news should be passed on to her son. She deprecated the discussion of national secrets over country-house dinner-tables. But she finally yielded, and thenceforth the prince was regularly supplied by the prime minister's confidential secretary, Sir Algernon West, with much private intelligence. The privilege which the prince had long sought was thus granted on somewhat exceptional terms. The prince freely commented in writing on what was communicated to him. His interest was chiefly in persons, and he frankly criticised appointments or honours, and made recommendations of his own. He avoided intricate matters of general policy, but on minor issues he offered constant remark. Of the common prejudice of rank he gave no sign. Royal commissions of inquiry into social reforms continued to appeal to him. In 1891 he had sought Lord Salisbury's permission to serve on the labour commission, but his presence was deemed impolitic. When the agricultural commission was in process of formation in 1893, he urged the nomination of Mr. Joseph Arch, his colleague on the housing commission. The queen protested, but Arch owed to the prince an invitation to sit. In the same year another royal commission was constituted to inquire into the question of old age pensions, under the chairmanship of Lord Aberdare. Of this body the prince was a member; he attended regularly, put pertinent questions to witnesses, and showed sympathy with the principle at stake. Gladstone informed the prince of his impending resignation in February 1894, and thanked him for unbounded kindness. The prince replied that he valued their long friendship. When Lord Rosebery formed a government in succession to Gladstone, the prince had for the only time in his life a close personal ally in the prime minister. But his influence on public business saw no increase. Lord Rosebery's administration chiefly impressed him by the internal dissensions which made its life precarious.\n\nGladstone and the prince continued to the last to exchange marks of mutual deference. When on 26 June 1896 the prince opened at Aberystwyth the new University of Wales, of which he had become {{PT Shoulder Heading|Final relations with Gladstone, 1896–7.}} chancellor, Gladstone in spite of his infirmities came over from Hawarden to attend the ceremony, and at the lunch which followed it the old statesman proposed the prince's health. They met again at Cimiez next year, when Gladstone took his last farewell of Queen Victoria. On 25 May 1898 the prince and his son George acted as pall-bearers at the funeral of Gladstone in Westminster Abbey. So emphatic an attention caused among conservatives some resentment, which was hardly dissipated by the prince's acceptance of the place of president of the committee formed to erect a national memorial to Gladstone (1 July 1898). But it was not in a spirit of political partisanship that the prince publicly avowed his admiration of Gladstone. The prince acknowledged Gladstone's abilities, but he was chiefly grateful for the cordial confidence which had distinguished Gladstone's relations with him. Gladstone, who respected his royal station and deemed him the superior in tact and charm of any other royal personage within his<noinclude><references/></noinclude>"
+}

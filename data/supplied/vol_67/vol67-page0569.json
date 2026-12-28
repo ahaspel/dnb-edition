@@ -1,0 +1,144 @@
+{
+ "volume": 67,
+ "page_number": 569,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/569",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/569",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 837,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     122,
+     106,
+     1792,
+     196
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     122,
+     196,
+     964,
+     1265
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     122,
+     1265,
+     962,
+     2364
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     122,
+     2364,
+     961,
+     2791
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     955,
+     185,
+     1792,
+     885
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     885,
+     1792,
+     1858
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     1858,
+     1792,
+     2791
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|549|Edward VII}}",
+   "c1s1": "¶\nHis parents meanwhile regarded the drama, art, and music as legitimate amusements for their children. The prince showed some liking for drawing, elocution, and music, and was soon introduced to the theatre, visiting Astley's pantomime as {{PT Shoulder Heading|Youthful amusements.}} early as 24 March 1846. From 1848 to 1858 he attended all the annual winter performances at Windsor, where Charles Kean and his company provided the chief items of the performance. As a boy he saw at Windsor, too, the younger Charles Mathews in 'Used up' and the farce of 'Box and Cox' (4 Jan. 1849). To the London theatres he paid frequent visits. In 1852 he heard Meyerbeer's 'Huguenots' at the Opera House in Covent Garden. In the spring of 1853 he witnessed more than once Charles Kean's revival of 'Macbeth' at the Princess's Theatre. In 1855 he witnessed at Drury Lane a pantomime acted by amateurs for the benefit of Wellington College, in which his father was deeply interested, and he showed the utmost",
+   "c1s2": "appreciation of the fun. In 1856 he saw Mme. Celeste in pantomime at the Adelphi, and was a delighted spectator of some old farces at the same house. The early taste for drama and opera never left him.\n\nThe royal children were encouraged by their father to act and recite, and George Bartley the actor was engaged {{PT Shoulder Heading|Amateur acting.}} to give the prince lessons in elocution. He made sufficient progress to take part in dramatic entertainments for his parents' amusement. In Jan. 1853 he played the part of Abner to the Princess Royal's Athalie in some scenes from Racine's tragedy. Next month he played Max in a German piece, 'Die Tafelbirnen,' his sisters and brother supporting him, and on 10 Feb. 1854 he in the costume of 'Winter' recited lines from Thomson's 'Seasons.'\n\nAs a draughtsman he showed for a time some skill. Edward Henry Corbould [q. v. Suppl. II] gave him instruction. {{PT Shoulder Heading|Progress in drawing.}} For an art exhibition in the spring of 1855 in aid of the Patriotic Fund for the benefit of soldiers'",
+   "c1s3": "families during the Crimean war, he prepared a drawing called 'The Knight,' which sold for fifty-five guineas. Opportunities for experiment in other mechanical arts were provided at Osborne. There a Swiss cottage was erected in 1854 as a workshop for the prince and his brothers. The prince and his brother Alfred during the Crimean war were busy over miniature fortifications in the grounds.",
+   "c2s1": "¶\nThe gravest defect in Prince Albert's deliberate scheme of education was the practical isolation which it imposed on the prince from boys of his own age. Prince Albert to a greater extent than the queen held that members of the royal family and especially the heir-apparent should keep aloof from their subjects, and deprecated intercourse save in ceremonial fashion. He had a nervous fear of the contaminating influence of boys less carefully trained than his own sons. There were always advisers who questioned the wisdom of the royal policy of exclusiveness, and Prince Albert so far relented, when his eldest son was a child of six or seven, as to invite",
+   "c2s2": "a few boys whose parents were of high character and good position to play with the prince in the gardens of Buckingham Palace. Among these child associates were Charles Carington (afterwards first Earl Carrington and Marquis of Lincolnshire) and Charles Lindley Wood (afterwards second Viscount Halifax). Some seven years later the practice was continued at Windsor, whither a few carefully chosen Eton boys were summoned to spend an occasional afternoon. Besides Charles Wood, there now came among others George Cadogan (afterwards fifth Earl Cadogan) and Lord Hinchingbrooke (afterwards eighth earl of Sandwich); but the opportunities of intercourse were restricted. Prince Albert, who was often present, inspired the boy-visitors with a feeling of dread. The young prince's {{PT Shoulder Heading|Companions of youth.}} good-humour and charm of manner endeared him to them and made most of them his friends for life,",
+   "c2s3": "but owing to his seclusion from boys' society he was ignorant of ordinary outdoor games, and showed small anxiety to attempt them. This want was never supplied. Subsequently he showed some interest in croquet, but ordinary games made no appeal to him, and he betrayed no aptitude for them. The only outdoor recreation which his parents urged on him was riding. He was taught to ride as a boy, and as a young man rode well and hard, possessing 'good hands' and an admirable nerve, while at the same time he developed a genuine love of horses and dogs.\n\nMeanwhile the prince's presence at public ceremonies brought him into prominent notice. On 30 Oct. 1849 he attended for the first time a public function. {{PT Shoulder Heading|Early public functions.}} He then accompanied Prince Albert to the City to open the Coal Exchange. His sister, princess royal, accompanied him, but the queen was absent"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6129,
+    "output_tokens": 1921,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "replaces": "marked proofread on Wikisource but full of scanning faults (Baifour, niovin, repea tedexpeditions); the rest of the Edward VII life is our reading",
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|549|Edward VII}}</noinclude>{{nop}}His parents meanwhile regarded the drama, art, and music as legitimate amusements for their children. The prince showed some liking for drawing, elocution, and music, and was soon introduced to the theatre, visiting Astley's pantomime as {{PT Shoulder Heading|Youthful amusements.}} early as 24 March 1846. From 1848 to 1858 he attended all the annual winter performances at Windsor, where Charles Kean and his company provided the chief items of the performance. As a boy he saw at Windsor, too, the younger Charles Mathews in 'Used up' and the farce of 'Box and Cox' (4 Jan. 1849). To the London theatres he paid frequent visits. In 1852 he heard Meyerbeer's 'Huguenots' at the Opera House in Covent Garden. In the spring of 1853 he witnessed more than once Charles Kean's revival of 'Macbeth' at the Princess's Theatre. In 1855 he witnessed at Drury Lane a pantomime acted by amateurs for the benefit of Wellington College, in which his father was deeply interested, and he showed the utmost appreciation of the fun. In 1856 he saw Mme. Celeste in pantomime at the Adelphi, and was a delighted spectator of some old farces at the same house. The early taste for drama and opera never left him.\n\nThe royal children were encouraged by their father to act and recite, and George Bartley the actor was engaged {{PT Shoulder Heading|Amateur acting.}} to give the prince lessons in elocution. He made sufficient progress to take part in dramatic entertainments for his parents' amusement. In Jan. 1853 he played the part of Abner to the Princess Royal's Athalie in some scenes from Racine's tragedy. Next month he played Max in a German piece, 'Die Tafelbirnen,' his sisters and brother supporting him, and on 10 Feb. 1854 he in the costume of 'Winter' recited lines from Thomson's 'Seasons.'\n\nAs a draughtsman he showed for a time some skill. Edward Henry Corbould [q. v. Suppl. II] gave him instruction. {{PT Shoulder Heading|Progress in drawing.}} For an art exhibition in the spring of 1855 in aid of the Patriotic Fund for the benefit of soldiers' families during the Crimean war, he prepared a drawing called 'The Knight,' which sold for fifty-five guineas. Opportunities for experiment in other mechanical arts were provided at Osborne. There a Swiss cottage was erected in 1854 as a workshop for the prince and his brothers. The prince and his brother Alfred during the Crimean war were busy over miniature fortifications in the grounds.\n\nThe gravest defect in Prince Albert's deliberate scheme of education was the practical isolation which it imposed on the prince from boys of his own age. Prince Albert to a greater extent than the queen held that members of the royal family and especially the heir-apparent should keep aloof from their subjects, and deprecated intercourse save in ceremonial fashion. He had a nervous fear of the contaminating influence of boys less carefully trained than his own sons. There were always advisers who questioned the wisdom of the royal policy of exclusiveness, and Prince Albert so far relented, when his eldest son was a child of six or seven, as to invite a few boys whose parents were of high character and good position to play with the prince in the gardens of Buckingham Palace. Among these child associates were Charles Carington (afterwards first Earl Carrington and Marquis of Lincolnshire) and Charles Lindley Wood (afterwards second Viscount Halifax). Some seven years later the practice was continued at Windsor, whither a few carefully chosen Eton boys were summoned to spend an occasional afternoon. Besides Charles Wood, there now came among others George Cadogan (afterwards fifth Earl Cadogan) and Lord Hinchingbrooke (afterwards eighth earl of Sandwich); but the opportunities of intercourse were restricted. Prince Albert, who was often present, inspired the boy-visitors with a feeling of dread. The young prince's {{PT Shoulder Heading|Companions of youth.}} good-humour and charm of manner endeared him to them and made most of them his friends for life, but owing to his seclusion from boys' society he was ignorant of ordinary outdoor games, and showed small anxiety to attempt them. This want was never supplied. Subsequently he showed some interest in croquet, but ordinary games made no appeal to him, and he betrayed no aptitude for them. The only outdoor recreation which his parents urged on him was riding. He was taught to ride as a boy, and as a young man rode well and hard, possessing 'good hands' and an admirable nerve, while at the same time he developed a genuine love of horses and dogs.\n\nMeanwhile the prince's presence at public ceremonies brought him into prominent notice. On 30 Oct. 1849 he attended for the first time a public function. {{PT Shoulder Heading|Early public functions.}} He then accompanied Prince Albert to the City to open the Coal Exchange. His sister, princess royal, accompanied him, but the queen was absent<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 613,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/613",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/613",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 970,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     73,
+     1852,
+     154
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     153,
+     894,
+     1231
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1231,
+     888,
+     1778
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1778,
+     885,
+     2764
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     880,
+     154,
+     1852,
+     1230
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     876,
+     1230,
+     1852,
+     1990
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     875,
+     1990,
+     1852,
+     2975
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|593|Edward VII}}",
+   "c1s1": "welcome his royal relatives beneath his own roof.\n\nTo no country of Europe did his attitude as king differ from that which he had adopted while he was prince. To France his devotion was always pronounced. He had delighted in visiting Italy, Russia, Austria, and Portugal. His relations with Germany had always stood on a somewhat {{PT Shoulder Heading|Personal relations with Germany.}} peculiar footing, and they, too, underwent small change. They had been coloured to a larger extent than his other foreign connections by the personal conditions of family kinship. Since the Danish war, owing to the influence of his wife and her kindred, he had never professed in private much sympathy with German political ambitions. The brusque speech and manner, too, with which Bismarck invariably treated the English royal family had made German policy uncongenial to them. Despite the king's affection for his nephew, the German emperor, short seasons of domestic variance between the two were bound to recur, and",
+   "c1s2": "the private differences encouraged the old-standing coolness in political sentiment. But the king was never long estranged from his nephew. He was thoroughly at home with Germans and when he went among them evoked their friendly regard. No deliberate and systematic hostility to the German people could be truthfully put to the king's credit. His personal feeling was very superficially affected by the mutual jealousy which, from causes far beyond his control, grew during his reign between the two nations.",
+   "c1s3": "¶\nWhile ambitious to confirm as king the old footing which he had enjoyed on the European continent as prince, his conservative instinct generated involuntary misgivings of England's friendship with peoples outside the scope of his earlier {{PT Shoulder Heading|His attitude to Japan.}} experience. He was startled by so novel a diplomatic step as the alliance with Japan, which was concluded during the first year of his reign (12 Feb. 1902) and was expanded later (27 Sept. 1905). But he was reassured on learning of the age and dignity of the reigning Japanese dynasty. When the Anglo-Japanese arrangement was once effected he lent it all the advantage of his loyal personal support. He entertained the Japanese Prince and Princess Arisugawa on their visit to London, and conferred on the prince the distinction of G.C.B. (27 June 1905). In 1906, too, after the Russo-Japanese war, he admitted to the Order of Merit the Japanese heroes of the conflict,",
+   "c2s1": "Field-marshals Yamagata and Oyama, and Admiral Togo.\n\nXI\n\nFamily feeling solely guided the king's first steps in the foreign arena. After his eldest sister's death the king and emperor made open avowal of mutual affection. {{PT Shoulder Heading|The German emperor at Sandringham, Nov. 1902.}} On 26 Jan. 1902 the Prince of Wales was the emperor's guest at Berlin for his birthday, and on the king's coronation the emperor made him an admiral of the German fleet. At the end of the year, on 8 Nov. 1902, the emperor arrived at Sandringham to attend the celebration of his uncle's sixty-first birthday. He remained in England twelve days, and had interviews with the prime minister and the foreign secretary. Details of diplomacy were not the theme of the uncle and nephew's confidences. Rumours to a contrary effect were current early next year, when the two countries made a combined naval demon-",
+   "c2s2": "stration in order to coerce the recalcitrant president of the Venezuelan republic, who had defied the just claims of both England and Germany. It was imagined in some quarters that the king on his own initiative had committed his ministers to the joint movement in an informal conversation with the emperor at Sandringham. Much wrangling had passed between the statesmen and the press of the two countries. But the apparently sudden exchange of a campaign of altercation for concerted action to meet a special emergency was no exceptional diplomatic incident.\n\nThe spring of 1903 saw the first foreign tour of the king's reign and his personal introduction to the continent in his new rôle. On 31 March 1903 he left Portsmouth",
+   "c2s3": "harbour on board the royal yacht the Victoria and Albert, on a five {{PT Shoulder Heading|The tour of 1903.}} weeks' cruise, in the course of which he visited among other places Lisbon, Rome, and Paris. The expedition was a vacation exercise, which gave him the opportunity of showing friendly courtesy to foreign rulers and peoples. He went on his own initiative. His travelling companions were members of his own household, who were personal friends. There was also in his {{PT Shoulder Heading|The status in his suite of Mr. Charles Hardinge.}} retinue a member of the permanent staff of the foreign office, the Hon. Charles Hardinge, assistant under-secretary there. Mr. Hardinge, who was made K.C.V.O. and K.C.M.G. in 1904, and Baron Hardinge of"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7307,
+    "output_tokens": 2602,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|593|Edward VII}}</noinclude>welcome his royal relatives beneath his own roof.\n\nTo no country of Europe did his attitude as king differ from that which he had adopted while he was prince. To France his devotion was always pronounced. He had delighted in visiting Italy, Russia, Austria, and Portugal. His relations with Germany had always stood on a somewhat {{PT Shoulder Heading|Personal relations with Germany.}} peculiar footing, and they, too, underwent small change. They had been coloured to a larger extent than his other foreign connections by the personal conditions of family kinship. Since the Danish war, owing to the influence of his wife and her kindred, he had never professed in private much sympathy with German political ambitions. The brusque speech and manner, too, with which Bismarck invariably treated the English royal family had made German policy uncongenial to them. Despite the king's affection for his nephew, the German emperor, short seasons of domestic variance between the two were bound to recur, and the private differences encouraged the old-standing coolness in political sentiment. But the king was never long estranged from his nephew. He was thoroughly at home with Germans and when he went among them evoked their friendly regard. No deliberate and systematic hostility to the German people could be truthfully put to the king's credit. His personal feeling was very superficially affected by the mutual jealousy which, from causes far beyond his control, grew during his reign between the two nations.\n\nWhile ambitious to confirm as king the old footing which he had enjoyed on the European continent as prince, his conservative instinct generated involuntary misgivings of England's friendship with peoples outside the scope of his earlier {{PT Shoulder Heading|His attitude to Japan.}} experience. He was startled by so novel a diplomatic step as the alliance with Japan, which was concluded during the first year of his reign (12 Feb. 1902) and was expanded later (27 Sept. 1905). But he was reassured on learning of the age and dignity of the reigning Japanese dynasty. When the Anglo-Japanese arrangement was once effected he lent it all the advantage of his loyal personal support. He entertained the Japanese Prince and Princess Arisugawa on their visit to London, and conferred on the prince the distinction of G.C.B. (27 June 1905). In 1906, too, after the Russo-Japanese war, he admitted to the Order of Merit the Japanese heroes of the conflict, Field-marshals Yamagata and Oyama, and Admiral Togo.\n\nXI\n\nFamily feeling solely guided the king's first steps in the foreign arena. After his eldest sister's death the king and emperor made open avowal of mutual affection. {{PT Shoulder Heading|The German emperor at Sandringham, Nov. 1902.}} On 26 Jan. 1902 the Prince of Wales was the emperor's guest at Berlin for his birthday, and on the king's coronation the emperor made him an admiral of the German fleet. At the end of the year, on 8 Nov. 1902, the emperor arrived at Sandringham to attend the celebration of his uncle's sixty-first birthday. He remained in England twelve days, and had interviews with the prime minister and the foreign secretary. Details of diplomacy were not the theme of the uncle and nephew's confidences. Rumours to a contrary effect were current early next year, when the two countries made a combined naval demonstration in order to coerce the recalcitrant president of the Venezuelan republic, who had defied the just claims of both England and Germany. It was imagined in some quarters that the king on his own initiative had committed his ministers to the joint movement in an informal conversation with the emperor at Sandringham. Much wrangling had passed between the statesmen and the press of the two countries. But the apparently sudden exchange of a campaign of altercation for concerted action to meet a special emergency was no exceptional diplomatic incident.\n\nThe spring of 1903 saw the first foreign tour of the king's reign and his personal introduction to the continent in his new rôle. On 31 March 1903 he left Portsmouth harbour on board the royal yacht the Victoria and Albert, on a five {{PT Shoulder Heading|The tour of 1903.}} weeks' cruise, in the course of which he visited among other places Lisbon, Rome, and Paris. The expedition was a vacation exercise, which gave him the opportunity of showing friendly courtesy to foreign rulers and peoples. He went on his own initiative. His travelling companions were members of his own household, who were personal friends. There was also in his {{PT Shoulder Heading|The status in his suite of Mr. Charles Hardinge.}} retinue a member of the permanent staff of the foreign office, the Hon. Charles Hardinge, assistant under-secretary there. Mr. Hardinge, who was made K.C.V.O. and K.C.M.G. in 1904, and Baron Hardinge of<noinclude><references/></noinclude>"
+}

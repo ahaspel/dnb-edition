@@ -1,0 +1,155 @@
+{
+ "volume": 67,
+ "page_number": 616,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/616",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/616",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 870,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     207,
+     15,
+     1920,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     184,
+     1046,
+     876
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     876,
+     1045,
+     1423
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     1423,
+     1044,
+     2348
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     2348,
+     1039,
+     2770
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1036,
+     172,
+     1920,
+     1257
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1032,
+     1257,
+     1920,
+     2136
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1031,
+     2136,
+     1920,
+     2770
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|596|Edward VII}}",
+   "c1s1": "fall from power in June 1905 he continued to exchange friendly visits with him during his later sojourns in the French capital. M. Clemenceau, who became prime minister in October 1906, and held office for nearly three years, was reared in Gambetta's political school, members of which had always interested the king since his pleasant meetings with their chief. M. Clemenceau was the king's guest at Marienbad on 15 Aug. 1909. Political principles counted for little in his social intercourse. He was still welcomed with the same cordiality by representatives of the fashionable royalist noblesse as by republican statesmen. A modest estimate was set on",
+   "c1s2": "his political acumen when in informal talk he travelled beyond safe generalities. An irresponsible suggestion at a private party in Paris that the entente ought to be converted into a military alliance met with no response. Nor was much heed paid to some vague comment which fell from his lips on the intricate problem of the relations of the European powers on the north coast of Africa. But everyone in France appreciated his French sympathies and acknowledged his personal fascination.",
+   "c1s3": "¶\nHis cruises to the Mediterranean during these years took him to Algiers in 1905, {{PT Shoulder Heading|Mediterranean cruises, 1905, 1906, 1907, and 1909.}} and to Athens and the Greek archipelago in April 1906; at Athens, where he was the guest of his brother-in-law, King George I, he witnessed the Olympic games. In 1907 he landed from his yacht at Cartagena to meet the young king of Spain, who had married his niece the year before. Twice in the course of the same journey he also met the king of Italy, first at Gaeta (18 April), and secondly on the return journey by rail outside Rome (30 April). Two years later (1909) he enjoyed similar experiences, meeting the king of Spain at San Sebastian and Biarritz, and the king of Italy at Baiae; then he also visited Malta and Sicily, besides Pompeii and other environs of Naples. In April 1908 he cruised in the North Sea, and he visited in state the three northern courts of Denmark,",
+   "c1s4": "Sweden, and Norway, In Denmark he {{PT Shoulder Heading|In the Baltic.}} was a familiar figure. To the new kingdom of Norway, where his son-in-law reigned, he went for the first time. At Stockholm he had been the frequent guest of earlier Swedish kings while he was Prince of Wales.\n\nDuring a single year, 1905, the German emperor and the king failed to exchange",
+   "c2s1": "hospitalities. Germany lay outside the ubiquitous route of his pleasure cruises, {{PT Shoulder Heading|Temporary estrangement from the German emperor.}} and circumstances deterred the king from deliberately seeking personal intercourse with his nephew. For the continued friction between Germany and England the king had no sort of responsibility. But the emperor was for the moment inclined to credit his uncle with want of sympathy, and there followed one of those short seasons of estrangement to which their intimacy was always liable. Reports of unguarded remarks from the royal lips in the course of 1905 which reached the emperor from Paris had for him an unfriendly sound. Meanwhile the German press lost no opportunity of treating the king as a declared enemy of Germany. The king's voyages were held to be shrewd moves in a diplomatic game which sought German humiliation. The meetings of the king with the king of Italy were misconstrued into a personal attempt on the king's part to detach Italy from the triple alliance. The",
+   "c2s2": "interview at Gaeta in April 1907 was {{PT Shoulder Heading|Misapprehensions in Germany.}} especially denounced as part of the king's Machiavellian design of an elaborate coalition from which Germany was to be excluded. Adverse comment was passed on his apparent desire to avoid a meeting with the emperor. He was represented as drawing a cordon round Germany in the wake of his foreign journeys, and there were even German politicians who professed to regard him as a sort of Bismarck who used the velvet glove instead of the iron hand. He was deemed capable of acts of conciliation to suit his dark purposes. It was pretended that, with a view to soothing German irritation for his own objects, he by his own hand excised from the official instructions to the English delegates at the Hague conference (June 1907) his ministers' orders to raise the",
+   "c2s3": "question of a general reduction of armaments. Serious French publicists well knew the king to be innocent of any such wiles. French caricaturists, who made merry over his 'fièvre voyageuse,' only echoed the German note in a satiric key. They pictured the king as a 'polype Européen' which was clutching in its tentacles all the sovereigns of Europe save the German emperor, without prejudice to the international situation.\n\nThe German fancies were complete delusions. The king had no conception of any readjustment of the balance of European power. There was no serious quarrel"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6497,
+    "output_tokens": 1646,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|596|Edward VII}}</noinclude>fall from power in June 1905 he continued to exchange friendly visits with him during his later sojourns in the French capital. M. Clemenceau, who became prime minister in October 1906, and held office for nearly three years, was reared in Gambetta's political school, members of which had always interested the king since his pleasant meetings with their chief. M. Clemenceau was the king's guest at Marienbad on 15 Aug. 1909. Political principles counted for little in his social intercourse. He was still welcomed with the same cordiality by representatives of the fashionable royalist noblesse as by republican statesmen. A modest estimate was set on his political acumen when in informal talk he travelled beyond safe generalities. An irresponsible suggestion at a private party in Paris that the entente ought to be converted into a military alliance met with no response. Nor was much heed paid to some vague comment which fell from his lips on the intricate problem of the relations of the European powers on the north coast of Africa. But everyone in France appreciated his French sympathies and acknowledged his personal fascination.\n\nHis cruises to the Mediterranean during these years took him to Algiers in 1905, {{PT Shoulder Heading|Mediterranean cruises, 1905, 1906, 1907, and 1909.}} and to Athens and the Greek archipelago in April 1906; at Athens, where he was the guest of his brother-in-law, King George I, he witnessed the Olympic games. In 1907 he landed from his yacht at Cartagena to meet the young king of Spain, who had married his niece the year before. Twice in the course of the same journey he also met the king of Italy, first at Gaeta (18 April), and secondly on the return journey by rail outside Rome (30 April). Two years later (1909) he enjoyed similar experiences, meeting the king of Spain at San Sebastian and Biarritz, and the king of Italy at Baiae; then he also visited Malta and Sicily, besides Pompeii and other environs of Naples. In April 1908 he cruised in the North Sea, and he visited in state the three northern courts of Denmark, Sweden, and Norway, In Denmark he {{PT Shoulder Heading|In the Baltic.}} was a familiar figure. To the new kingdom of Norway, where his son-in-law reigned, he went for the first time. At Stockholm he had been the frequent guest of earlier Swedish kings while he was Prince of Wales.\n\nDuring a single year, 1905, the German emperor and the king failed to exchange hospitalities. Germany lay outside the ubiquitous route of his pleasure cruises, {{PT Shoulder Heading|Temporary estrangement from the German emperor.}} and circumstances deterred the king from deliberately seeking personal intercourse with his nephew. For the continued friction between Germany and England the king had no sort of responsibility. But the emperor was for the moment inclined to credit his uncle with want of sympathy, and there followed one of those short seasons of estrangement to which their intimacy was always liable. Reports of unguarded remarks from the royal lips in the course of 1905 which reached the emperor from Paris had for him an unfriendly sound. Meanwhile the German press lost no opportunity of treating the king as a declared enemy of Germany. The king's voyages were held to be shrewd moves in a diplomatic game which sought German humiliation. The meetings of the king with the king of Italy were misconstrued into a personal attempt on the king's part to detach Italy from the triple alliance. The interview at Gaeta in April 1907 was {{PT Shoulder Heading|Misapprehensions in Germany.}} especially denounced as part of the king's Machiavellian design of an elaborate coalition from which Germany was to be excluded. Adverse comment was passed on his apparent desire to avoid a meeting with the emperor. He was represented as drawing a cordon round Germany in the wake of his foreign journeys, and there were even German politicians who professed to regard him as a sort of Bismarck who used the velvet glove instead of the iron hand. He was deemed capable of acts of conciliation to suit his dark purposes. It was pretended that, with a view to soothing German irritation for his own objects, he by his own hand excised from the official instructions to the English delegates at the Hague conference (June 1907) his ministers' orders to raise the question of a general reduction of armaments. Serious French publicists well knew the king to be innocent of any such wiles. French caricaturists, who made merry over his 'fièvre voyageuse,' only echoed the German note in a satiric key. They pictured the king as a 'polype Européen' which was clutching in its tentacles all the sovereigns of Europe save the German emperor, without prejudice to the international situation.\n\nThe German fancies were complete delusions. The king had no conception of any readjustment of the balance of European power. There was no serious quarrel<noinclude><references/></noinclude>"
+}

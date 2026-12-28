@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 593,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/593",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/593",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 933,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     1760,
+     170
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     170,
+     923,
+     1023
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1023,
+     929,
+     2044
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2044,
+     928,
+     2866
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     914,
+     170,
+     1760,
+     1108
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     916,
+     1108,
+     1760,
+     1911
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     916,
+     1911,
+     1760,
+     2866
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|573|Edward VII}}",
+   "c1s1": "ball, which was attended by the president and the chieftains of political and diplomatic society. At an entertainment provided by M. Waddington, minister for foreign affairs, the prince met for the first time Gambetta, whose career had interested him and whose oratory he had admired as a chance visitor to the Chambre des Députés. Lord Lyons undertook the introduction. Gambetta thanked the prince for his frank expression of sympathy with France, and the prince assured the republican statesman that he had never at any time been other than France's warm friend. The interview lasted three quarters of an hour. Before they parted the prince expressed the hope of seeing Gambetta in England. Though that hope was not fulfilled, the prince sought further intercourse with Gambetta in Paris. Later in",
+   "c1s2": "the year (22 Oct.) the prince met the English exhibitors at the British embassy, and gracefully spoke of his wish to unite France and England permanently in bonds of amity. Nearly a quarter of a century later he was to repeat as king in the same place almost the identical words, with the effect of arresting the attention of the world.\n\n{{c|V}}\n\nThe prince was less curious about domestic than about foreign policy, but his lively interest in every influential personality led him to cultivate the acquaintance of all who controlled either. {{PT Shoulder Heading|The prince and Lord Beaconsfield.}} It was still the queen's wish that her ministers should treat him with official aloofness, and habits of reticence were easy to Lord Beaconsfield, her favourite prime minister. Assiduously courting his royal mistress's favour, he tacitly accepted her modest estimate of her son's political discretion. Yet Lord Beaconsfield's forward",
+   "c1s3": "foreign policy in opposition to Russia was quite as congenial to the prince as to his mother, and he made many professions of his agreement. In all companies he announced his anti-Russian sentiment, and he talked of applying for a command in the field, if war broke out between Russia and England (cf. {{sc|Rumbold}}, ''Further Recollections'', 1903, p. 126). He sedulously cultivated the conservative leader's society. In January 1880, when Lord Beaconsfield's political position speciously looked as strong as ever, the prince went by his own invitation on a visit to Hughenden, the prime minister's country residence (12 Jan.). The old statesman was somewhat embarrassed by the compliment.",
+   "c2s1": "After his fall from power, the prince's attentions continued, and Lord Beaconsfield dined with the prince at Marlborough House on 19 March 1881. It was the last time Lord Beaconsfield dined from home. Exactly a month later he died. The prince represented Queen Victoria at the funeral, and laid on the coffin a wreath with a card on which he wrote 'A tribute of friendship and affection.'\n\nWith a complete freedom from party prepossessions, the prince was at the same time seeking to extend his personal knowledge of the liberal leaders. The advanced radical wing of the liberal party won before the dissolution of 1880, both in parliament and the country, a prominent place which roused high expectations. Sir Charles Dilke was the radical chief, and Mr. Chamberlain, whom the prince met at Birmingham in 1874, was Dilke's first lieutenant. An invitation to Mr. Cham-",
+   "c2s2": "{{PT Shoulder Heading|The prince and the radicals.}} berlain to dine at Marlborough House in 1879 caused the group surprise, and when on 12 March 1880 Lord Fife, a member of the prince's inner circle, invited Dilke to dinner to meet the Prince of Wales, 'who would be very happy to make your acquaintance,' the situation looked to the radical protagonist a little puzzling. But the prince's only purpose was to keep in personal touch with the promoters of every rising cause. To Dilke the prince 'laid himself out to be pleasant.' They talked nearly all the evening, chiefly on French politics and the Greek question.\n\nFrom an early period the prince had occasionally attended debates in both houses of parliament, seated in the upper chamber on the cross benches and in the",
+   "c2s3": "House of Commons in the peers' gallery in the place over the clock. He rarely missed the introduction of the budget or a great political measure. On 6 May 1879 he personally engaged in the parliamentary conflict. He voted for the second reading of the deceased wife's sister bill, which, in spite of his support, was rejected by 101 to {{PT Shoulder Heading|His vote in parliament, 6 May 1879.}} 81. Lord Houghton seems to have persuaded him to take the step, which challenged the constitutional tradition of the heir-apparent's insensibility in public to controversial issues. With the accession of Gladstone and the liberals to power in the spring of 1880 he set himself to follow the course of politics with a keener zest. He took the oath in the House of Lords at the opening of the new parliament with a view to regular attendance. The prime minister was willing"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6897,
+    "output_tokens": 1671,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|573|Edward VII}}</noinclude>ball, which was attended by the president and the chieftains of political and diplomatic society. At an entertainment provided by M. Waddington, minister for foreign affairs, the prince met for the first time Gambetta, whose career had interested him and whose oratory he had admired as a chance visitor to the Chambre des Députés. Lord Lyons undertook the introduction. Gambetta thanked the prince for his frank expression of sympathy with France, and the prince assured the republican statesman that he had never at any time been other than France's warm friend. The interview lasted three quarters of an hour. Before they parted the prince expressed the hope of seeing Gambetta in England. Though that hope was not fulfilled, the prince sought further intercourse with Gambetta in Paris. Later in the year (22 Oct.) the prince met the English exhibitors at the British embassy, and gracefully spoke of his wish to unite France and England permanently in bonds of amity. Nearly a quarter of a century later he was to repeat as king in the same place almost the identical words, with the effect of arresting the attention of the world.\n\n{{c|V}}\n\nThe prince was less curious about domestic than about foreign policy, but his lively interest in every influential personality led him to cultivate the acquaintance of all who controlled either. {{PT Shoulder Heading|The prince and Lord Beaconsfield.}} It was still the queen's wish that her ministers should treat him with official aloofness, and habits of reticence were easy to Lord Beaconsfield, her favourite prime minister. Assiduously courting his royal mistress's favour, he tacitly accepted her modest estimate of her son's political discretion. Yet Lord Beaconsfield's forward foreign policy in opposition to Russia was quite as congenial to the prince as to his mother, and he made many professions of his agreement. In all companies he announced his anti-Russian sentiment, and he talked of applying for a command in the field, if war broke out between Russia and England (cf. {{sc|Rumbold}}, ''Further Recollections'', 1903, p. 126). He sedulously cultivated the conservative leader's society. In January 1880, when Lord Beaconsfield's political position speciously looked as strong as ever, the prince went by his own invitation on a visit to Hughenden, the prime minister's country residence (12 Jan.). The old statesman was somewhat embarrassed by the compliment. After his fall from power, the prince's attentions continued, and Lord Beaconsfield dined with the prince at Marlborough House on 19 March 1881. It was the last time Lord Beaconsfield dined from home. Exactly a month later he died. The prince represented Queen Victoria at the funeral, and laid on the coffin a wreath with a card on which he wrote 'A tribute of friendship and affection.'\n\nWith a complete freedom from party prepossessions, the prince was at the same time seeking to extend his personal knowledge of the liberal leaders. The advanced radical wing of the liberal party won before the dissolution of 1880, both in parliament and the country, a prominent place which roused high expectations. Sir Charles Dilke was the radical chief, and Mr. Chamberlain, whom the prince met at Birmingham in 1874, was Dilke's first lieutenant. An invitation to Mr. Cham{{PT Shoulder Heading|The prince and the radicals.}} berlain to dine at Marlborough House in 1879 caused the group surprise, and when on 12 March 1880 Lord Fife, a member of the prince's inner circle, invited Dilke to dinner to meet the Prince of Wales, 'who would be very happy to make your acquaintance,' the situation looked to the radical protagonist a little puzzling. But the prince's only purpose was to keep in personal touch with the promoters of every rising cause. To Dilke the prince 'laid himself out to be pleasant.' They talked nearly all the evening, chiefly on French politics and the Greek question.\n\nFrom an early period the prince had occasionally attended debates in both houses of parliament, seated in the upper chamber on the cross benches and in the House of Commons in the peers' gallery in the place over the clock. He rarely missed the introduction of the budget or a great political measure. On 6 May 1879 he personally engaged in the parliamentary conflict. He voted for the second reading of the deceased wife's sister bill, which, in spite of his support, was rejected by 101 to {{PT Shoulder Heading|His vote in parliament, 6 May 1879.}} 81. Lord Houghton seems to have persuaded him to take the step, which challenged the constitutional tradition of the heir-apparent's insensibility in public to controversial issues. With the accession of Gladstone and the liberals to power in the spring of 1880 he set himself to follow the course of politics with a keener zest. He took the oath in the House of Lords at the opening of the new parliament with a view to regular attendance. The prime minister was willing<noinclude><references/></noinclude>"
+}

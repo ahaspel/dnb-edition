@@ -1,0 +1,155 @@
+{
+ "volume": 67,
+ "page_number": 587,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/587",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/587",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 956,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     1783,
+     190
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     190,
+     951,
+     1257
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1257,
+     947,
+     2186
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2186,
+     947,
+     2915
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     939,
+     189,
+     1783,
+     915
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     938,
+     915,
+     1783,
+     1679
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     939,
+     1679,
+     1783,
+     2187
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     938,
+     2187,
+     1783,
+     2915
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|567|Edward VII}}",
+   "c1s1": "stimulated his political interests and thirst for political news. It was at a dinner-party at Marlborough House that Delane, the editor of 'The Times,' who was one of the guests, received the first intelligence in England of the outbreak {{PT Shoulder Heading|The Franco-German war, 1870.}} of the Franco-German war on 15 July 1870 ({{sc|Morier}}, ''Memoirs''). Throughout the conflict the prince's sympathies inclined to France. His mother's hopes lay with the other side. But the queen was no less anxious than her son to alleviate the sufferings of the emperor and empress of the French, when they sought an asylum in England from their own country. The empress arrived at Chislehurst in September 1870, and the emperor on release from his German prison in March 1871. The prince and princess were assiduous in their attention to the exiles. To the young {{PT Shoulder Heading|The Prince Imperial.}} Prince Imperial especially he extended a fatherly kindness, and when in 1879 the French youth met his death in the Zulu war in South Africa,",
+   "c1s2": "the prince personally made arrangements for the funeral at Chislehurst, and was himself a pall-bearer. He was a moving spirit of the committee which was formed for erecting a monument to the French prince's memory in Westminster Abbey in 1880, and when the House of Commons refused to sanction that project, he urged the transfer of the memorial to St. George's Chapel, Windsor. He was present, too, when a statue of the French prince was unveiled at Woolwich (13 Jan. 1883). But the downfall of the French empire and the misfortunes of the French imperial family in no wise diminished the cordiality of the prince's relations with France under her new rulers. No sooner was the republican form of government recognised than he sought the acquaintance of the republican leaders, and he left no stone unturned to maintain friendly relations with them as well as with his older friends",
+   "c1s3": "in the French capital. The perfect quality of his social charm enabled him to keep on good terms with all political parties in France without forfeiting the esteem of any. The prince showed his lively curiosity about the incidents of the Franco-German war by exploring in August 1871 the battle-fields round Sedan and Metz in the company of Prince de Ligne and of his equerry, Major Teesdale. He travelled incognito as Baron of Renfrew. From Alsace he passed on to join the princess once again at Kissingen. His strong French leanings were kept well under control in German company.",
+   "c2s1": "¶\nA certain coolness towards the Prussian royal family was popularly imputed to him during the course of the recent war. But when the crown prince of Prussia visited London in Sept. 1871 the prince greeted him with a geniality which caused surprise in Germany. His courtesies led Bismarck's circle to imagine some diminution of his affection for France. But his conduct merely testified to his natural complacency of manner in social life.\n\nWhile performing with admirable grace the ceremonial and social functions attaching to his station, and while keenly studying current political events from a detached and irresponsible point of view, the prince somewhat suffered in moral robustness",
+   "c2s2": "through the denial to him of genuine political responsibility, and his exclusion from settled and solid occupation. The love of pleasure in his nature which had been carefully repressed in boyhood sought in adult life free scope amid the {{PT Shoulder Heading|Allegations against the prince.}} ambiguities of his public position. The gloom of his mother's court helped to provoke reaction against conventional strictness. From the early years of his married life reports spread abroad that he was a centre of fashionable frivolity, favouring company of low rank, and involving himself in heavy debt. There was gross exaggeration in the rumours. But they seemed in many eyes to receive unwelcome confirmation, when a member of fashionable",
+   "c2s3": "London society, Sir Charles Mordaunt, brought an action for divorce against his wife, and made in his petition, solely on his wife's confession, a serious {{PT Shoulder Heading|The Mordaunt case, Feb. 1870.}} allegation against the Prince of Wales. The prince was not made a party to the suit, but the co-respondents, Viscount Cole, afterwards earl of Enniskillen, and Sir Frederick Johnstone, were among his social allies. The case opened before Lord Penzance on 16 Feb. 1870, and the",
+   "c2s4": "prince volunteered evidence. Amid great public excitement he denied the charge in the witness-box (23 Feb.), and the court held him guiltless. Apart from the prince's intervention, the case presented legal difficulties which riveted on it public attention. Lady Mordaunt was proved to have become hopelessly insane before the hearing, and on that ground the court in the first instance refused the petitioner relief, but after five years' litigation the divorce was granted (11 March 1875).\n\nPublic feeling was roused by the proceedings, and the prince's popularity was"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7122,
+    "output_tokens": 1644,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|567|Edward VII}}</noinclude>stimulated his political interests and thirst for political news. It was at a dinner-party at Marlborough House that Delane, the editor of 'The Times,' who was one of the guests, received the first intelligence in England of the outbreak {{PT Shoulder Heading|The Franco-German war, 1870.}} of the Franco-German war on 15 July 1870 ({{sc|Morier}}, ''Memoirs''). Throughout the conflict the prince's sympathies inclined to France. His mother's hopes lay with the other side. But the queen was no less anxious than her son to alleviate the sufferings of the emperor and empress of the French, when they sought an asylum in England from their own country. The empress arrived at Chislehurst in September 1870, and the emperor on release from his German prison in March 1871. The prince and princess were assiduous in their attention to the exiles. To the young {{PT Shoulder Heading|The Prince Imperial.}} Prince Imperial especially he extended a fatherly kindness, and when in 1879 the French youth met his death in the Zulu war in South Africa, the prince personally made arrangements for the funeral at Chislehurst, and was himself a pall-bearer. He was a moving spirit of the committee which was formed for erecting a monument to the French prince's memory in Westminster Abbey in 1880, and when the House of Commons refused to sanction that project, he urged the transfer of the memorial to St. George's Chapel, Windsor. He was present, too, when a statue of the French prince was unveiled at Woolwich (13 Jan. 1883). But the downfall of the French empire and the misfortunes of the French imperial family in no wise diminished the cordiality of the prince's relations with France under her new rulers. No sooner was the republican form of government recognised than he sought the acquaintance of the republican leaders, and he left no stone unturned to maintain friendly relations with them as well as with his older friends in the French capital. The perfect quality of his social charm enabled him to keep on good terms with all political parties in France without forfeiting the esteem of any. The prince showed his lively curiosity about the incidents of the Franco-German war by exploring in August 1871 the battle-fields round Sedan and Metz in the company of Prince de Ligne and of his equerry, Major Teesdale. He travelled incognito as Baron of Renfrew. From Alsace he passed on to join the princess once again at Kissingen. His strong French leanings were kept well under control in German company.\n\nA certain coolness towards the Prussian royal family was popularly imputed to him during the course of the recent war. But when the crown prince of Prussia visited London in Sept. 1871 the prince greeted him with a geniality which caused surprise in Germany. His courtesies led Bismarck's circle to imagine some diminution of his affection for France. But his conduct merely testified to his natural complacency of manner in social life.\n\nWhile performing with admirable grace the ceremonial and social functions attaching to his station, and while keenly studying current political events from a detached and irresponsible point of view, the prince somewhat suffered in moral robustness through the denial to him of genuine political responsibility, and his exclusion from settled and solid occupation. The love of pleasure in his nature which had been carefully repressed in boyhood sought in adult life free scope amid the {{PT Shoulder Heading|Allegations against the prince.}} ambiguities of his public position. The gloom of his mother's court helped to provoke reaction against conventional strictness. From the early years of his married life reports spread abroad that he was a centre of fashionable frivolity, favouring company of low rank, and involving himself in heavy debt. There was gross exaggeration in the rumours. But they seemed in many eyes to receive unwelcome confirmation, when a member of fashionable London society, Sir Charles Mordaunt, brought an action for divorce against his wife, and made in his petition, solely on his wife's confession, a serious {{PT Shoulder Heading|The Mordaunt case, Feb. 1870.}} allegation against the Prince of Wales. The prince was not made a party to the suit, but the co-respondents, Viscount Cole, afterwards earl of Enniskillen, and Sir Frederick Johnstone, were among his social allies. The case opened before Lord Penzance on 16 Feb. 1870, and the prince volunteered evidence. Amid great public excitement he denied the charge in the witness-box (23 Feb.), and the court held him guiltless. Apart from the prince's intervention, the case presented legal difficulties which riveted on it public attention. Lady Mordaunt was proved to have become hopelessly insane before the hearing, and on that ground the court in the first instance refused the petitioner relief, but after five years' litigation the divorce was granted (11 March 1875).\n\nPublic feeling was roused by the proceedings, and the prince's popularity was<noinclude><references/></noinclude>"
+}

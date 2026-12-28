@@ -1,0 +1,151 @@
+{
+ "volume": 67,
+ "page_number": 607,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/607",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/607",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 881,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     1733,
+     145
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     145,
+     893,
+     925
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     925,
+     895,
+     1980
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1980,
+     902,
+     2866
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     884,
+     135,
+     1733,
+     798
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     884,
+     798,
+     1733,
+     1726
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     886,
+     1726,
+     1733,
+     2022
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     887,
+     2022,
+     1733,
+     2866
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|587|Edward VII}}",
+   "c1s1": "on 1 July. The three associates were acquitted, and Sipido was held irresponsible for his conduct. Ordered to be kept under government supervision till he reached the age of twenty-one, he soon escaped to France, whence he was only extradited by the Belgian government after a protest by British ministers. There was much cause for friction at the time between England and Belgium. Not only had the Boer war alienated the Belgian populace like the other peoples of Europe, but the old cordiality between the royal {{PT Shoulder Heading|Strained relations with Leopold II, king of the Belgians.}} houses had declined. The close intimacy which had bound Queen Victoria to her uncle the late king, Leopold I, had been echoed in the relations between",
+   "c1s2": "his successor King Leopold II and the prince. But the queen's sense of propriety was offended by reports of her royal cousin's private life, and the charges of cynical cruelty to which his policy in the Congo gave rise in England stimulated the impatience of the English royal family. After the outrage at Brussels, the prince and King Leopold II maintained only the formalities of social intercourse. The hostile sentiment which prevailed in Europe deterred the prince from attending the Paris International Exhibition of 1900. This was the only French venture of the kind in the long series of the century which he failed to grace with his presence. As in the case of 1878 he was president of the royal commission for the British section, and he was active in the preliminary organisation. During 1899 he watched in Paris the beginnings of the exhibition buildings. But the temper of France denied him the opportunity of seeing them in their final shape.\n\n{{c|IX}}",
+   "c1s3": "¶\nEarly in 1901 the prince's destiny was at length realised. For some months Queen Victoria's strength had been slowly failing. In the middle of January 1901 physical prostration rapidly grew, and on 20 Jan. her {{PT Shoulder Heading|Queen Victoria's death, 22 Jan. 1901.}} state was critical. The Prince of Wales arrived at Osborne on that day, and was with his mother as life ebbed away. Her last articulate words were an affectionate mention of his name. Whatever had occasioned passing friction between them, her maternal love never knew any diminution. The presence of his nephew, the German emperor, at the death-bed was grateful to the prince and to all members of his family. Queen Victoria died at Osborne at half-past six on the evening of Tuesday, 22 Jan. 1901.",
+   "c2s1": "¶\nNext morning the new king travelled to London, and at a meeting of the privy council at St. James's Palace took the oaths of sovereignty under the style of Edward VII. 'I am fully determined,' he said, 'to be a constitutional sovereign in the strictest sense of the word, and as long as there is breath in my body to work for the good and amelioration of my people.' He explained that he had resolved to be known by the name of Edward, which had been borne by six of his ancestors, not that he undervalued the name of Albert, but that he desired his father's name to stand alone.",
+   "c2s2": "¶\nKing Edward's first speech as sovereign, deliberately and impressively spoken, was made without any notes and without consultation with any minister. According {{PT Shoulder Heading|The new king and his council, 23 Jan. 1901.}} to his habit, he had thought it over during his journey, and when he had delivered it he embarrassed the officials by his inability to supply them with a written copy. He had expected a report to be taken, he explained. The published words were put together from memory by some of the councillors and their draft was endorsed by the king. The episode, while it suggested a certain unfamiliarity on his part with the formal procedure of the council, showed an independent sense of his new responsibilities. A few days later (29 Jan. 1901) the king issued appropriate addresses to the army and the navy, to his people of the United Kingdom, to the colonies, and to India.",
+   "c2s3": "¶\nIn the ceremonies of Queen Victoria's funeral (2–4 Feb.) the king acted as chief mourner, riding through London behind the bier from Victoria station to Paddington, and walking through the streets of Windsor {{PT Shoulder Heading|Queen Victoria's funeral.}} to St. George's Chapel, where the coffin was first laid. On",
+   "c2s4": "Monday he again walked in procession from the Albert Memorial Chapel at Windsor to the burial place at the Royal Mausoleum at Frogmore. His nephew, the German emperor, was at his side throughout the funeral ceremonies. The emperor's brother, Prince Henry of Prussia, and his son the crown prince were also in the mourning company. Almost the first act of the king's reign was to give public proof of his good relations with his royal kinsmen of Germany. It had been Queen Victoria's intention to invest the crown prince her great-grandson with the order of the Garter. This intention the king now carried out; at the same time he made the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6845,
+    "output_tokens": 2082,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|587|Edward VII}}</noinclude>on 1 July. The three associates were acquitted, and Sipido was held irresponsible for his conduct. Ordered to be kept under government supervision till he reached the age of twenty-one, he soon escaped to France, whence he was only extradited by the Belgian government after a protest by British ministers. There was much cause for friction at the time between England and Belgium. Not only had the Boer war alienated the Belgian populace like the other peoples of Europe, but the old cordiality between the royal {{PT Shoulder Heading|Strained relations with Leopold II, king of the Belgians.}} houses had declined. The close intimacy which had bound Queen Victoria to her uncle the late king, Leopold I, had been echoed in the relations between his successor King Leopold II and the prince. But the queen's sense of propriety was offended by reports of her royal cousin's private life, and the charges of cynical cruelty to which his policy in the Congo gave rise in England stimulated the impatience of the English royal family. After the outrage at Brussels, the prince and King Leopold II maintained only the formalities of social intercourse. The hostile sentiment which prevailed in Europe deterred the prince from attending the Paris International Exhibition of 1900. This was the only French venture of the kind in the long series of the century which he failed to grace with his presence. As in the case of 1878 he was president of the royal commission for the British section, and he was active in the preliminary organisation. During 1899 he watched in Paris the beginnings of the exhibition buildings. But the temper of France denied him the opportunity of seeing them in their final shape.\n\n{{c|IX}}\n\nEarly in 1901 the prince's destiny was at length realised. For some months Queen Victoria's strength had been slowly failing. In the middle of January 1901 physical prostration rapidly grew, and on 20 Jan. her {{PT Shoulder Heading|Queen Victoria's death, 22 Jan. 1901.}} state was critical. The Prince of Wales arrived at Osborne on that day, and was with his mother as life ebbed away. Her last articulate words were an affectionate mention of his name. Whatever had occasioned passing friction between them, her maternal love never knew any diminution. The presence of his nephew, the German emperor, at the death-bed was grateful to the prince and to all members of his family. Queen Victoria died at Osborne at half-past six on the evening of Tuesday, 22 Jan. 1901.\n\nNext morning the new king travelled to London, and at a meeting of the privy council at St. James's Palace took the oaths of sovereignty under the style of Edward VII. 'I am fully determined,' he said, 'to be a constitutional sovereign in the strictest sense of the word, and as long as there is breath in my body to work for the good and amelioration of my people.' He explained that he had resolved to be known by the name of Edward, which had been borne by six of his ancestors, not that he undervalued the name of Albert, but that he desired his father's name to stand alone.\n\nKing Edward's first speech as sovereign, deliberately and impressively spoken, was made without any notes and without consultation with any minister. According {{PT Shoulder Heading|The new king and his council, 23 Jan. 1901.}} to his habit, he had thought it over during his journey, and when he had delivered it he embarrassed the officials by his inability to supply them with a written copy. He had expected a report to be taken, he explained. The published words were put together from memory by some of the councillors and their draft was endorsed by the king. The episode, while it suggested a certain unfamiliarity on his part with the formal procedure of the council, showed an independent sense of his new responsibilities. A few days later (29 Jan. 1901) the king issued appropriate addresses to the army and the navy, to his people of the United Kingdom, to the colonies, and to India.\n\nIn the ceremonies of Queen Victoria's funeral (2–4 Feb.) the king acted as chief mourner, riding through London behind the bier from Victoria station to Paddington, and walking through the streets of Windsor {{PT Shoulder Heading|Queen Victoria's funeral.}} to St. George's Chapel, where the coffin was first laid. On Monday he again walked in procession from the Albert Memorial Chapel at Windsor to the burial place at the Royal Mausoleum at Frogmore. His nephew, the German emperor, was at his side throughout the funeral ceremonies. The emperor's brother, Prince Henry of Prussia, and his son the crown prince were also in the mourning company. Almost the first act of the king's reign was to give public proof of his good relations with his royal kinsmen of Germany. It had been Queen Victoria's intention to invest the crown prince her great-grandson with the order of the Garter. This intention the king now carried out; at the same time he made the<noinclude><references/></noinclude>"
+}

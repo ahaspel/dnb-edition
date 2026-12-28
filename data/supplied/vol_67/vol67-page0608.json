@@ -1,0 +1,136 @@
+{
+ "volume": 67,
+ "page_number": 608,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/608",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/608",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 942,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     72,
+     6,
+     1920,
+     182
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     180,
+     1020,
+     1010
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     1010,
+     1018,
+     1807
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     1807,
+     1015,
+     2774
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1010,
+     182,
+     1920,
+     1259
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1002,
+     1259,
+     1920,
+     2312
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1000,
+     2312,
+     1920,
+     2774
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|588|Edward VII}}",
+   "c1s1": "emperor a field-marshal and Prince Henry a vice-admiral of the fleet. By way of marking his chivalric resolve to associate his wife with all the honour of his new status, he devised at the same time a new distinction in her behalf, appointing her Lady of the Garter (12 Feb. 1901).\n\nHis first public function as sovereign was to open in state the new session of parliament on 14 Feb. 1901. This royal duty, which the queen had only performed seven times in the concluding forty years of her reign and for the last time in 1885, chiefly brought the sovereign into public relation with the government of the country. The king during his nine years of rule never omitted the annual ceremony, and he read for himself the speech from the throne. That practice",
+   "c1s2": "had been dropped by the queen in 1861, and had not been resumed by her.\n\nQueen Victoria had been created Empress of India in 1876, and King Edward was the first British sovereign to succeed to the dignity of Emperor of India. By Act of Parliament (1 Edw. VII, cap. 15) another addition was now made to the royal titles with a view to associating {{PT Shoulder Heading|His new style.}} the crown for the first time directly with the colonial empire. He was declared by statute to be King not only of Great Britain and Ireland but of 'the British dominions beyond the seas.' On the new coinage he was styled 'Britt. Omn. Rex,' in addition to the old designations.\n\nQueen Victoria left the new king her private residences of Osborne and Balmoral,",
+   "c1s3": "but her pecuniary fortune was {{PT Shoulder Heading|His pecuniary position.}} distributed among the younger members of her family. The king was stated on his accession to have no debts and no capital. Gossip which erroneously credited him with an immense indebtedness ignored his business instincts and the good financial advice which he invariably had at his disposal in the inner circle of his friends. Like Queen Victoria he relinquished on his accession the chief hereditary revenues of the crown, which had grown in value during her reign from 245,000''l.'' to 425,000''l.'' As in 1837, the duchies of Lancaster and Cornwall were held, despite radical misgivings, to stand on another footing and to be royal appanages in the personal control of the royal family. The duchy of Lancaster, which produced 60,000''l.'' a year, was reckoned to be the sovereign's private property, and the duchy of Cornwall, which was of like value, that of the heir-",
+   "c2s1": "apparent. On his ceasing to be Prince of Wales the parliamentary grant to him of 40,000''l.'' lapsed, while the duchy of Cornwall passed to his son. The king's income, in the absence of a new parliamentary grant, was thus solely the 60,000''l.'' from the duchy of Lancaster. The Act of 1889, which provided 36,000''l.'' a year for his children, became void six months after the late sovereign's death.\n\nOn 5 March a royal message invited the House of Commons to make pecuniary provision for the king and his family. A select committee of twenty-one was appointed on 11 March 1901 to consider the king's financial position. The Irish nationalists declined to serve, but Henry Labouchere represented the radical and labour sections, to whom the cost of the monarchy was a standing grievance. The committee was chiefly constituted of the leaders of the two chief parties in the state. It was finally decided to recommend an annual grant of 470,000''l.'', a sum which was 85,000''l.'' in excess of the income allowed to the late",
+   "c2s2": "queen. The increase was justified on the ground that a larger sum would be needed for the hospitalities of the court. No special grant was made to Queen Alexandra, but it was understood that 33,000''l.'' would be paid her out of that portion (110,000''l.'') of the total grant allotted to the privy purse; 70,000''l.'' was secured to her in case of widowhood. The king's son and heir, George, duke of York, who now became duke of Cornwall and York, received an annuity of 20,000''l.'', and his wife, the duchess, received one of 10,000''l.'', with an additional 20,000''l.'' in case of widowhood; the three daughters of the king were given a joint annual income of 18,000''l.'' Some other expenses, like the repair of the royal palaces (18,000''l.'') and the maintenance of royal yachts (23,000''l.''), were provided for independently from the Consolidated Fund. The resolutions to these effects were adopted by 250 to 62. They were resisted by the Irish nationalists and by a few advanced radicals, including Henry Labouchere, Mr. Keir Hardie, and Mr. John Burns. Mr.",
+   "c2s3": "Burns warmly deprecated a royal income which should be comparable with the annual revenues of {{DNB lkpl|year=01|Barnato, Barnett Isaacs|Barney Barnato}} [q. v. Suppl. I], {{DNB lkpl|year=12|Beit, Alfred|Alfred Beit}} [q. v. Suppl. II], or Mr. Andrew Carnegie. The civil list bill which embodied the resolutions was finally read a third time on 11 June 1901 by 370 against 60, and it became law on 2 July (1 Edw. VII, cap. 4). The generous terms were accepted by the nation with an enthusiasm which proved the sureness of the crown's"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6940,
+    "output_tokens": 1744,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "replaces": "marked proofread on Wikisource but full of scanning faults (Baifour, niovin, repea tedexpeditions); the rest of the Edward VII life is our reading",
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|588|Edward VII}}</noinclude>emperor a field-marshal and Prince Henry a vice-admiral of the fleet. By way of marking his chivalric resolve to associate his wife with all the honour of his new status, he devised at the same time a new distinction in her behalf, appointing her Lady of the Garter (12 Feb. 1901).\n\nHis first public function as sovereign was to open in state the new session of parliament on 14 Feb. 1901. This royal duty, which the queen had only performed seven times in the concluding forty years of her reign and for the last time in 1885, chiefly brought the sovereign into public relation with the government of the country. The king during his nine years of rule never omitted the annual ceremony, and he read for himself the speech from the throne. That practice had been dropped by the queen in 1861, and had not been resumed by her.\n\nQueen Victoria had been created Empress of India in 1876, and King Edward was the first British sovereign to succeed to the dignity of Emperor of India. By Act of Parliament (1 Edw. VII, cap. 15) another addition was now made to the royal titles with a view to associating {{PT Shoulder Heading|His new style.}} the crown for the first time directly with the colonial empire. He was declared by statute to be King not only of Great Britain and Ireland but of 'the British dominions beyond the seas.' On the new coinage he was styled 'Britt. Omn. Rex,' in addition to the old designations.\n\nQueen Victoria left the new king her private residences of Osborne and Balmoral, but her pecuniary fortune was {{PT Shoulder Heading|His pecuniary position.}} distributed among the younger members of her family. The king was stated on his accession to have no debts and no capital. Gossip which erroneously credited him with an immense indebtedness ignored his business instincts and the good financial advice which he invariably had at his disposal in the inner circle of his friends. Like Queen Victoria he relinquished on his accession the chief hereditary revenues of the crown, which had grown in value during her reign from 245,000''l.'' to 425,000''l.'' As in 1837, the duchies of Lancaster and Cornwall were held, despite radical misgivings, to stand on another footing and to be royal appanages in the personal control of the royal family. The duchy of Lancaster, which produced 60,000''l.'' a year, was reckoned to be the sovereign's private property, and the duchy of Cornwall, which was of like value, that of the heirapparent. On his ceasing to be Prince of Wales the parliamentary grant to him of 40,000''l.'' lapsed, while the duchy of Cornwall passed to his son. The king's income, in the absence of a new parliamentary grant, was thus solely the 60,000''l.'' from the duchy of Lancaster. The Act of 1889, which provided 36,000''l.'' a year for his children, became void six months after the late sovereign's death.\n\nOn 5 March a royal message invited the House of Commons to make pecuniary provision for the king and his family. A select committee of twenty-one was appointed on 11 March 1901 to consider the king's financial position. The Irish nationalists declined to serve, but Henry Labouchere represented the radical and labour sections, to whom the cost of the monarchy was a standing grievance. The committee was chiefly constituted of the leaders of the two chief parties in the state. It was finally decided to recommend an annual grant of 470,000''l.'', a sum which was 85,000''l.'' in excess of the income allowed to the late queen. The increase was justified on the ground that a larger sum would be needed for the hospitalities of the court. No special grant was made to Queen Alexandra, but it was understood that 33,000''l.'' would be paid her out of that portion (110,000''l.'') of the total grant allotted to the privy purse; 70,000''l.'' was secured to her in case of widowhood. The king's son and heir, George, duke of York, who now became duke of Cornwall and York, received an annuity of 20,000''l.'', and his wife, the duchess, received one of 10,000''l.'', with an additional 20,000''l.'' in case of widowhood; the three daughters of the king were given a joint annual income of 18,000''l.'' Some other expenses, like the repair of the royal palaces (18,000''l.'') and the maintenance of royal yachts (23,000''l.''), were provided for independently from the Consolidated Fund. The resolutions to these effects were adopted by 250 to 62. They were resisted by the Irish nationalists and by a few advanced radicals, including Henry Labouchere, Mr. Keir Hardie, and Mr. John Burns. Mr. Burns warmly deprecated a royal income which should be comparable with the annual revenues of {{DNB lkpl|year=01|Barnato, Barnett Isaacs|Barney Barnato}} [q. v. Suppl. I], {{DNB lkpl|year=12|Beit, Alfred|Alfred Beit}} [q. v. Suppl. II], or Mr. Andrew Carnegie. The civil list bill which embodied the resolutions was finally read a third time on 11 June 1901 by 370 against 60, and it became law on 2 July (1 Edw. VII, cap. 4). The generous terms were accepted by the nation with an enthusiasm which proved the sureness of the crown's<noinclude><references/></noinclude>"
+}

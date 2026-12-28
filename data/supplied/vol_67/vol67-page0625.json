@@ -1,0 +1,151 @@
+{
+ "volume": 67,
+ "page_number": 625,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/625",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/625",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 940,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     1889,
+     173
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     159,
+     955,
+     1238
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1238,
+     959,
+     2335
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2335,
+     962,
+     2969
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     940,
+     173,
+     1889,
+     1196
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     947,
+     1196,
+     1889,
+     1529
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     950,
+     1529,
+     1889,
+     2462
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     952,
+     2462,
+     1889,
+     2969
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|605|Edward VII}}",
+   "c1s1": "the morning saw his friend, Sir Ernest Cassel. As the day advanced, signs of coma developed. In the evening his {{PT Shoulder Heading|Death, 6 May 1910.}} state was seen to be hopeless. About ten o'clock at night he was put to bed. He died just before midnight.\n\nThe shock of grief was great at home and abroad. The public sorrow exceeded that mighty outburst which his mother's death awoke in 1901. Yet the king may fairly be judged to be 'felix opportunitate mortis.' To the last he was able to conduct his life much as he pleased. In the course of the illness he had faced without repining the thought of death. He was spared any long seclusion from society or that enforced inactivity of slowly dwindling strength of which he cherished a dread. His popularity had steadily grown through his reign of nine years and three and a half months. There had been no conflicts with public {{PT Shoulder Heading|The king's reputation.}} opinion. Practically all his actions, as far as they were known, had evoked the enthusiasm of the mass of",
+   "c1s2": "his subjects. There was a bare possibility of his injuring, there was no possibility of his improving, his position, in which he had successfully reconciled pursuit of private pleasure with the due performance of public duty.\n\nOn 7 May the king's only surviving son met the privy council at St. James's Palace, and was proclaimed as King George V on 9 May. On 11 May the new monarch formally announced his bereavement in messages to both houses of parliament, which had been in recess and were hastily summoned to meet. Addresses of condolence were impressively moved by the leaders of the two great parties in both houses of parliament—in the House of Lords by the earl of Crewe and Lord Lansdowne, and by Mr. Asquith and Mr. Balfour in the House of Commons. Mr. Enoch Edwards, on behalf of the labouring population, also gave voice in the lower house to the general sentiment of admiration and grief.\n\nFitting funeral ceremonies followed. For two days (14–15 May) the coffin lay in state in the throne room at",
+   "c1s3": "{{PT Shoulder Heading|The funeral ceremonies.}} Buckingham Palace, and there it was visited privately by relatives, friends, and acquaintances. On 16 May the coffin was removed in ceremonial procession to Westminster Hall, and there it lay publicly in state for four days. Some 350,000 persons attended. The interment took place on 20 May. The procession passed from Westminster Hall to Paddington station, and thence by train",
+   "c2s1": "to Windsor. After the funeral service in St. George's Chapel, the coffin was lowered to the vault below. Besides the members of the king's family the chief mourners included the German {{PT Shoulder Heading|The royal mourners.}} emperor (the king's nephew), the king of Norway (his son-in-law), and the kings of Denmark and Greece (his brothers-in-law). Four other kings were present, those of Spain, Bulgaria, Portugal, and Belgium, together with the heirs to the thrones of Austria, Turkey, Roumania, Servia, and Montenegro. There were also kinsmen of other rulers, the prince consort of the Netherlands, Grand Duke Michael of Russia, and the duke of Aosta. The American republic had a special envoy in Mr. Roosevelt, lately president, and the French republic in M. Pichon, minister for foreign affairs. No more representative assembly of the sovereignty of Europe had yet gathered in one place. The exclusively military character of the ceremonial excited some adverse comment, but all classes took",
+   "c2s2": "part in memorial services and demonstrations of mourning, not only in London and the provinces but throughout the empire and the world. In India, Hindus and Mohammedans formally celebrated funeral rites.\n\nXV",
+   "c2s3": "¶\nEdward VII eminently satisfied contemporary conditions of kingship. He inherited the immense popularity {{PT Shoulder Heading|His universal popularity.}} which belonged to the crown at the close of his mother's reign, and his personality greatly strengthened the hold of royalty on public affection. The cosmopolitan temperament, the charm of manner, the social tact, fitted him admirably for the representative or symbolic function of his great station. A perfect command of the three languages, English, French, and German, in all of which he could speak in public on the inspiration of the moment with no less grace than facility, gave him the ear of Europe. Probably no king won so effectually the good-will at once of foreign peoples and of his own subjects. He was a citizen of the world, gifted with abounding humanity which evoked a universal sympathy and regard.\n\nThe outward forms of rule were con-",
+   "c2s4": "genial to him. He deemed public {{PT Shoulder Heading|The king and royal state.}} ceremony essential to the royal state, and attached high value to formal dignity. Spacious splendour appealed to him. By all the minutiæ of etiquette he set great store, and he exerted his authority in securing"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 7719,
+    "output_tokens": 2015,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|605|Edward VII}}</noinclude>the morning saw his friend, Sir Ernest Cassel. As the day advanced, signs of coma developed. In the evening his {{PT Shoulder Heading|Death, 6 May 1910.}} state was seen to be hopeless. About ten o'clock at night he was put to bed. He died just before midnight.\n\nThe shock of grief was great at home and abroad. The public sorrow exceeded that mighty outburst which his mother's death awoke in 1901. Yet the king may fairly be judged to be 'felix opportunitate mortis.' To the last he was able to conduct his life much as he pleased. In the course of the illness he had faced without repining the thought of death. He was spared any long seclusion from society or that enforced inactivity of slowly dwindling strength of which he cherished a dread. His popularity had steadily grown through his reign of nine years and three and a half months. There had been no conflicts with public {{PT Shoulder Heading|The king's reputation.}} opinion. Practically all his actions, as far as they were known, had evoked the enthusiasm of the mass of his subjects. There was a bare possibility of his injuring, there was no possibility of his improving, his position, in which he had successfully reconciled pursuit of private pleasure with the due performance of public duty.\n\nOn 7 May the king's only surviving son met the privy council at St. James's Palace, and was proclaimed as King George V on 9 May. On 11 May the new monarch formally announced his bereavement in messages to both houses of parliament, which had been in recess and were hastily summoned to meet. Addresses of condolence were impressively moved by the leaders of the two great parties in both houses of parliament—in the House of Lords by the earl of Crewe and Lord Lansdowne, and by Mr. Asquith and Mr. Balfour in the House of Commons. Mr. Enoch Edwards, on behalf of the labouring population, also gave voice in the lower house to the general sentiment of admiration and grief.\n\nFitting funeral ceremonies followed. For two days (14–15 May) the coffin lay in state in the throne room at {{PT Shoulder Heading|The funeral ceremonies.}} Buckingham Palace, and there it was visited privately by relatives, friends, and acquaintances. On 16 May the coffin was removed in ceremonial procession to Westminster Hall, and there it lay publicly in state for four days. Some 350,000 persons attended. The interment took place on 20 May. The procession passed from Westminster Hall to Paddington station, and thence by train to Windsor. After the funeral service in St. George's Chapel, the coffin was lowered to the vault below. Besides the members of the king's family the chief mourners included the German {{PT Shoulder Heading|The royal mourners.}} emperor (the king's nephew), the king of Norway (his son-in-law), and the kings of Denmark and Greece (his brothers-in-law). Four other kings were present, those of Spain, Bulgaria, Portugal, and Belgium, together with the heirs to the thrones of Austria, Turkey, Roumania, Servia, and Montenegro. There were also kinsmen of other rulers, the prince consort of the Netherlands, Grand Duke Michael of Russia, and the duke of Aosta. The American republic had a special envoy in Mr. Roosevelt, lately president, and the French republic in M. Pichon, minister for foreign affairs. No more representative assembly of the sovereignty of Europe had yet gathered in one place. The exclusively military character of the ceremonial excited some adverse comment, but all classes took part in memorial services and demonstrations of mourning, not only in London and the provinces but throughout the empire and the world. In India, Hindus and Mohammedans formally celebrated funeral rites.\n\nXV\n\nEdward VII eminently satisfied contemporary conditions of kingship. He inherited the immense popularity {{PT Shoulder Heading|His universal popularity.}} which belonged to the crown at the close of his mother's reign, and his personality greatly strengthened the hold of royalty on public affection. The cosmopolitan temperament, the charm of manner, the social tact, fitted him admirably for the representative or symbolic function of his great station. A perfect command of the three languages, English, French, and German, in all of which he could speak in public on the inspiration of the moment with no less grace than facility, gave him the ear of Europe. Probably no king won so effectually the good-will at once of foreign peoples and of his own subjects. He was a citizen of the world, gifted with abounding humanity which evoked a universal sympathy and regard.\n\nThe outward forms of rule were congenial to him. He deemed public {{PT Shoulder Heading|The king and royal state.}} ceremony essential to the royal state, and attached high value to formal dignity. Spacious splendour appealed to him. By all the minutiæ of etiquette he set great store, and he exerted his authority in securing<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,139 @@
+{
+ "volume": 67,
+ "page_number": 617,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/617",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/617",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 945,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     1770,
+     209
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     207,
+     941,
+     1229
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1229,
+     936,
+     2290
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2290,
+     932,
+     2994
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     929,
+     209,
+     1770,
+     1104
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     924,
+     1104,
+     1770,
+     2160
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     921,
+     2160,
+     1770,
+     2994
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|597|Edward VII}}",
+   "c1s1": "between emperor and king. The passing cloud dispersed. On 15 Aug. 1906 the {{PT Shoulder Heading|At Friedrichshof, 15 Aug. 1906.}} king visited the emperor at Friedrichshof near Cronberg on his journey to Marienbad, and a general conversation which only dealt in part with politics put matters on a right footing. Sir Frank Lascelles, the English ambassador at Berlin, who had accompanied the king from Frankfort, was present at the interview. Just a year later (14 Aug. 1907) a like meeting at Wilhelmshöhe renewed the friendly intercourse, and in the same year the German emperor and empress paid a state visit to Windsor (11–18 Nov.). The emperor exerted all his charm on his host and his fellow guests. The formal speeches of both emperor and king abounded in felicitous assurances of good-will. During the emperor's stay at Windsor the king gathered about him as imposing an array of royal personages as ever assembled there. On 17 November he entertained at lun-",
+   "c1s2": "cheon twenty-four men and women of royal rank, including the king and queen of Spain, Queen Amélie of Portugal, and many members of the Orleans and Bourbon families, who had met in England to celebrate the marriage of Prince Charles of Bourbon to Princess Louise of Orleans. The entertainment showed the king at the head of the royal caste of Europe, and attested his social power of reconciling discordant elements. The emperor remained in England till 11 December, sojourning privately at Highcliffe near Bournemouth on leaving Windsor. Again on his way to Marienbad the king spent another pleasant day with the emperor at Friedrichshof (11 August 1908). King Edward returned {{PT Shoulder Heading|At Berlin, Feb. 1909.}} the German emperor's formal visit to Windsor in February 1909, when he and the queen stayed in Berlin. For the second time during his reign a cabinet minister bore him company on a foreign expedition. At Kiel some four years earlier the first lord of the admiralty,",
+   "c1s3": "Lord Selborne, had been in the king's suite when he met his nephew. The king was now attended by the earl of Crewe, secretary for the colonies. On neither of the only two occasions when a cabinet minister attended the king abroad did the foreign minister go. In both instances the minister's presence was of complimentary rather than of diplomatic significance, and was a royal concession to the German emperor's love of ceremonial observance. The king's Berlin expedition",
+   "c2s1": "did not differ from his visits of courtesy to other foreign capitals.\n\nWith the aged emperor of Austria, whom he had known and liked from boyhood, and in whose dominions he had often sojourned, the king was equally desirous of repeating friendly greetings in person. He paid the emperor a visit at Gmünden on his way out to Marienbad in August 1905, and on each of the two meetings with {{PT Shoulder Heading|Meetings with the emperor of Austria, 1905–8.}} the German emperor at Cronberg, in August 1907 and August 1908, he went the next day to Ischl to offer salutations to Emperor Francis Joseph. All these meetings fell within the period of the king's usual autumn holiday. But on his second visit to Ischl the emperor of Austria entertained him to a state banquet, and Baron von Aerenthal, who was in attendance on his master,",
+   "c2s2": "had some political conversation on affairs in Turkey and the Balkan provinces with Sir Charles Hardinge, who was in King Edward's retinue. But the king's concern with the diplomatic problem was remote. He was once more illustrating his zeal for ratifying by personal intercourse the wide bounds of his friendships with European sovereigns.\n\nOn the same footing stood the only visit which the king paid to the tsar of Russia {{PT Shoulder Heading|The visit to Russia, 9 June 1908.}} during his reign. He made with the queen a special journey (9 June 1908) to Reval. It was the first visit ever paid to Russia by a British sovereign. It followed his cruise round the other northern capitals, and the king regarded as overdue the personal civility to the tsar, who was nephew of his wife, and to whom he was deeply attached. The tsar had been driven from his capital by revolutionary agitation and was in his yacht off Reval. The interview proved thoroughly cordial. French journalists hailed it with satisfaction; Germans",
+   "c2s3": "scented in it a new menace, but the journey was innocent of diplomatic purpose. Objection was raised in the House of Commons that the king's visit showed sympathy with the tsar's alleged oppression of his revolutionary subjects. The suggestion moved the king's resentment. He acknowledged no connection between a visit to a royal kinsman and any phase of current political agitation. The unrest in Russia was no concern of his, and only awoke in him sympathy with the ruler whose life it oppressed. Unwisely the king took notice of the parliamentary criticism of his action, and cancelled the invitation to a royal garden party"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 7226,
+    "output_tokens": 1710,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|597|Edward VII}}</noinclude>between emperor and king. The passing cloud dispersed. On 15 Aug. 1906 the {{PT Shoulder Heading|At Friedrichshof, 15 Aug. 1906.}} king visited the emperor at Friedrichshof near Cronberg on his journey to Marienbad, and a general conversation which only dealt in part with politics put matters on a right footing. Sir Frank Lascelles, the English ambassador at Berlin, who had accompanied the king from Frankfort, was present at the interview. Just a year later (14 Aug. 1907) a like meeting at Wilhelmshöhe renewed the friendly intercourse, and in the same year the German emperor and empress paid a state visit to Windsor (11–18 Nov.). The emperor exerted all his charm on his host and his fellow guests. The formal speeches of both emperor and king abounded in felicitous assurances of good-will. During the emperor's stay at Windsor the king gathered about him as imposing an array of royal personages as ever assembled there. On 17 November he entertained at luncheon twenty-four men and women of royal rank, including the king and queen of Spain, Queen Amélie of Portugal, and many members of the Orleans and Bourbon families, who had met in England to celebrate the marriage of Prince Charles of Bourbon to Princess Louise of Orleans. The entertainment showed the king at the head of the royal caste of Europe, and attested his social power of reconciling discordant elements. The emperor remained in England till 11 December, sojourning privately at Highcliffe near Bournemouth on leaving Windsor. Again on his way to Marienbad the king spent another pleasant day with the emperor at Friedrichshof (11 August 1908). King Edward returned {{PT Shoulder Heading|At Berlin, Feb. 1909.}} the German emperor's formal visit to Windsor in February 1909, when he and the queen stayed in Berlin. For the second time during his reign a cabinet minister bore him company on a foreign expedition. At Kiel some four years earlier the first lord of the admiralty, Lord Selborne, had been in the king's suite when he met his nephew. The king was now attended by the earl of Crewe, secretary for the colonies. On neither of the only two occasions when a cabinet minister attended the king abroad did the foreign minister go. In both instances the minister's presence was of complimentary rather than of diplomatic significance, and was a royal concession to the German emperor's love of ceremonial observance. The king's Berlin expedition did not differ from his visits of courtesy to other foreign capitals.\n\nWith the aged emperor of Austria, whom he had known and liked from boyhood, and in whose dominions he had often sojourned, the king was equally desirous of repeating friendly greetings in person. He paid the emperor a visit at Gmünden on his way out to Marienbad in August 1905, and on each of the two meetings with {{PT Shoulder Heading|Meetings with the emperor of Austria, 1905–8.}} the German emperor at Cronberg, in August 1907 and August 1908, he went the next day to Ischl to offer salutations to Emperor Francis Joseph. All these meetings fell within the period of the king's usual autumn holiday. But on his second visit to Ischl the emperor of Austria entertained him to a state banquet, and Baron von Aerenthal, who was in attendance on his master, had some political conversation on affairs in Turkey and the Balkan provinces with Sir Charles Hardinge, who was in King Edward's retinue. But the king's concern with the diplomatic problem was remote. He was once more illustrating his zeal for ratifying by personal intercourse the wide bounds of his friendships with European sovereigns.\n\nOn the same footing stood the only visit which the king paid to the tsar of Russia {{PT Shoulder Heading|The visit to Russia, 9 June 1908.}} during his reign. He made with the queen a special journey (9 June 1908) to Reval. It was the first visit ever paid to Russia by a British sovereign. It followed his cruise round the other northern capitals, and the king regarded as overdue the personal civility to the tsar, who was nephew of his wife, and to whom he was deeply attached. The tsar had been driven from his capital by revolutionary agitation and was in his yacht off Reval. The interview proved thoroughly cordial. French journalists hailed it with satisfaction; Germans scented in it a new menace, but the journey was innocent of diplomatic purpose. Objection was raised in the House of Commons that the king's visit showed sympathy with the tsar's alleged oppression of his revolutionary subjects. The suggestion moved the king's resentment. He acknowledged no connection between a visit to a royal kinsman and any phase of current political agitation. The unrest in Russia was no concern of his, and only awoke in him sympathy with the ruler whose life it oppressed. Unwisely the king took notice of the parliamentary criticism of his action, and cancelled the invitation to a royal garden party<noinclude><references/></noinclude>"
+}

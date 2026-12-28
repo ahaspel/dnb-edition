@@ -1,0 +1,151 @@
+{
+ "volume": 67,
+ "page_number": 603,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/603",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/603",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 843,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     58,
+     84,
+     1743,
+     176
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     161,
+     901,
+     1237
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     1237,
+     905,
+     2337
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     2337,
+     908,
+     2898
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     884,
+     176,
+     1743,
+     1068
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     891,
+     1068,
+     1743,
+     1321
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     894,
+     1321,
+     1743,
+     2293
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     897,
+     2293,
+     1743,
+     2898
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|583|Edward VII}}",
+   "c1s1": "pleasant terms with Lord Salisbury, who was foreign secretary as well as prime {{PT Shoulder Heading|His continued interest in foreign affairs.}} minister. The prince visited him at Hatfield, but they exchanged no confidences. Independently however of ministerial authority and quite irresponsibly, the prince with increasing freedom discussed foreign affairs with friends at home and abroad. At Biarritz, where he stayed in 1879, at Cannes, or at Paris he emphatically declared in all circles his love of France, his hope of a perpetual peace between her and England, and his dread of another Franco-German war. Nor did he qualify such sentiments when he travelled in Germany. He showed his open-mindedness as to the Channel tunnel scheme by inspecting the works at Dover (March 1882). In the spring of 1887 he was at Cannes during an alarming earthquake, and his cool and courageous behaviour during the peril enhanced his reputation in southern France. In the same year M. Taine, the historian, attached value to a rumour which credited",
+   "c1s2": "the prince with meddling in internal French politics in order to keep the peace between France and Germany. The French prime minister, M. Rouvier, was threatened with defeat in the chamber of deputies at the hands of M. Floquet and M. Boulanger, who were reputed to be pledged to an immediate breach with Germany. The prince was reported to have persuaded the Comte de Paris to detach his supporters in the chamber from the war-faction and to protect with their votes the ministry of peace. M. Taine's rumour doubtless misinterpreted the prince's cordial relations with the Orleanist princes, but it bears witness to the sort of political influence which was fancifully assigned to the prince in France. It was rare, however, that his good-will to France incurred suspicion of undue interference. The monarchs of Europe looked askance on the French International Exhibition of 1889, which was designed to commemorate the revolution of 1789, and the prince abstained from joining the British commission, of which he had been a member in 1867 and",
+   "c1s3": "president in 1878. But he had no scruples in visiting the exhibition together with the princess and his sons. They ascended under M. Eiffel's guidance to the top of the Eiffel Tower, which was a chief feature of the exhibition buildings. Before leaving the French capital, the prince exchanged visits with President Carnot, went over the new Pasteur Institute, took part in a meet of the French Four-in-Hand Club, and attended",
+   "c2s1": "the races at Auteuil. A few years later (March 1894), when diplomatic friction was arising between France and England over events in northern Africa, Lord Dufferin, the English ambassador in France, addressed the British Chamber of Commerce, and denounced popular exaggeration of the disagreement. The prince, who was at Cannes, at once wrote to the ambassador, eagerly congratulating him on his prudent handling of his theme and reporting to him the commendations of German and Russian royal personages whom he was meeting on the Riviera. In Germany he was less suave in pronouncing his opinions. He complained to Prince von Hohenlohe at Berlin in May 1888 of the folly of the new and irritating system of passports which had lately been devised to discourage Frenchmen from travelling in Germany. But Bismarck ridiculed the notion that",
+   "c2s2": "any importance attached to his political views. In Germany he was rarely regarded by publicists as other than a votary of Parisian gaiety.\n\nA few months later, in Oct. 1888, he illustrated his love of adventure and his",
+   "c2s3": "real detachment from current diplomatic controversy by extending his travels further east, where political conflict was rife among most of the great powers. He spent a {{PT Shoulder Heading|Visits to Roumania and Hungary, 1888–94.}} week with the king of Roumania at his country palace of Sinaïa, engaging in a bear hunt in the neighbourhood, and attending military manœuvres. Thence he proceeded to Hungary to join the ill-starred crown prince Rudolph (''d.'' 30 Jan. 1889) in bear-hunting at Görgény and elsewhere, finally accompanying him to Vienna (16 Oct.). No political significance attached to the tour. Subsequently he more than once boldly challenged the patrician prejudices of the German and Austrian courts by passing through Germany and Austria in order to shoot in Hungary as the guest of his friend Baron Hirsch, a Jewish millionaire, who was excluded from the highest Austrian social circles. In the autumn of 1894 he spent no less than four weeks with the baron at",
+   "c2s4": "his seat of St. Johann. The sport was on a princely scale. The head of game shot during the visit numbered 37,654, of which 22,996 were partridges. According to German and Austrian strict social codes, the prince's public avowal of friendship with Baron Hirsch was a breach of royal etiquette. But he allowed neither social nor diplomatic punctilio to qualify the pleasures of foreign travel. His cosmopolitan sympathies ignored fine distinctions of caste."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 8,
+    "input_tokens": 6618,
+    "output_tokens": 1707,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 21608
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|583|Edward VII}}</noinclude>pleasant terms with Lord Salisbury, who was foreign secretary as well as prime {{PT Shoulder Heading|His continued interest in foreign affairs.}} minister. The prince visited him at Hatfield, but they exchanged no confidences. Independently however of ministerial authority and quite irresponsibly, the prince with increasing freedom discussed foreign affairs with friends at home and abroad. At Biarritz, where he stayed in 1879, at Cannes, or at Paris he emphatically declared in all circles his love of France, his hope of a perpetual peace between her and England, and his dread of another Franco-German war. Nor did he qualify such sentiments when he travelled in Germany. He showed his open-mindedness as to the Channel tunnel scheme by inspecting the works at Dover (March 1882). In the spring of 1887 he was at Cannes during an alarming earthquake, and his cool and courageous behaviour during the peril enhanced his reputation in southern France. In the same year M. Taine, the historian, attached value to a rumour which credited the prince with meddling in internal French politics in order to keep the peace between France and Germany. The French prime minister, M. Rouvier, was threatened with defeat in the chamber of deputies at the hands of M. Floquet and M. Boulanger, who were reputed to be pledged to an immediate breach with Germany. The prince was reported to have persuaded the Comte de Paris to detach his supporters in the chamber from the war-faction and to protect with their votes the ministry of peace. M. Taine's rumour doubtless misinterpreted the prince's cordial relations with the Orleanist princes, but it bears witness to the sort of political influence which was fancifully assigned to the prince in France. It was rare, however, that his good-will to France incurred suspicion of undue interference. The monarchs of Europe looked askance on the French International Exhibition of 1889, which was designed to commemorate the revolution of 1789, and the prince abstained from joining the British commission, of which he had been a member in 1867 and president in 1878. But he had no scruples in visiting the exhibition together with the princess and his sons. They ascended under M. Eiffel's guidance to the top of the Eiffel Tower, which was a chief feature of the exhibition buildings. Before leaving the French capital, the prince exchanged visits with President Carnot, went over the new Pasteur Institute, took part in a meet of the French Four-in-Hand Club, and attended the races at Auteuil. A few years later (March 1894), when diplomatic friction was arising between France and England over events in northern Africa, Lord Dufferin, the English ambassador in France, addressed the British Chamber of Commerce, and denounced popular exaggeration of the disagreement. The prince, who was at Cannes, at once wrote to the ambassador, eagerly congratulating him on his prudent handling of his theme and reporting to him the commendations of German and Russian royal personages whom he was meeting on the Riviera. In Germany he was less suave in pronouncing his opinions. He complained to Prince von Hohenlohe at Berlin in May 1888 of the folly of the new and irritating system of passports which had lately been devised to discourage Frenchmen from travelling in Germany. But Bismarck ridiculed the notion that any importance attached to his political views. In Germany he was rarely regarded by publicists as other than a votary of Parisian gaiety.\n\nA few months later, in Oct. 1888, he illustrated his love of adventure and his real detachment from current diplomatic controversy by extending his travels further east, where political conflict was rife among most of the great powers. He spent a {{PT Shoulder Heading|Visits to Roumania and Hungary, 1888–94.}} week with the king of Roumania at his country palace of Sinaïa, engaging in a bear hunt in the neighbourhood, and attending military manœuvres. Thence he proceeded to Hungary to join the ill-starred crown prince Rudolph (''d.'' 30 Jan. 1889) in bear-hunting at Görgény and elsewhere, finally accompanying him to Vienna (16 Oct.). No political significance attached to the tour. Subsequently he more than once boldly challenged the patrician prejudices of the German and Austrian courts by passing through Germany and Austria in order to shoot in Hungary as the guest of his friend Baron Hirsch, a Jewish millionaire, who was excluded from the highest Austrian social circles. In the autumn of 1894 he spent no less than four weeks with the baron at his seat of St. Johann. The sport was on a princely scale. The head of game shot during the visit numbered 37,654, of which 22,996 were partridges. According to German and Austrian strict social codes, the prince's public avowal of friendship with Baron Hirsch was a breach of royal etiquette. But he allowed neither social nor diplomatic punctilio to qualify the pleasures of foreign travel. His cosmopolitan sympathies ignored fine distinctions of caste.<noinclude><references/></noinclude>"
+}

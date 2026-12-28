@@ -1,0 +1,135 @@
+{
+ "volume": 67,
+ "page_number": 584,
+ "source": "scan",
+ "title": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/584",
+ "provenance": {
+  "scan": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography,_Second_Supplement,_volume_1.djvu/584",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-27",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 899,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     191,
+     111,
+     1920,
+     205
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     191,
+     205,
+     1027,
+     1038
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     191,
+     1038,
+     1026,
+     1720
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     191,
+     1720,
+     1026,
+     2772
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1017,
+     201,
+     1920,
+     1131
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1017,
+     1131,
+     1920,
+     2181
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1018,
+     2181,
+     1920,
+     2772
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|Edward VII|564|Edward VII}}",
+   "c1s1": "Agricultural Exhibition at Dublin. Earl Spencer, the lord-lieutenant, and Lord Hartington, the chief secretary, were his personal friends, and under their auspices he enjoyed a week of brilliant festivity. Unluckily at its close (Sunday, 7 Aug.), while he was staying at the Viceregal Lodge in Phœnix Park, a proposed meeting in the park of sympathisers with Fenian prisoners in England was prohibited. A riot broke out by way of demonstrating that 'patriots are dearer to [Irish] hearts than princes.' The political disaffection, although it did not prejudice the prince's relations with the Irish masses, was not easily silenced, and fourteen years passed before the prince sought a new experience of Irish hospitality.\n\n{{c|III}}",
+   "c1s2": "¶\n\nHis mother's desire to exclude the prince from all political counsels was not altogether {{PT Shoulder Heading|Attitude to foreign politics.}} fulfilled. Her ministers at the outset of his adult career questioned her prudence in keeping him in complete ignorance of political affairs. From 1864 onwards the prince, stirred in part by the princess's anxiety for the fortunes of her family, was deeply interested in the wars which disturbed central Europe. Prussia and Austria continued their endeavours to deprive Denmark of all hold on Schleswig-Holstein. The prince's Danish sentiment was in accord with popular English feeling. But it caused embarrassment to Queen",
+   "c1s3": "Victoria, who in spite of her private German leanings was resolved on the maintenance of England's neutrality. Her relations with her son were often strained by his warm support of the Danes.\n\nIn 1865 Lord Russell, the prime minister, avowed sympathy with the prince's request for access to those foreign despatches which were regularly placed at the disposal of all cabinet ministers. The queen reluctantly so far gave way as to sanction the communication to the prince of carefully selected specimens of the confidential foreign correspondence. The restrictions which guarded the privilege dissatisfied the prince, and his endeavours to secure their diminution or removal formed a constant theme of debate with the sovereign and ministers till near the end of his mother's reign. The queen's oft-repeated justification for her restraints was the prince's alleged lack of discretion and his inability to keep a secret from his intimates. Resigning himself with some impatience to the maternal interdict, the prince sought",
+   "c2s1": "other than official means of information and influence in foreign matters. To foreign ambassadors he offered abundant hospitality, and with them he always cherished frank and cordial intercourse.\n\nThe prince's relations with the French ambassador in London, Prince de la Tour d'Auvergne, during the Danish crisis of 1864 show him in a characteristic light. On 8 Jan. 1864 a first child, a boy, had been {{PT Shoulder Heading|Birth of an heir, 8 Jan. 1864.}} born to the prince and princess at Frogmore. There were many festive celebrations, and the prince's guests were influential. But the rejoicings over the new experience of fatherhood did not lessen the prince's excitement regarding the foreign situation. On 10 March the christening took place at Buckingham Palace. At a concert in the evening the French ambassador was present. Napoleon III was making proposals for arbitration between Denmark and the German",
+   "c2s2": "powers. The prince at once questioned his French guest on the subject with what the latter described to his government as the prince's customary indifference to {{PT Shoulder Heading|Danish sympathies.}} rules of etiquette. The prince warned the ambassador with heat that the Danes were a brave people, who were ready to meet death rather than any kind of humiliation (10 March 1864). King Leopold, who was staying with Queen Victoria, sought to moderate the prince's energy. Twelve days later the ambassador dined at Marlborough House, and was surprised by signs of greater prudence and moderation in the prince's talk, which he attributed to the influence of King Leopold. The prince now agreed that Denmark would be wise in assenting to a pacification. He also spoke in favour of the idea of Scandinavian unity. The ambassador in reporting fully to his government the prince's deliverances, pointed out that the views of the heir to the English throne needed consideration, and that it would be wise for France, in view",
+   "c2s3": "of the prince's opinion, to do what was practicable in support of Danish interests (''Les origines diplomatiques de la guerre de 1870–1'', Paris 1910, tom. ii. pp. 109 seq.). Thus while Queen Victoria and her ministers held that the prince's opinions counted for nothing, he contrived privately to give foreign ambassadors quite a different impression. The discrepancy between the home and foreign verdicts on his relations with foreign policy grew steadily.\n\nThe prince's tact always more or less controlled his personal feelings. Gladstone detected only 'a little Danism' in the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    6
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 7,
+    "input_tokens": 6320,
+    "output_tokens": 1675,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18907
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|Edward VII|564|Edward VII}}</noinclude>Agricultural Exhibition at Dublin. Earl Spencer, the lord-lieutenant, and Lord Hartington, the chief secretary, were his personal friends, and under their auspices he enjoyed a week of brilliant festivity. Unluckily at its close (Sunday, 7 Aug.), while he was staying at the Viceregal Lodge in Phœnix Park, a proposed meeting in the park of sympathisers with Fenian prisoners in England was prohibited. A riot broke out by way of demonstrating that 'patriots are dearer to [Irish] hearts than princes.' The political disaffection, although it did not prejudice the prince's relations with the Irish masses, was not easily silenced, and fourteen years passed before the prince sought a new experience of Irish hospitality.\n\n{{c|III}}\n\nHis mother's desire to exclude the prince from all political counsels was not altogether {{PT Shoulder Heading|Attitude to foreign politics.}} fulfilled. Her ministers at the outset of his adult career questioned her prudence in keeping him in complete ignorance of political affairs. From 1864 onwards the prince, stirred in part by the princess's anxiety for the fortunes of her family, was deeply interested in the wars which disturbed central Europe. Prussia and Austria continued their endeavours to deprive Denmark of all hold on Schleswig-Holstein. The prince's Danish sentiment was in accord with popular English feeling. But it caused embarrassment to Queen Victoria, who in spite of her private German leanings was resolved on the maintenance of England's neutrality. Her relations with her son were often strained by his warm support of the Danes.\n\nIn 1865 Lord Russell, the prime minister, avowed sympathy with the prince's request for access to those foreign despatches which were regularly placed at the disposal of all cabinet ministers. The queen reluctantly so far gave way as to sanction the communication to the prince of carefully selected specimens of the confidential foreign correspondence. The restrictions which guarded the privilege dissatisfied the prince, and his endeavours to secure their diminution or removal formed a constant theme of debate with the sovereign and ministers till near the end of his mother's reign. The queen's oft-repeated justification for her restraints was the prince's alleged lack of discretion and his inability to keep a secret from his intimates. Resigning himself with some impatience to the maternal interdict, the prince sought other than official means of information and influence in foreign matters. To foreign ambassadors he offered abundant hospitality, and with them he always cherished frank and cordial intercourse.\n\nThe prince's relations with the French ambassador in London, Prince de la Tour d'Auvergne, during the Danish crisis of 1864 show him in a characteristic light. On 8 Jan. 1864 a first child, a boy, had been {{PT Shoulder Heading|Birth of an heir, 8 Jan. 1864.}} born to the prince and princess at Frogmore. There were many festive celebrations, and the prince's guests were influential. But the rejoicings over the new experience of fatherhood did not lessen the prince's excitement regarding the foreign situation. On 10 March the christening took place at Buckingham Palace. At a concert in the evening the French ambassador was present. Napoleon III was making proposals for arbitration between Denmark and the German powers. The prince at once questioned his French guest on the subject with what the latter described to his government as the prince's customary indifference to {{PT Shoulder Heading|Danish sympathies.}} rules of etiquette. The prince warned the ambassador with heat that the Danes were a brave people, who were ready to meet death rather than any kind of humiliation (10 March 1864). King Leopold, who was staying with Queen Victoria, sought to moderate the prince's energy. Twelve days later the ambassador dined at Marlborough House, and was surprised by signs of greater prudence and moderation in the prince's talk, which he attributed to the influence of King Leopold. The prince now agreed that Denmark would be wise in assenting to a pacification. He also spoke in favour of the idea of Scandinavian unity. The ambassador in reporting fully to his government the prince's deliverances, pointed out that the views of the heir to the English throne needed consideration, and that it would be wise for France, in view of the prince's opinion, to do what was practicable in support of Danish interests (''Les origines diplomatiques de la guerre de 1870–1'', Paris 1910, tom. ii. pp. 109 seq.). Thus while Queen Victoria and her ministers held that the prince's opinions counted for nothing, he contrived privately to give foreign ambassadors quite a different impression. The discrepancy between the home and foreign verdicts on his relations with foreign policy grew steadily.\n\nThe prince's tact always more or less controlled his personal feelings. Gladstone detected only 'a little Danism' in the<noinclude><references/></noinclude>"
+}
