@@ -14,6 +14,7 @@ from typing import NamedTuple
 
 from dnb import DNB
 from wikikit.render.ancillary import footnotes_html, render_pages
+from wikikit.site.build import page_head
 from wikikit.source_pages import load_pages
 
 
@@ -54,6 +55,7 @@ STYLE = """
     a:hover { text-decoration: underline; }
     table { display: block; max-width: 100%; overflow-x: auto; }
 """
+LINKS = [("Lives", "/index.html"), ("Contributors", "/contributors.html"), ("Ancillary", "/ancillary.html")]
 PAGE = """<!DOCTYPE html>
 <html lang="en">
 <!-- Written by tools/site_pages.py: edit that, not this. -->
@@ -64,11 +66,9 @@ PAGE = """<!DOCTYPE html>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/face.css">
   <style>[[style]]
-    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    .page { max-width: 920px; margin: 0 auto; padding: 24px 16px; }
     .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
             padding: 20px 32px; margin-bottom: 20px; }
-    .top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 32px; }
-    .top .name { flex: 1; font-style: italic; font-size: 1.15rem; }
     .meta { color: var(--muted); font-size: 0.9rem; font-style: italic; }
     h1 { margin: 0 0 4px; font-size: 1.7rem; font-variant: small-caps; letter-spacing: 0.05em; }
     .print { overflow-wrap: break-word; }
@@ -86,13 +86,8 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body>
   <div class="page">
-    <div class="card top">
-      <a class="name" href="/home.html">Dictionary of National Biography</a>
-      <a href="/index.html">Lives</a>
-      <a href="/contributors.html">Contributors</a>
-      <a href="/ancillary.html">Ancillary</a>
-    </div>
     <div class="card">
+    [[head]]
 [[body]]
     </div>
   </div>
@@ -162,6 +157,11 @@ HOME = """<!DOCTYPE html>
 """
 
 
+def page(name: str, body: str) -> str:
+    """One of the book's own pages, under the engine's head."""
+    return set_in(PAGE, style=STYLE, title=name, head=page_head(name, LINKS), body=body)
+
+
 def set_in(template: str, **parts: str) -> str:
     return re.sub(r"\[\[(\w+)\]\]", lambda m: parts[m[1]], template)
 
@@ -187,11 +187,11 @@ def main() -> None:
         DNB.derived("articles/contributors.json").read_text(encoding="utf-8")))
     write("home.html", set_in(HOME, style=STYLE, count=f"{len(rows):,}", key=json.dumps(DNB.search_key)))
     for p in PIECES:
-        write(f"{p.file}.html", set_in(PAGE, style=STYLE, title=p.title, body=(
-            f'      <h1>{p.title}</h1>\n      <p class="meta">{p.printed}</p>\n'
+        write(f"{p.file}.html", page(p.title, body=(
+            f'      <p class="meta">{p.printed}</p>\n'
             f'      <div class="print">{printed(p.volume, p.pages, writers)}</div>')))
-    write("ancillary.html", set_in(PAGE, style=STYLE, title="Ancillary", body="\n".join((
-        '      <h1>Ancillary</h1>\n      <p class="intro">What the book prints about itself.</p>',
+    write("ancillary.html", page("Ancillary", body="\n".join((
+        '      <p class="intro">What the book prints about itself.</p>',
         *(f'''      <div class="item">
         <h2>{p.title}</h2>
         <p>{p.says}</p>
