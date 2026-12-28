@@ -177,6 +177,36 @@ def _display_name(full_name: str) -> str:
     return f"{parts[1]}, {parts[0]}{comma}{office}"
 
 
+def _volumes(articles: list[dict]) -> str:
+    """The volumes a writer signed in: "vol. 26", "vols. 1–66"."""
+    vols = sorted({int(a["stable_id"][:2]) for a in articles})
+    return f"vol. {vols[0]}" if len(vols) == 1 else f"vols. {vols[0]}–{vols[-1]}"
+
+
+def add_lives(entries: list[dict], payloads: dict, lives: list[dict]) -> None:
+    """Say who each writer was (`writer_lives.json`): the opening of their own
+    life in the DNB, linked, or Britannica's list of contributors, named as the
+    source.  A writer or a life the build no longer has stops it."""
+    by_slug = {e["slug"]: e for e in entries}
+    filed = defaultdict(list)
+    for d in payloads.values():
+        for at in (d.get("stable_id", "")[:7], d.get("stable_id")):   # the whole of it for namesakes on one page
+            filed[f"{at} {d.get('title')}"].append(d["stable_id"])
+    for x in lives:
+        e = by_slug.get(x["writer"])
+        if e is None:
+            raise ValueError(f"writer_lives.json: no writer {x['writer']!r} in the roster")
+        e["description"] = x["who"]
+        if "life" in x:
+            found = filed[x["life"]]
+            if len(found) != 1:
+                raise ValueError(f"writer_lives.json: {len(found)} lives are filed {x['life']!r}")
+            e["bio_article_filename"] = f"{found[0]}.json"
+        else:
+            e["description_source"] = {"label": "Encyclopædia Britannica, 1911",
+                                       "url": f"https://britannica11.org/contributors.html#{x['britannica']}"}
+
+
 def bind_contributors(session, payloads: dict) -> bool:
     """Fill each payload's `contributors` and write `contributors.json`."""
     all_rows = [r for v in range(1, 71) for r in rows(v)]
@@ -226,11 +256,14 @@ def bind_contributors(session, payloads: dict) -> bool:
         full = names[pk].most_common(1)[0][0]
         entries.append({"initials": sigs[pk].most_common(1)[0][0], "slug": e["slug"],
                         "full_name": full, "credentials": "", "description": "",
+                        "volumes": _volumes(e["articles"]),
                         "articles": e["articles"], "display_name": _display_name(full)})
     slugs = Counter(e["slug"] for e in entries)
     clash = [s for s, n in slugs.items() if n > 1]
     if clash:
         raise ValueError(f"contributor slugs not unique: {clash[:10]}")
+    add_lives(entries, payloads, json.loads(
+        current_corpus().data("writer_lives.json").read_text(encoding="utf-8"))["writers"])
     entries.sort(key=lambda e: (e["display_name"].lower(), e["slug"]))
     (ARTICLES_DIR / "contributors.json").write_text(
         json.dumps(entries, indent=2, ensure_ascii=False), encoding="utf-8")

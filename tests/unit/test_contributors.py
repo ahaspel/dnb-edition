@@ -6,7 +6,8 @@ import json
 import pytest
 
 from dnb import DNB
-from dnb.contributors import WriterIndex, _display_name, _person_keys, split_credentials
+from dnb.contributors import (WriterIndex, _display_name, _person_keys, _volumes, add_lives,
+                              split_credentials)
 from dnb.writers import Row, parse_line
 
 
@@ -94,3 +95,48 @@ def test_every_ruling_gives_its_reason():
     rulings = json.loads(DNB.data("writer_rulings.json").read_text(encoding="utf-8"))["rulings"]
     keys = [(r["volume"], r["signature"]) for r in rulings]
     assert len(keys) == len(set(keys)) and all(r["name"] and r["why"] for r in rulings)
+
+
+def _entry(slug):
+    return {"slug": slug, "description": ""}
+
+
+def test_a_writer_is_said_to_be_who_their_own_life_says():
+    e = _entry("l-s-stephen")
+    add_lives([e], {"p": {"stable_id": "69-0408-abc123", "title": "STEPHEN, SIR LESLIE"}},
+              [{"writer": "l-s-stephen", "life": "69-0408 STEPHEN, SIR LESLIE", "who": "1832–1904. First editor."}])
+    assert e["bio_article_filename"] == "69-0408-abc123.json" and e["description"].startswith("1832–1904")
+
+
+def test_another_book_s_word_is_credited():
+    e = _entry("a-g-gordon")
+    add_lives([e], {}, [{"writer": "a-g-gordon", "britannica": "a-go", "who": "Lecturer."}])
+    assert e["description_source"]["url"].endswith("#a-go") and "bio_article_filename" not in e
+
+
+@pytest.mark.parametrize("life, writer", [("69-0408 STEPHEN, SIR LESLIE", "l-s-stephen"), (None, "nobody")])
+def test_a_writer_or_life_that_is_gone_stops_the_build(life, writer):
+    x = {"writer": writer, "who": ""} | ({"life": life} if life else {"britannica": "x"})
+    with pytest.raises(ValueError):
+        add_lives([_entry("l-s-stephen")], {}, [x])
+
+
+def test_every_writer_is_said_once():
+    who = json.loads(DNB.data("writer_lives.json").read_text(encoding="utf-8"))["writers"]
+    assert len({x["writer"] for x in who}) == len(who)
+    assert all(("life" in x) != ("britannica" in x) and (x["who"] or "britannica" in x) for x in who)
+
+
+def test_volumes_signed_in():
+    assert _volumes([{"stable_id": "26-0001-a"}]) == "vol. 26"
+    assert _volumes([{"stable_id": "66-0001-a"}, {"stable_id": "01-0001-a"}]) == "vols. 1–66"
+
+
+def test_two_namesakes_on_one_page_are_told_apart_by_the_whole_address():
+    twins = {s: {"stable_id": s, "title": "HUNT, ROBERT"} for s in ("28-0283-0ca762", "28-0283-8c18eb")}
+    x = {"writer": "r-h_t-hunt", "life": "28-0283 HUNT, ROBERT", "who": "Scientific writer."}
+    with pytest.raises(ValueError):
+        add_lives([_entry("r-h_t-hunt")], twins, [x])
+    e = _entry("r-h_t-hunt")
+    add_lives([e], twins, [x | {"life": "28-0283-0ca762 HUNT, ROBERT"}])
+    assert e["bio_article_filename"] == "28-0283-0ca762.json"

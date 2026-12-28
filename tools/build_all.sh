@@ -41,6 +41,9 @@ for vol in $(seq 1 70); do
   uv run wikikit detect-boundaries "$vol"
 done
 
+# Our page -> the number the book prints, and the scan that shows it.
+uv run python tools/page_maps.py
+
 echo "=== Assembling + exporting [$(elapsed)]"
 uv run wikikit corpus-export
 

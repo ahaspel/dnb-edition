@@ -1,0 +1,1859 @@
+{
+ "_doc": "Who the writers were.  The book's lists print names only; what is said here is said by the DNB itself, in the writer's own life (`life`: volume-page and title, linked from the roster; `who` is its opening), or by the list of contributors in the Encyclopaedia Britannica of 1911 (`britannica`: the entry's slug on britannica11.org; an empty `who` only points there).  Each match was judged one by one, 2026-12-28, on the name, the dates, the subjects signed and, in 60-odd lives, the life's own word that its subject wrote for the Dictionary; a doubtful one is left out.  `writer` is the roster's slug.",
+ "writers": [
+  {
+   "writer": "t-c-cooper",
+   "name": "Thompson Cooper",
+   "life": "67-0430 COOPER, THOMPSON",
+   "who": "1837–1904. Biographer and journalist."
+  },
+  {
+   "writer": "j-k-l-laughton",
+   "name": "Professor J. K. Laughton",
+   "life": "70-0350 LAUGHTON, SIR JOHN KNOX",
+   "who": "1830–1915. Naval historian."
+  },
+  {
+   "writer": "t-f-h-henderson",
+   "name": "T. F. Henderson",
+   "britannica": "t-f-h",
+   "who": "Author of The Casket Letters and Mary Queen of Scots; Life of Robert Burns; &c"
+  },
+  {
+   "writer": "a-g-gordon",
+   "name": "The Rev. Alexander Gordon",
+   "britannica": "a-go-star",
+   "who": "Lecturer on Church History in the University of Manchester"
+  },
+  {
+   "writer": "g-c-b-boase",
+   "name": "G. C. Boase",
+   "life": "64-0290 BOASE, GEORGE CLEMENT",
+   "who": "1829–1897. Bibliographer."
+  },
+  {
+   "writer": "e-i-c-carlyle",
+   "name": "E. Irving Carlyle",
+   "britannica": "e-i-c",
+   "who": "Fellow, Lecturer in Modern History, and Tutor of Lincoln College, Oxford. Formerly Fellow of Merton College. Assistant Editor of the Dictionary of National Biography, 1895–1901"
+  },
+  {
+   "writer": "t-s-seccombe",
+   "name": "Thomas Seccombe",
+   "britannica": "t-se",
+   "who": "Balliol College, Oxford. Lecturer in History, East London and Birkbeck Colleges (University of London). Stanhope Prizeman, Oxford, 1887. Assistant Editor of Dictionary of National Biography, 1891–1901. Author of The Age of Johnson; Joint Author of The Bookman History of English Literature; &c"
+  },
+  {
+   "writer": "w-h-hunt",
+   "name": "The Rev. William Hunt",
+   "britannica": "w-hu",
+   "who": "President of the Royal Historical Society, 1905-1909. Author of History of the English Church, 597-1066; The Church of England in the Middle Ages; Political History of England, 1760-1801"
+  },
+  {
+   "writer": "a-f-p-pollard",
+   "name": "A. F. Pollard",
+   "britannica": "a-f-p",
+   "who": "Fellow of All Souls' College, Oxford, Professor of English History in the University of London. Assistant Editor of the Dictionary of National Biography, 1893–1901. Author of England under the Protector Somerset; Life of Thomas Cranmer; &c"
+  },
+  {
+   "writer": "h-m-c-chichester",
+   "name": "H. Manners Chichester",
+   "life": "64-0485 CHICHESTER, HENRY MANNERS",
+   "who": "1832–1894. Writer on military history."
+  },
+  {
+   "writer": "c-l-k-kingsford",
+   "name": "C. L. Kingsford",
+   "britannica": "c-l-k",
+   "who": "Assistant-Secretary to the. Board of Education. Author of Life of Henry V. Editor of Chronicles of London, and Stow’s Survey of London"
+  },
+  {
+   "writer": "j-k-knight",
+   "name": "Joseph Knight",
+   "life": "68-0426 KNIGHT, JOSEPH",
+   "who": "1829–1907. Dramatic critic."
+  },
+  {
+   "writer": "l-s-stephen",
+   "name": "Leslie Stephen",
+   "life": "69-0408 STEPHEN, SIR LESLIE",
+   "who": "1832–1904. First editor of this Dictionary, man of letters and philosopher."
+  },
+  {
+   "writer": "r-h-v-vetch",
+   "name": "Colonel R. H. Vetch",
+   "britannica": "r-h-v",
+   "who": "Employed on defences of Bermuda, Bristol Channel, Plymouth Harbour and Malta, 1861–1876. Secretary of R.E. Institute, Chatham, 1877–1883. Commanded R.E. Submarine Mining Batt., 1884. Deputy Inspector-General of Fortifications, 1889–1894. Author of Gordon’s Campaign in China; Life of Lieutenant-General Sir Gerald Graham. Editor of the Professional Papers of the Corps of R.E.; also the R.E. Journal, 1877–1884"
+  },
+  {
+   "writer": "t-f-t-tout",
+   "name": "Professor T. F. Tout",
+   "britannica": "t-f-t",
+   "who": "Professor of Medieval and Modern History in the University of Manchester. Formerly Fellow of Pembroke College, Oxford. Author of Edward I.; The Empire and Papacy; &c"
+  },
+  {
+   "writer": "h-m-s-stephens",
+   "name": "H. M. Stephens",
+   "britannica": "h-m-s",
+   "who": "Balliol College, Oxford. Professor of History and Director of University Extension, University of California. Author of History of the French Revolution; Modern European History; &c"
+  },
+  {
+   "writer": "w-w-wroth",
+   "name": "Warwick Wroth",
+   "life": "69-0723 WROTH, WARWICK WILLIAM",
+   "who": "1858–1911. Numismatist."
+  },
+  {
+   "writer": "r-g-garnett",
+   "name": "Richard Garnett",
+   "life": "68-0099 GARNETT, RICHARD",
+   "who": "1835–1906. Man of letters and keeper of printed books at the British Museum."
+  },
+  {
+   "writer": "h-r-t-tedder",
+   "name": "H. R. Tedder",
+   "britannica": "h-r-t",
+   "who": "Secretary and Librarian of the Athenaeum Club, London"
+  },
+  {
+   "writer": "a-h-b-bullen",
+   "name": "A. H. Bullen",
+   "life": "70-0102 BULLEN, ARTHUR HENRY",
+   "who": "1857–1920. English scholar."
+  },
+  {
+   "writer": "w-b-s-squire",
+   "name": "W. Barclay Squire",
+   "britannica": "w-b-s-star",
+   "who": "Assistant in charge of Printed Music, British Museum. Hon. Secretary of the Purcell Society. Formerly Musical Critic of Westminster Gazette, Saturday Review and Globe. Editor of Byrd’s Masses"
+  },
+  {
+   "writer": "d-ll-t-thomas",
+   "name": "D. Lleufer Thomas",
+   "britannica": "d-ll-t",
+   "who": "Stipendiary Magistrate for Pontypridd and Rhondda. Formerly Assistant Commissioner to the Labour Commission and Secretary to the Welsh Land Commission"
+  },
+  {
+   "writer": "a-m-c-clerke",
+   "name": "Miss A. M. Clerke",
+   "life": "67-0391 CLERKE, AGNES MARY",
+   "who": "1842–1907. Historian of astronomy."
+  },
+  {
+   "writer": "c-m-monkhouse",
+   "name": "Cosmo Monkhouse",
+   "life": "68-0654 MONKHOUSE, WILLIAM COSMO",
+   "who": "1840–1901. Poet and critic."
+  },
+  {
+   "writer": "a-b-g-grosart",
+   "name": "The Rev. A. B. Grosart",
+   "life": "65-0376 GROSART, ALEXANDER BALLOCH",
+   "who": "1827–1899. Author and editor."
+  },
+  {
+   "writer": "f-w_t-watt",
+   "name": "Francis Watt",
+   "britannica": "f-wa",
+   "who": "Barrister-at-Law, Middle Temple. Author of Law’s Lumber Room; Scotland of to-day; &c"
+  },
+  {
+   "writer": "t-a-a-archer",
+   "name": "T. A. Archer",
+   "britannica": "t-a-a",
+   "who": "Author of The Crusade of Richard I.; &c"
+  },
+  {
+   "writer": "m-b-bateson",
+   "name": "Miss Bateson",
+   "life": "67-0130 BATESON, MARY",
+   "who": "1865–1906. Historian."
+  },
+  {
+   "writer": "j-t-g-gilbert",
+   "name": "J. T. Gilbert",
+   "life": "65-0289 GILBERT, SIR JOHN THOMAS",
+   "who": "1829–1898. Irish historian and antiquary."
+  },
+  {
+   "writer": "w-g-b-blaikie",
+   "name": "The Rev. Professor Blaikie",
+   "life": "64-0274 BLAIKIE, WILLIAM GARDEN",
+   "who": "1820–1899. Scottish divine."
+  },
+  {
+   "writer": "b-d-j-jackson",
+   "name": "B. D. Jackson",
+   "britannica": "b-d-j",
+   "who": "General Secretary of the Linnean Society. Secretary to Departmental Committee of H.M. Treasury on Botanical Work, 1900–1901. Author of Glossary of Botanic Terms; &c"
+  },
+  {
+   "writer": "m-mackay-æneas",
+   "name": "Æneas Mackay",
+   "life": "68-0544 MACKAY, ÆNEAS JAMES GEORGE",
+   "who": "1839–1911. Scottish legal and historical writer."
+  },
+  {
+   "writer": "l-f-fagan",
+   "name": "Louis Fagan",
+   "life": "68-0022 FAGAN, LOUIS ALEXANDER",
+   "who": "1845–1903. Etcher and writer on art."
+  },
+  {
+   "writer": "j-g-a-alger",
+   "name": "J. G. Alger",
+   "life": "67-0052 ALGER, JOHN GOLDWORTH",
+   "who": "1836–1907. Journalist and author."
+  },
+  {
+   "writer": "j-h-r-round",
+   "name": "J. H. Round",
+   "britannica": "j-h-r",
+   "who": "Author of Feudal England; Studies in Peerage and Family History; Peerage and Pedigree; &c"
+  },
+  {
+   "writer": "j-f-p-payne",
+   "name": "J. F. Payne",
+   "life": "69-0096 PAYNE, JOSEPH FRANK",
+   "who": "1840–1910. Physician."
+  },
+  {
+   "writer": "r-l-p-poole",
+   "name": "R. L. Poole",
+   "britannica": "r-l-p",
+   "who": "Keeper of the Archives of the University of Oxford and Fellow of Magdalen College. Fellow of the British Academy. Editor of the English Historical Review. Author of Wycliffe and movements for Reform; &c"
+  },
+  {
+   "writer": "j-g-gairdner",
+   "name": "James Gairdner",
+   "life": "70-0232 GAIRDNER, JAMES",
+   "who": "1828–1912. Historian."
+  },
+  {
+   "writer": "g-b-s-smith",
+   "name": "G. Barnett Smith",
+   "life": "69-0337 SMITH, GEORGE BARNETT",
+   "who": "1841–1909. Author and journalist."
+  },
+  {
+   "writer": "w-a-s-h-hewins",
+   "name": "W. A. S. Hewins",
+   "britannica": "w-a-s-h",
+   "who": "Secretary of the Tariff Commission. Formerly Director of the London School of Economics. Teacher of Modern Economic History in the University of London, 1902–1903. Tooke Professor of Economic Science and Statistics at King's College, London, 1897–1903. Author of Imperialism and its Probable Efect on the Commercial Policy of the United Kingdom; &c"
+  },
+  {
+   "writer": "j-h-o-overton",
+   "name": "The Rev. Canon Overton",
+   "life": "69-0070 OVERTON, JOHN HENRY",
+   "who": "1835–1903. Canon of Peterborough and church historian."
+  },
+  {
+   "writer": "s-l_p-lane-poole",
+   "name": "Stanley Lane-Poole",
+   "britannica": "s-l_p",
+   "who": "Formerly Professor of Arabic, Dublin University, and Examiner in the University of Wales. Corresponding Member of the Imperial Russian Archaeological Society. Member of the Khedivial Commission for the Preservation of the Monuments of Arab Art, &c. Author of Life of Lord Stratford de Redcliffe; Life of Sir Harry Parkes; Cairo; Turkey; &c. Editor of The Koran; The Thousand and One Nights; &c"
+  },
+  {
+   "writer": "j-a-f-m-maitland",
+   "name": "J. A. Fuller Maitland",
+   "britannica": "j-a-f-m",
+   "who": "Musical Critic of The Times. Author of Life of Schumann; The Musician’s Pilgrimage; Masters of German Music; English Music in the Nineteenth Century; The Age of Bach and Handel. Editor of the new edition of Grove’s Dictionary of Music and Musicians; &c"
+  },
+  {
+   "writer": "a-r-b-buckland",
+   "name": "The Rev. A. R. Buckland",
+   "britannica": "a-r-b",
+   "who": "Secretary of the Religious Tract Society, London. Morning Preacher, Foundling Hospital, London. Author of The Heroic in Missions; &c"
+  },
+  {
+   "writer": "a-j-a-arbuthnot",
+   "name": "Sir Alexander John Arbuthnot",
+   "life": "67-0066 ARBUTHNOT, SIR ALEXANDER JOHN",
+   "who": "1822–1907. Anglo-Indian official and author."
+  },
+  {
+   "writer": "r-b_l-bagwell",
+   "name": "Richard Bagwell",
+   "britannica": "r-ba",
+   "who": "Commissioner of National Education for Ireland. Author of Ireland under the Tudors; Ireland under the Stuarts"
+  },
+  {
+   "writer": "c-k-kent",
+   "name": "Charles Kent",
+   "life": "68-0410 KENT, CHARLES",
+   "who": "1823–1902. Author and journalist."
+  },
+  {
+   "writer": "a-w-w-ward",
+   "name": "A. W. Ward",
+   "britannica": "a-w-w",
+   "who": ""
+  },
+  {
+   "writer": "w-e-a-a-axon",
+   "name": "W. E. A. Axon",
+   "britannica": "w-e-a-a",
+   "who": "Formerly Deputy Chief Librarian of the Manchester Free Libraries. On Literary Staff of Manchester Guardian, 1874-1905. Member of the Gorsedd, with the bardic name of Manceinion. Author of Annals of Manchester; &c"
+  },
+  {
+   "writer": "c-c-creighton",
+   "name": "Charles Creighton",
+   "britannica": "c-c",
+   "who": "King's College, Cambridge. Author of A History of Epidemics in Britain; Jenner and Vaccination; Plague in India; &c"
+  },
+  {
+   "writer": "w-a-g-greenhill",
+   "name": "W. A. Greenhill",
+   "life": "65-0361 GREENHILL, WILLIAM ALEXANDER",
+   "who": "1814–1894. Physician and author."
+  },
+  {
+   "writer": "r-h_t-hunt",
+   "name": "Robert Hunt",
+   "life": "28-0283-0ca762 HUNT, ROBERT",
+   "who": "1807–1887. Scientific writer."
+  },
+  {
+   "writer": "j-b-m-mullinger",
+   "name": "J. Bass Mullinger",
+   "britannica": "j-b-m",
+   "who": "Lecturer in History, St John’s College, Cambridge. Formerly University Lecturer in History and President of the Cambridge Antiquarian Society. Birkbeck Lecturer in Ecclesiastical History at Trinity College, Cambridge, 1890-1894. Author of History of the University of Cambridge; The Schools of Charles the Great; &c"
+  },
+  {
+   "writer": "r-h-l-legge",
+   "name": "R. H. Legge",
+   "britannica": "r-h-l",
+   "who": "Principal Musical Critic for Daily Telegraph. Author of Annals of the Norwich Festivals; &c"
+  },
+  {
+   "writer": "w-a-armstrong",
+   "name": "Walter Armstrong",
+   "britannica": "w-ar",
+   "who": "Director of National Gallery of Ireland. Author of Art in the British Isles; &c. Joint-editor of Bryan’s Dictionary of Painters; &c"
+  },
+  {
+   "writer": "c-l-f-falkiner",
+   "name": "C. Litton Falkiner",
+   "life": "68-0023 FALKINER, CÆSAR LITTON",
+   "who": "1863–1908. Irish historian."
+  },
+  {
+   "writer": "a-j-jessopp",
+   "name": "The Rev. Augustus Jessopp",
+   "life": "70-0322 JESSOPP, AUGUSTUS",
+   "who": "1823–1914. Schoolmaster and historical writer."
+  },
+  {
+   "writer": "h-b-bradley",
+   "name": "Henry Bradley",
+   "britannica": "h-br",
+   "who": "Joint-editor of the New English Dictionary (Oxford). Fellow of the British Academy. Author of The Story of the Goths; The Making of English; &c"
+  },
+  {
+   "writer": "a-d-dobson",
+   "name": "Austin Dobson",
+   "life": "70-0183 DOBSON, HENRY AUSTIN",
+   "who": "1840–1921. Poet and man of letters."
+  },
+  {
+   "writer": "j-h-l-lupton",
+   "name": "The Rev. J. H. Lupton",
+   "life": "68-0509 LUPTON, JOSEPH HIRST",
+   "who": "1836–1905. Scholar and schoolmaster."
+  },
+  {
+   "writer": "m-c-creighton",
+   "name": "The Rev. Professor Creighton",
+   "life": "65-0094 CREIGHTON, MANDELL",
+   "who": "1843–1901. Scholar, historian, and bishop successively of Peterborough and London."
+  },
+  {
+   "writer": "p-j-h-hartog",
+   "name": "P. J. Hartog",
+   "britannica": "p-j-h",
+   "who": "Academic Registrar of the University of London. Author of The Writing of English, and articles in the Special Reports on educational subjects of the Board of Education"
+  },
+  {
+   "writer": "g-w-s-sprott",
+   "name": "The Rev. G. W. Sprott",
+   "life": "69-0383 SPROTT, GEORGE WASHINGTON",
+   "who": "1829–1909. Scottish divine and liturgical scholar."
+  },
+  {
+   "writer": "h-r-l-luard",
+   "name": "The Rev. H. R. Luard",
+   "life": "34-0231 LUARD, HENRY RICHARDS",
+   "who": "1825–1891. Registrary of the university of Cambridge."
+  },
+  {
+   "writer": "j-s-c-cotton",
+   "name": "J. S. Cotton",
+   "britannica": "j-s-co",
+   "who": "Editor of The Imperial Gazetteer of India. Hon. Secretary of the Egyptian Exploration Fund. Formerly Fellow and Lecturer of Queen’s College, Oxford. Author of India in the “Citizen” Series; &c"
+  },
+  {
+   "writer": "c-h-c-coote",
+   "name": "C. H. Coote",
+   "britannica": "c-h-c",
+   "who": "Formerly of Map Department, British Museum"
+  },
+  {
+   "writer": "j-a-d-doyle",
+   "name": "J. A. Doyle",
+   "life": "67-0541 DOYLE, JOHN ANDREW",
+   "who": "1844–1907. Historian."
+  },
+  {
+   "writer": "f-r-rae",
+   "name": "Fraser Rae",
+   "life": "69-0160 RAE, WILLIAM FRASER",
+   "who": "1835–1905. Author."
+  },
+  {
+   "writer": "e-m-t-thompson",
+   "name": "E. Maunde Thompson",
+   "britannica": "e-m-t",
+   "who": "Director and Principal Librarian, British Museum, 1898-1909. Sandars Reader in Bibliography, Cambridge University, 1895-1896. Hon. Fellow of University College, Oxford. Correspondent of the Institute of France and of the Royal Prussian Academy of Sciences. Author of Handbook of Greek and Latin Palaeography. Editor of Chronicon Angliae. Joint-editor of publications of the Palaeographical Society, the New Palaeographical Society, and of the Facsimile of the Laurentian Sophocles"
+  },
+  {
+   "writer": "g-g-p-perry",
+   "name": "The Rev. Canon Perry",
+   "life": "66-0274 PERRY, GEORGE GRESLEY",
+   "who": "1820–1897. Church historian."
+  },
+  {
+   "writer": "j-w-e-ebsworth",
+   "name": "The Rev. J. W. Ebsworth",
+   "life": "67-0563 EBSWORTH, JOSEPH WOODFALL",
+   "who": "1824–1908. Editor of ballads."
+  },
+  {
+   "writer": "w-h-t-tregellas",
+   "name": "W. H. Tregellas",
+   "life": "57-0175 TREGELLAS, WALTER HAWKEN",
+   "who": "1831–1894. Miscellaneous writer."
+  },
+  {
+   "writer": "s-r-g-gardiner",
+   "name": "S. R. Gardiner",
+   "life": "68-0095 GARDINER, SAMUEL RAWSON",
+   "who": "1829–1902. Historian."
+  },
+  {
+   "writer": "j-w-c-clark",
+   "name": "J. Willis Clark",
+   "life": "67-0381 CLARK, JOHN WILLIS",
+   "who": "1833–1910. Man of science and archæologist."
+  },
+  {
+   "writer": "j-m-g-gray",
+   "name": "J. M. Gray",
+   "life": "65-0359 GRAY, JOHN MILLER",
+   "who": "1850–1894. Art critic and curator of the Scottish National Portrait Gallery."
+  },
+  {
+   "writer": "c-r-b-beazley",
+   "name": "C. R. Beazley",
+   "britannica": "c-r-b",
+   "who": "Professor of Modern History in the University of Birmingham. Formerly Fellow of Merton College, Oxford, and University Lecturer in the History of Geography. H v, Lothian Prizeman, Oxford, 1889. Lowell Lecturer, Boston, 1908. Author of Henry the Navigator; The Dawn of Modern Geography; &c"
+  },
+  {
+   "writer": "o-a-airy",
+   "name": "Osmund Airy",
+   "britannica": "o-a",
+   "who": "H.M. Divisional Inspector of Schools and Inspector of Training Colleges, Board of Education, London. Author of Louis XIV. and the English Restoration; Charles II.; &c. Editor of the Lauderdale Papers; &c"
+  },
+  {
+   "writer": "t-h-b-beare",
+   "name": "Professor T. Hudson Beare",
+   "britannica": "t-h-b",
+   "who": "Regius Professor of Engineering in the University of Edinburgh. Author of papers in the Transactions of the Societies of Civil and Mechanical Engineers, 1894-1902"
+  },
+  {
+   "writer": "e-g-gosse",
+   "name": "Edmund Gosse",
+   "britannica": "e-g",
+   "who": ""
+  },
+  {
+   "writer": "e-s-s-shuckburgh",
+   "name": "E. S. Shuckburgh",
+   "life": "69-0321 SHUCKBURGH, EVELYN SHIRLEY",
+   "who": "1843–1906. Classical scholar."
+  },
+  {
+   "writer": "r-k-d-douglas",
+   "name": "Professor R. K. Douglas",
+   "britannica": "r-k-d",
+   "who": "Formerly Professor of Chinese, King’s College, London. Keeper of Oriental Printed Books and MSS. at British Museum, 1892–1907. Member of the Chinese Consular Service, 1858–1865. Author of The Language and Literature of China; China; Europe and the Far East; &c"
+  },
+  {
+   "writer": "t-g-l-law",
+   "name": "T. G. Law",
+   "life": "68-0443 LAW, THOMAS GRAVES",
+   "who": "1836–1904. Historian and bibliographer."
+  },
+  {
+   "writer": "g-g-s-smith",
+   "name": "G. Gregory Smith",
+   "britannica": "g-g-s",
+   "who": "Professor of English Literature, Queen's University of Belfast. Author of The Days of James IV.; The Transition Period; Specimens of Middle Scots; &c"
+  },
+  {
+   "writer": "w-r-w-s-stephens",
+   "name": "The Rev. W. R. W. Stephens",
+   "life": "69-0419 STEPHENS, WILLIAM RICHARD WOOD",
+   "who": "1839–1902. Dean of Winchester."
+  },
+  {
+   "writer": "c-b-bendall",
+   "name": "Professor Cecil Bendall",
+   "life": "67-0161 BENDALL, CECIL",
+   "who": "1856–1906. Professor of Sanskrit at Cambridge."
+  },
+  {
+   "writer": "f-h-g-groome",
+   "name": "F. Hindes Groome",
+   "life": "68-0192 GROOME, FRANCIS HINDES",
+   "who": "1851–1902. Romany scholar and miscellaneous writer."
+  },
+  {
+   "writer": "f-t-m-marzials",
+   "name": "F. T. Marzials",
+   "britannica": "f-t-m",
+   "who": "Formerly Accountant-General of the Army. Author of Lives of Victor Hugo; Molière; Dickens; &c"
+  },
+  {
+   "writer": "h-s_n-stephen",
+   "name": "Sir Herbert Stephen",
+   "britannica": "h-s-star",
+   "who": "Trinity College, Cambridge. Barrister-at-Law. Clerk of Assize for the Northern Circuit"
+  },
+  {
+   "writer": "c-f-k-keary",
+   "name": "C. F. Keary",
+   "britannica": "c-f-k",
+   "who": "Trinity College, Cambridge. Author of The Vikings in Western Christendom; Norway and the Norwegians; &c"
+  },
+  {
+   "writer": "w-l_w-lee-warner",
+   "name": "Sir William Lee-Warner",
+   "life": "70-0355 LEE-WARNER, SIR WILLIAM",
+   "who": "1846–1914. Indian civil servant and author."
+  },
+  {
+   "writer": "w-p_h-papworth",
+   "name": "The late Wyatt Papworth",
+   "life": "43-0204 PAPWORTH, WYATT ANGELICUS VAN SANDAU",
+   "who": "1822–1894. Architect and antiquary."
+  },
+  {
+   "writer": "n-p-pocock",
+   "name": "The Rev. Nicholas Pocock",
+   "life": "66-0291 POCOCK, NICHOLAS",
+   "who": "1814–1897. Historical writer."
+  },
+  {
+   "writer": "d-s-m-margoliouth",
+   "name": "Professor D. S. Margoliouth",
+   "britannica": "d-s-m-star",
+   "who": "Laudian Professor of Arabic, Oxford. Fellow of New College. Author of Arabic Papyri of the Bodleian Library; Mohammed and the Rise of Islam; Cairo, Jerusalem and Damascus"
+  },
+  {
+   "writer": "w-r-m-morfill",
+   "name": "W. R. Morfill",
+   "life": "68-0667 MORFILL, WILLIAM RICHARD",
+   "who": "1834–1909. Slavonic scholar."
+  },
+  {
+   "writer": "j-e-b-bailey",
+   "name": "J. E. Bailey",
+   "life": "64-0161 BAILEY, JOHN EGLINGTON",
+   "who": "1840–1888. Antiquary."
+  },
+  {
+   "writer": "g-j-h-holyoake",
+   "name": "G. J. Holyoake",
+   "life": "68-0311 HOLYOAKE, GEORGE JACOB",
+   "who": "1817–1906. Co-operator and secularist."
+  },
+  {
+   "writer": "s-p-o-oliver",
+   "name": "Captain S. P. Oliver",
+   "life": "69-0054 OLIVER, SAMUEL PASFIELD",
+   "who": "1838–1907. Geographer and antiquary."
+  },
+  {
+   "writer": "w-h_h-hepworth",
+   "name": "Walter Hepworth",
+   "britannica": "w-he",
+   "who": "Formerly Commissioner of the Council of Education, Science and Art Department, South Kensington"
+  },
+  {
+   "writer": "t-e-h-holland",
+   "name": "Professor T. E. Holland",
+   "britannica": "t-e-h",
+   "who": "Fellow of All Souls College, Oxford. Professor of International Law and Diplomacy in the University of Oxford, 1874–1910. Fellow of the British Academy. Bencher of Lincoln's Inn. Author of Studies in International Law; The Elements of Jurisprudence; Alberici Gentilis de jure belli; The Laws of War on Land; Neutral Duties in a Maritime War; &c"
+  },
+  {
+   "writer": "s-j-l-low",
+   "name": "Sidney J. Low",
+   "britannica": "s-j-l",
+   "who": "Fellow of King’s College, London. Barrister-at-Law, Inner Temple. Formerly Editor of the St James’s Gazette. Joint-editor of the Dictionary of English History. Author of The Governance of England. Joint-author of vol. xii. of Longman’s Political History of England, 1837–1901"
+  },
+  {
+   "writer": "h-b-w-woodward",
+   "name": "H. B. Woodward",
+   "britannica": "h-b-wo",
+   "who": "Formerly Assistant Director, Geological Survey of England and Wales. Wollaston Medallist, Geological Society. Author of The History of the Geological Society of London; &c"
+  },
+  {
+   "writer": "r-c-c-christie",
+   "name": "R. C. Christie",
+   "life": "65-0015 CHRISTIE, RICHARD COPLEY",
+   "who": "1830–1901. Scholar and bibliophile."
+  },
+  {
+   "writer": "g-k-f-fortescue",
+   "name": "G. K. Fortescue",
+   "life": "70-0220 FORTESCUE, GEORGE KNOTTESFORD",
+   "who": "1847–1912. Librarian."
+  },
+  {
+   "writer": "n-mcc-maccoll",
+   "name": "Norman Maccoll",
+   "life": "68-0528 MACCOLL, NORMAN",
+   "who": "1843–1904. Editor of the 'Athenæum' and Spanish scholar."
+  },
+  {
+   "writer": "t-m-martin",
+   "name": "Sir Theodore Martin",
+   "life": "68-0595 MARTIN, SIR THEODORE",
+   "who": "1816–1909. Man of letters."
+  },
+  {
+   "writer": "g-a_n-aitchison",
+   "name": "George Aitchison",
+   "life": "67-0048 AITCHISON, GEORGE",
+   "who": "1825–1910. Architect."
+  },
+  {
+   "writer": "w-b-benham",
+   "name": "The Rev. William Benham",
+   "life": "67-0162 BENHAM, WILLIAM",
+   "who": "1831–1910. Hon. canon of Canterbury and author."
+  },
+  {
+   "writer": "g-w-p-prothero",
+   "name": "G. W. Prothero",
+   "britannica": "g-w-p",
+   "who": "Editor of the Quarterly Review. Honorary Fellow, formerly Fellow of King’s College, Cambridge. Fellow of the British Academy. Professor of History in the University of Edinburgh, 1894-1899. Author of Life and Times of Simon de Montfort; &c. Joint-editor of the Cambridge Modern History"
+  },
+  {
+   "writer": "a-w-r-renton",
+   "name": "A. Wood Renton",
+   "britannica": "a-w-r",
+   "who": "Puisne Judge of the Supreme Court of Ceylon. Editor of Encyclopaedia of the Laws of England. Eminent Domain"
+  },
+  {
+   "writer": "j-r-t-thursfield",
+   "name": "J. R. Thursfield",
+   "britannica": "j-r-t",
+   "who": "Honorary Fellow of Jesus College, Oxford. Formerly Dean, Fellow, Lecturer and Tutor of Jesus College. Author of Peel, &c"
+  },
+  {
+   "writer": "c-w-walford",
+   "name": "Cornelius Walford",
+   "life": "59-0043 WALFORD, CORNELIUS",
+   "who": "1827–1885. Writer on insurance."
+  },
+  {
+   "writer": "l-b-binyon",
+   "name": "Laurence Binyon",
+   "britannica": "l-b",
+   "who": ""
+  },
+  {
+   "writer": "h-w-c-d-davis",
+   "name": "Henry William Carless Davis",
+   "britannica": "h-w-c-d",
+   "who": "Fellow and Tutor of Balliol College, Oxford. Fellow of All Souls' College, Oxford, 1895–1902. Author of England under the Normans and Angevins; Charlemagne"
+  },
+  {
+   "writer": "w-j-f-fitzpatrick",
+   "name": "W. J. Fitzpatrick",
+   "life": "65-0228 FITZPATRICK, WILLIAM JOHN",
+   "who": "1830–1895. Irish biographer."
+  },
+  {
+   "writer": "j-w-h-hales",
+   "name": "Professor J. W. Hales",
+   "britannica": "j-w-h",
+   "who": "Emeritus Professor of English Literature at King’s College, London. Hon. Fellow, formerly Fellow and Tutor, of Christ’s College, Cambridge. Clark Lecturer in English Literature at Trinity College, Cambridge. Author of Shakespeare Essays and Notes; Folia Litteraria; &c"
+  },
+  {
+   "writer": "d-g-h-hogarth",
+   "name": "D. G. Hogarth",
+   "britannica": "d-g-h",
+   "who": "Keeper of the Ashmolean Museum, Oxford. Fellow of Magdalen College, Oxford. Fellow of the British Academy. Excavated at Paphos, 1888; Naucratis, 1899. and 1903; Ephesus, 1904–1905; Assiut, 1906–1907; Director, British School at Athens, 1897–1900. Director, Cretan Exploration Fund, 1899"
+  },
+  {
+   "writer": "p-g-k-konody",
+   "name": "P. G. Konody",
+   "britannica": "p-g-k",
+   "who": "Art Critic of the Observer and the Daily Mail. Formerly Editor of The Artist. Author of The Art of Walter Crane; Velasquez, Life and Work; &c"
+  },
+  {
+   "writer": "j-m_l-macdonell",
+   "name": "John Macdonell",
+   "life": "70-0381 MACDONELL, SIR JOHN",
+   "who": "1845–1921. Jurist."
+  },
+  {
+   "writer": "c-r-m-markham",
+   "name": "Clements R. Markham",
+   "life": "70-0393 MARKHAM, SIR CLEMENTS ROBERT",
+   "who": "1830–1916. Geographer and historical writer."
+  },
+  {
+   "writer": "f-y-p-powell",
+   "name": "Professor F. York Powell",
+   "life": "69-0139 POWELL, FREDERICK YORK",
+   "who": "1850–1904. Regius professor of modern history at Oxford."
+  },
+  {
+   "writer": "w-p-r-reeves",
+   "name": "The Hon. W. P. Reeves",
+   "britannica": "w-p-r",
+   "who": "Director of London School of Economics. Agent-General and High Commissioner for New Zealand, 1896–1909. Minister of Education, Labour and Justice, New Zealand, 1891–1896. Author of The Long White Cloud, a History of New Zealand; &c"
+  },
+  {
+   "writer": "g-c-r-robertson",
+   "name": "Professor G. Croom Robertson",
+   "life": "48-0414 ROBERTSON, GEORGE CROOM",
+   "who": "1842–1892. Philosopher."
+  },
+  {
+   "writer": "e-w-walford",
+   "name": "Edward Walford",
+   "life": "59-0045 WALFORD, EDWARD",
+   "who": "1823–1897. Compiler."
+  },
+  {
+   "writer": "r-a-adamson",
+   "name": "Professor Adamson",
+   "life": "67-0036 ADAMSON, ROBERT",
+   "who": "1852–1902. Philosopher."
+  },
+  {
+   "writer": "a-a-ainger",
+   "name": "The Rev. Canon Ainger",
+   "life": "67-0045 AINGER, ALFRED",
+   "who": "1837–1904. Writer, humourist and divine."
+  },
+  {
+   "writer": "h-f-b-baker",
+   "name": "H. F. Baker",
+   "britannica": "h-f-ba",
+   "who": "Fellow and Lecturer of St John’s College, Cambridge. Cayley Lecturer in Mathematics in the University. Author of Abel’s Theorem and the Allied Theory; &c"
+  },
+  {
+   "writer": "a-c-cates",
+   "name": "Arthur Cates",
+   "life": "67-0343 CATES, ARTHUR",
+   "who": "1829–1901. Architect."
+  },
+  {
+   "writer": "g-a-j-c-cole",
+   "name": "Professor G. A. J. Cole",
+   "britannica": "g-a-j-c",
+   "who": "Director of the Geological Survey of Ireland. Professor of Geology, of Science for Ireland, Dublin. Author of Aids in Practical Geology; &c"
+  },
+  {
+   "writer": "s-c-colvin",
+   "name": "Sidney Colvin",
+   "britannica": "s-c",
+   "who": ""
+  },
+  {
+   "writer": "f-w-g-gamble",
+   "name": "F. W. Gamble",
+   "britannica": "f-w-ga",
+   "who": "Professor of Zoology in the University of Birmingham. Formerly Assistant Director of the Zoological Laboratories and Lecturer in Zoology in the University of Manchester. Author of Animal Life. Editor of Marshall and Hurst’s Practical Zoology; &c"
+  },
+  {
+   "writer": "w-l-g-grant",
+   "name": "William Lawson Grant",
+   "britannica": "w-l-g",
+   "who": "Professor at Queen's University, Kingston, Canada. Formerly Beit Lecturer in Colonial History at Oxford University. Editor of Acts of the Privy Council, Colonial series; Canadian Constitutional Development (in collaboration)"
+  },
+  {
+   "writer": "o-j-r-h-howarth",
+   "name": "O. J. R. Howarth",
+   "britannica": "o-j-r-h",
+   "who": "Christ Church, Oxford. Geographical Scholar, Oxford, 1901. Assistant Secretary of the British Association"
+  },
+  {
+   "writer": "m-e-s-sadler",
+   "name": "Michael E. Sadler",
+   "britannica": "m-e-s",
+   "who": "Professor of the History and Administration of Education in the University of Manchester. Formerly Director of Special Enquiries and Reports to the Board of Education. Student and Steward of Christ Church, Oxford. Editor of Continuation Schools in England and elsewhere; Moral Instruction and Training in Schools; &c"
+  },
+  {
+   "writer": "l-s_t-sergeant",
+   "name": "Lewis Sergeant",
+   "life": "69-0302 SERGEANT, LEWIS",
+   "who": "1841–1902. Journalist and author."
+  },
+  {
+   "writer": "l-t-s-smith",
+   "name": "Miss Lucy Toulmin Smith",
+   "life": "69-0351 SMITH, LUCY TOULMIN",
+   "who": "1838–1911. Scholar."
+  },
+  {
+   "writer": "m-h-b-bell",
+   "name": "Malcolm Henry Bell",
+   "britannica": "m-be",
+   "who": "Author of Pewter Plate; Sir E. Burne-Jones: a Record and Review"
+  },
+  {
+   "writer": "m-b-burrows",
+   "name": "Professor Montagu Burrows",
+   "life": "67-0293 BURROWS, MONTAGU",
+   "who": "1819–1905. Chichele professor of modern history at Oxford."
+  },
+  {
+   "writer": "v-c-chirol",
+   "name": "Valentine Chirol",
+   "britannica": "v-c",
+   "who": "Director of the Foreign Department of The Times. Author of The Middle Eastern Question; The Far Eastern Question; &c"
+  },
+  {
+   "writer": "a-j-c-h-hare",
+   "name": "Augustus J. C. Hare",
+   "life": "68-0232 HARE, AUGUSTUS JOHN CUTHBERT",
+   "who": "1834–1903. Author."
+  },
+  {
+   "writer": "t-h_n-hodgkin",
+   "name": "Thomas Hodgkin",
+   "life": "70-0285 HODGKIN, THOMAS",
+   "who": "1831–1913. Historian."
+  },
+  {
+   "writer": "g-s-l-layard",
+   "name": "G. S. Layard",
+   "britannica": "g-s-l",
+   "who": "Trinity College, Cambridge. Barrister-at-Law, Inner Temple. Author of Charles Keene; Shirley Brooks; &c"
+  },
+  {
+   "writer": "a-a-m-macdonell",
+   "name": "Professor A. A. Macdonell",
+   "britannica": "a-a-m",
+   "who": "Boden Professor of Sanskrit in the University of Oxford. Keeper of the Indian Institute. Fellow of Balliol College; Fellow of the British Academy. Author of A Vedic Grammar ; A History of Sanskrit Literature; Vedic Mythology; &c"
+  },
+  {
+   "writer": "f-w-m-maitland",
+   "name": "F. W. Maitland",
+   "life": "68-0572 MAITLAND, FREDERIC WILLIAM",
+   "who": "1850–1906. Downing professor of the laws of England, Cambridge."
+  },
+  {
+   "writer": "h-c-b-beeching",
+   "name": "The Rev. H. C. Beeching",
+   "life": "70-0062 BEECHING, HENRY CHARLES",
+   "who": "1859–1919. Dean of Norwich, man of letters."
+  },
+  {
+   "writer": "s-r-d-driver",
+   "name": "The Rev. Canon S. R. Driver",
+   "life": "70-0188 DRIVER, SAMUEL ROLLES",
+   "who": "1846–1914. Regius professor of Hebrew and canon of Christ Church, Oxford."
+  },
+  {
+   "writer": "w-b-d-duffield",
+   "name": "W. B. Duffield",
+   "britannica": "w-b-du",
+   "who": "Barrister at Law, Inner Temple. Secretary to the Royal Commission on Canals, 1906–1910"
+  },
+  {
+   "writer": "f-y-e-edgeworth",
+   "name": "F. Y. Edgeworth",
+   "britannica": "f-y-e",
+   "who": "Professor of Political Economy in the University of Oxford. Fellow of All Souls' College, Oxford, and of King’s College, London. Editor of the Economic Journal. Author of Mathematical Psychics, and numerous papers on the Calculus of Probabilities in the Philosophical Magazine; &c"
+  },
+  {
+   "writer": "j-g-f_h-fitch",
+   "name": "Sir Joshua Fitch",
+   "life": "68-0047 FITCH, SIR JOSHUA GIRLING",
+   "who": "1824–1903. Inspector of schools and educational writer."
+  },
+  {
+   "writer": "f-j-f-furnivall",
+   "name": "F. J. Furnivall",
+   "life": "68-0081 FURNIVALL, FREDERICK JAMES",
+   "who": "1825–1910. Scholar and editor."
+  },
+  {
+   "writer": "b-w-g-ginsburg",
+   "name": "Benedict William Ginsburg",
+   "britannica": "b-w-g",
+   "who": "St Catharine’s College, Cambridge. Barrister-at-Law of the Inner Temple. Formerly Editor of the Navy, and Secretary of the Royal Statistical Society. Author of Hints on the Legal Duties of Shipmasters; &c"
+  },
+  {
+   "writer": "g-b-h-hill",
+   "name": "G. Birkbeck Hill",
+   "life": "68-0283 HILL, GEORGE BIRKBECK NORMAN",
+   "who": "1835–1903. Editor of Boswell's 'Life of Johnson.'"
+  },
+  {
+   "writer": "a-l-lang",
+   "name": "Andrew Lang",
+   "life": "70-0345 LANG, ANDREW",
+   "who": "1844–1912. Scholar, folk-lorist, poet, and man of letters."
+  },
+  {
+   "writer": "h-v-l-laun",
+   "name": "Henri van Laun",
+   "life": "58-0140 VAN LAUN, HENRI",
+   "who": "1820–1896. Author and translator."
+  },
+  {
+   "writer": "e-v-l-lucas",
+   "name": "E. V. Lucas",
+   "britannica": "e-v-l",
+   "who": "Editor of Letters of Charles and Mary Lamb. Author of Life of Charles Lamb"
+  },
+  {
+   "writer": "w-m-marston",
+   "name": "Westland Marston",
+   "life": "36-0264 MARSTON, JOHN WESTLAND",
+   "who": "1819–1890. Dramatic poet."
+  },
+  {
+   "writer": "c-n-norman",
+   "name": "Conolly Norman",
+   "life": "69-0030 NORMAN, CONOLLY",
+   "who": "1853–1908. Alienist."
+  },
+  {
+   "writer": "j-o-ormsby",
+   "name": "John Ormsby",
+   "life": "66-0249 ORMSBY, JOHN",
+   "who": "1829–1895. Author."
+  },
+  {
+   "writer": "j-e-s-sandys",
+   "name": "Sir John E. Sandys",
+   "britannica": "j-e-s-star",
+   "who": "Public Orator in the University of Cambridge. Fellow of St John’s College, Cambridge. Fellow of the British Academy. Author of A History of Classical Scholarship; &c"
+  },
+  {
+   "writer": "f-e-b-beddard",
+   "name": "F. E. Beddard",
+   "britannica": "f-e-b",
+   "who": "Prosector of Zoological Society, London. Formerly Lecturer in Biology at Guy’s Hospital, London. Naturalist to “Challenger” Expedition Commission, 1882–1884. Author of Monograph of the Oligochaeta; Animal Colouration; &c"
+  },
+  {
+   "writer": "j-h-b-bernard",
+   "name": "John Henry Bernard",
+   "britannica": "j-h-be",
+   "who": "Dean of St Patrick’s Cathedral, Dublin. Archbishop King’s Professor of Divinity and formerly Fellow of Trinity College, Dublin. Joint-editor of the Irish Liber Hymnorum; &c"
+  },
+  {
+   "writer": "i-b-bywater",
+   "name": "Professor Ingram Bywater",
+   "life": "70-0108 BYWATER, INGRAM",
+   "who": "1840–1914. Greek scholar."
+  },
+  {
+   "writer": "e-t-c-cook",
+   "name": "E. T. Cook",
+   "life": "70-0150 COOK, SIR EDWARD TYAS",
+   "who": "1857–1919. Journalist."
+  },
+  {
+   "writer": "a-e-c-cowley",
+   "name": "Arthur Ernest Cowley",
+   "britannica": "a-cy",
+   "who": "Sub-Librarian of the Bodleian Library, Oxford, and Fellow of Magdalen College"
+  },
+  {
+   "writer": "t-w-r-d-davids",
+   "name": "T. W. Rhys Davids",
+   "britannica": "t-w-r-d",
+   "who": "Professor of Comparative Religion, Manchester. Professor of Pali and Buddhist Literature, University College, London, 1882–1904. President of the Pali Text Society. Fellow of the British Academy. Secretary and Librarian of Royal Asiatic Society, 1885–1902. Author of Buddhism; Sacred Books of the Buddhists; Early Buddhism; Buddhist India; Dialogues of the Buddha; &c"
+  },
+  {
+   "writer": "c-w-d-dilke",
+   "name": "The Right Hon. Sir Charles Wentworth Dilke",
+   "life": "67-0522 DILKE, SIR CHARLES WENTWORTH",
+   "who": "1843–1911. Politician and author."
+  },
+  {
+   "writer": "j-p-e-earwaker",
+   "name": "J. P. Earwaker",
+   "life": "65-0184 EARWAKER, JOHN PARSONS",
+   "who": "1847–1895. Antiquary."
+  },
+  {
+   "writer": "a-c-e-ewald",
+   "name": "A. C. Ewald",
+   "life": "65-0209 EWALD, ALEXANDER CHARLES",
+   "who": "1842–1891. Historical writer."
+  },
+  {
+   "writer": "j-f_k-fitzmaurice-kelly",
+   "name": "J. Fitzmaurice-Kelly",
+   "britannica": "j-f_k",
+   "who": "Gilmour Professor of Spanish Language and Literature, Liverpool University. Norman McColl Lecturer, Cambridge University. Fellow of the British Academy. Member of the Royal Spanish Academy. Knight Commander of the Order of Alphonso XII. Author of A History of Spanish Literature; &c"
+  },
+  {
+   "writer": "m-f-foster",
+   "name": "Professor Michael Foster",
+   "life": "68-0064 FOSTER, SIR MICHAEL",
+   "who": "1836–1907. Professor of physiology in the University of Cambridge."
+  },
+  {
+   "writer": "a-g_t-gilchrist",
+   "name": "Mrs. Anne Gilchrist",
+   "life": "21-0346 GILCHRIST, ANNE",
+   "who": "1828–1885. Miscellaneous writer."
+  },
+  {
+   "writer": "i-g-gollancz",
+   "name": "Israel Gollancz",
+   "britannica": "i-g",
+   "who": "Professor of English Language and Literature, King's College, London, and Dean of the Faculty of Arts, University of London. Fellow and Secretary of the British Academy. Editor of The Pearl; The “Temple” Shakespeare; &c"
+  },
+  {
+   "writer": "d-h-hannay",
+   "name": "David Hannay",
+   "britannica": "d-h",
+   "who": "Formerly British Vice-Consul at Barcelona. Author of Short History of Royal Navy, 1217–1688; Life of Emilio Castelar ; &c"
+  },
+  {
+   "writer": "h-a-h-holden",
+   "name": "The Rev. H. A. Holden",
+   "life": "65-0446 HOLDEN, HUBERT ASHTON",
+   "who": "1822–1896. Classical scholar."
+  },
+  {
+   "writer": "c-p-i-ilbert",
+   "name": "Sir Courtenay P. Ilbert",
+   "britannica": "c-p-i",
+   "who": "Clerk of the House of Commons. Chairman of Statute Law Committee. Parliamentary Counsel to the Treasury, 1899–1901. Legal Member of Council of Governor-General of India, 1882–1886; President, 1886. Fellow of the British Academy. Formerly Fellow and Tutor of Balliol College, Oxford. Author of The Government of India; Legislative Method and Forms"
+  },
+  {
+   "writer": "j-h-j-jeans",
+   "name": "James Hopwood Jeans",
+   "britannica": "j-h-je",
+   "who": "Stokes Lecturer in the University of Cambridge. Formerly Fellow of Trinity College. Author of Mathematical Theory of Electricity and Magnetism; &c"
+  },
+  {
+   "writer": "r-c-j-jebb",
+   "name": "Professor R. C. Jebb",
+   "life": "68-0386 JEBB, SIR RICHARD CLAVERHOUSE",
+   "who": "1841–1905. Greek scholar."
+  },
+  {
+   "writer": "h-l-lamb",
+   "name": "Professor Horace Lamb",
+   "britannica": "h-lb",
+   "who": "Professor of Mathematics, University of Manchester. Formerly Fellow and Assistant Tutor of Trinity College, Cambridge. Member of Council of Royal Society, 1894–1896. Royal Medallist, 1902. President of London Mathematical Society, 1902–1904. Author of Hydrodynamics; &c"
+  },
+  {
+   "writer": "j-n-nichol",
+   "name": "Professor John Nichol",
+   "life": "66-0239 NICHOL, JOHN",
+   "who": "1833–1894. Professor of English literature and author."
+  },
+  {
+   "writer": "w-r-n-nicoll",
+   "name": "The Rev. W. Robertson Nicoll",
+   "britannica": "w-r-ni",
+   "who": ""
+  },
+  {
+   "writer": "s-p-paget",
+   "name": "Stephen Paget",
+   "britannica": "s-p",
+   "who": "Surgeon to the Throat and Ear Department, Middlesex Hospital. Hon. Secretary, Research Defence Society. Author of Memoirs and Letters of Sir James Paget; &c"
+  },
+  {
+   "writer": "a-w-p-pollard",
+   "name": "A. W. Pollard",
+   "britannica": "a-w-po",
+   "who": "Assistant Keeper of Printed Books, British Museum. Fellow of King’s College, London. Hon. Secretary Bibliographical Society. Editor of Books about Books; and Bibliographica. Joint-editor of the Library. Chief Editor of the “Globe” Chaucer"
+  },
+  {
+   "writer": "a-s-p_p-pringle-pattison",
+   "name": "Andrew Seth Pringle-Pattison",
+   "britannica": "a-s-p_p",
+   "who": "Professor of Logic and Metaphysics in the University of Edinburgh. Gifford Lecturer in the University of Aberdeen, 1911. Fellow of the British Academy. Author of Man’s Place in the Cosmos; The Philosophical Radicals; &c"
+  },
+  {
+   "writer": "c-h-r-read",
+   "name": "C. H. Read",
+   "britannica": "c-h-rd",
+   "who": "Keeper of British and Medieval Antiquities and Ethnography, British Museum. President of the Society of Antiquaries of London. Past President of the Anthropological Institute. Author of Antiquities from Benin; &c"
+  },
+  {
+   "writer": "w-n-s-shaw",
+   "name": "W. N. Shaw",
+   "britannica": "w-n-s",
+   "who": "Director of the Meteorological Office, London. Reader in Meteorology in the University of London. President of Permanent International Meteorological Committee. Member of Meteorological Council, 1897-1905. Hon. Fellow of Emmanuel College, Cambridge. Fellow of Emmanuel College, 1877-1906; Senior Tutor, 1890-1899. Joint author of Text Book of Practical Physics; &c"
+  },
+  {
+   "writer": "c-s-s-sherrington",
+   "name": "Professor C. S. Sherrington",
+   "britannica": "c-s-s",
+   "who": "Professor of Physiology, University of Liverpool. Foreign Member of Academies of Rome, Vienna, Brussels, Göttingen, &c. Author of The Integrative Action of the Nervous System"
+  },
+  {
+   "writer": "a-s-smithells",
+   "name": "Arthur Smithells",
+   "britannica": "a-s",
+   "who": "Professor of Chemistry in the University of Leeds. Author of Scientific Papers on Flame and Spectrum Analysis"
+  },
+  {
+   "writer": "m-h-s-spielmann",
+   "name": "M. H. Spielmann",
+   "britannica": "m-h-s",
+   "who": "Formerly Editor of the Magazine of Art. Member of Fine Art Committee of International Exhibitions of Brussels, Paris, Buenos Aires, Rome, and the Franco-British Exhibition, London. Author of History of “Punch”; British Portrait Painting to the Opening of the Nineteenth Century; Works of G. F. Watts, R.A.; British Sculpture and Sculptors of To-day; Henriette Ronner; &c"
+  },
+  {
+   "writer": "v-h-s-stanton",
+   "name": "The Rev. Professor V. H. Stanton",
+   "britannica": "v-h-s",
+   "who": "Ely Professor Of Divinity in the University of Cambridge. Canon of Ely and Fellow of Trinity College, Cambridge. Author of The Gospels as Historical Documents; The Jewish and the Christian Messiahs; &c"
+  },
+  {
+   "writer": "g-j-t-turner",
+   "name": "G. J. Turner",
+   "britannica": "g-j-t",
+   "who": "Barrister-at-Law, Lincoln’s Inn. Editor of Select Pleas of the Forests for the Selden Society; &c"
+  },
+  {
+   "writer": "h-h-t-turner",
+   "name": "Herbert Hall Turner",
+   "britannica": "h-h-t",
+   "who": "Savilian Professor of Astronomy, Oxford University. Fellow of New College. Formerly Fellow of Trinity College, Cambridge, and Chief Assistant at the Royal Observatory, Greenwich. Correspondent, Institut de France. President, Royal Astronomical Society, 1903–1904. Author of Modern Astronomy; Astronomical Discovery"
+  },
+  {
+   "writer": "r-y-t-tyrrell",
+   "name": "Professor R. Y. Tyrrell",
+   "life": "70-0567 TYRRELL, ROBERT YELVERTON",
+   "who": "1844–1914. Classical scholar."
+  },
+  {
+   "writer": "w-c-u-unwin",
+   "name": "William Cawthorne Unwin",
+   "britannica": "w-c-u",
+   "who": "Emeritus Professor of Engineering, Central Technical College, City and Guilds of London Institute. Author of Wrought Iron Bridges and Roofs; Treatise on Hydraulics"
+  },
+  {
+   "writer": "w-u-urwick",
+   "name": "The Rev. William Urwick",
+   "life": "69-0556 URWICK, WILLIAM",
+   "who": "1826–1905. Nonconformist divine and chronicler."
+  },
+  {
+   "writer": "r-w-wallace",
+   "name": "Professor Robert Wallace",
+   "britannica": "r-w",
+   "who": "Professor of Agriculture and Rural Economy at Edinburgh University, and Garton Lecturer on Colonial and Indian Agriculture. Professor of Agriculture, R.A.C., Cirencester, 1882–1885. Author of Farm Live Stock of Great Britain; Indian Agriculture; The Agriculture and Rural Economy of Australia and New Zealand; Farming Industries of Cape Colony; &c"
+  },
+  {
+   "writer": "p-w-watts",
+   "name": "Philip Watts",
+   "britannica": "p-wa",
+   "who": "Director of Naval Construction for the British Navy. Chairman of the Federation of Shipbuilders. Naval Architect and Director of War Shipbuilding Department of Sir W. G. Armstrong, Whitworth & Co., Ltd., 1885-1901"
+  },
+  {
+   "writer": "f-w-w-whyte",
+   "name": "F. W. Whyte",
+   "britannica": "f-w-w",
+   "who": "Author of Actors of the Century; &c. Translator of Filon's English Stage; Schilling's With Flashlight and Rifle; &c"
+  },
+  {
+   "writer": "l-w-wolf",
+   "name": "Lucien Wolf",
+   "britannica": "l-w",
+   "who": "Vice-President of the Jewish Historical Society of England. Formerly President of the Society. Joint editor of the Bibliotheca Anglo-Judaica"
+  },
+  {
+   "writer": "e-a-abbott",
+   "name": "The Late Evelyn Abbott",
+   "life": "67-0023 ABBOTT, EVELYN",
+   "who": "1843–1901. Classical scholar."
+  },
+  {
+   "writer": "g-a-allen",
+   "name": "Grant Allen",
+   "life": "64-0098 ALLEN, GRANT",
+   "who": "1848–1899. Man of letters and man of science."
+  },
+  {
+   "writer": "s-a-amos",
+   "name": "Sheldon Amos",
+   "life": "64-0106 AMOS, SHELDON",
+   "who": "1835–1886. Jurist."
+  },
+  {
+   "writer": "c-b-bailey",
+   "name": "Cyril Bailey",
+   "britannica": "c-ba",
+   "who": "Fellow, Tutor and Librarian of Balliol College, Oxford. Author of The Religion of Ancient Rome; &c"
+  },
+  {
+   "writer": "l-b_e-beale",
+   "name": "Lionel Beale",
+   "life": "67-0138 BEALE, LIONEL SMITH",
+   "who": "1828–1906. Physician and microscopist."
+  },
+  {
+   "writer": "j-s-b-black",
+   "name": "J. Sutherland Black",
+   "britannica": "j-s-bl",
+   "who": "Assistant Editor, 9th edition, Encyclopaedia Britannica. Joint Editor of the Encyclopaedia Biblica. Translated Ritschl’s Critical History of the Christian 'Doctrine of Justification and Reconciliation"
+  },
+  {
+   "writer": "g-c-b-bourne",
+   "name": "Professor G. C. Bourne",
+   "britannica": "g-c-b",
+   "who": "Linacre Professor of Comparative Anatomy, Oxford. Fellow of Merton College, Oxford. Author of An Introduction to the Study of Comparative Anatomy of Animals; &c"
+  },
+  {
+   "writer": "r-b_s-bowes",
+   "name": "Robert Bowes",
+   "life": "70-0086 BOWES, ROBERT",
+   "who": "1835–1919. Bookseller, publisher, and bibliographer."
+  },
+  {
+   "writer": "j-r-b-bradford",
+   "name": "John Rose Bradford",
+   "britannica": "j-r-b",
+   "who": "Physician to University College Hospital. Professor of Materia Medica and Therapeutics, University College, London. Secretary of the Royal Society. Formerly Member of Senate, University of London"
+  },
+  {
+   "writer": "g-g-b-bradley",
+   "name": "The Very Rev. G. G. Bradley",
+   "life": "67-0232 BRADLEY, GEORGE GRANVILLE",
+   "who": "1821–1903. Dean of Westminster and schoolmaster."
+  },
+  {
+   "writer": "f-b_l-bramwell",
+   "name": "Sir Frederick Bramwell",
+   "life": "67-0233 BRAMWELL, SIR FREDERICK JOSEPH",
+   "who": "1818–1903. Engineer."
+  },
+  {
+   "writer": "p-h-b-brown",
+   "name": "Professor P. Hume Brown",
+   "life": "70-0096 BROWN, PETER HUME",
+   "who": "1849–1918. Historian."
+  },
+  {
+   "writer": "e-g-b-browne",
+   "name": "Professor Edward G. Browne",
+   "britannica": "e-g-b",
+   "who": "Sir Thomas Adams’s Professor of Arabic and Fellow of Pembroke College, Cambridge. Fellow of the British Academy. Author of A Traveller’s Narrative, written to Illustrate the Episode of the Báb; The New History of Mirzá Ali Muhammed the Báb; Literary History of Persia; &c"
+  },
+  {
+   "writer": "a-b-buchan",
+   "name": "Alexander Buchan",
+   "life": "67-0263 BUCHAN, ALEXANDER",
+   "who": "1829–1907. Meteorologist."
+  },
+  {
+   "writer": "a-j-b-butler",
+   "name": "Arthur John Butler",
+   "life": "67-0301 BUTLER, ARTHUR JOHN",
+   "who": "1844–1910. Italian scholar."
+  },
+  {
+   "writer": "e-c-b-butler",
+   "name": "Edward Cuthbert Butler",
+   "britannica": "e-c-b",
+   "who": "Abbot of Downside Abbey, Bath. Author of “The Lausiac History of Palladius,” in Cambridge Texts and Studies, vol. vi"
+  },
+  {
+   "writer": "h-ch-chisholm",
+   "name": "Hugh Chisholm",
+   "britannica": "h-ch",
+   "who": "Formerly Scholar of Corpus Christi College, Oxford. Editor of the 11th edition of the Encyclopaedia Britannica; co-editor of the 10th edition"
+  },
+  {
+   "writer": "a-h-c-church",
+   "name": "Professor A. H. Church",
+   "britannica": "a-h-c",
+   "who": "Professor of Chemistry, Royal Academy of Arts, London. Author of Chemistry of Paints and Painting; English Earthenware; English Porcelain; &c"
+  },
+  {
+   "writer": "j-c-c-collins",
+   "name": "J. Churton Collins",
+   "life": "67-0405 COLLINS, JOHN CHURTON",
+   "who": "1848–1908. Author and professor of English literature."
+  },
+  {
+   "writer": "w-c-collins",
+   "name": "Wilkie Collins",
+   "life": "65-0058 COLLINS, WILLIAM WILKIE",
+   "who": "1824–1889. Novelist."
+  },
+  {
+   "writer": "r-s-c-conway",
+   "name": "Robert Seymour Conway",
+   "britannica": "r-s-c",
+   "who": "Professor of Latin and Indo-European Philology in the University of Manchester. Formerly Professor of Latin in University College, Cardiff; and Fellow of Gonville and Caius College, Cambridge. Author of The Italic Dialects"
+  },
+  {
+   "writer": "g-a-c-cooke",
+   "name": "George Albert Cooke",
+   "britannica": "g-a-c-star",
+   "who": "Oriel Professor of the Interpretation of Holy Scripture in the University of Oxford, and Fellow of Oriel College. Canon of Rochester. Hon. Canon of St Mary’s Cathedral, Edinburgh. Author of Text-Book of North Semitic Inscriptions; &c"
+  },
+  {
+   "writer": "g-h-d-darwin",
+   "name": "Sir George H. Darwin",
+   "life": "70-0170 DARWIN, SIR GEORGE HOWARD",
+   "who": "1845–1912. Mathematician and astronomer."
+  },
+  {
+   "writer": "j-ll-d-davies",
+   "name": "The Rev. J. Llewelyn Davies",
+   "life": "70-0173 DAVIES, JOHN LLEWELYN",
+   "who": "1826–1916. Theologian."
+  },
+  {
+   "writer": "j-d_e-dredge",
+   "name": "James Dredge",
+   "life": "67-0542 DREDGE, JAMES",
+   "who": "1840–1906. Civil engineer and journalist."
+  },
+  {
+   "writer": "m-g-d-duff",
+   "name": "The Right Hon. Sir Mountstuart Grant Duff",
+   "life": "68-0170 GRANT DUFF, SIR MOUNTSTUART ELPHINSTONE",
+   "who": "1829–1906. Statesman and author."
+  },
+  {
+   "writer": "e-b-e-elliott",
+   "name": "Professor E. B. Elliott",
+   "britannica": "e-b-el",
+   "who": "Waynflete Professor of Pure Mathematics, and Fellow of Magdalen College, Oxford. Formerly Fellow of Queen’s College, Oxford. President of London Mathematical Society, 1896–1898. Author of Algebra of Quantics; &c"
+  },
+  {
+   "writer": "j-a-e-ewing",
+   "name": "James Alfred Ewing",
+   "britannica": "j-a-e",
+   "who": "Director of (British) Naval Education. Hon. Fellow of King’s College, Cambridge. Professor of Mechanism and Applied Mechanics in the University of Cambridge, 1890-1903. Author of The Strength of Materials; &c"
+  },
+  {
+   "writer": "j-n-f-figgis",
+   "name": "The Rev. J. Neville Figgis",
+   "life": "70-0207 FIGGIS, JOHN NEVILLE",
+   "who": "1866–1919. Historian and divine."
+  },
+  {
+   "writer": "w-h-f_r-flower",
+   "name": "Sir William H. Flower",
+   "life": "65-0230 FLOWER, SIR WILLIAM HENRY",
+   "who": "1831–1899. Director of the Natural History Museum, London."
+  },
+  {
+   "writer": "t-f-fowler",
+   "name": "The Rev. Professor Fowler",
+   "life": "68-0068 FOWLER, THOMAS",
+   "who": "1832–1904. President of Corpus Christi College, Oxford."
+  },
+  {
+   "writer": "e-a-f-freeman",
+   "name": "Professor E. A. Freeman",
+   "life": "65-0259 FREEMAN, EDWARD AUGUSTUS",
+   "who": "1823–1892. Historian."
+  },
+  {
+   "writer": "e-f_y-fry",
+   "name": "The Right Hon. Sir Edward Fry",
+   "life": "70-0226 FRY, SIR EDWARD",
+   "who": "1827–1918. Judge."
+  },
+  {
+   "writer": "w-t-g-gairdner",
+   "name": "Professor W. T. Gairdner",
+   "life": "68-0088 GAIRDNER, SIR WILLIAM TENNANT",
+   "who": "1824–1907. Professor of medicine at Glasgow."
+  },
+  {
+   "writer": "a-g_e-geikie",
+   "name": "Sir Archibald Geikie",
+   "britannica": "a-ge",
+   "who": ""
+  },
+  {
+   "writer": "e-w-g-gosse",
+   "name": "E. W. Gosse",
+   "britannica": "e-g",
+   "who": ""
+  },
+  {
+   "writer": "g-a-g_n-grierson",
+   "name": "Sir George Grierson",
+   "britannica": "g-a-gr",
+   "who": "Member of the Indian Civil Service, 1873–1903. In charge of the Linguistic Survey of India, 1898–1902. Gold Medallist, Royal Asiatic Society, 1909. Vice-President of the Royal Asiatic Society. Formerly Fellow of Calcutta University. Author of The Languages of India; &c"
+  },
+  {
+   "writer": "h-p-g-gurney",
+   "name": "The Rev. H. P. Gurney",
+   "life": "68-0198 GURNEY, HENRY PALIN",
+   "who": "1847–1904. Man of science."
+  },
+  {
+   "writer": "h-r-h-hall",
+   "name": "H. R. Hall",
+   "britannica": "h-r-h",
+   "who": "Assistant in the Department of Egyptian and Assyrian Antiquities, British Museum. Author of The Oldest Civilization of Greece; &c"
+  },
+  {
+   "writer": "f-h-harrison",
+   "name": "Frederic Harrison",
+   "britannica": "f-ha",
+   "who": ""
+  },
+  {
+   "writer": "m-h-hartog",
+   "name": "Professor Marcus Hartog",
+   "britannica": "m-ha",
+   "who": "Professor of Zoology, University College, Cork. Formerly Fellow of the Royal University of Ireland. Author of “Protozoa” in Cambridge Natural History; and papers for various scientific journals"
+  },
+  {
+   "writer": "a-h-hartshorne",
+   "name": "Albert Hartshorne",
+   "life": "68-0241 HARTSHORNE, ALBERT",
+   "who": "1839–1910. Archaeologist."
+  },
+  {
+   "writer": "f-j-h-haverfield",
+   "name": "Professor F. J. Haverfield",
+   "life": "70-0270 HAVERFIELD, FRANCIS JOHN",
+   "who": "1860–1919. Roman historian and archæologist."
+  },
+  {
+   "writer": "r-d-h-hicks",
+   "name": "Robert Drew Hicks",
+   "britannica": "r-d-h",
+   "who": "Fellow, formerly Lecturer in Classics, Trinity College, Cambridge"
+  },
+  {
+   "writer": "g-f-h-hill",
+   "name": "George Francis Hill",
+   "britannica": "g-f-h-star",
+   "who": "Assistant in the Department of Coins, British Museum. Corresponding Member of the German and Austrian Archaeological Institutes. Author of Coins of Ancient Sicily; Historical Greek Coins; Historical Roman Coins; &c"
+  },
+  {
+   "writer": "a-p-h-hillier",
+   "name": "A. P. Hillier",
+   "britannica": "a-p-h",
+   "who": "President, South African Medical Congress, 1893. Author of South African Studies; &c. Served in Kaffir War, 1878–1879. Partner with Dr L. S. Jameson in medical practice in South Africa till 1896. Member of Reform Committee, Johannesburg, and Political Prisoner at Pretoria, 1895–1896. M.P. for Hitchin division of Herts, 1910"
+  },
+  {
+   "writer": "r-l-h-hobson",
+   "name": "R. L. Hobson",
+   "britannica": "r-l-h",
+   "who": "Assistant in the Department of British and Medieval Antiquities, British Museum. Author of Porcelain: Oriental, Continental and British; Marks on Pottery and Porcelain (with W. Burton); and Catalogue and Guide of English Pottery and Porcelain in British Museum"
+  },
+  {
+   "writer": "c-h-holroyd",
+   "name": "Sir Charles Holroyd",
+   "life": "70-0290 HOLROYD, SIR CHARLES",
+   "who": "1861–1917. Painter-etcher and director of the National Gallery, London."
+  },
+  {
+   "writer": "j-j-h-hornby",
+   "name": "J. J. Hornby",
+   "life": "68-0323 HORNBY, JAMES JOHN",
+   "who": "1826–1909. Provost of Eton."
+  },
+  {
+   "writer": "g-b-h-howes",
+   "name": "Professor G. B. Howes",
+   "life": "68-0329 HOWES, THOMAS GEORGE BOND",
+   "who": "1853–1905. Zoologist."
+  },
+  {
+   "writer": "a-h-h-huth",
+   "name": "A. H. Huth",
+   "life": "68-0351 HUTH, ALFRED HENRY",
+   "who": "1850–1910. Bibliophile."
+  },
+  {
+   "writer": "r-h-h-hutton",
+   "name": "R. H. Hutton",
+   "life": "66-0033 HUTTON, RICHARD HOLT",
+   "who": "1826–1897. Theologian, journalist, and man of letters."
+  },
+  {
+   "writer": "a-i-ireland",
+   "name": "Alexander Ireland",
+   "life": "66-0047 IRELAND, ALEXANDER",
+   "who": "1810–1894. Journalist and man of letters."
+  },
+  {
+   "writer": "h-j-jackson",
+   "name": "Professor Henry Jackson",
+   "life": "70-0309 JACKSON, HENRY",
+   "who": "1839–1921. Regius professor of Greek at Cambridge."
+  },
+  {
+   "writer": "j-s-k-keltie",
+   "name": "J. S. Keltie",
+   "britannica": "j-s-k",
+   "who": "Secretary, Royal Geographical Society. Knight of Swedish Order of North Star. Commander of the Norwegian Order of St Olaf. Hon. Member, Geographical Societies of Paris, Berlin, Rome, &c. Editor of Statesman’s Year Book. Editor of the Geographical Journal"
+  },
+  {
+   "writer": "l-w-k-king",
+   "name": "L. W. King",
+   "britannica": "l-w-k",
+   "who": "Assistant to the Keeper of Egyptian and Assyrian Antiquities, British Museum. Lecturer in Assyrian at King’s College, London. Conducted Excavations at Kuyunjik (Nineveh) for British Museum. Author of Assyrian Chrestomathy; Annals of the Kings of Assyria; Studies in Eastern History; Babylonian Magic and Sorcery; &c"
+  },
+  {
+   "writer": "j-l-larmor",
+   "name": "Sir Joseph Larmor",
+   "britannica": "j-l-star",
+   "who": "Fellow of St John’s College, Cambridge. Lucasian Professor of Mathematics in Cambridge University. Secretary of the Royal Society. Professor of Natural. Philosophy, Queen’s College, Galway, and in the Queen’s University of Ireland, 1880–1885. Author of Ether and Matter, and various memoirs on Mathematics and Physics"
+  },
+  {
+   "writer": "f-l-lawley",
+   "name": "The Hon. Francis Lawley",
+   "life": "68-0446 LAWLEY, FRANCIS CHARLES",
+   "who": "1825–1901. Sportsman and journalist."
+  },
+  {
+   "writer": "w-a-l-lindsay",
+   "name": "William Alexander Lindsay",
+   "britannica": "w-a-l",
+   "who": "Windsor Herald. Bencher of the Middle Temple. Peerage Counsel. Author of The Royal Household, 1837-1897; &c"
+  },
+  {
+   "writer": "j-l-lister",
+   "name": "Sir Joseph Lister",
+   "life": "70-0365 LISTER, JOSEPH",
+   "who": "1827–1912. Founder of antiseptic surgery."
+  },
+  {
+   "writer": "a-l-locker",
+   "name": "Arthur Locker",
+   "life": "66-0119 LOCKER, ARTHUR",
+   "who": "1828–1893. Novelist and journalist."
+  },
+  {
+   "writer": "r-l-lydekker",
+   "name": "Richard Lydekker",
+   "britannica": "r-l-star",
+   "who": "Member of the Staff of the Geological Survey of India, 1874–1882. Author of Catalogues of Fossil Mammals, Reptiles and Birds in British Museum; The Deer of all Lands; &c"
+  },
+  {
+   "writer": "w-w-m-merry",
+   "name": "The Rev. W. W. Merry",
+   "life": "70-0404 MERRY, WILLIAM WALTER",
+   "who": "1835–1918. Classical scholar."
+  },
+  {
+   "writer": "h-a-m-miers",
+   "name": "Sir Henry Miers",
+   "britannica": "h-a-mi",
+   "who": "Principal of the University of London. Fellow of Magdalen College, Oxford. Formerly Waynflete Professor of Mineralogy, Oxford. President of Mineralogical Society since 1904. Editor of the Mineralogical Magazine, 1891–1900. Author of Mineralogy; &c"
+  },
+  {
+   "writer": "h-r-m-mill",
+   "name": "Hugh Robert Mill",
+   "britannica": "h-r-m",
+   "who": "Director of British Rainfall Organization. Formerly President of the Royal Meteorological Society. Hon. Member of Vienna Geographical Society. Hon. Corresponding Member of Geographical Societies of Paris, Berlin, Budapest, St Petersburg, Amsterdam, &c. British Delegate to International Conference on the Exploration of the Sea at Christiania, 1901. Author of The Realm of Nature; The Clyde Sea Area; The English Lakes; The International Geography. Editor of British Rainfall"
+  },
+  {
+   "writer": "w-f-m-monypenny",
+   "name": "W. F. Monypenny",
+   "life": "70-0408 MONYPENNY, WILLIAM FLAVELLE",
+   "who": "1866–1912. Journalist, and biographer of Disraeli."
+  },
+  {
+   "writer": "a-w-m-moore",
+   "name": "A. W. Moore",
+   "life": "68-0663 MOORE, ARTHUR WILLIAM",
+   "who": "1853–1909. Manx antiquary."
+  },
+  {
+   "writer": "h-n-nettleship",
+   "name": "Professor Henry Nettleship",
+   "life": "40-0242 NETTLESHIP, HENRY",
+   "who": "1839–1893. Latin scholar."
+  },
+  {
+   "writer": "a-n_n-newton",
+   "name": "Professor Alfred Newton",
+   "life": "69-0020 NEWTON, ALFRED",
+   "who": "1829–1907. Zoologist."
+  },
+  {
+   "writer": "j-ol-oleary",
+   "name": "John O'Leary",
+   "life": "69-0053 O'LEARY, JOHN",
+   "who": "1830–1907. Fenian journalist and leader."
+  },
+  {
+   "writer": "f-c-p-penrose",
+   "name": "F. C. Penrose",
+   "life": "69-0111 PENROSE, FRANCIS CRANMER",
+   "who": "1817–1903. Architect, archæologist, and astronomer."
+  },
+  {
+   "writer": "a-p-platt",
+   "name": "John Arthur Platt",
+   "britannica": "j-a-pl",
+   "who": "Professor of Greek in University College, London. Formerly Fellow of Trinity College, Cambridge. Author of editions of Homer’s Iliad and Odyssey; &c"
+  },
+  {
+   "writer": "c-p-plummer",
+   "name": "The Rev. Charles Plummer",
+   "britannica": "c-pl",
+   "who": "Fellow and Chaplain of Corpus Christi College, Oxford. Ford’s Lecturer, 1901. Author of Life and Times of Alfred the Great; &c"
+  },
+  {
+   "writer": "r-i-p-pocock",
+   "name": "Reginald Innes Pocock",
+   "britannica": "r-i-p",
+   "who": "Superintendent of the Zoological Gardens, London"
+  },
+  {
+   "writer": "a-q_c-quiller-couch",
+   "name": "Sir Arthur Quiller-Couch",
+   "britannica": "a-t-q_c",
+   "who": ""
+  },
+  {
+   "writer": "t-k-r-rose",
+   "name": "T. Kirke Rose",
+   "britannica": "t-k-r",
+   "who": "Chemist and Assayer, The Royal Mint, London. Author of Metallurgy of Gold; The Precious Metals; &c"
+  },
+  {
+   "writer": "e-r-rutherford",
+   "name": "Ernest Rutherford",
+   "britannica": "e-ru",
+   "who": "Langworthy Professor of Physics, University of Manchester. Nobel Prize for Chemistry, 1908. Author of Radio-activity; Radio-active Transformations; &c"
+  },
+  {
+   "writer": "a-s_k-sidgwick",
+   "name": "Arthur Sidgwick",
+   "britannica": "a-si",
+   "who": "Fellow of Corpus Christi College, Oxford; formerly Reader in Greek, Oxford University"
+  },
+  {
+   "writer": "a-h-s-smith",
+   "name": "A. H. Smith",
+   "britannica": "a-h-sm",
+   "who": "Keeper of the Department of Greek and Roman Antiquities in the British Museum. Member of the Imperial German Archaeological Institute. Author of Catalogue of Greek Sculpture in the British Museum; &c"
+  },
+  {
+   "writer": "g-s-smith-goldwin",
+   "name": "Goldwin Smith",
+   "life": "69-0338 SMITH, GOLDWIN",
+   "who": "1823–1910. Controversialist."
+  },
+  {
+   "writer": "w-r-s-smith",
+   "name": "Professor W. Robertson Smith",
+   "life": "53-0166 SMITH, WILLIAM ROBERTSON",
+   "who": "1846–1894. Theologian and Semitic scholar."
+  },
+  {
+   "writer": "r-j-s-smith",
+   "name": "Reginald J. Smith",
+   "life": "70-0525 SMITH, REGINALD JOHN",
+   "who": "1857–1916. Barrister and publisher."
+  },
+  {
+   "writer": "w-r-s-sorley",
+   "name": "Professor W. R. Sorley",
+   "britannica": "w-r-so",
+   "who": "Professor of Moral Philosophy; in the University of Cambridge. Fellow of King’s College, Cambridge. Fellow of the British Academy. Formerly Fellow of Trinity College. Author of The Ethics of Naturalism ; The Interpretation of Evolution ; &c"
+  },
+  {
+   "writer": "h-w-s-steed",
+   "name": "Henry Wickham Steed",
+   "britannica": "h-w-s",
+   "who": "Correspondent of The Times at Vienna. Correspondent of The Times at Rome, 1897–1902"
+  },
+  {
+   "writer": "f-g-s-stephens",
+   "name": "F. G. Stephens",
+   "life": "69-0415 STEPHENS, FREDERIC GEORGE",
+   "who": "1828–1907. Art critic."
+  },
+  {
+   "writer": "e-s-stock",
+   "name": "Eugene Stock",
+   "britannica": "e-st",
+   "who": "Formerly Editorial Secretary of the Church Missionary Society"
+  },
+  {
+   "writer": "h-s_t-sturt",
+   "name": "Henry Sturt",
+   "britannica": "h-st",
+   "who": "Author of Idola Theatri; The Idea of a Free Church; and Personal Idealism"
+  },
+  {
+   "writer": "e-l-t-taunton",
+   "name": "The Rev. Ethelred Taunton",
+   "life": "69-0490 TAUNTON, ETHELRED LUKE",
+   "who": "1857–1907. Ecclesiastical historian."
+  },
+  {
+   "writer": "w-t-t_d-thiselton-dyer",
+   "name": "Sir William T. Thiselton-Dyer",
+   "britannica": "w-t-t_d",
+   "who": "Hon. Student of Christ Church, Oxford. Director, Royal Botanic Gardens, Kew, 1885–1905. Botanical Adviser to Secretary of State for Colonies, 1902–1906. Joint-author of Flora of Middlesex. Editor of Flora Capenses and Flora of Tropical Africa"
+  },
+  {
+   "writer": "da-w-t-thompson",
+   "name": "Professor D'Arcy W. Thompson",
+   "britannica": "d-w-t",
+   "who": "Professor of Natural History, University College, Dundee. British Delegate, Bering Sea Fisheries and other Conferences. Author of A Glossary of Greek Birds; &c"
+  },
+  {
+   "writer": "s-p-t-thompson-silvanus",
+   "name": "Professor Silvanus P. Thompson",
+   "life": "70-0554 THOMPSON, SILVANUS PHILLIPS",
+   "who": "1851–1916. Physicist."
+  },
+  {
+   "writer": "j-j-t-thomson",
+   "name": "Joseph John Thomson",
+   "britannica": "j-j-t",
+   "who": "Cavendish Professor of Experimental Physics, Cambridge. Professor of Physics, Royal Institution, London. Fellow of Trinity College, Cambridge. President of the British Association, 1909–1910. Awarded Nobel Prize for Physics, 1906. Author of Conduction of Electricity through Gases; Recent Researches in Electricity and Magnetism; Application of Dynamics to Physics and Chemistry; &c"
+  },
+  {
+   "writer": "d-h-t-tuke",
+   "name": "The late D. Hack Tuke",
+   "life": "57-0302 TUKE, DANIEL HACK",
+   "who": "1827–1895. Physician."
+  },
+  {
+   "writer": "c-h-t-turner",
+   "name": "Cuthbert Hamilton Turner",
+   "britannica": "c-h-t",
+   "who": "Fellow of Magdalen College, Oxford; Fellow of the British Academy. Speaker’s Lecturer in Biblical Studies in the University of Oxford, 1906–1909. First Editor of the Journal of Theological Studies, 1899–1902. Author of “Chronology of the New Testament,” and “Greek Patristic Commentaries on the Pauline Epistles” in Hastings’ Dictionary of the Bible, &c"
+  },
+  {
+   "writer": "e-b-t-tylor",
+   "name": "Professor E. B. Tylor",
+   "life": "70-0565 TYLOR, SIR EDWARD BURNETT",
+   "who": "1832–1917. Anthropologist."
+  },
+  {
+   "writer": "j-t_l-tyndall",
+   "name": "John Tyndall",
+   "life": "57-0437 TYNDALL, JOHN",
+   "who": "1820–1893. Natural philosopher."
+  },
+  {
+   "writer": "p-v-vinogradoff",
+   "name": "Paul Vinogradoff",
+   "britannica": "p-vi",
+   "who": "Corpus Professor of Jurisprudence in the University of Oxford. Fellow of the British Academy. Honorary Professor of History in the University of Moscow. Author of Villainage in England; English Society in the 11th Century; &c"
+  },
+  {
+   "writer": "e-m-w-walker",
+   "name": "Edward Mewburn Walker",
+   "britannica": "e-m-w",
+   "who": "Fellow, Senior Tutor and Librarian of Queen’s College, Oxford"
+  },
+  {
+   "writer": "s-w_e-walpole",
+   "name": "Sir Spencer Walpole",
+   "life": "69-0591 WALPOLE, SIR SPENCER",
+   "who": "1839–1907. Historian and civil servant."
+  },
+  {
+   "writer": "a-w-waugh",
+   "name": "Arthur Waugh",
+   "britannica": "a-wa",
+   "who": "New College, Oxford. Newdigate Prize, 1888. Managing Director of Chapman & Hall, Ltd. Author of Gordon in Africa; Alfred, Lord Tennyson. Editor of Johnson’s Lives of the Poets; editions of Dickens, Tennyson, Arnold, Lamb; &c"
+  },
+  {
+   "writer": "h-a-w-webster",
+   "name": "H. A. Webster",
+   "britannica": "h-a-w",
+   "who": "Formerly Librarian of University of Edinburgh. Editor of the Scottish Geographical Magazine"
+  },
+  {
+   "writer": "f-w-wedmore",
+   "name": "Frederick Wedmore",
+   "britannica": "f-we",
+   "who": ""
+  },
+  {
+   "writer": "w-f-r-w-weldon",
+   "name": "Professor Weldon",
+   "life": "69-0639 WELDON, WALTER FRANK RAPHAEL",
+   "who": "1860–1906. Zoologist."
+  },
+  {
+   "writer": "h-b-w-wheatley",
+   "name": "H. B. Wheatley",
+   "britannica": "h-b-w-star",
+   "who": "Assistant Secretary, Royal Society of Arts, 1879–1909. President of the Samuel Pepys Club, 1903–1910. Vice-President of the Bibliographical Society, 1908–1910. Author of The Story of London; London Past and Present; &c"
+  },
+  {
+   "writer": "w-h-w-white",
+   "name": "Sir William H. White",
+   "life": "70-0600 WHITE, SIR WILLIAM HENRY",
+   "who": "1845–1913. Naval architect."
+  },
+  {
+   "writer": "b-w-williamson",
+   "name": "Benjamin Williamson",
+   "britannica": "b-w",
+   "who": "Professor of Natural Philosophy, and Vice-Provost of Trinity College, Dublin. Author of Differential Calculus; &c"
+  },
+  {
+   "writer": "w-a-w-wright",
+   "name": "W. Aldis Wright",
+   "life": "70-0621 WRIGHT, WILLIAM ALDIS",
+   "who": "1831–1914. Shakespearian and Biblical scholar."
+  },
+  {
+   "writer": "e-v-venables",
+   "name": "The Rev. Canon Venables",
+   "life": "58-0210 VENABLES, EDMUND",
+   "who": "1819–1895. Antiquary and divine."
+  },
+  {
+   "writer": "r-w-d-dixon",
+   "name": "The Rev. Canon Dixon",
+   "life": "65-0151 DIXON, RICHARD WATSON",
+   "who": "1833–1900. Historian, poet, and divine."
+  },
+  {
+   "writer": "e-d-dowden",
+   "name": "Professor Dowden",
+   "life": "70-0188 DOWDEN, EDWARD",
+   "who": "1843–1913. Critic."
+  },
+  {
+   "writer": "f-j-a-h-hort",
+   "name": "The late Rev. Professor Hort",
+   "life": "65-0455 HORT, FENTON JOHN ANTHONY",
+   "who": "1828–1892. Scholar and divine."
+  },
+  {
+   "writer": "w-s-sanday",
+   "name": "The Rev. Professor Sanday",
+   "life": "70-0508 SANDAY, WILLIAM",
+   "who": "1843–1920. Theological scholar."
+  }
+ ]
+}

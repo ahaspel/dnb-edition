@@ -174,8 +174,8 @@ separate Zenodo deposit and DOI if it should be citable.
    contributor roster — and they are where the five `#ifeq` conditionals point,
    so importing 63 alone leaves those unresolvable by construction.
 2. **Domain.**
-3. **Scans** — the DjVu page images exist at the Internet Archive.  EB1911 ships a
-   scan viewer; the DNB could skip it.
+3. **Scans — DECIDED 2026-12-28: our own**, from the best copy of each volume at
+   the Internet Archive, not links to Wikisource.  See "Scans and page numbers".
 4. **Citability** — its own Zenodo deposit, or not.
 
 ## Probe artifacts
@@ -477,5 +477,34 @@ repository's root:
     uv run python -m wikikit.site.serve 8001      # http://localhost:8001/
 
 Still empty, and each needs its real value before a deploy: `search_key`,
-`analytics_code`, `volume_scans_url`.  Search has no `dnb` index yet, so the
+`analytics_code`.  `volume_scans_url` is one address with the volume's number in
+it, and each DNB volume's copy has a name of its own, so it stays empty.  Search has no `dnb` index yet, so the
 search box finds nothing locally.
+
+## Scans and page numbers (2026-12-28)
+
+`data/scan_copies.json` names the Internet Archive copy chosen for each volume,
+and `data/scan_pages.json` says which leaf of it is each of our pages, matched by
+the words on them (`tools/match_scans.py`).  In order, once:
+
+    uv run python tools/fetch_scans.py     # 29 GB -> data/scans/archive/
+    uv run python tools/match_scans.py     # only if a copy changes
+    uv run python tools/build_scans.py     # -> data/derived/scans/, 1200 px wide
+
+A scan is named by OUR page number (less the spare images before it in vols 46
+and 52: `dnb.pages.scan_number`), not the copy's leaf, so a copy can be exchanged
+without touching an article.  `paper` in scan_copies.json marks the copies
+photographed dim, whose pages are lightened.  The few pages a copy lacks (in vols 5,
+14, 32, 42, 44 and 56) come from Wikisource's file of that volume.
+
+Our page number counts Wikisource's images; the number the book PRINTS is
+`dnb.pages.printed_page`, a step per volume, which changes inside vols 46 and 52.
+`tools/page_maps.py` writes both maps for the export; `tools/build_all.sh` runs
+it.  An article's address keeps our page number and so did not change.
+
+## Who the writers were (2026-12-28)
+
+`data/writer_lives.json` describes 309 of the 1,154 writers: 157 have a life of
+their own in the DNB, and 152 are in Britannica's list of contributors, which is
+credited and linked.  Each match was judged by itself and the doubtful left out.
+The build stops if a writer or a life it names is gone.
