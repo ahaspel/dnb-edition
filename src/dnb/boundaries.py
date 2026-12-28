@@ -20,7 +20,7 @@ A headword is BOLD, and its FIRST WORD is CAPITALS.  Only the first word: the
 rest may carry lower case — `EDWIN or EADWINE`, `POCKRICH, POKERIDGE, or
 PUCKERIDGE`, `AYLESFORD, Earl of` — and the first word may be a Scottish or
 Irish name printed with a small c (`McARTHUR`, `M'CRIE`: ~75, all in the Mc
-volumes).  Two lookalikes are not headwords:
+volumes; `MacCUNN`, `MacGREGOR` in the 1912–21 supplement).  Two lookalikes are not headwords:
   * bold SMALL capitals, `«B»{{sc|Hugford, Ferdinando Enrico}}«/B»` — a relative
     treated inside another entry, or in-entry emphasis (`«B»{{sc|Bacon's
     Works}}«/B» may be divided …`);
@@ -48,8 +48,8 @@ _BOLD = re.compile(
 _LINE_HEAD = re.compile(r"(?m)^[ \t]*")
 _WHITESPACE = re.compile(r"[ \t\n]*")
 # The first word of the bold: up to a space or the punctuation that ends a
-# surname (`KER,` `ST.` `EDWIN or`), with a Mc / M' prefix set aside.
-_FIRST_WORD = re.compile(r"\s*(?:Mc|M['’])?([^\s,.;(]+)")
+# surname (`KER,` `ST.` `EDWIN or`), with a Mc / Mac / M' prefix set aside.
+_FIRST_WORD = re.compile(r"\s*(?:Ma?c(?=[A-Z])|M['’])?([^\s,.;(]+)")
 # A line that ends a headword still being written: `…, or` wraps it.
 _WRAPS = re.compile(r"\bor[ \t]*\n[ \t]*$")
 

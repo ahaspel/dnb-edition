@@ -94,3 +94,11 @@ def test_a_rank_after_a_comma_stays_in_the_body():
 ])
 def test_the_comma_line(opening, span):
     assert title(opening)[0] == span
+
+
+def test_a_heading_never_ends_inside_an_author_link():
+    """HALLIWELL-PHILLIPPS: the link opens in the middle of the heading."""
+    opening = ("«B»HALLIWELL«/B», afterwards [[Author:James Orchard Halliwell-Phillipps|"
+               "«B»HALLIWELL-PHILLIPPS«/B», JAMES ORCHARD]] (1820–1889), biographer")
+    end = heading_end(opening, opening.rindex("«/B»") + len("«/B»"))
+    assert opening[end:] == " (1820–1889), biographer"

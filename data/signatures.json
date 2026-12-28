@@ -2330,9 +2330,9 @@
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Gerald Patrick Moriarty|<span class=\"smallcaps\"  style=\"font-variant:small-caps;\">G. P. M-y.</span>]]</p>"
  },
  "DNB GPW": {
-  "printed": "[[:Template:DNB GPW]]",
-  "author": null,
-  "raw": "[[:Template:DNB GPW]]"
+  "printed": "G. P. W.",
+  "author": "Griffith Price Williams",
+  "raw": null
  },
  "DNB GRS": {
   "printed": "G. R. S.",
@@ -5843,5 +5843,30 @@
   "printed": "Æ. M.",
   "author": "Aeneas James George Mackay",
   "raw": "<templatestyles src=\"Template:DNB footer initials/styles.css\" /><div></div><p class=\"wst-dnb-footer-initials\">[[Author:Aeneas James George Mackay|Æ. M.]]</p>"
+ },
+ "DNB PAB": {
+  "printed": "P. A. B.",
+  "author": "P. A. Barnett",
+  "raw": null
+ },
+ "DNB HH Head": {
+  "printed": "H. H.",
+  "author": "Henry Head",
+  "raw": null
+ },
+ "DNB CS-h": {
+  "printed": "C. S-h.",
+  "author": "Cecil Smith",
+  "raw": null
+ },
+ "DNB AS-k": {
+  "printed": "A. S-k.",
+  "author": "Arthur Sidgwick",
+  "raw": null
+ },
+ "DNB Herbert Exon": {
+  "printed": "Herbert Exon.",
+  "author": "The Bishop of Exeter",
+  "raw": null
  }
 }

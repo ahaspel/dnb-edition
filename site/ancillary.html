@@ -1,26 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Written by tools/site_pages.py: edit that, not this. -->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dictionary of National Biography &mdash; Ancillary</title>
-  <link rel="icon" type="image/svg+xml" href="/dnb/favicon.svg">
-  <!-- A placeholder: the DNB's front matter is not exported yet. -->
+  <title>Ancillary &middot; Dictionary of National Biography</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <style>
     :root { --bg: #f5f1eb; --panel: #fdfcf9; --text: #2c2416; --muted: #6b5e4f;
             --border: #d4cab8; --link: #7b3f00; }
+    * { box-sizing: border-box; }
     body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--bg);
            color: var(--text); line-height: 1.6; }
-    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
     a { color: var(--link); text-decoration: none; }
-    .muted { color: var(--muted); }
+    a:hover { text-decoration: underline; }
+    table { display: block; max-width: 100%; overflow-x: auto; }
+
+    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
+            padding: 20px 32px; margin-bottom: 20px; }
+    .top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 32px; }
+    .top .name { flex: 1; font-style: italic; font-size: 1.15rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; font-style: italic; }
+    h1 { margin: 0 0 4px; font-size: 1.7rem; font-variant: small-caps; letter-spacing: 0.05em; }
+    .print { overflow-wrap: break-word; }
+    .print p { margin: 0; text-indent: 1.5em; }
+    .print .centered, .print .centered p { text-align: center; text-indent: 0; margin: 0.7em 0; }
+    .print .small-caps { font-variant: small-caps; }
+    .print table { max-width: 100%; font-size: 0.85rem; border-collapse: collapse; margin: 0.8em auto; }
+    .print td, .print th { padding: 1px 6px; vertical-align: top; }
+    .page-marker { display: none; }
+    .intro { color: var(--muted); margin: 4px 0 20px; }
+    .item { border: 1px solid var(--border); border-radius: 2px; padding: 16px 22px; margin-bottom: 16px; }
+    .item h2 { margin: 0 0 6px; font-size: 1.2rem; font-variant: small-caps; letter-spacing: 0.05em; }
+    .item p { margin: 0 0 10px; }
   </style>
 </head>
 <body>
   <div class="page">
-    <p><a href="/dnb/home.html">&larr; Dictionary of National Biography</a></p>
-    <h1>Ancillary</h1>
-    <p class="muted">The prefaces, lists and errata are not exported yet.</p>
+    <div class="card top">
+      <a class="name" href="/home.html">Dictionary of National Biography</a>
+      <a href="/index.html">Lives</a>
+      <a href="/contributors.html">Contributors</a>
+      <a href="/ancillary.html">Ancillary</a>
+    </div>
+    <div class="card">
+      <h1>Ancillary</h1>
+      <p class="intro">What the book prints about itself.</p>
+      <div class="item">
+        <h2>A Statistical Account</h2>
+        <p>How the Dictionary was made, by its editor, Sidney Lee, on finishing it in 1900: its beginnings, its workings, its contributors, and its lives counted by letter and by century.</p>
+        <a href="/statistical-account.html">Read &rarr;</a>
+      </div>
+      <div class="item">
+        <h2>Prefatory Note to the Supplement</h2>
+        <p>Of 1901: how the first Supplement was chosen, and why it ends with the death of Queen Victoria.</p>
+        <a href="/supplement-preface.html">Read &rarr;</a>
+      </div>
+      <div class="item">
+        <h2>Memoir of George Smith</h2>
+        <p>The publisher who founded the Dictionary and paid for it, by Sidney Lee: Ruskin, Thackeray, Charlotte Bront&euml;, the <i>Cornhill Magazine</i> and the <i>Pall Mall Gazette</i>.</p>
+        <a href="/george-smith.html">Read &rarr;</a>
+      </div>
+      <div class="item">
+        <h2>Prefatory Note to the Second Supplement</h2>
+        <p>Of 1912: the lives of those who died between 1901 and 1911.</p>
+        <a href="/second-supplement-preface.html">Read &rarr;</a>
+      </div>
+      <div class="item">
+        <h2>Prefatory Note, 1912&ndash;1921</h2>
+        <p>Of 1927, the first volume to come from the Oxford University Press.</p>
+        <a href="/third-supplement-preface.html">Read &rarr;</a>
+      </div>
+      <div class="item">
+        <h2>Memoir of Sir Sidney Lee</h2>
+        <p>The Dictionary&rsquo;s second editor, and the working of the office he ran.</p>
+        <a href="/sidney-lee.html">Read &rarr;</a>
+      </div>
+    </div>
   </div>
 </body>
 </html>

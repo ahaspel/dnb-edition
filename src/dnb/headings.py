@@ -37,6 +37,7 @@ _SEP = re.compile(r"[ \t]*(?:,[ \t]*)?(?:\n(?![ \t]*\n)[ \t]*)?")
 _OR = re.compile(r"or[ \t]+")
 _WORD = re.compile(r"[^\s,;:(){}\[\]«»|]+")
 _SMALL_CAPS = re.compile(r"\{\{(?:sc|asc|small[\s\-]?caps?)\|[^{}|]*\}\}", re.I)
+_LINK_CLOSE = re.compile(r"\s*\]\]")
 _END = re.compile(r"\s*(?:\]\]\s*)?[(\[,.]")
 
 
@@ -47,7 +48,18 @@ def _capitals(word: str) -> bool:
 
 
 def heading_end(opening: str, bold_end: int) -> int:
-    """Where the heading whose bold run ends at `bold_end` really ends."""
+    """Where the heading whose bold run ends at `bold_end` really ends: at the
+    end of the name, and past the `]]` of an author link that ends with it
+    (`afterwards [[Author:…|«B»HALLIWELL-PHILLIPPS«/B», JAMES ORCHARD]]`)."""
+    end = _name_end(opening, bold_end)
+    close = _LINK_CLOSE.match(opening, end)
+    if close and opening.count("[[", 0, end) > opening.count("]]", 0, end):
+        return close.end()
+    return end
+
+
+def _name_end(opening: str, bold_end: int) -> int:
+    """Where the full name ends."""
     committed = pos = bold_end   # the end of the last CAPITALS word taken
     closing = None               # the end of small capitals that may close the name
     while True:

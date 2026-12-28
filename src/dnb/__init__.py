@@ -153,16 +153,15 @@ DNB = Corpus(
     page_layout=_page_layout,
     # Transcription faults, corrected before anything reads the source.
     data_files=frozenset({"corrections.json", "templates/scan_page.md", "signatures.json",
-                          "hyphen_map.json"}),
+                          "hyphen_map.json", "writer_rulings.json"}),
     # Under this repository's root — a book of its own, so no other book's
     # outputs can share them.
     derived_dir="data/derived",
     images_dir="data/images",
-    # The site: under a path of the author's own host, so every address the
-    # engine writes starts with /dnb (`Corpus.root`).
-    site="https://reference.aaronhaspel.com/dnb",
+    # The site: a domain of its own, as every book has.
+    site="https://dnb1900.org",
     work_name="Dictionary of National Biography",
-    edition_label="1885–1900",
+    edition_label="1885–1927",
     monogram="DNB",
     contributor_example="Lee",
     site_dir="site",

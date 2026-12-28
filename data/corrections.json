@@ -484,6 +484,11 @@
    "from": "nued to 1814 {translated, a",
    "to": "nued to 1814 (translated, a",
    "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "(1508–1637)",
+   "to": "(1508–1537)",
+   "why": "the figures as the page prints them"
   }
  ],
  "5:330": [
@@ -595,6 +600,11 @@
    "from": "ted 16 Nov. (''Hist. MSS. Comm. 4th Rep. 234 b''}. He at once ",
    "to": "ted 16 Nov. (''Hist. MSS. Comm. 4th Rep. 234 b''). He at once ",
    "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "interesting facts.]}}\n{{DNB GA}}",
+   "to": "interesting facts.]}}\n{{DNB OA}}",
+   "why": "the signature as the page prints it"
   }
  ],
  "6:382": [
@@ -654,6 +664,11 @@
    "from": "cal Efforts' {''ib''. lxxvi",
    "to": "cal Efforts' (''ib''. lxxvi",
    "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "l09",
+   "to": "109",
+   "why": "the figures as the page prints them"
   }
  ],
  "9:115": [
@@ -713,6 +728,11 @@
    "from": "50,000''l''. {Conduct, 291-",
    "to": "50,000''l''. (Conduct, 291-",
    "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "17O8",
+   "to": "1708",
+   "why": "the figures as the page prints them"
   }
  ],
  "10:353": [
@@ -1754,6 +1774,11 @@
    "from": "on-on-Thames {''Ann. Paul.'",
    "to": "on-on-Thames (''Ann. Paul.'",
    "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "l93",
+   "to": "193",
+   "why": "the figures as the page prints them"
   }
  ],
  "39:214": [
@@ -2246,6 +2271,11 @@
    "from": "Albans. [See {sc|Richard}}.",
    "to": "Albans. [See {{sc|Richard}}.",
    "why": "markup slip on Wikisource: a small-capitals template opened with one brace"
+  },
+  {
+   "from": "l292",
+   "to": "1292",
+   "why": "the figures as the page prints them"
   }
  ],
  "60:35": [
@@ -2538,6 +2568,11 @@
    "from": "v. Suppl. II]], and among t",
    "to": "v. Suppl. II], and among t",
    "why": "markup slip on Wikisource: the bracket after \"q. v.\" closed twice"
+  },
+  {
+   "from": "20 April 1820",
+   "to": "20 April 1826",
+   "why": "the figures as the page prints them"
   }
  ],
  "68:37": [
@@ -2871,6 +2906,11 @@
    "from": " Kent on Ponnenden Heath un",
    "to": " Kent on Pennenden Heath un",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": " l Nov",
+   "to": " 1 Nov",
+   "why": "the figures as the page prints them"
   }
  ],
  "32:94": [
@@ -6774,6 +6814,11 @@
    "from": "grant of 400Z. wherewi",
    "to": "grant of 400''l''. wherewi",
    "why": "scanning fault on an unproofread page; the scan has the number as corrected"
+  },
+  {
+   "from": "'''capable de tout''",
+   "to": "''capable de tout''",
+   "why": "a stray apostrophe beside the italic marks"
   }
  ],
  "68:327": [
@@ -11109,6 +11154,11 @@
    "from": "xchange of \nliumorous verses with",
    "to": "xchange of \nhumorous verses with",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "April I710",
+   "to": "April 1710",
+   "why": "the figures as the page prints them"
   }
  ],
  "2:85": [
@@ -11562,6 +11612,11 @@
    "from": " his native oounty for several",
    "to": " his native county for several",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "(1740–1827)",
+   "to": "(1746–1827)",
+   "why": "the figures as the page prints them"
   }
  ],
  "4:345": [
@@ -11626,6 +11681,16 @@
    "from": "my accounts oftice by Canning,",
    "to": "my accounts office by Canning,",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "('''MS. Add''. 29191 )",
+   "to": "(''MS. Add''. 29191)",
+   "why": "a stray apostrophe beside the italic marks"
+  },
+  {
+   "from": "(1667–1736)",
+   "to": "(1657–1736)",
+   "why": "the figures as the page prints them"
   }
  ],
  "4:397": [
@@ -11786,6 +11851,11 @@
    "from": " before and atter the battle ",
    "to": " before and after the battle ",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "born in 1709",
+   "to": "born in 1759",
+   "why": "the figures as the page prints them"
   }
  ],
  "5:122": [
@@ -11833,6 +11903,16 @@
    "from": "eciphering. lt includes a ",
    "to": "eciphering. It includes a ",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l782",
+   "to": "1782",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "Linco1n",
+   "to": "Lincoln",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:180": [
@@ -11859,6 +11939,11 @@
    "from": "espondence. lt is, however",
    "to": "espondence. It is, however",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "B1ake",
+   "to": "Blake",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:203": [
@@ -11894,6 +11979,11 @@
    "from": "ll of a man withbut at the same",
    "to": "ll of a man without at the same",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Ma1mesbury",
+   "to": "Malmesbury",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:241": [
@@ -11906,6 +11996,11 @@
    "from": " rebuke and_cha1lenge from Robert",
    "to": " rebuke and_challenge from Robert",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "B1ood",
+   "to": "Blood",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:243": [
@@ -11920,6 +12015,11 @@
    "from": "s 'Adagia,' publishcd in 1529, an",
    "to": "s 'Adagia,' published in 1529, an",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Bib1iotheca",
+   "to": "Bibliotheca",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:252": [
@@ -11970,6 +12070,11 @@
    "from": "h the stone,aud complicated",
    "to": "h the stone,and complicated",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Bod1ey",
+   "to": "Bodley",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:309": [
@@ -11977,6 +12082,11 @@
    "from": " well-known achoolmaster who lived a",
    "to": " well-known schoolmaster who lived a",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l Sept",
+   "to": "1 Sept",
+   "why": "the figures as the page prints them"
   }
  ],
  "5:311": [
@@ -12003,6 +12113,11 @@
    "from": "aron of the exchequor, and\n<secti",
    "to": "aron of the exchequer, and\n<secti",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l678-l751",
+   "to": "1678-1751",
+   "why": "the figures as the page prints them"
   }
  ],
  "5:339": [
@@ -12017,6 +12132,16 @@
    "from": " Dr. Bond's fami1y.]}}{{DNB ES",
    "to": " Dr. Bond's family.]}}{{DNB ES",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "il1ustrata",
+   "to": "illustrata",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "Tou1min",
+   "to": "Toulmin",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:350": [
@@ -12024,6 +12149,11 @@
    "from": "d remain in continement until these",
    "to": "d remain in confinement until these",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l798",
+   "to": "1798",
+   "why": "the figures as the page prints them"
   }
  ],
  "5:357": [
@@ -12095,6 +12225,11 @@
    "from": "f —— Cassy, hy whom he had",
    "to": "f —— Cassy, by whom he had",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Ma1ynes",
+   "to": "Malynes",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:418": [
@@ -12161,6 +12296,11 @@
    "from": ". 640). The sucoess of his book",
    "to": ". 640). The success of his book",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Car1yle",
+   "to": "Carlyle",
+   "why": "the letters as the page prints them"
   }
  ],
  "5:446": [
@@ -12264,6 +12404,11 @@
    "from": "rip,' 1861, beaides very numero",
    "to": "rip,' 1861, besides very numero",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l74",
+   "to": "174",
+   "why": "the figures as the page prints them"
   }
  ],
  "6:424": [
@@ -12368,6 +12513,21 @@
    "from": "aunch Roman catliolic, yet his lo",
    "to": "aunch Roman catholic, yet his lo",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "40O",
+   "to": "400",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "16 May 1667",
+   "to": "16 May 1567",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "In 1600 he was knighted",
+   "to": "In 1566 he was knighted",
+   "why": "the figures as the page prints them"
   }
  ],
  "7:55": [
@@ -12450,6 +12610,11 @@
    "from": "s presented bv Archbishop ",
    "to": "s presented by Archbishop ",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l300",
+   "to": "1300",
+   "why": "the figures as the page prints them"
   }
  ],
  "7:133": [
@@ -12478,6 +12643,11 @@
    "from": "e a history ot France but ",
    "to": "e a history of France but ",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "53l4",
+   "to": "5314",
+   "why": "the figures as the page prints them"
   }
  ],
  "7:175": [
@@ -12542,6 +12712,11 @@
    "from": "ever before pub1ished,’ &c., 1816",
    "to": "ever before published,’ &c., 1816",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Wes1ey",
+   "to": "Wesley",
+   "why": "the letters as the page prints them"
   }
  ],
  "7:282": [
@@ -12618,6 +12793,11 @@
    "from": "ly enriched bim. In 1221 he",
    "to": "ly enriched him. In 1221 he",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Hen. III''').",
+   "to": "Hen. III'').",
+   "why": "a stray apostrophe beside the italic marks"
   }
  ],
  "7:324": [
@@ -12637,6 +12817,11 @@
    "from": "me there he eaid what evil h",
    "to": "me there he said what evil h",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "June l232",
+   "to": "June 1232",
+   "why": "the figures as the page prints them"
   }
  ],
  "7:327": [
@@ -12679,6 +12864,11 @@
    "from": "ortation of oorn, pointing o",
    "to": "ortation of corn, pointing o",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Infide1s",
+   "to": "Infidels",
+   "why": "the letters as the page prints them"
   }
  ],
  "7:359": [
@@ -12946,6 +13136,16 @@
    "from": "‘by several gent1emen,’ said to b",
    "to": "‘by several gentlemen,’ said to b",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "e1son",
+   "to": "elson",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "l689",
+   "to": "1689",
+   "why": "the figures as the page prints them"
   }
  ],
  "9:53": [
@@ -12953,6 +13153,16 @@
    "from": "cept that a re1ative, Sir Thomas",
    "to": "cept that a relative, Sir Thomas",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "(1780–1834)",
+   "to": "(1760–1834)",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "n July 1698",
+   "to": "n July 1693",
+   "why": "the figures as the page prints them"
   }
  ],
  "9:59": [
@@ -13009,6 +13219,16 @@
    "from": " and he was suhsequently created D.D",
    "to": " and he was subsequently created D.D",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l008",
+   "to": "1008",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "l55",
+   "to": "155",
+   "why": "the figures as the page prints them"
   }
  ],
  "9:106": [
@@ -13037,6 +13257,11 @@
    "from": "nd edition, wiih additions o",
    "to": "nd edition, with additions o",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "1660-l",
+   "to": "1660-1",
+   "why": "the figures as the page prints them"
   }
  ],
  "9:134": [
@@ -13114,6 +13339,16 @@
    "from": ". He was an accomplishsd scholar and",
    "to": ". He was an accomplished scholar and",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "(1881–1883)",
+   "to": "(1831–1883)",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "Wa1pole",
+   "to": "Walpole",
+   "why": "the letters as the page prints them"
   }
  ],
  "10:15": [
@@ -13233,6 +13468,11 @@
    "from": "lace in the genera1's hands the",
    "to": "lace in the general's hands the",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Whiteha1l",
+   "to": "Whitehall",
+   "why": "the letters as the page prints them"
   }
  ],
  "10:105": [
@@ -13323,6 +13563,11 @@
    "from": "ith him had probablv ceased. It ",
    "to": "ith him had probably ceased. It ",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l363",
+   "to": "1363",
+   "why": "the figures as the page prints them"
   }
  ],
  "10:167": [
@@ -13407,6 +13652,11 @@
    "from": " some years atter her death) ",
    "to": " some years after her death) ",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Aristote1is",
+   "to": "Aristotelis",
+   "why": "the letters as the page prints them"
   }
  ],
  "10:230": [
@@ -13419,6 +13669,16 @@
    "from": "bishops and ecelesiastical ceremonies.",
    "to": "bishops and ecclesiastical ceremonies.",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l436",
+   "to": "1436",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "l35",
+   "to": "135",
+   "why": "the figures as the page prints them"
   }
  ],
  "10:232": [
@@ -13440,6 +13700,26 @@
    "from": "to hear the cliarges brought aga",
    "to": "to hear the charges brought aga",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "much occu ied",
+   "to": "much occupied",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "at Oxfordi lle was",
+   "to": "at Oxford. He was",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "July l441",
+   "to": "July 1441",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "16l7",
+   "to": "1617",
+   "why": "the figures as the page prints them"
   }
  ],
  "10:241": [
@@ -13485,6 +13765,11 @@
    "from": "ly 1772, he beoame into posses",
    "to": "ly 1772, he became into posses",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Chiswe1l",
+   "to": "Chiswell",
+   "why": "the letters as the page prints them"
   }
  ],
  "10:278": [
@@ -13591,6 +13876,11 @@
    "from": "es in Spain toiis own absence",
    "to": "es in Spain to his own absence",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l77",
+   "to": "177",
+   "why": "the figures as the page prints them"
   }
  ],
  "10:342": [
@@ -13674,6 +13964,21 @@
    "from": "his immense posseasions in Wales an",
    "to": "his immense possessions in Wales an",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "203-l",
+   "to": "203-1",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "Par1iament",
+   "to": "Parliament",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "Wiltshire in 1677",
+   "to": "Wiltshire in 1577",
+   "why": "the figures as the page prints them"
   }
  ],
  "10:393": [
@@ -13815,6 +14120,11 @@
    "from": "Pierrepont, marguis of Dorchest",
    "to": "Pierrepont, marquis of Dorchest",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l774",
+   "to": "1774",
+   "why": "the figures as the page prints them"
   }
  ],
  "11:445": [
@@ -13829,6 +14139,21 @@
    "from": " obtain the earldcm, and the in",
    "to": " obtain the earldom, and the in",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "Gi1lesoop",
+   "to": "Gillescop",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "recogised as in full",
+   "to": "recognised as in full",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "pp. 824, Bannatyne",
+   "to": "pp. 82–4, Bannatyne",
+   "why": "as the page prints it"
   }
  ],
  "12:8": [
@@ -14605,6 +14930,11 @@
    "from": " and died a fow hours after",
    "to": " and died a few hours after",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "8O",
+   "to": "80",
+   "why": "the figures as the page prints them"
   }
  ],
  "21:14": [
@@ -15054,6 +15384,11 @@
    "from": " 1867. 1877,evo, 5. \"Atlas ",
    "to": " 1867. 1877,8vo, 5. \"Atlas ",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "'''JOHNSTON''', ALEXANDER KEITH, the elder (1804-1871), geographer, fourth son of Andrew Johnston, by Isnbel, daughter of Archibald Keith of Newbattle, was born at Kirhhill, near Penicuik, Midlothian, on 28 Dec. 1804. He was educated at the high school and university of Edinburgh, was apprenticed in 1830 to the Edinburgh engraving firm of James Kirkwood & Sons, and in 1826 went into partnership as an engraver with his brother William [q. v.] His first maps appeared in 'A Traveller's Guide Book,' 1830. On 8 Feb. 1840 he was appointed geographer at Edinburgh in ordinary to the queen. In 1843 he made a tour in Germany, visited Berlin, Dresden, Munich, and Frankfort, and was introduced to some of the most eminent German geographers. For the rest of his life he resided chiefly in Edinburgh, but paid a visit to Paris, where he met Humboldt, in 1845, and made a tour in Palestine in 1863. He was elected fellow of the Royal Geogmphical Society in 1843, of the Geological Society in 1845, and of the Royal Society of Edinburgh in 1850. The Royal Geographical Society of Berlin gave him a diploma in 1848, and the London International Exhibition of 1851 awarded him a medal for a globe Illustrative of physical geography, the first ever constructed. In a paper read before the Royal Society of Edinburgh in 1851 he exposed the perfunctory manner in which the work of the Scottish ordnance survey was done,and thus initiated a salutary reform. He was honorary secretary and one of the founders of the Scottish Meteorological Society, was elected in 1852 a member of the Edinburgh Geological Society, received the degree of LL.D. from the Edinburgh University in 1805, and was awarded the patron's or Victoria medal by the Royal Geographical Society in 1871. He was also a fellow of the Geographical Society of Paris, and corresponding member of the Imperial Geographical Societies of Vienna and St. Petersburgh, of the Geographical Society of Bombay, and of the Geographical and Statistical Society of America. He died at Ben Rhydding, Yorkshire from effusion of blood on the brain, on 9 July 1871, and was buried on the 14th in the Orange cemetery, Edinburgh. He was a member of the congregation and a penional friend of Dr. Candlish, whom, on the secession in 1843, he followed to bis new free St. George's Church, with which he remained closely connected throughout life. \n\nJohnston married, on 3 Aug. 1837, Margaret, daughter of Robert Gray of Edinburgh, by whom he had eleven children, of whom six survived him. His eldest son was Alexander Keith Johnston [q. v.] \n\nJohnston's principal publicutiotis were: 1, 'The National Atlas of Hiatorical, Commercial, and I'oliticftl Geography, accompanied by Maps and Illustrulions of the Physical Geography of the Globe by Dr. Heinrich Berghaus, Professor of Geoeraphy, Berlin, and an Ethnographic Map of Europe, by Dr. Gustaf Kombat,' Edinburgh, 1843, fol. ; lithographic edition, omitting the section on physical geography, 1854, fol. 2. The Physical Atlas of Natural Phenomena: a series of Maps and XlluEtrations of the Geographical Distribution of Natural Phenomena, embracing: i. Geology, ii. Hydrography, iii. Meteorology, iv. Natural History,' Edinburgh and London, 1846, 1850, 1856, fol. This work, the first physical atlas ever published in England, was dedicated to Humboldt, at whose suggestion it had been undertaken. 3. Atlas to Alison's 'History of Europe,' Edinburgh, 1848,1850, 1853, 4to. 4. 'The Dictionary of Geography, Descriptive, Physical, Statistical, and Historical, forming a complete general Gazetteer of the World,' Loudon, I850, 1859. 1860, 1862; 1864, 1867. 1877,8vo, 5. \"Atlas of Physical Geography,' Edinburgh and London, 1852, 4to. 6. 'Atlas of General and Descriptive Geography.' Edinburgh and London, 1852, 1863, 4to; 'school' edition, 1852, 4to; 'elementary school' edition, 1853. 4to. 1858, 8vo. 7. 'A School Atlas of Physical Geogrnphy.' Edinburgh and London, 1852. 1869, 8vo. 8. 'Atlas of Clasical Geography,' Edinburgh and London, 1853, 1866, 4to. 9. 'Atlas of Astronomy,' ed. J. Hind, Edinburgh and London, 1855, 1869, 4to, 8vo : ' school ' edition, 185i), 8vo. 10. 'Atlas of the United States, British and Central America,' 1857, fol. 11. 'The Royal Atlas of Modern Geography, exhibiting in a series of entirely original and authentic Maps the present condition of Geographical. Dis- \n",
+   "to": "'''JOHNSTON''', ALEXANDER KEITH, the elder (1804–1871), geographer, fourth son of Andrew Johnston, by Isabel, daughter of Archibald Keith of Newbattle, was born at Kirkhill, near Penicuik, Midlothian, on 28 Dec. 1804. He was educated at the high school and university of Edinburgh, was apprenticed in 1820 to the Edinburgh engraving firm of James Kirkwood & Sons, and in 1826 went into partnership as an engraver with his brother William [q. v.] His first maps appeared in ‘A Traveller's Guide Book,’ 1830. On 8 Feb. 1840 he was appointed geographer at Edinburgh in ordinary to the queen. In 1842 he made a tour in Germany, visited Berlin, Dresden, Munich, and Frankfort, and was introduced to some of the most eminent German geographers. For the rest of his life he resided chiefly in Edinburgh, but paid a visit to Paris, where he met Humboldt, in 1845, and made a tour in Palestine in 1863. He was elected fellow of the Royal Geographical Society in 1843, of the Geological Society in 1845, and of the Royal Society of Edinburgh in 1850. The Royal Geographical Society of Berlin gave him a diploma in 1848, and the London International Exhibition of 1851 awarded him a medal for a globe illustrative of physical geography, the first ever constructed. In a paper read before the Royal Society of Edinburgh in 1851 he exposed the perfunctory manner in which the work of the Scottish ordnance survey was done, and thus initiated a salutary reform. He was honorary secretary and one of the founders of the Scottish Meteorological Society, was elected in 1862 a member of the Edinburgh Geological Society, received the degree of LL.D. from the Edinburgh University in 1865, and was awarded the patron's or Victoria medal by the Royal Geographical Society in 1871. He was also a fellow of the Geographical Society of Paris, and a corresponding member of the Imperial Geographical Societies of Vienna and St. Petersburg, of the Geographical Society of Bombay, and of the Geographical and Statistical Society of America. He died at Ben Rhydding, Yorkshire, from effusion of blood on the brain, on 9 July 1871, and was buried on the 14th in the Grange cemetery, Edinburgh. He was a member of the congregation and a personal friend of Dr. Candlish, whom, on the secession in 1843, he followed to his new free St. George's Church, with which he remained closely connected throughout life.\n\nJohnston married, on 3 Aug. 1837, Margaret, daughter of Robert Gray of Edinburgh, by whom he had eleven children, of whom six survived him. His eldest son was Alexander Keith Johnston [q. v.]\nJohnston's principal publications were: 1. ‘The National Atlas of Historical, Commercial, and Political Geography, accompanied by Maps and Illustrations of the Physical Geography of the Globe by Dr. Heinrich Berghaus, Professor of Geography, Berlin, and an Ethnographic Map of Europe by Dr. Gustaf Kombst,’ Edinburgh, 1843, fol.; lithographic edition, omitting the section on physical geography, 1854, fol. 2. ‘The Physical Atlas of Natural Phenomena: a series of Maps and Illustrations of the Geographical Distribution of Natural Phenomena, embracing: i. Geology, ii. Hydrography, iii. Meteorology, iv. Natural History,’ Edinburgh and London, 1848, 1850, 1856, fol. This work, the first physical atlas ever published in England, was dedicated to Humboldt, at whose suggestion it had been undertaken. 3. Atlas to Alison's ‘History of Europe,’ Edinburgh, 1848, 1850, 1853, 4to. 4. ‘The Dictionary of Geography, Descriptive, Physical, Statistical, and Historical, forming a complete general Gazetteer of the World,’ London, 1850, 1859, 1860, 1862, 1864, 1867, 1877, 8vo. 5. ‘Atlas of Physical Geography,’ Edinburgh and London, 1852, 4to. 6. ‘Atlas of General and Descriptive Geography,’ Edinburgh and London, 1852, 1863, 4to; ‘school’ edition, 1852, 4to; ‘elementary school’ edition, 1853, 4to, 1858, 8vo. 7. ‘A School Atlas of Physical Geography,’ Edinburgh and London, 1852, 1869, 8vo. 8. ‘Atlas of Classical Geography,’ Edinburgh and London, 1853, 1866, 4to. 9. ‘Atlas of Astronomy,’ ed. J. Hind, Edinburgh and London, 1855, 1869, 4to, 8vo; ‘school’ edition, 1855, 8vo. 10. ‘Atlas of the United States, British and Central America,’ 1857, fol. 11. ‘The Royal Atlas of Modern Geography, exhibiting in a series of entirely original and authentic Maps the present condition of Geographical \n",
+   "why": "the column as the page prints it; the next page's copy of these lines, which was read and corrected"
   }
  ],
  "30:130": [
@@ -15228,6 +15563,11 @@
    "from": "lied by the paintor). 1864 p. 2",
    "to": "lied by the painter). 1864 p. 2",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "(1628–1892)",
+   "to": "(1628–1692)",
+   "why": "the figures as the page prints them"
   }
  ],
  "32:57": [
@@ -15252,6 +15592,11 @@
    "from": "family once posseseed of consider",
    "to": "family once possessed of consider",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "(1802–1888)",
+   "to": "(1802–1838)",
+   "why": "the figures as the page prints them"
   }
  ],
  "32:61": [
@@ -15446,6 +15791,11 @@
    "from": "between the aasassination of the suit",
    "to": "between the assassination of the suit",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "164O",
+   "to": "1640",
+   "why": "the figures as the page prints them"
   }
  ],
  "33:157": [
@@ -15613,6 +15963,11 @@
    "from": "Scotland to nght the usurper",
    "to": "Scotland to right the usurper",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "October 1690",
+   "to": "October 1590",
+   "why": "the figures as the page prints them"
   }
  ],
  "35:101": [
@@ -15641,6 +15996,11 @@
    "from": " contains a biographv of the poet",
    "to": " contains a biography of the poet",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "December 1868",
+   "to": "December 1863",
+   "why": "the figures as the page prints them"
   }
  ],
  "35:231": [
@@ -15716,6 +16076,11 @@
    "from": "dward|Dict. ot Austral. Bi",
    "to": "dward|Dict. of Austral. Bi",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "(1709–1820)",
+   "to": "(1769–1820)",
+   "why": "the figures as the page prints them"
   }
  ],
  "36:63": [
@@ -15730,6 +16095,11 @@
    "from": "r one year (tb. p. 662). A",
    "to": "r one year (ib. p. 662). A",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "l73",
+   "to": "173",
+   "why": "the figures as the page prints them"
   }
  ],
  "36:93": [
@@ -15846,6 +16216,11 @@
    "from": "died almost immediatelv. He occasio",
    "to": "died almost immediately. He occasio",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "FREDERICK (1810–1883)",
+   "to": "FREDERICK (1818–1872)",
+   "why": "the figures as the page prints them"
   }
  ],
  "36:294": [
@@ -16345,6 +16720,11 @@
    "from": "), admiral, seoond son of Cook",
    "to": "), admiral, second son of Cook",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": " l June",
+   "to": " 1 June",
+   "why": "the figures as the page prints them"
   }
  ],
  "42:397": [
@@ -16774,6 +17154,11 @@
    "from": "lsled being atill her second ",
    "to": "lsled being still her second ",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "\nWELLWOOD, {{sc|Sir}} HENRY MONCREIFE (1750-1827)",
+   "to": "\n'''WELLWOOD''', {{sc|Sir}} HENRY MONCREIFE (1750–1827)",
+   "why": "the heading lost its bold; as the page prints it"
   }
  ],
  "62:13": [
@@ -16821,6 +17206,11 @@
    "from": "7 he was\nan unauccessful candidate f",
    "to": "7 he was\nan unsuccessful candidate f",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "5l2",
+   "to": "512",
+   "why": "the figures as the page prints them"
   }
  ],
  "63:239": [
@@ -17062,6 +17452,11 @@
    "from": "{{hyphenated word end|ment|disinterment}}",
    "to": "ment",
    "why": "the word's first half ends the page before with a plain hyphen, unmarked, so its end is plain too"
+  },
+  {
+   "from": "{{DNB CHS}}<section end=\"Newton, Charle",
+   "to": "{{DNB CS-h}}<section end=\"Newton, Charle",
+   "why": "the signature as the page prints it"
   }
  ],
  "66:240": [
@@ -17679,6 +18074,11 @@
    "from": "Henry YI, Bosv",
    "to": "Henry VI, Bosv",
    "why": "scanning fault in a numeral: letters for the figures printed"
+  },
+  {
+   "from": "18l3",
+   "to": "1813",
+   "why": "the figures as the page prints them"
   }
  ],
  "7:14": [
@@ -17827,6 +18227,11 @@
    "from": " Hen. Ill (28 O",
    "to": " Hen. III (28 O",
    "why": "scanning fault in a numeral: letters for the figures printed"
+  },
+  {
+   "from": "'''Edward III'');",
+   "to": "''Edward III'');",
+   "why": "a stray apostrophe beside the italic marks"
   }
  ],
  "38:185": [
@@ -17897,6 +18302,11 @@
    "from": " Geo. Ill, cap.",
    "to": " Geo. III, cap.",
    "why": "scanning fault in a numeral: letters for the figures printed"
+  },
+  {
+   "from": "''Annals of the Road''', p. 29",
+   "to": "''Annals of the Road'', p. 29",
+   "why": "a stray apostrophe beside the italic marks"
   }
  ],
  "46:384": [
@@ -17967,6 +18377,41 @@
    "from": "uppl. IT}.\nHe th",
    "to": "uppl. II].\nHe th",
    "why": "scanning fault in a numeral: letters for the figures printed"
+  },
+  {
+   "from": "</noinclude>Scott\n\nexerted great influence",
+   "to": "</noinclude>exerted great influence",
+   "why": "the running head, left in the text"
+  },
+  {
+   "from": "merchant, Perth ;\n\n276\n\nScott\n\nby her",
+   "to": "merchant, Perth ;\nby her",
+   "why": "the running head, left in the text"
+  },
+  {
+   "from": "Edinburgh, 1894. 4,\n",
+   "to": "Edinburgh, 1894. 4.\n",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "Pittendrigh Mazcgillivray",
+   "to": "Pittendrigh Macgillivray",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "[Private information ; Scotsman, 19 April\n1909; Layman’s Book of the General\nAssembly, Edinburgh, 1907.] JAC.\n\nSCOTT, CLEMENT WILLIAM (1841-—\n1904)",
+   "to": "{{smaller block|[Private information ; Scotsman, 19 April\n1909; Layman’s Book of the General\nAssembly, Edinburgh, 1907.]}}{{DNB JC Cooper}}\n\n'''SCOTT''', CLEMENT WILLIAM (1841–1904)",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "on 6 Oct. 184], was son",
+   "to": "on 6 Oct. 1841, was son",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "In 1870 :he joined",
+   "to": "In 1870 he joined",
+   "why": "as the page prints it"
   }
  ],
  "2:415": [
@@ -18087,6 +18532,11 @@
    "from": "she wrote a three-",
    "to": "she wrote a three-act",
    "why": "transcription fault where a word is broken over the page"
+  },
+  {
+   "from": "(1760–1824)",
+   "to": "(1750–1824)",
+   "why": "the figures as the page prints them"
   }
  ],
  "24:306": [
@@ -18108,6 +18558,11 @@
    "from": "commenced practice as a solo-",
    "to": "commenced practice as a sol-",
    "why": "transcription fault where a word is broken over the page"
+  },
+  {
+   "from": "London in 1768",
+   "to": "London in 1758",
+   "why": "the figures as the page prints them"
   }
  ],
  "4:358": [
@@ -18171,6 +18626,11 @@
    "from": "{{hyphenated word end|sex|Middlesex}}",
    "to": "sex",
    "why": "the word's first half ends the page before with a plain hyphen, unmarked, so its end is plain too"
+  },
+  {
+   "from": "'''Political State'')",
+   "to": "''Political State'')",
+   "why": "a stray apostrophe beside the italic marks"
   }
  ],
  "6:129": [
@@ -18295,6 +18755,11 @@
    "from": "{{hwe|mon|sermon}}",
    "to": "mon",
    "why": "the word's first half ends the page before with a plain hyphen, unmarked, so its end is plain too"
+  },
+  {
+   "from": "0xford",
+   "to": "Oxford",
+   "why": "the letters as the page prints them"
   }
  ],
  "24:161": [
@@ -18344,6 +18809,11 @@
    "from": "{{hwe|pointed|appointe}}",
    "to": "pointed",
    "why": "the word's first half ends the page before with a plain hyphen, unmarked, so its end is plain too"
+  },
+  {
+   "from": "('''Memoirs'', p. 229)",
+   "to": "(''Memoirs'', p. 229)",
+   "why": "a stray apostrophe beside the italic marks"
   }
  ],
  "33:326": [
@@ -18748,6 +19218,11 @@
    "from": "{{hws|ad|admission}}",
    "to": "ad-",
    "why": "the word's second half is plain on the next page, unmarked, so its first is plain too"
+  },
+  {
+   "from": "{{sc|'''de'''}} (1518?–1585)",
+   "to": "{{sc|de}} (1518?–1585)",
+   "why": "stray markup"
   }
  ],
  "18:424": [
@@ -18860,6 +19335,11 @@
    "from": "{{hws|illus|illustration}}",
    "to": "illus-",
    "why": "the word's second half is plain on the next page, unmarked, so its first is plain too"
+  },
+  {
+   "from": "Scot1and",
+   "to": "Scotland",
+   "why": "the letters as the page prints them"
   }
  ],
  "33:308": [
@@ -18923,6 +19403,11 @@
    "from": "{{hws|Eng|England}}",
    "to": "Eng-",
    "why": "the word's second half is plain on the next page, unmarked, so its first is plain too"
+  },
+  {
+   "from": "vols. ii.-v.]}} {{DNB WH}}{{Smaller block/e}}",
+   "to": "vols. ii.-v.]{{DNB WH}}{{Smaller block/e}}",
+   "why": "stray markup"
   }
  ],
  "48:276": [
@@ -19028,6 +19513,11 @@
    "from": "{{hws|un|unusual}}",
    "to": "un-",
    "why": "the word's second half is plain on the next page, unmarked, so its first is plain too"
+  },
+  {
+   "from": "personal knowledge.]}}\nH. H.\n",
+   "to": "personal knowledge.]}}\n{{DNB HH Head}}\n",
+   "why": "the signature as the page prints it"
   }
  ],
  "10:69": [
@@ -19238,6 +19728,16 @@
    "from": "Clifford}}.]]",
    "to": "Clifford}}.]",
    "why": "markup slip on Wikisource: a closing bracket that closes nothing"
+  },
+  {
+   "from": "'''CUMBERLAND'', {{sc|Duke of}} (1721",
+   "to": "'''CUMBERLAND''', {{sc|Duke of}} (1721",
+   "why": "the name's marks, so that its life is a life of its own"
+  },
+  {
+   "from": "'''CUMBERLAND'', {{sc|Duke of}} (1771",
+   "to": "'''CUMBERLAND''', {{sc|Duke of}} (1771",
+   "why": "the name's marks, so that its life is a life of its own"
   }
  ],
  "27:40": [
@@ -19432,6 +19932,11 @@
    "from": "{{*/i}} 'Memoir of the Rev. Hugh ",
    "to": "{{*!/i}} 'Memoir of the Rev. Hugh ",
    "why": "markup slip on Wikisource: a list item's template, a mark missing"
+  },
+  {
+   "from": "{{*!/c|15}}to the purposes of the Society for Promoting the Building and Enlargement of Churches and Chapels,' 1818.\n",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
   }
  ],
  "17:296": [
@@ -19488,6 +19993,11 @@
    "from": "{{DNB GPW}}",
    "to": "{{right|G. P. W.}}",
    "why": "markup slip on Wikisource: a signature's template that does not exist there, or that we do not read"
+  },
+  {
+   "from": "{{right|G. P. W.}}",
+   "to": "{{DNB GPW}}",
+   "why": "the signature as the page prints it"
   }
  ],
  "6:82": [
@@ -19502,6 +20012,3350 @@
    "from": "{{DNB footer initials|name=Herbert Edward Ryle|initials={{sc|Herbert Exon}}.}}",
    "to": "{{right|{{sc|Herbert Exon}}.}}",
    "why": "markup slip on Wikisource: a signature's template that does not exist there, or that we do not read"
+  },
+  {
+   "from": "{{right|{{sc|Herbert Exon}}.}}",
+   "to": "{{DNB Herbert Exon}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "1:13": [
+  {
+   "from": "|G. J. J.\n",
+   "to": "|G. J. H.\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "3:5": [
+  {
+   "from": "|A. G-n.\n|[[Author:Alfred Goodwin|Alfred Goodwin]]. \n",
+   "to": "|A. G-n.\n|[[Author:Alfred Goodwin|Alfred Goodwin]]. \n|-\n|G. G.\n|[[Author:Gordon Goodwin|Gordon Goodwin]].\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "3:375": [
+  {
+   "from": "xi. 38.]</small>\nE. D. J.\n",
+   "to": "xi. 38.]</small>\n{{DNB REA}}\n",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "3:333": [
+  {
+   "from": "{{right|{{SIC|R. R. T.|R. E. T.}}}}\n<section",
+   "to": "{{DNB RET}}\n<section",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "3:461": [
+  {
+   "from": "1649–67.]</small>\nP. E.\n",
+   "to": "1649–67.]</small>\n{{DNB FE}}\n",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "3:465": [
+  {
+   "from": "Notes on Calamy.]</small> \nA. R. G.\n",
+   "to": "Notes on Calamy.]</small> \n{{DNB ABG}}\n",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "3:400": [
+  {
+   "from": "London, 1826, 8vo.]</small>J. F. F.\n",
+   "to": "London, 1826, 8vo.]</small>{{DNB JFP}}\n",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "4:3": [
+  {
+   "from": "Rev. Profesor",
+   "to": "Rev. Professor",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "6:11": [
+  {
+   "from": "|-\n|G. G. B. \n",
+   "to": "|-\n|G. C. B.\n|[[Author:George Clement Boase|G. C. Boase]].\n|-\n|G. G. B. \n",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|-\n|J. K. L.\n",
+   "to": "|-\n|J. K.\n|[[Author:Joseph Knight|Joseph Knight]].\n|-\n|J. K. L.\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "11:5": [
+  {
+   "from": "|G. S. Boulder.",
+   "to": "|G. S. Boulger.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "15:6": [
+  {
+   "from": "T. F. Toui.",
+   "to": "T. F. Tout.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "17:5": [
+  {
+   "from": "|The Rev. William Banham, B.D, F.S.A",
+   "to": "|The Rev. William Benham, B.D., F.S.A.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "B. H. Blacken.",
+   "to": "B. H. Blacker.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "G. C. Boash.",
+   "to": "G. C. Boase.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|J. W. E\n|The Rev. J.W. Essworth, F.S.A",
+   "to": "|J. W. E.\n|The Rev. J. W. Ebsworth, F.S.A.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|J. G.\n|James Gardiner, LL.D.",
+   "to": "|J. G.\n|James Gairdner.\n|-\n|S. R. G.\n|S. R. Gardiner, LL.D.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "17:6": [
+  {
+   "from": "C. J. Rolinson.",
+   "to": "C. J. Robinson.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|T. F. T.\n|T. F. Tout.",
+   "to": "|T. F. T.\n|Professor T. F. Tout.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|Lieut-Colonel Vetch",
+   "to": "|Lieut.-Colonel Vetch",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "18:102": [
+  {
+   "from": "by Horatia K. T. Gatty.]</small>{{DNB PAH}}",
+   "to": "by Horatia K. T. Gatty.]</small>P. A. B.",
+   "why": "the signature as the page prints it"
+  },
+  {
+   "from": "T. Gatty.]</small>P. A. B.\n",
+   "to": "T. Gatty.]</small>{{DNB PAB}}\n",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "23:8": [
+  {
+   "from": "|J. H. 0. \n",
+   "to": "|J. H. O. \n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "24:14": [
+  {
+   "from": "The Rev. J. E. Washbourn.",
+   "to": "The Rev. J. R. Washbourn.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "25:5": [
+  {
+   "from": "{{left|G. F. B. B. G. F. Russell Barker.}}",
+   "to": "{{left|G. F. R. B. G. F. Russell Barker.}}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "C. L Kingsford.",
+   "to": "C. L. Kingsford.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "The Rev. H. R. Luard,D.D.",
+   "to": "The Rev. H. R. Luard, D.D.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "{{left|G. G Gordon Goodwin. }}",
+   "to": "{{left|G. G. . . Gordon Goodwin. }}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "{{left|A. G The Rev. Alexander Gordon.}}",
+   "to": "{{left|A. G. . . The Rev. Alexander Gordon.}}",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "25:6": [
+  {
+   "from": "{{left|J. M. R. J. M. Riggs.}}",
+   "to": "{{left|J. M. R. . . J. M. Rigg.}}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "{{left|J. B. M. J... Bass Mullinger.}}",
+   "to": "{{left|J. B. M. . . J. Bass Mullinger.}}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "{{left|F. M. O'd.. O'Donoghue.}}",
+   "to": "{{left|F. M. O'D. . . F. M. O'Donoghue.}}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "Capt. S. Pasfeild Oliver",
+   "to": "Capt. S. Pasfield Oliver",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "TheRev.ProfessorSanday.D.D.",
+   "to": "The Rev. Professor Sanday, D.D.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "Colonel Vetch, RE.",
+   "to": "Colonel Vetch, R.E.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "The Rev. F.St. John Thackeray.",
+   "to": "The Rev. F. St. John Thackeray.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "{{left|J. T. James Tait.}}",
+   "to": "{{left|J. T. . . James Tait.}}",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "28:6": [
+  {
+   "from": "|Fransis Watt",
+   "to": "|Francis Watt",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "William Reynell B.D.",
+   "to": "William Reynell, B.D.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "35:5": [
+  {
+   "from": "\nF E. .",
+   "to": "\nF. E. .",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "35:196": [
+  {
+   "from": "Society of Scotland, p. xiii.]</small>{{DNB JBM}}",
+   "to": "Society of Scotland, p. xiii.]</small>{{DNB JRM MacDonald}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "35:202": [
+  {
+   "from": "Annals of the Disruption; Brit. Mus. Cat.]}}\n{{DNB JBM}}",
+   "to": "Annals of the Disruption; Brit. Mus. Cat.]}}\n{{DNB JRM MacDonald}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "37:13": [
+  {
+   "from": "\nR D. .",
+   "to": "\nR. D. .",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "39:285": [
+  {
+   "from": "s.v. ‘Maclise.’]}}\n{{DNB JCM}}",
+   "to": "s.v. ‘Maclise.’]}}\n{{DNB CM}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "40:5": [
+  {
+   "from": "\n. T. G. . .",
+   "to": "\nJ. T. G. . .",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "T. F, Henderson.",
+   "to": "T. F. Henderson.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "43:5": [
+  {
+   "from": "The Rev. Professor Bo F.R.S.",
+   "to": "The Rev. Professor Bonney, F.R.S.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "The late H. Manners chester.",
+   "to": "The late H. Manners Chichester.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "44:11": [
+  {
+   "from": "\nE. B.   . . .  T{{small-caps|he}}",
+   "to": "\nR. B.   . . .  T{{small-caps|he}}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "\nC. E. B.  . .  C. E. B{{small-caps|eazley}}",
+   "to": "\nC. R. B.  . .  C. R. B{{small-caps|eazley}}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "\nR. E. G.  . . E. E. G{{small-caps|raves}}",
+   "to": "\nR. E. G.  . . R. E. G{{small-caps|raves}}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "\nJ. W. C{{small-caps|k}}.",
+   "to": "\nJ. W. C{{small-caps|-k}}.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "Miss A. M. C{{small-caps|larke}}",
+   "to": "Miss A. M. C{{small-caps|lerke}}",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "44:12": [
+  {
+   "from": "\n8. L.   . . . S{{small-caps|idney}}",
+   "to": "\nS. L.   . . . S{{small-caps|idney}}",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "S{{small-caps|igg}}mith.",
+   "to": "S{{small-caps|mith}}.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "M{{small-caps|argouliouth}}",
+   "to": "M{{small-caps|argoliouth}}",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "45:5": [
+  {
+   "from": "The Rev. Prof. Bonney, F.R.\n",
+   "to": "The Rev. Prof. Bonney, F.R.S.\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "47:6": [
+  {
+   "from": "|J. E. \n|Joseph Knight",
+   "to": "|J. K. \n|Joseph Knight",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|J. E. L. . . \n|Professor J. K. Laughton",
+   "to": "|J. K. L. . . \n|Professor J. K. Laughton",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|S. L.-P.'. . . \n",
+   "to": "|S. L.-P. . . \n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "48:6": [
+  {
+   "from": "|D. J. 0'D.\n",
+   "to": "|D. J. O'D.\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "52:10": [
+  {
+   "from": "|F. M. 0’D.\n",
+   "to": "|F. M. O'D.\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "56:5": [
+  {
+   "from": "||G. W. Gamble, M.Sc.",
+   "to": "||F. W. Gamble, M.Sc.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "Alexander Gordson.",
+   "to": "Alexander Gordon.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "58:8": [
+  {
+   "from": "|C. R. S.\n|Miss C. Fell",
+   "to": "|C. F. S.\n|Miss C. Fell",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|D. J. 0'Donoghue.",
+   "to": "|D. J. O'Donoghue.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|F. M. 0'Donoghue, F.S.A.",
+   "to": "|F. M. O'Donoghue, F.S.A.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "65:11": [
+  {
+   "from": "|The Rev.. [[Author:Alexander Gordon",
+   "to": "|The Rev. [[Author:Alexander Gordon",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "67:13": [
+  {
+   "from": "|A. A. Brodbribb]]",
+   "to": "|A. A. Brodribb]]",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|C.&nbsp;of&nbsp;K.&emsp;&emsp;&emsp;\n",
+   "to": "|C. of K.\n",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|William Reynell Anson]]. Bart.",
+   "to": "|William Reynell Anson]], Bart.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "67:15": [
+  {
+   "from": "[Died  September 1911.]",
+   "to": "[Died 26 September 1911.]",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "68:16": [
+  {
+   "from": "K.C.B,, K.C.M.G.",
+   "to": "K.C.B., K.C.M.G.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "68:17": [
+  {
+   "from": "|J. R. Thuersfield]]",
+   "to": "|J. R. Thursfield]]",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|G. W. Prother]]",
+   "to": "|G. W. Prothero]]",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "69:7": [
+  {
+   "from": "|C.W-B. \n",
+   "to": "|C. W. B. \n",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|B. D.\n|[[Author:Robert Dunlop",
+   "to": "|R. D.\n|[[Author:Robert Dunlop",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "69:9": [
+  {
+   "from": "|John Henry Bernard]], D.D.. Bishop",
+   "to": "|John Henry Bernard]], D.D., Bishop",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "69:10": [
+  {
+   "from": "Colonel {{sc|[[Author:R. H. Vetch|R. H. Vetch]], R.E., C.B. \n",
+   "to": "Colonel {{sc|[[Author:R. H. Vetch|R. H. Vetch]]}}, R.E., C.B. \n",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "Colonel {{sc|[[Author:H. M. Vibart|H. M. Vibart]]. \n",
+   "to": "Colonel {{sc|[[Author:H. M. Vibart|H. M. Vibart]]}}. \n",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|Josiah C. Wedgwood]]. M.P.",
+   "to": "|Josiah C. Wedgwood]], M.P.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "70:9": [
+  {
+   "from": "Geoffrey Arthur Ro-\n",
+   "to": "Geoffrey Arthur Romaine Callender.\n",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "\nmaine Callender.\n",
+   "to": "\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "70:11": [
+  {
+   "from": "Herbert William Rich-\n",
+   "to": "Herbert William Richmond.\n",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "William Cawthorne Un-\n\nMond.\n",
+   "to": "William Cawthorne Unwin.\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "2:11": [
+  {
+   "from": "|Professor Adamson]]. LL.D.",
+   "to": "|Professor Adamson]], LL.D.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "23:7": [
+  {
+   "from": "|TheRev.Professor[[Author:William Garden Blaikie|Blaikie]],D.D.",
+   "to": "|The Rev. Professor [[Author:William Garden Blaikie|Blaikie]], D.D.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "29:258": [
+  {
+   "from": "Edinb. ix. 207.] GTB}}",
+   "to": "Edinb. ix. 207.]}}{{DNB GTB}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "36:18": [
+  {
+   "from": "{{right|[[Author:Arthur Edward John Legge|A.E.J.L.]]}}",
+   "to": "{{DNB AEJL}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "39:6": [
+  {
+   "from": "The Rev. G. W. Sprott D.D.",
+   "to": "The Rev. G. W. Sprott, D.D.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "41:6": [
+  {
+   "from": "The Rev. James Mackinnon Ph.D.",
+   "to": "The Rev. James Mackinnon, Ph.D.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "47:5": [
+  {
+   "from": "The Rev. the President of Corpus<br>{{gap|1em}}Christi College, Oxford.",
+   "to": "The Rev. the President of Corpus Christi College, Oxford.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|J. 0. J. . \n|The Rev. J. 0. Johnston.",
+   "to": "|J. O. J. . \n|The Rev. J. O. Johnston.",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "48:380": [
+  {
+   "from": "{{DNB WPC}}<section end=Roberts, Barré Charles/>\n197.] W. P. C.",
+   "to": "{{DNB WPC}}<section end=Roberts, Barré Charles/>",
+   "why": "the last line of the life left on the page a second time"
+  }
+ ],
+ "58:176": [
+  {
+   "from": "9th ser. iv. 4.]</small>J. M. E.",
+   "to": "9th ser. iv. 4.]</small>{{DNB JMR}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "65:41": [
+  {
+   "from": "{{right|[[Author:Charles Ernest Hughes| C.E.H.]]}}",
+   "to": "{{DNB CEH}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "65:132": [
+  {
+   "from": "{{right|[[Author:Charles Ernest Hughes|C. E. H.]]}}",
+   "to": "{{DNB CEH}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "66:232": [
+  {
+   "from": "{{DNB AS Sidgwick}}",
+   "to": "{{DNB AS-k}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "67:14": [
+  {
+   "from": "Thomas Hamilton]], D.D.. President of Belfast",
+   "to": "Thomas Hamilton]], D.D., President of Belfast",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "|J. H. Bernard]] D.D., Bishop",
+   "to": "|J. H. Bernard]], D.D., Bishop",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "67:248": [
+  {
+   "from": "\n<span style{{=}}\"float:right; font-size:120%\">&nbsp;&nbsp;[[Author:Edward Mansfield Brockbank|E. M. B.]] </span>}}",
+   "to": "}}\n{{DNB EMB Brockbank}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "67:257": [
+  {
+   "from": "information from family.]}}{{DNB EO}}",
+   "to": "information from family.]}}{{DNB EC Clarke}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "68:558": [
+  {
+   "from": "kindly lent by Mrs. Maclean.]}}\n{{DNB THB}}",
+   "to": "kindly lent by Mrs. Maclean.]}}\n{{DNB FHB}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "69:210": [
+  {
+   "from": "Commission on Education, 1888.]}}{{DNB CHL}}",
+   "to": "Commission on Education, 1888.]}}{{DNB CHI}}",
+   "why": "the signature as the page prints it"
+  }
+ ],
+ "70:12": [
+  {
+   "from": "George Mackinnon\n\n{{c|'''{{sc|Wrong.}}'''}}",
+   "to": "George Mackinnon Wrong.",
+   "why": "the list of writers as the page prints it"
+  },
+  {
+   "from": "Frederic William Whyte. xii\n",
+   "to": "Frederic William Whyte.\n",
+   "why": "the list of writers as the page prints it"
+  }
+ ],
+ "2:115": [
+  {
+   "from": "10,997'''l''.",
+   "to": "10,997''l''.",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "4:408": [
+  {
+   "from": "(''Titus''', c. 7",
+   "to": "(''Titus'', c. 7",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "5:20": [
+  {
+   "from": "('''Fœdera'', iii. 152)",
+   "to": "(''Fœdera'', iii. 152)",
+   "why": "a stray apostrophe beside the italic marks"
+  },
+  {
+   "from": "l335",
+   "to": "1335",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "9:119": [
+  {
+   "from": "100''l'''.\n",
+   "to": "100''l''.\n",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "9:445": [
+  {
+   "from": "(''Phil. Mag'''. viii. 98)",
+   "to": "(''Phil. Mag''. viii. 98)",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "11:70": [
+  {
+   "from": "('''Strafford Papers'', i. 36-8",
+   "to": "(''Strafford Papers'', i. 36-8",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "12:374": [
+  {
+   "from": "(''ib'''. 1st ser. i. 379)",
+   "to": "(''ib''. 1st ser. i. 379)",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "14:224": [
+  {
+   "from": "''Phil. Trans'''. clvi.",
+   "to": "''Phil. Trans''. clvi.",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "16:418": [
+  {
+   "from": "('''Cont. Guil. de Nangis''",
+   "to": "(''Cont. Guil. de Nangis''",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "17:29": [
+  {
+   "from": "(''Fœdera''', ii. 41)",
+   "to": "(''Fœdera'', ii. 41)",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "17:251": [
+  {
+   "from": "'''Well. Deep.'' iii. 337",
+   "to": "''Well. Desp.'' iii. 337",
+   "why": "a stray apostrophe; Gurwood's Wellington Despatches"
+  }
+ ],
+ "17:379": [
+  {
+   "from": "''Notitia Parliamentaria''', vol. iii. pt. ii. pp. 25",
+   "to": "''Notitia Parliamentaria'', vol. iii. pt. ii. pp. 25",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "19:122": [
+  {
+   "from": "(''Fœdera''', iii. 433)",
+   "to": "(''Fœdera'', iii. 433)",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "19:244": [
+  {
+   "from": "'''Will. Rufus'', i. 331",
+   "to": "''Will. Rufus'', i. 331",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "23:174": [
+  {
+   "from": "dem Malpighi?''' 1868",
+   "to": "dem Malpighi?'' 1868",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "23:393": [
+  {
+   "from": "'''Eminent Welshmen'')",
+   "to": "''Eminent Welshmen'')",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "27:372": [
+  {
+   "from": "Sciences Historiques''', 1857",
+   "to": "Sciences Historiques'', 1857",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "30:125": [
+  {
+   "from": "''Vitruvius Britannicus''', vol. iii.",
+   "to": "''Vitruvius Britannicus'', vol. iii.",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "36:362": [
+  {
+   "from": "4,000''l'''.,",
+   "to": "4,000''l''.,",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "38:219": [
+  {
+   "from": "''Edward III'''; and",
+   "to": "''Edward III''; and",
+   "why": "a stray apostrophe beside the italic marks"
+  },
+  {
+   "from": "l20",
+   "to": "120",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "38:291": [
+  {
+   "from": "''Rer. Gall. Scriptt'''.",
+   "to": "''Rer. Gall. Scriptt''.",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "40:13": [
+  {
+   "from": "'''Old and New London''",
+   "to": "''Old and New London''",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "40:400": [
+  {
+   "from": "('''Gent. Mag''. 1750, p. 525)",
+   "to": "(''Gent. Mag''. 1750, p. 525)",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "40:421": [
+  {
+   "from": "(''Chron. Man.''' ed.",
+   "to": "(''Chron. Man.'' ed.",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "41:96": [
+  {
+   "from": "''Chronicle''', p. 1027",
+   "to": "''Chronicle'', p. 1027",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "41:368": [
+  {
+   "from": "''Chartul. Univ. Paris'''.",
+   "to": "''Chartul. Univ. Paris''.",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "43:372": [
+  {
+   "from": "'''Memorials of the Garter''",
+   "to": "''Memorials of the Garter''",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "44:204": [
+  {
+   "from": "(''ib'''. p. 135",
+   "to": "(''ib''. p. 135",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "45:158": [
+  {
+   "from": "''Elien''' in the",
+   "to": "''Elien'' in the",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "47:250": [
+  {
+   "from": "('''ib''. pp. 92",
+   "to": "(''ib''. pp. 92",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "48:32": [
+  {
+   "from": "('''Fasciculi Zizaniorum''",
+   "to": "(''Fasciculi Zizaniorum''",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "57:80": [
+  {
+   "from": "('''Historia Welforum''",
+   "to": "(''Historia Welforum''",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "59:131": [
+  {
+   "from": "''Illustrations''', p. 563",
+   "to": "''Illustrations'', p. 563",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "68:227": [
+  {
+   "from": "400''l'''. to",
+   "to": "400''l''. to",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "7:204": [
+  {
+   "from": "'''BUCK'', {{sc|Sir}}",
+   "to": "'''BUCK''', {{sc|Sir}}",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "14:399": [
+  {
+   "from": "'''DERING''. [See also",
+   "to": "'''DERING'''. [See also",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "16:182": [
+  {
+   "from": "'''DUNCOMB@'', JOHN",
+   "to": "'''DUNCOMBE''', JOHN",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "19:212": [
+  {
+   "from": "'''FITZROY'', JAMES",
+   "to": "'''FITZROY''', JAMES",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "57:382": [
+  {
+   "from": "'''TURQUET'' {{sc|de}} '''MAYERNE'''",
+   "to": "'''TURQUET''' {{sc|de}} '''MAYERNE'''",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "58:404": [
+  {
+   "from": "'''VOWELL'', JOHN (1526?–1601), antiquary. [See {{sc|Hooker, John}}.]]",
+   "to": "'''VOWELL''', JOHN (1526?–1601), antiquary. [See {{sc|Hooker, John}}.]",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "62:185": [
+  {
+   "from": "'''WINFRID'', afterwards",
+   "to": "'''WINFRID''', afterwards",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "62:215": [
+  {
+   "from": "'[[Author:William Winstanley|''WINSTANLEY'''",
+   "to": "[[Author:William Winstanley|'''WINSTANLEY'''",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "61:357": [
+  {
+   "from": "{{sc|[[Author:William of Malmesbury|'''WILLIAM''' of Malmesbury]]}}",
+   "to": "'''WILLIAM''' {{sc|of Malmesbury}}",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "8:409": [
+  {
+   "from": "''''CANDIDUS'''",
+   "to": "'''CANDIDUS'''",
+   "why": "a stray apostrophe beside the italic marks"
+  }
+ ],
+ "59:76": [
+  {
+   "from": "[[ Author:James Thomas Walker|",
+   "to": "[[Author:James Thomas Walker|",
+   "why": "stray markup"
+  }
+ ],
+ "28:7": [
+  {
+   "from": "{{sc|'''Lady'''}} (1475–1512)",
+   "to": "{{sc|Lady}} (1475–1512)",
+   "why": "stray markup"
+  }
+ ],
+ "56:211": [
+  {
+   "from": "{{uc:'''Thompson'''}}",
+   "to": "'''THOMPSON'''",
+   "why": "stray markup"
+  }
+ ],
+ "13:312": [
+  {
+   "from": "{{tyne's Memorials",
+   "to": "tyne's Memorials",
+   "why": "stray markup"
+  }
+ ],
+ "21:166": [
+  {
+   "from": "[see {{sc|, 1683-1737]",
+   "to": "[see {{sc|Caroline, Queen}}, 1683–1737]",
+   "why": "as the page prints it"
+  }
+ ],
+ "24:311": [
+  {
+   "from": "Athenae Oxon. ed.}}",
+   "to": "Athenae Oxon. ed.",
+   "why": "stray markup"
+  }
+ ],
+ "26:402": [
+  {
+   "from": "(''d''. 1732?) [q. v.]]}}",
+   "to": "(''d''. 1732?) [q. v.]}}",
+   "why": "stray markup"
+  }
+ ],
+ "37:357": [
+  {
+   "from": "William Edward Parry}} [q.&nbsp;v.]]}}",
+   "to": "William Edward Parry}} [q.&nbsp;v.]}}",
+   "why": "stray markup"
+  }
+ ],
+ "58:411": [
+  {
+   "from": "{{sc|Lord Cobham}}]], and",
+   "to": "{{sc|Lord Cobham}}, and",
+   "why": "as the page prints it"
+  }
+ ],
+ "28:164": [
+  {
+   "from": "{{SIC|This has an elaborate preface and annotations.|Replacement text in sidenote}}{{Right sidenote| This translation has been erroneously attributed to Huggins; it is the work of [[Croker, Temple Henry (DNB00)|Temple Henry Croker]] [q. v.]. Huggins only supplied the annotations.}}",
+   "to": "This has an elaborate preface and annotations.",
+   "why": "the page's own words; the note is the 1904 Errata's, laid over them"
+  }
+ ],
+ "28:210": [
+  {
+   "from": "[[{{hws|Humberston, Thomas Frederick Mackenzie Humberston|Humberston, Thomas Frederick Mackenzie}}",
+   "to": "Thomas Frederick Mackenzie Humberston",
+   "why": "a link broken over the page"
+  }
+ ],
+ "28:211": [
+  {
+   "from": "{{hwe|kenzie Humberston|Humberston, Thomas Frederick Mackenzie}} (DNB00)|kenzie Humberston]] [q. v.]",
+   "to": "[q. v.]",
+   "why": "a link broken over the page"
+  }
+ ],
+ "42:433": [
+  {
+   "from": "as follows:\n<li> ‘Certaine",
+   "to": "as follows:\n<ol><li> ‘Certaine",
+   "why": "stray markup"
+  },
+  {
+   "from": "1649, 4to.\n<ol><li> ‘Eshcol",
+   "to": "1649, 4to.\n<li> ‘Eshcol",
+   "why": "stray markup"
+  }
+ ],
+ "56:368": [
+  {
+   "from": "{{smaller block}}[Journal of Botany, 1882, p. 351",
+   "to": "{{smaller block|[Journal of Botany, 1882, p. 351",
+   "why": "stray markup"
+  }
+ ],
+ "53:92": [
+  {
+   "from": "{{anchor+|[[Author:John Prince Smith (1809-1874)|John Prince Smith]]}}",
+   "to": "John Prince Smith",
+   "why": "stray markup"
+  }
+ ],
+ "67:239": [
+  {
+   "from": "{{anchor+|[[Author:Sara Hennell|Sara Hennell]]}}",
+   "to": "Sara Hennell",
+   "why": "stray markup"
+  }
+ ],
+ "61:129": [
+  {
+   "from": "''{{Appletons' article link|nosc=yes|2=Whitfield Henry|1=Cyclop. of American Biogr}}''.)",
+   "to": "''Cyclop. of American Biogr''.)",
+   "why": "stray markup"
+  }
+ ],
+ "69:667": [
+  {
+   "from": "private re{{smaller block|[. The",
+   "to": "private resources. The",
+   "why": "as the page prints it"
+  }
+ ],
+ "32:407": [
+  {
+   "from": "report on the fort-<noinclude></noinclude>",
+   "to": "report on the fortresses",
+   "why": "as the page prints it"
+  }
+ ],
+ "4:252": [
+  {
+   "from": "Financial difticul- \nties",
+   "to": "Financial difficulties",
+   "why": "as the page prints it"
+  }
+ ],
+ "7:354": [
+  {
+   "from": "avoid using' wor of",
+   "to": "avoid using words of",
+   "why": "as the page prints it"
+  },
+  {
+   "from": ". l23",
+   "to": ". 123",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:185": [
+  {
+   "from": "to natter with",
+   "to": "to batter with",
+   "why": "as the page prints it"
+  }
+ ],
+ "35:280": [
+  {
+   "from": "Law Times, ec. 1881, p. 106; Solicitors' Journal, 24 Dec 1881",
+   "to": "Law Times, 10 Dec. 1881, p. 106; Solicitors' Journal, 24 Dec. 1881",
+   "why": "as the page prints it"
+  }
+ ],
+ "1:104": [
+  {
+   "from": "ADAM, WILLIAM (''d''. 1748), architect.",
+   "to": "'''ADAM''', WILLIAM (''d''. 1748), architect.",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "1:198": [
+  {
+   "from": "\nAIKIN, ANNA LETITIA. [See",
+   "to": "\n'''AIKIN''', ANNA LETITIA. [See",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "11:50": [
+  {
+   "from": "\nCLERKE. [See also",
+   "to": "\n'''CLERKE'''. [See also",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "13:450": [
+  {
+   "from": "DALYELL or DALZELL, THOMAS (1599?–1685)",
+   "to": "'''DALYELL''' or '''DALZELL''', THOMAS (1599?–1685)",
+   "why": "the heading lost its bold; as the page prints it"
+  },
+  {
+   "from": "{{float right|[[Author:Thomas Finlayson Henderson|T. F. H.]]|offset=1em}}}}",
+   "to": "}}{{DNB TFH}}",
+   "why": "the signature by its template"
+  }
+ ],
+ "14:371": [
+  {
+   "from": "\nDENMARK, {{sc|Prince of}}. [See",
+   "to": "\n'''DENMARK''', {{sc|Prince of}}. [See",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "32:210": [
+  {
+   "from": "/>LAURENCE. [See also",
+   "to": "/>'''LAURENCE'''. [See also",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "43:64": [
+  {
+   "from": "''PAGET, JOHN (''d''. 1640)'', nonconformist",
+   "to": "'''PAGET''', JOHN (''d''. 1640), nonconformist",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "44:343": [
+  {
+   "from": "\nPENNINGTON. [See also",
+   "to": "\n'''PENNINGTON'''. [See also",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "50:72": [
+  {
+   "from": "\nRYLEY. [See also",
+   "to": "\n'''RYLEY'''. [See also",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "50:201": [
+  {
+   "from": "‘'''SALESBY'''’, ROBERT {{sc|of}} (''fl''. 1150), \nchancellor of Sicily. [See {{sc|Robert}}. \n",
+   "to": "'''SALESBY''', ROBERT {{sc|of}} (''fl''. 1150), chancellor of Sicily. [See {{sc|Robert}}.]\n",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "51:139": [
+  {
+   "from": "\nSCROOP, LAURENCE (1577-1643), jesuit.",
+   "to": "\n'''SCROOP''', LAURENCE (1577–1643), jesuit.",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "53:124": [
+  {
+   "from": "\nSMITH, {{sc|Sir}} SIDNEY (1764-1840), admiral.",
+   "to": "\n'''SMITH''', {{sc|Sir}} SIDNEY (1764–1840), admiral.",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "61:226": [
+  {
+   "from": "\nWILD. [See also",
+   "to": "\n'''WILD'''. [See also",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "62:37": [
+  {
+   "from": "'''WlLLOUGHBY'''",
+   "to": "'''WILLOUGHBY'''",
+   "why": "a small l for a capital I"
+  }
+ ],
+ "22:391": [
+  {
+   "from": "{{sc|[[Author:Francis Grant (1658-1726)|'''GRANT''', Sir FRANCIS]], Lord Cullen}}",
+   "to": "'''GRANT''', {{sc|Sir}} FRANCIS, {{sc|Lord Cullen}}",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "66:308": [
+  {
+   "from": "{{sc|[[Author:Peter le Page Renouf|'''RENOUF''', Sir PETER le PAGE]]}}",
+   "to": "'''RENOUF''', {{sc|Sir}} PETER {{sc|le}} PAGE",
+   "why": "the name's marks, so that its life is a life of its own"
+  }
+ ],
+ "67:405": [
+  {
+   "from": "[[Author:Cuthbert Collingwood\n(1826–1908)|",
+   "to": "[[Author:Cuthbert Collingwood (1826–1908)|",
+   "why": "stray markup"
+  }
+ ],
+ "24:80": [
+  {
+   "from": "<section begin=\"<section begin=\"Hall, Henry (d.1713)\" />",
+   "to": "<section begin=\"Hall, Henry (d.1713)\" />",
+   "why": "stray markup"
+  }
+ ],
+ "67:577": [
+  {
+   "from": "Great Exhibition of 1851.\n\nII\n\n",
+   "to": "Great Exhibition of 1851.\n\n{{c|II}}\n\n",
+   "why": "the section's number stands centred, as the others do"
+  }
+ ],
+ "70:262": [
+  {
+   "from": "HALSBURY, first Earl of (1828-1921), lord chancellor. [See Giffard, Hardinge Stanley.]",
+   "to": "'''HALSBURY''', first {{sc|Earl of}} (1823–1921), lord chancellor. [See {{sc|Giffard, Hardinge Stanley}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:267": [
+  {
+   "from": "HARDY, HERBERT HARDY COZENS-, first Baron Cozens-Hardy, of Letheringsett (1888-1920), judge. [See Cozens-Hardy.]",
+   "to": "'''HARDY''', HERBERT HARDY COZENS-, first {{sc|Baron Cozens-Hardy}}, of Letheringsett (1838–1920), judge. [See {{sc|Cozens-Hardy}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:322": [
+  {
+   "from": "JERSEY, seventh Earl of (1845-1915), colonial governor. [See Villiers, \nVictor Albert George Child-.]",
+   "to": "'''JERSEY''', seventh {{sc|Earl of}} (1845–1915), colonial governor. [See {{sc|Villiers, Victor Albert George Child-}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:332": [
+  {
+   "from": "KINGSBURGH, Lord (1886~1919), lord justice-clerk of Scotland. [See Macdonald, Sir John Hay Athole.]",
+   "to": "'''KINGSBURGH''', {{sc|Lord}} (1836–1919), lord justice-clerk of Scotland. [See {{sc|Macdonald}}, Sir {{sc|John Hay Athole}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:342": [
+  {
+   "from": "KNUTSFORD, first Viscount (1825- 1914). [See Holland, Sir Henry Thurstan.]",
+   "to": "'''KNUTSFORD''', first {{sc|Viscount}} (1825–1914). [See {{sc|Holland}}, Sir {{sc|Henry Thurstan}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:353": [
+  {
+   "from": "LAWSON, EDWARD LEVY-, first Baron Burnham (1833-1916), newspaper proprietor. [See Levy-Lawson.]",
+   "to": "'''LAWSON''', EDWARD LEVY-, first {{sc|Baron Burnham}} (1833–1916), newspaper proprietor. [See {{sc|Levy-Lawson}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:369": [
+  {
+   "from": "LITTLE, WILLIAM JOHN KNOX- (1839-1918), divine and preacher. [See \nKnox-Little.]",
+   "to": "'''LITTLE''', WILLIAM JOHN KNOX- (1839–1918), divine and preacher. [See {{sc|Knox-Little}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  },
+  {
+   "from": "LLANDAFF, Viscount (1826-1918), lawyer and politician. [See Matthews, \nHenry.]",
+   "to": "'''LLANDAFF''', {{sc|Viscount}} (1826–1913), lawyer and politician. [See {{sc|Matthews, Henry}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:371": [
+  {
+   "from": "LONDONDERRY, sixth Marquess of (1852-1915), politician. [See Vane- \nTempest-Stewart, Charles Stewart.]",
+   "to": "'''LONDONDERRY''', sixth {{sc|Marquess of}} (1852–1915), politician. [See {{sc|Vane-Tempest-Stewart, Charles Stewart}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:373": [
+  {
+   "from": "LUCAS, eighth Baron (1876-1916). [See Herbert, Auberon Thomas.]",
+   "to": "'''LUCAS''', eighth {{sc|Baron}} (1876–1916). [See {{sc|Herbert, Auberon Thomas}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:377": [
+  {
+   "from": "MACARTHUR, MARY REID (1880-1921), women’s labour organizer. [See \nAnderson, Mary Reid.]",
+   "to": "'''MACARTHUR''', MARY REID (1880–1921), women’s labour organizer. [See {{sc|Anderson, Mary Reid}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:405": [
+  {
+   "from": "MERTHYR, first Baron (1837-1914), engineer and coal-owner. [See Lewis, William Thomas.]",
+   "to": "'''MERTHYR''', first {{sc|Baron}} (1837–1914), engineer and coal-owner. [See {{sc|Lewis, William Thomas}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  },
+  {
+   "from": "MILFORD HAVEN, first Marquess \nOF (1854-1921), admiral of the fleet. [See \nMOUNTBATTEN, Louis ALEXANDER.]",
+   "to": "'''MILFORD HAVEN''', first {{sc|Marquess of}} (1854–1921), admiral of the fleet. [See {{sc|Mountbatten, Louis Alexander}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:406": [
+  {
+   "from": "MINTO, fourth Earl of (1845~1914), governor-general of Canada and viceroy of India. [See Elliot, Gilbert John Murray Kynynmond.]",
+   "to": "'''MINTO''', fourth {{sc|Earl of}} (1845–1914), governor-general of Canada and viceroy of India. [See {{sc|Elliot, Gilbert John Murray Kynynmond}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:421": [
+  {
+   "from": "MOUNT STEPHEN, first Baron (1829-1921), financier and philanthropist. [See \nStephen, George.]",
+   "to": "'''MOUNT STEPHEN''', first {{sc|Baron}} (1829–1921), financier and philanthropist. [See {{sc|Stephen, George}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:473": [
+  {
+   "from": "RAYLEIGH, third Baron (1842-1919), mathematician and physicist. [See STRUTT, JOHN WILLIAM.]",
+   "to": "'''RAYLEIGH''', third {{sc|Baron}} (1842–1919), mathematician and physicist. [See {{sc|Strutt, John William}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  },
+  {
+   "from": "REAY, eleventh Baron (1839-1921), governor of Bombay and first president of the British Academy. [See Mackay, Donald James.]",
+   "to": "'''REAY''', eleventh {{sc|Baron}} (1839–1921), governor of Bombay and first president of the British Academy. [See {{sc|Mackay, Donald James}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  },
+  {
+   "from": "REDESDALE, first Baron (1837-1916), diplomatist and author. [See MITFORD, ALGERNON BERTRAM FREEMAN-.|",
+   "to": "'''REDESDALE''', first {{sc|Baron}} (1837–1916), diplomatist and author. [See {{sc|Mitford, Algernon Bertram Freeman-}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:483": [
+  {
+   "from": "RHONDDA, first Viscount (1856-1918), statesman, colliery proprietor, and \nfinancier. [See Thomas, David Alfred.]",
+   "to": "'''RHONDDA''', first {{sc|Viscount}} (1856–1918), statesman, colliery proprietor, and financier. [See {{sc|Thomas, David Alfred}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:532": [
+  {
+   "from": "STALBRIDGE, first Baron (1887—1912), railway administrator and politician. [See Grosvenor, Richard de Aquila.]",
+   "to": "'''STALBRIDGE''', first {{sc|Baron}} (1837–1912), railway administrator and politician. [See {{sc|Grosvenor, Richard de Aquila}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  },
+  {
+   "from": "STANMORE, first Baron (1829-1912), colonial governor. [See Gordon, Arthur \nCharles Hamilton-.|",
+   "to": "'''STANMORE''', first {{sc|Baron}} (1829–1912), colonial governor. [See {{sc|Gordon, Arthur Charles Hamilton-}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:536": [
+  {
+   "from": "STEWART, CHARLES STEWART VANE-TEMPEST-, sixth Marquess of LONDONDERRY (1852-1915), politician. [See VANE-TEMPEST-STEWART. ]",
+   "to": "'''STEWART''', CHARLES STEWART VANE-TEMPEST-, sixth {{sc|Marquess of Londonderry}} (1852–1915), politician. [See {{sc|Vane-Tempest-Stewart}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:540": [
+  {
+   "from": "STRATHCONA AND MOUNT ROYAL, first Baron (1820-1914), Canadian financier. [See Smith, DONALD ALEXANDER.]",
+   "to": "'''STRATHCONA AND MOUNT ROYAL''', first {{sc|Baron}} (1820–1914), Canadian financier. [See {{sc|Smith, Donald Alexander}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:548": [
+  {
+   "from": "SWINFEN, first Baron (1851-1919), judge. [See Eady, Charles Swinfen. |",
+   "to": "'''SWINFEN''', first {{sc|Baron}} (1851–1919), judge. [See {{sc|Eady, Charles Swinfen}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:550": [
+  {
+   "from": "TADEMA, Sir LAWRENCE ALMA- (1886-1912), painter. [See Alma-Tadema.]",
+   "to": "'''TADEMA''', {{sc|Sir}} LAWRENCE ALMA- (1836–1912), painter. [See {{sc|Alma-Tadema}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "70:570": [
+  {
+   "from": "VILLIERS, JOHN HENRY DE, first Baron De Villiers (1842-1914), South \nAfrican judge. [See De Villiers.]",
+   "to": "'''VILLIERS''', JOHN HENRY DE, first {{sc|Baron De Villiers}} (1842–1914), South African judge. [See {{sc|De Villiers}}.]",
+   "why": "the heading lost its bold; as the page prints it"
+  }
+ ],
+ "30:61": [
+  {
+   "from": "<section begin=Johnston, Alexander Keith (1804-1871)/>'''JOHNSTON''', ALEXANDER KEITH, the elder (1804–1871), geographer, fourth son of Andrew Johnston, by Isabel, daughter of Archibald Keith of Newbattle, was born at Kirkhill, near Penicuik, Midlothian, on 28 Dec. 1804. He was educated at the high school and university of Edinburgh, was apprenticed in 1820 to the Edinburgh engraving firm of James Kirkwood & Sons, and in 1826 went into partnership as an engraver with his brother William [q. v.] His first maps appeared in ‘A Traveller's Guide Book,’ 1830. On 8 Feb. 1840 he was appointed geographer at Edinburgh in ordinary to the queen. In 1842 he made a tour in Germany, visited Berlin, Dresden, Munich, and Frankfort, and was introduced to some of the most eminent German geographers. For the rest of his life he resided chiefly in Edinburgh, but paid a visit to Paris, where he met Humboldt, in 1845, and made a tour in Palestine in 1863. He was elected fellow of the Royal Geographical Society in 1843, of the Geological Society in 1845, and of the Royal Society of Edinburgh in 1850. The Royal Geographical Society of Berlin gave him a diploma in 1848, and the London International Exhibition of 1851 awarded him a medal for a globe illustrative of physical geography, the first ever constructed. In a paper read before the Royal Society of Edinburgh in 1851 he exposed the perfunctory manner in which the work of the Scottish ordnance survey was done, and thus initiated a salutary reform. He was honorary secretary and one of the founders of the Scottish Meteorological Society, was elected in 1862 a member of the Edinburgh Geological Society, received the degree of LL.D. from the Edinburgh University in 1865, and was awarded the patron's or Victoria medal by the Royal Geographical Society in 1871. He was also a fellow of the Geographical Society of Paris, and a corresponding member of the Imperial Geographical Societies of Vienna and St. Petersburg, of the Geographical Society of Bombay, and of the Geographical and Statistical Society of America. He died at Ben Rhydding, Yorkshire, from effusion of blood on the brain, on 9 July 1871, and was buried on the 14th in the Grange cemetery, Edinburgh. He was a member of the congregation and a personal friend of Dr. Candlish, whom, on the secession in 1843, he followed to his new free St. George's Church, with which he remained closely connected throughout life.\n\nJohnston married, on 3 Aug. 1837, Margaret, daughter of Robert Gray of Edinburgh, by whom he had eleven children, of whom six survived him. His eldest son was Alexander Keith Johnston [q. v.]\nJohnston's principal publications were: 1. ‘The National Atlas of Historical, Commercial, and Political Geography, accompanied by Maps and Illustrations of the Physical Geography of the Globe by Dr. Heinrich Berghaus, Professor of Geography, Berlin, and an Ethnographic Map of Europe by Dr. Gustaf Kombst,’ Edinburgh, 1843, fol.; lithographic edition, omitting the section on physical geography, 1854, fol. 2. ‘The Physical Atlas of Natural Phenomena: a series of Maps and Illustrations of the Geographical Distribution of Natural Phenomena, embracing: i. Geology, ii. Hydrography, iii. Meteorology, iv. Natural History,’ Edinburgh and London, 1848, 1850, 1856, fol. This work, the first physical atlas ever published in England, was dedicated to Humboldt, at whose suggestion it had been undertaken. 3. Atlas to Alison's ‘History of Europe,’ Edinburgh, 1848, 1850, 1853, 4to. 4. ‘The Dictionary of Geography, Descriptive, Physical, Statistical, and Historical, forming a complete general Gazetteer of the World,’ London, 1850, 1859, 1860, 1862, 1864, 1867, 1877, 8vo. 5. ‘Atlas of Physical Geography,’ Edinburgh and London, 1852, 4to. 6. ‘Atlas of General and Descriptive Geography,’ Edinburgh and London, 1852, 1863, 4to; ‘school’ edition, 1852, 4to; ‘elementary school’ edition, 1853, 4to, 1858, 8vo. 7. ‘A School Atlas of Physical Geography,’ Edinburgh and London, 1852, 1869, 8vo. 8. ‘Atlas of Classical Geography,’ Edinburgh and London, 1853, 1866, 4to. 9. ‘Atlas of Astronomy,’ ed. J. Hind, Edinburgh and London, 1855, 1869, 4to, 8vo; ‘school’ edition, 1855, 8vo. 10. ‘Atlas of the United States, British and Central America,’ 1857, fol. 11. ‘The Royal Atlas of Modern Geography, exhibiting in a series of entirely original and authentic Maps the present condition of Geographical ",
+   "to": "<section begin=Johnston, Alexander Keith (1804-1871)/>",
+   "why": "these lines are printed on the page before, and were in both"
+  }
+ ],
+ "3:66": [
+  {
+   "from": "(1785–1888)",
+   "to": "(1785–1838)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "4:272": [
+  {
+   "from": "(1748–1882)",
+   "to": "(1748–1832)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:246": [
+  {
+   "from": "(1704–1818)",
+   "to": "(1764–1818)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "13:38": [
+  {
+   "from": "(1705–1838)",
+   "to": "(1765–1838)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "21:337": [
+  {
+   "from": "(1704–1806)",
+   "to": "(1794–1866)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "29:337": [
+  {
+   "from": "(1755–1863)",
+   "to": "(1755–1853)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "33:272": [
+  {
+   "from": "(1708–1845)",
+   "to": "(1758–1845)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "33:292": [
+  {
+   "from": "(1700–1825)",
+   "to": "(1750–1825)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "36:74": [
+  {
+   "from": "(1781–1886)",
+   "to": "(1781–1866)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "36:299": [
+  {
+   "from": "(1803?–1808)",
+   "to": "(1803?–1868)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "40:19": [
+  {
+   "from": "(1694–1668)",
+   "to": "(1594–1668)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "44:441": [
+  {
+   "from": "(1833-1369)",
+   "to": "(1333-1369)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "46:232": [
+  {
+   "from": "(1617–1738)",
+   "to": "(1647–1733)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "54:234": [
+  {
+   "from": "(1744–1639)",
+   "to": "(1744–1839)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:27": [
+  {
+   "from": "(1888–1913)",
+   "to": "(1838–1913)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:152": [
+  {
+   "from": "(1889-1916)",
+   "to": "(1839-1916)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:233": [
+  {
+   "from": "(1886–1917)",
+   "to": "(1836–1917)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:225": [
+  {
+   "from": "(1887-1916)",
+   "to": "(1837-1916)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:88": [
+  {
+   "from": "H (1887-1915)",
+   "to": "H (1837-1915)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "1:391": [
+  {
+   "from": "(1791–1867)",
+   "to": "(1791–1857)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "2:98": [
+  {
+   "from": "(1755–1813)",
+   "to": "(1755–1843)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "4:459": [
+  {
+   "from": "(1763–1828)",
+   "to": "(1753–1828)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "4:464": [
+  {
+   "from": "(1796–1866)",
+   "to": "(1795–1866)",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "8 June 1860",
+   "to": "8 June 1866",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:26": [
+  {
+   "from": "town in 1765",
+   "to": "town in 1755",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:134": [
+  {
+   "from": "(1574–1618)",
+   "to": "(1574–1648)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:161": [
+  {
+   "from": "(1770–1834)",
+   "to": "(1776–1834)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:214": [
+  {
+   "from": "(1770–1884)",
+   "to": "(1770–1834)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:141": [
+  {
+   "from": "(1726–1801)",
+   "to": "(1726–1804)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:184": [
+  {
+   "from": "(1761–1824)",
+   "to": "(1764–1824)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:279": [
+  {
+   "from": "(1779–1868)",
+   "to": "(1779–1858)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:457": [
+  {
+   "from": "T (1661–1709)",
+   "to": "T (1651–1709)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "8:184": [
+  {
+   "from": "(1590?–1661)",
+   "to": "(1590?–1651)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "9:70": [
+  {
+   "from": "(1752–1824)",
+   "to": "(1782–1824)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "9:81": [
+  {
+   "from": "about 1580",
+   "to": "about 1560",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "Co1umbia",
+   "to": "Columbia",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:43": [
+  {
+   "from": "or about 1669",
+   "to": "or about 1569",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:55": [
+  {
+   "from": "year 1569",
+   "to": "year 1559",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:119": [
+  {
+   "from": "(1716–1780)",
+   "to": "(1716–1786)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "12:32": [
+  {
+   "from": "(1794–1860)",
+   "to": "(1794–1866)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "15:401": [
+  {
+   "from": "(1762–1826)",
+   "to": "(1752–1826)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "26:306": [
+  {
+   "from": "(1803–1885)",
+   "to": "(1803–1865)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "27:79": [
+  {
+   "from": "7 June 1776",
+   "to": "7 June 1770",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "32:34": [
+  {
+   "from": "(1570?–1665)",
+   "to": "(1570?–1655)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "32:74": [
+  {
+   "from": "Lincoln in 1789",
+   "to": "Lincoln in 1769",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "jewe1ler",
+   "to": "jeweller",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "32:337": [
+  {
+   "from": "in 1070",
+   "to": "in 1670",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "32:356": [
+  {
+   "from": "(1699–1760)",
+   "to": "(1699–1750)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "34:309": [
+  {
+   "from": "(1766–1830)",
+   "to": "(1756–1830)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:65": [
+  {
+   "from": "(1506?–1590)",
+   "to": "(1505?–1590)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:78": [
+  {
+   "from": "Perth in 1785",
+   "to": "Perth in 1735",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:82": [
+  {
+   "from": "K (1768–1832)",
+   "to": "K (1758–1832)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:84": [
+  {
+   "from": "(1818–1887)",
+   "to": "(1813–1887)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:102": [
+  {
+   "from": "(1797–1867)",
+   "to": "(1797–1857)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "37:171": [
+  {
+   "from": "(1600–1660)",
+   "to": "(1600–1665)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:24": [
+  {
+   "from": "n in 1700",
+   "to": "n in 1760",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:75": [
+  {
+   "from": "about 1619",
+   "to": "about 1519",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:83": [
+  {
+   "from": "Bedford about 1710",
+   "to": "Bedford about 1719",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:254": [
+  {
+   "from": "28 June 1814",
+   "to": "28 June 1844",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:297": [
+  {
+   "from": "(1668–1729)",
+   "to": "(1658–1729)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "63:429": [
+  {
+   "from": "] (1830–1889)",
+   "to": "] (1820–1889)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "66:116": [
+  {
+   "from": "S (1818–1893)",
+   "to": "S (1813–1893)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "66:220": [
+  {
+   "from": "26 July 1818",
+   "to": "26 July 1813",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "68:571": [
+  {
+   "from": "(1860–1906)",
+   "to": "(1850–1906)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:30": [
+  {
+   "from": "(1886–1912)",
+   "to": "(1836–1912)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:86": [
+  {
+   "from": "(1887-1914)",
+   "to": "(1837-1914)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:114": [
+  {
+   "from": "(1838-1919)",
+   "to": "(1858-1919)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:116": [
+  {
+   "from": "N (1868-1915)",
+   "to": "N (1863-1915)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:156": [
+  {
+   "from": "(1888-1920)",
+   "to": "(1838-1920)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:403": [
+  {
+   "from": "H''' (1887–1915)",
+   "to": "H''' (1837–1915)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "32:110": [
+  {
+   "from": "(1478–1547)",
+   "to": "(1473–1547)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "4:416": [
+  {
+   "from": "11O",
+   "to": "110",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:34": [
+  {
+   "from": "l44",
+   "to": "144",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:84": [
+  {
+   "from": "1udy",
+   "to": "lady",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:115": [
+  {
+   "from": "18l0",
+   "to": "1810",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:117": [
+  {
+   "from": "Chronic1e",
+   "to": "Chronicle",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": ". B1ack",
+   "to": ". Black",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "; B1ack",
+   "to": "; Black",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:132": [
+  {
+   "from": "We1ch",
+   "to": "Welch",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:136": [
+  {
+   "from": "B1ack1ock",
+   "to": "Blacklock",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "Black1ock",
+   "to": "Blacklock",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:138": [
+  {
+   "from": "B1ackmore",
+   "to": "Blackmore",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:140": [
+  {
+   "from": "Wy1ie",
+   "to": "Wylie",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "1l8",
+   "to": "118",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:163": [
+  {
+   "from": "Walpo1e",
+   "to": "Walpole",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "Wil1ing",
+   "to": "Willing",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:175": [
+  {
+   "from": "Nicho1son",
+   "to": "Nicholson",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:177": [
+  {
+   "from": "Trave1ler",
+   "to": "Traveller",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:184": [
+  {
+   "from": "1l3",
+   "to": "113",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:236": [
+  {
+   "from": "Blomefie1d",
+   "to": "Blomefield",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:276": [
+  {
+   "from": "l06",
+   "to": "106",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:302": [
+  {
+   "from": "Bud1eigh",
+   "to": "Budleigh",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:362": [
+  {
+   "from": "Wal1ace",
+   "to": "Wallace",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:398": [
+  {
+   "from": "War1aby",
+   "to": "Warlaby",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:401": [
+  {
+   "from": "r Wil1iam",
+   "to": "r William",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:402": [
+  {
+   "from": "1awfull",
+   "to": "lawfull",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "Dudde1ey",
+   "to": "Duddeley",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "re1ict",
+   "to": "relict",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:412": [
+  {
+   "from": "P1ymouth",
+   "to": "Plymouth",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "1880-l",
+   "to": "1880-1",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "h Wil1iam",
+   "to": "h William",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "5:413": [
+  {
+   "from": "l04",
+   "to": "104",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:447": [
+  {
+   "from": "Ma1one",
+   "to": "Malone",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "6:390": [
+  {
+   "from": "April I680",
+   "to": "April 1680",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:31": [
+  {
+   "from": "Wa1pole",
+   "to": "Walpole",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "7:61": [
+  {
+   "from": "0l6",
+   "to": "016",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:154": [
+  {
+   "from": "l79",
+   "to": "179",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:177": [
+  {
+   "from": "Col1ier",
+   "to": "Collier",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "7:178": [
+  {
+   "from": "l46",
+   "to": "146",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:286": [
+  {
+   "from": "playful1y",
+   "to": "playfully",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "7:320": [
+  {
+   "from": "O1iver",
+   "to": "Oliver",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "7:335": [
+  {
+   "from": "540-l",
+   "to": "540-1",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:338": [
+  {
+   "from": "Wil1iam",
+   "to": "William",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "Si1va",
+   "to": "Silva",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "7:357": [
+  {
+   "from": "Wi1kes",
+   "to": "Wilkes",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "7:377": [
+  {
+   "from": "O1d",
+   "to": "Old",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "7:383": [
+  {
+   "from": "18l7",
+   "to": "1817",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:385": [
+  {
+   "from": "Co1onies",
+   "to": "Colonies",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "8:344": [
+  {
+   "from": "credu1ous",
+   "to": "credulous",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "9:44": [
+  {
+   "from": "l04",
+   "to": "104",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "9:57": [
+  {
+   "from": "Nicho1s",
+   "to": "Nichols",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "9:69": [
+  {
+   "from": "Dud1ey",
+   "to": "Dudley",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "9:107": [
+  {
+   "from": "Carli1e",
+   "to": "Carlile",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "9:135": [
+  {
+   "from": "Ju1y",
+   "to": "July",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:46": [
+  {
+   "from": "A1derman",
+   "to": "Alderman",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:67": [
+  {
+   "from": "Boswe1l",
+   "to": "Boswell",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:107": [
+  {
+   "from": "l53",
+   "to": "153",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:136": [
+  {
+   "from": "3l6",
+   "to": "316",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:158": [
+  {
+   "from": ", l39",
+   "to": ", 139",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:174": [
+  {
+   "from": "l394",
+   "to": "1394",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "l399",
+   "to": "1399",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:178": [
+  {
+   "from": "Wi1son",
+   "to": "Wilson",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:196": [
+  {
+   "from": "Water1oo",
+   "to": "Waterloo",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:244": [
+  {
+   "from": "Somervil1e",
+   "to": "Somerville",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:253": [
+  {
+   "from": "Macau1ay",
+   "to": "Macaulay",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:280": [
+  {
+   "from": "L1oyd",
+   "to": "Lloyd",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:358": [
+  {
+   "from": "l400",
+   "to": "1400",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:376": [
+  {
+   "from": "l83",
+   "to": "183",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:398": [
+  {
+   "from": "FitzGera1d",
+   "to": "FitzGerald",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "sti1l",
+   "to": "still",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:400": [
+  {
+   "from": "l76",
+   "to": "176",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "ear1",
+   "to": "earl",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "10:405": [
+  {
+   "from": "1l71",
+   "to": "1171",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "Dugda1e",
+   "to": "Dugdale",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "11:67": [
+  {
+   "from": "4l3",
+   "to": "413",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "11:142": [
+  {
+   "from": "19l97",
+   "to": "19197",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "14:438": [
+  {
+   "from": "0'Neil",
+   "to": "O'Neil",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "16:71": [
+  {
+   "from": "440-l",
+   "to": "440-1",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "17:24": [
+  {
+   "from": " l70",
+   "to": " 170",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "l72",
+   "to": "172",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "17:33": [
+  {
+   "from": "0sen",
+   "to": "Osen",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "17:70": [
+  {
+   "from": "l98",
+   "to": "198",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "17:72": [
+  {
+   "from": "Dec. l369",
+   "to": "Dec. 1369",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "17:141": [
+  {
+   "from": "Nov. I818",
+   "to": "Nov. 1818",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "17:147": [
+  {
+   "from": "l555",
+   "to": "1555",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "17:278": [
+  {
+   "from": "1 the 5lst",
+   "to": "1 the 51st",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": "f the 5lst",
+   "to": "f the 51st",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "17:338": [
+  {
+   "from": "(l Feb",
+   "to": "(1 Feb",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "18:16": [
+  {
+   "from": " l Jan",
+   "to": " 1 Jan",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "18:17": [
+  {
+   "from": "18l8",
+   "to": "1818",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "23:202": [
+  {
+   "from": "l27",
+   "to": "127",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "23:207": [
+  {
+   "from": " l Aug",
+   "to": " 1 Aug",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "23:218": [
+  {
+   "from": "I May",
+   "to": "1 May",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "23:357": [
+  {
+   "from": "l43",
+   "to": "143",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "24:215": [
+  {
+   "from": "2O1",
+   "to": "201",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "24:284": [
+  {
+   "from": "l351",
+   "to": "1351",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "24:376": [
+  {
+   "from": "-l March",
+   "to": "-1 March",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "26:290": [
+  {
+   "from": "680-l",
+   "to": "680-1",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "29:401": [
+  {
+   "from": "l57",
+   "to": "157",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "30:131": [
+  {
+   "from": "n=\"Jones, John (d l660",
+   "to": "n=\"Jones, John (d 1660",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "d=\"Jones, John (d l660",
+   "to": "d=\"Jones, John (d 1660",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "32:11": [
+  {
+   "from": "l20",
+   "to": "120",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:27": [
+  {
+   "from": "l404",
+   "to": "1404",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:54": [
+  {
+   "from": "A1phabet",
+   "to": "Alphabet",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "35:113": [
+  {
+   "from": "0'Reilly",
+   "to": "O'Reilly",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "35:133": [
+  {
+   "from": "Macau1ay",
+   "to": "Macaulay",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "36:15": [
+  {
+   "from": "June l221",
+   "to": "June 1221",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "36:83": [
+  {
+   "from": "l26",
+   "to": "126",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "38:226": [
+  {
+   "from": "190-l",
+   "to": "190-1",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "38:346": [
+  {
+   "from": "3l4",
+   "to": "314",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "39:31": [
+  {
+   "from": "July l430",
+   "to": "July 1430",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "39:144": [
+  {
+   "from": "l00",
+   "to": "100",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "39:369": [
+  {
+   "from": "18l3",
+   "to": "1813",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:77": [
+  {
+   "from": "0'Byrne",
+   "to": "O'Byrne",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "42:78": [
+  {
+   "from": "0'Daly",
+   "to": "O'Daly",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "42:89": [
+  {
+   "from": "l22",
+   "to": "122",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:109": [
+  {
+   "from": "O1dfield",
+   "to": "Oldfield",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "42:127": [
+  {
+   "from": "0xford",
+   "to": "Oxford",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "42:144": [
+  {
+   "from": "l296",
+   "to": "1296",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:145": [
+  {
+   "from": "l307",
+   "to": "1307",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:192": [
+  {
+   "from": "Donne1l",
+   "to": "Donnell",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "42:268": [
+  {
+   "from": "l880",
+   "to": "1880",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:320": [
+  {
+   "from": " l Oct",
+   "to": " 1 Oct",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "2l2",
+   "to": "212",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "m 0smund",
+   "to": "m Osmund",
+   "why": "the letters as the page prints them"
+  },
+  {
+   "from": ". 0smund",
+   "to": ". Osmund",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "50:202": [
+  {
+   "from": "l400",
+   "to": "1400",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "52:21": [
+  {
+   "from": "l42",
+   "to": "142",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "58:449": [
+  {
+   "from": "1864O",
+   "to": "18640",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "63:50": [
+  {
+   "from": "1vol",
+   "to": "1 vol",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "64:205": [
+  {
+   "from": "0'Shaughnessy",
+   "to": "O'Shaughnessy",
+   "why": "the letters as the page prints them"
+  }
+ ],
+ "65:246": [
+  {
+   "from": "l881",
+   "to": "1881",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "66:293": [
+  {
+   "from": "June I860",
+   "to": "June 1860",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "69:588": [
+  {
+   "from": "l000",
+   "to": "1000",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:394": [
+  {
+   "from": "(1752–1831)",
+   "to": "(1752–1821)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "47:328": [
+  {
+   "from": "(1764–1826)",
+   "to": "(1754–1826)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "51:458": [
+  {
+   "from": "(1788–1805)",
+   "to": "(1788–1865)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "55:358": [
+  {
+   "from": "(1661?",
+   "to": "(1651?",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "58:233": [
+  {
+   "from": "(1788-1840)",
+   "to": "(1788-1846)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "60:251": [
+  {
+   "from": "(1777-1801)",
+   "to": "(1777-1861)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "62:353": [
+  {
+   "from": "(1801–1876)",
+   "to": "(1804–1876)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "63:216": [
+  {
+   "from": "(1533?–1600",
+   "to": "(1533?–1606",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "63:218": [
+  {
+   "from": "(1197?–1263)",
+   "to": "(1197?–1253)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "66:159": [
+  {
+   "from": "} (1810–1898)",
+   "to": "} (1816–1898)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:42": [
+  {
+   "from": "} (1834–1918)",
+   "to": "} (1834–1913)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "61:366": [
+  {
+   "from": "(1136–1201",
+   "to": "(1136–1198",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "14:173": [
+  {
+   "from": "(1550?-1600)",
+   "to": "(1550?-1605)",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "64:14": [
+  {
+   "from": "notice.{{#tag:ref|",
+   "to": "notice.<ref>",
+   "why": "the note as the engine reads one, whole on its own page"
+  },
+  {
+   "from": "<includeonly><big>{{#section:Page:Dictionary of National Biography. Sup. Vol I (1901).djvu/15|overflow}}</big></includeonly>}}",
+   "to": "{{sc|Eddis, Eden Upton}} (portrait painter), 7 April.<br />\n{{sc|Ellis, Frederick Startridge}} (bookseller and author), 26 Feb.<br />\n{{sc|Fairbairn, Sir Andrew}} (engineer), 31 May.<br />\n{{sc|Farmer, John}} (musician), 17 July.<br />\n{{sc|Fitzgerald, George Francis}} (physicist), 21 Feb.<br />\n{{sc|Hall, FitzEdward}}, D.C.L. (philologist), 10 Feb.<br />\n{{sc|Haweis, Hugh Reginald}} (divine), 29 Jan.<br />\n{{sc|Hopkins, Edward John}} (organist), 4 Feb.<br />\n{{sc|Hoskins, Sir Anthony Hiley}} (admiral), 21 June.<br />\n{{sc|Jeaffreson, John Cordy}} (legal and historical writer), 2 Feb.<br />\n{{sc|Lewis, John Travers}} (archbishop of Ontario), 6 May.<br />\n{{sc|Loyd-Lindsay, Robert James, Lord Wantage}}, 10 June.<br />\n{{sc|Monkhouse, Cosmo}} (art critic), 21 July.<br />\n{{sc|Ormerod, Miss Eleanor Anne}} (entomologist), 20 July.<br />\n{{sc|Sanford, George Edward Langham}}, C.B., C.S.I. (general), 27 April.<br />\n{{sc|Saunders, Sir Edwin}} (dental surgeon), 15 Mar.<br />\n{{sc|Smith, John Hamblin}} (mathematician), 10 July.<br />\n{{sc|Stafford, Sir Edward William}}, G.C.M.G. (premier of New Zealand), 14 Feb.<br />\n{{sc|Stainer, Sir John}} (musician), 1 April.<br />\n{{sc|Stephens, James}} (Fenian), 29 March.<br />\n{{sc|Stubbs, William}} (bishop of Oxford and historian), 22 April.<br />\n{{sc|Tait, Peter Guthrie}} (professor of natural philosophy at Edinburgh), 4 July.<br />\n{{sc|Vane, Catherine Lucy Wilhelmina, Duchess of Cleveland}}, 18 May.<br />\n{{sc|Warr, George Charles Winter}} (classical scholar), 21 Feb.<br />\n{{sc|Watkin, Sir Edward}} (railway director), 13 April.<br />\n{{sc|Westcott, Brooke Foss}} (bishop of Durham and scholar), 27 July.<br />\n{{sc|Willes, Sir George Ommaney}} (admiral), 18 Feb.<br />\n{{sc|Yonge, Charlotte Mary}} (novelist and historical writer), 24 March.</ref>",
+   "why": "the note as the engine reads one, whole on its own page"
+  }
+ ],
+ "64:15": [
+  {
+   "from": "\n{{rule}}\n<section begin=\"overflow\"/>{{smaller block|\n{{sc|Eddis, Eden Upton}} (portrait painter), 7 April.<br />\n{{sc|Ellis, Frederick Startridge}} (bookseller and author), 26 Feb.<br />\n{{sc|Fairbairn, Sir Andrew}} (engineer), 31 May.<br />\n{{sc|Farmer, John}} (musician), 17 July.<br />\n{{sc|Fitzgerald, George Francis}} (physicist), 21 Feb.<br />\n{{sc|Hall, FitzEdward}}, D.C.L. (philologist), 10 Feb.<br />\n{{sc|Haweis, Hugh Reginald}} (divine), 29 Jan.<br />\n{{sc|Hopkins, Edward John}} (organist), 4 Feb.<br />\n{{sc|Hoskins, Sir Anthony Hiley}} (admiral), 21 June.<br />\n{{sc|Jeaffreson, John Cordy}} (legal and historical writer), 2 Feb.<br />\n{{sc|Lewis, John Travers}} (archbishop of Ontario), 6 May.<br />\n{{sc|Loyd-Lindsay, Robert James, Lord Wantage}}, 10 June.<br />\n{{sc|Monkhouse, Cosmo}} (art critic), 21 July.<br />\n{{sc|Ormerod, Miss Eleanor Anne}} (entomologist), 20 July.<br />\n{{sc|Sanford, George Edward Langham}}, C.B., C.S.I. (general), 27 April.<br />\n{{sc|Saunders, Sir Edwin}} (dental surgeon), 15 Mar.<br />\n{{sc|Smith, John Hamblin}} (mathematician), 10 July.<br />\n{{sc|Stafford, Sir Edward William}}, G.C.M.G. (premier of New Zealand), 14 Feb.<br />\n{{sc|Stainer, Sir John}} (musician), 1 April.<br />\n{{sc|Stephens, James}} (Fenian), 29 March.<br />\n{{sc|Stubbs, William}} (bishop of Oxford and historian), 22 April.<br />\n{{sc|Tait, Peter Guthrie}} (professor of natural philosophy at Edinburgh), 4 July.<br />\n{{sc|Vane, Catherine Lucy Wilhelmina, Duchess of Cleveland}}, 18 May.<br />\n{{sc|Warr, George Charles Winter}} (classical scholar), 21 Feb.<br />\n{{sc|Watkin, Sir Edward}} (railway director), 13 April.<br />\n{{sc|Westcott, Brooke Foss}} (bishop of Durham and scholar), 27 July.<br />\n{{sc|Willes, Sir George Ommaney}} (admiral), 18 Feb.<br />\n{{sc|Yonge, Charlotte Mary}} (novelist and historical writer), 24 March.}}<section end=\"overflow\"/>",
+   "to": "",
+   "why": "the note as the engine reads one, whole on its own page"
+  },
+  {
+   "from": "<includeonly> {{#section:Page:Dictionary of National Biography. Sup. Vol I (1901).djvu/16|text}}</includeonly>",
+   "to": "",
+   "why": "Wikisource's own means of joining two pages; the next page follows by itself"
+  }
+ ],
+ "3:176": [
+  {
+   "from": "1864), pedestrian",
+   "to": "1854), pedestrian",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "70:6": [
+  {
+   "from": "Kelly illustrate | the richness",
+   "to": "Kelly illustrate the richness",
+   "why": "a stray bar"
+  }
+ ],
+ "26:112": [
+  {
+   "from": "<span style{{=}}\"float:right; font-size:120%\">&nbsp;&nbsp;[[Author:William Hunt|W. H.]] </span>}}",
+   "to": "}}{{DNB WH}}",
+   "why": "the signature by its template"
+  },
+  {
+   "from": "pp. 297, 298",
+   "to": "cc. 297, 298",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "vi. 1897",
+   "to": "vi. 1397",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "ii. 812",
+   "to": "ii. 312",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "1:150": [
+  {
+   "from": "died in 1187",
+   "to": "died in 1137",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "4:340": [
+  {
+   "from": "early in \n1878",
+   "to": "early in \n1873",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:68": [
+  {
+   "from": "September 1663",
+   "to": "September 1653",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:343": [
+  {
+   "from": "8 April 1810",
+   "to": "8 April 1816",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "5:348": [
+  {
+   "from": "born in 1858",
+   "to": "born in 1558",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "6:329": [
+  {
+   "from": "died in 1662",
+   "to": "died in 1652",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "9:56": [
+  {
+   "from": "22 June 1518",
+   "to": "22 June 1513",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:201": [
+  {
+   "from": "10 April 1762",
+   "to": "10 April 1752",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:355": [
+  {
+   "from": "28 March 1881",
+   "to": "28 March 1831",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "7:165": [
+  {
+   "from": "24 April 1837",
+   "to": "24 April 1857",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "9:116": [
+  {
+   "from": "17 July 1808",
+   "to": "17 July 1803",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "10:276": [
+  {
+   "from": "about 1674",
+   "to": "about 1574",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "11:475": [
+  {
+   "from": "1757–1834",
+   "to": "1757–1824",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "24:281": [
+  {
+   "from": "December 1595",
+   "to": "December 1695",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "32:368": [
+  {
+   "from": "28 April 1788",
+   "to": "28 April 1783",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "32:384": [
+  {
+   "from": "14 May 1788",
+   "to": "14 May 1783",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:140": [
+  {
+   "from": "about 1765",
+   "to": "about 1755",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "35:68": [
+  {
+   "from": "] in 1689",
+   "to": "] in 1589",
+   "why": "the figures as the page prints them"
+  },
+  {
+   "from": "early in 1690",
+   "to": "early in 1590",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "36:96": [
+  {
+   "from": "early summer of 1868",
+   "to": "early summer of 1858",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "36:258": [
+  {
+   "from": "in that city in 1800",
+   "to": "in that city in 1806",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:159": [
+  {
+   "from": "born in 1669",
+   "to": "born in 1659",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:194": [
+  {
+   "from": "about 1640",
+   "to": "about 1540",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "42:461": [
+  {
+   "from": "Hampshire in 1567",
+   "to": "Hampshire in 1557",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "4:242": [
+  {
+   "from": "7 May 1678",
+   "to": "7 May 1673",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "24:398": [
+  {
+   "from": "Wells about 1705",
+   "to": "Wells about 1755",
+   "why": "the figures as the page prints them"
+  }
+ ],
+ "4:52": [
+  {
+   "from": "<small>Albani, ed. Riley, Rolls Ser.; Hardyng's Chron.; Hall's Chron.; Cont. Croyland, Gale's Scriptores, i.; Raynaldus, Eccl. Annales; Æneas Sylvius, Historia Bohemica; Andrew of Ratisbon, Höfler, Geschichtschreiber der Hussitischen Bewegung, ii.; Duck's Life of H. Chichele, Abp. of Cant. 1699; Godwin de Præsulibus; Le Neve's Fasti, ed. Hardy; Wharton's Anglia Sacra, i.; Nichols's Royal Wills; Stubbs's Const. Hist. iii. c. 18; Excerpta Historica, ed. Bentley; Creighton's History of the Papacy during the Reformation]</small>{{DNB WH}}",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "4:73": [
+  {
+   "from": "<small>Calendar of State Papers (1547-80); Le Neve's Fasti Ecclesiæ Anglicanæ; Cooper's Annals of Cambridge, ii.; Bishop Fisher's Sermon for Lady Margaret, ed. Hymers, 68; Baker MSS. iii. 309, xxxii. 427, 430.]</small>{{DNB AG-n}}",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "4:119": [
+  {
+   "from": "<small>of the English Province of the Society of Jesus, v. 571. &c.; and authorities cited above].</small>{{DNB TAA}}",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "4:135": [
+  {
+   "from": "<small>from a note in the handwriting of Lady Winchilsea in a volume which he possesses, that Mrs. Behn was born, not at Canterbury, as has hitherto been stated, but at Wye, in Kent. On application to the vicar of Wye, it appeared that the register contains the baptism of Ayfara, the daughter, and Peter, the son, of John and Amy Johnson, 10 July 1640. Lady Winchilsea states that her father was a barber. The only other authority for her life is that by an anonymous female hand prefixed to the first collected edition of her novels. For other information reference has been made to original editions of her writings, which are now unusually rare. Some particulars about her were preserved in the manuscript notes of Oldys the antiquary.]</small>{{DNB EG}}",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "6:17": [
+  {
+   "from": "\n:4. 'Principles of Religion; or, a short Exposition of the Catechism of the Church of England,' Oxford, 1646; London, 1663, 1668,",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "6:42": [
+  {
+   "from": "<section end=\"Bourne, Immanuel\"/>\n# 'The Rainbow, Sermon at St. Paul's Cross. 10 June 1617, on Gen. ix. 13,' London, 1617; dedicated to",
+   "to": "<section end=\"Bourne, Immanuel\"/>",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "6:291": [
+  {
+   "from": "<noinclude>::</noinclude>Gent.,' London, 1602; dedicated to 'Mistris Mary Gate,' daughter of Sir Henry Gate of Seamer, Yorkshire. A copy is in the Bodleian.",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "6:359": [
+  {
+   "from": "{{*!/c|4}}by Mr. Furnivall. Bale, who attributes the 'Complaynt' and the 'Lamentacion,' but not the two 'Supplications,' to Brinkelow, says that he also wrote an 'Expostulation addressed to the Clergy,' which now appears to be lost. \n",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "15:150": [
+  {
+   "from": "<section begin=Docwra, Thomas/>gence not only of his decease but of his own election as his successor (No. 3208).\n\nThat he was a man of proved capacity is certain even from the fact of his having been prior of St. John's, and ",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "43:12": [
+  {
+   "from": "cretion, on that Prospect, would have met with more lenity than I have experienced, and I believe England is the only country in Europe where Prisoners at Dis-",
+   "to": "-",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "47:152": [
+  {
+   "from": "The great invention with which Radcliffe's name is associated is the ‘dressing machine,’ which was, however, originated by an ingenious operative machinist in his employment, named Thomas Johnson, who lived at Bredbury, near Stockport. It had previously been only possible for a weaver to dress, or starch, so much of the warp as lay between the healds and yard beam, or about 36 inches, necessitating a frequent stoppage of the loom. By this invention the operation of dressing was done before the warp was put into the loom, thus effecting a great saving of the time and labour of the weaver. By the aid of Johnson he also brought out three other patents, two of them for an improvement in the loom, namely the taking up of the cloth by the motion of the lathe. The patents were taken out in Johnson's name in 1803–4. Radcliffe did not, however, reap any profit by them; the great expenses he incurred in his experiments, and the time wasted in his pertinacious opposition to the exportation of yarn, bringing him to bankruptcy in 1807. Soon after that date he was helped by four friends, who lent him 500l. each, with which he began business once more, carrying it on until 1815, when he became embarrassed again. The Luddites in 1812 broke into his mill and residence, and destroyed both his machinery and furniture. His wife was so alarmed and injured by the rioters that she died a few weeks later. His life afterwards was a continued struggle with adversity. He published in 1828 an account of his struggles, under the title of ‘Origin of the New System of Manufacture, commonly called Power-loom Weaving, and the Purposes for which this System was invented and brought into use fully explained, &c.,’ Stockport, 8vo.\n\n",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "49:10": [
+  {
+   "from": "at Little St. Helen's, Bishopsgate Street. Here he enjoyed great popularity as a preacher, having much natural eloquence, and a gift of rapid composition with a strong pen. In 1705 he succeeded George Hammond as one of the Salters' Hall lecturers, and made this his first business when declining health compelled him to limit his work. He was assisted ",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "59:396": [
+  {
+   "from": "11. <section begin=Warmestry, Thomas/>of Expedients for Peace,’ London, 1660. 10. ‘An Humble Monitory to the Most Glorious Majesty of Charles II’ (including verses extant in Addit. MS. 23116), London, 1661. 11. ",
+   "to": "11. ",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "63:380": [
+  {
+   "from": "<small><includeonly>iv. 411–21; Far</includeonly>mers' Mag. 2nd ser. January 1847, xv. 195; Koch's Encyklopädie der gesammten Thierheilkunde, s.v. ‘Youatt.’]</small>{{DNB EC-e}}",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "28:241": [
+  {
+   "from": "|[Marchmont Papers, ed. Sir G. H. Rose, 3 vols. 1831; Crawfurd's Officers of State, pp. 240-6, founded on personal knowledge and information communicated by Marchmont; Lady Murray's Memoirs of George Baillie and Lady Grisell Baillie, 1824; Rose's Observations on Fox's History; Wodrow's Sufferings of the Church of Scotland; Lockhart Papers; Carstares' State Papers; Macky 's Secret Memoirs; Law's Memorials; Lander of Fountainhall's Historical Notices and Historical Observes (Bannatyne Club); Macaulay's Hist. of England; Haig and Brunton's College of Justice, pp. 451-61; Douglas's Scottish Peerage (Wood), ii. 179-82.]}",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "38:237": [
+  {
+   "from": "|17), pp. 4–7; Husband's Ordinances, pp. 275, 360; Hunter's Hallamshire, p. 141; Quarrel of Manchester and Cromwell (Camden Soc.), passim; ",
+   "to": " ",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "38:238": [
+  {
+   "from": "{{hyphenated word end|Gardiner's Hist.|17), pp. 4-7; Husband's Ordinances, pp. 275, 360; Hunter's Hallamshire, p. 141; Quarrel of Manchester and Cromwell (Camden Soc.), passim; Gardiner's Hist.}}",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "27:278": [
+  {
+   "from": "was exuberant and endowed with a perfectly exceptional faculty of playing upon words. As a poet he is no unworthy disciple of Lamb and Hunt; as a humorist he ",
+   "to": "",
+   "why": "the passage stands on the page before; the transcribers gave it twice"
+  }
+ ],
+ "4:72": [
+  {
+   "from": "Fasti Ecclesise Anglicanæ",
+   "to": "Fasti Ecclesiæ Anglicanæ",
+   "why": "as the page prints it"
+  }
+ ],
+ "13:401": [
+  {
+   "from": "of Budgate, Nairnshire, by his first wife, was born in 1635",
+   "to": "of Cantray, by his first wife, Agnes Rose, was born about 1630",
+   "why": "as the page prints it; the Errata's change is the Errata's"
+  }
+ ],
+ "4:347": [
+  {
+   "from": "5art iculars",
+   "to": "particulars",
+   "why": "as the page prints it"
+  }
+ ],
+ "10:331": [
+  {
+   "from": "His resi tion, by Godolphin’s advice, was accepte§n1i8 May",
+   "to": "His resignation, by Godolphin’s advice, was accepted 18 May",
+   "why": "as the page prints it"
+  }
+ ],
+ "7:144": [
+  {
+   "from": "Michaelmas term 150-l (not",
+   "to": "Michaelmas term 1504 (not",
+   "why": "as the page prints it"
+  },
+  {
+   "from": "seijieants",
+   "to": "serjeants",
+   "why": "as the page prints it"
   }
  ]
 }

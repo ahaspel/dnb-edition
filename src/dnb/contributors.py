@@ -16,6 +16,16 @@ Goldwin Smith in another).  A false split (Sidney Lee signs "S. L." and
 "S. L. L.") is harmless; a false merge would credit one person's entries to
 another, so nothing merges against the page.  A person's roster name is the
 form their rows print most often; each byline keeps its own volume's form.
+
+A SIGNATURE ITS VOLUME'S LIST DOES NOT SETTLE.  The lists omit people (vol 15's
+leaves out Lloyd C. Sanders, who signs seven lives in it) and give two people
+the same initials (vol 22's prints "W. G. B." for both Professor Blaikie and
+W. G. Black).  Those are ruled by hand, on the page, in `writer_rulings.json`:
+the volume, the signature, and the writer by a name one of the book's own lists
+prints.  No rule reads across volumes by itself: "P. E." is Pelham Edgar in
+three of them, and the vol 3 life carrying it was a misreading of "F. E."
+Where neither the list nor a ruling says who it is, the entry shows its
+initials and names nobody.
 """
 from __future__ import annotations
 
@@ -24,8 +34,9 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 
-from dnb.writers import TITLES, rows
+from dnb.writers import TITLES, Row, rows
 from wikikit.contributors.names import contributor_slug
+from wikikit.corpora import current_corpus
 from wikikit.export.corpus import ARTICLES_DIR
 
 #: A signature as the engine renders it (`_contributor._process_contributor_footer`).
@@ -52,7 +63,8 @@ def split_credentials(name: str) -> tuple[str, str]:
     of Corpus Christi College, Oxford" keeps its "Oxford"."""
     head, *tail = [p.strip() for p in name.split(",")]
     creds = []
-    while tail and all(_CREDENTIAL.fullmatch(t.strip()) for t in tail[-1].split()):
+    while tail and (all(_CREDENTIAL.fullmatch(t) for t in tail[-1].split())
+                    or _CREDENTIAL.fullmatch(tail[-1].replace(" ", ""))):      # "LL. D", "D. Mus"
         creds.insert(0, tail.pop())
     return ", ".join([head] + tail).strip(), ", ".join(creds)
 
@@ -64,7 +76,7 @@ def _words(name: str) -> list[str]:
 
 def surname(name: str) -> str:
     w = _words(name)
-    return _fold(w[-1]).strip(".") if w else ""
+    return _fold(w[-1]).strip(".").replace("’", "'") if w else ""
 
 
 def forename(name: str) -> str | None:
@@ -74,8 +86,8 @@ def forename(name: str) -> str | None:
     return _fold(full[0]) if full else None
 
 
-def _person_keys(all_rows) -> dict[tuple, tuple]:
-    """(volume, initials key) -> person key.  Same initials + surname, split by
+def _person_keys(all_rows) -> dict[Row, tuple]:
+    """Row -> person key.  Same initials + surname, split by
     conflicting forenames; rows printing no forename join the one named person
     of their group, or stand alone when there are several."""
     groups = defaultdict(list)
@@ -97,32 +109,94 @@ def _person_keys(all_rows) -> dict[tuple, tuple]:
             if fn is None:
                 fn = next(iter(named)) if len(named) == 1 else None
             split = (fn or "") if len(named) > 1 else ""    # the forename only where it tells people apart
-            out[(r.volume, initials_key(r.initials))] = (ik, sur, split)
-    return out
+            out[r] = (ik, sur, split)
+    # One name printed the same, forename and all, over two signatures
+    # ("Mackenzie Bell", "Stephen Paget"): one person.
+    same = {}
+    for r, key in list(out.items()):
+        if forename(r.name):
+            same.setdefault(_fold(split_credentials(r.name)[0]).replace("’", "'"), []).append(key)
+    to = {}
+    def settle(key):
+        while key in to:
+            key = to[key]
+        return key
+    for keys in same.values():
+        first = settle(keys[0])
+        for key in map(settle, keys[1:]):
+            if key != first:
+                to[key] = first
+    return {r: settle(key) for r, key in out.items()}
+
+
+def _stops_key(printed: str) -> tuple[str, int]:
+    """A signature with its hyphens aside, and how many stops it has: the list's
+    "S. L.-P." may be signed "S. L. P.", but "E. M-l." is never "E. M. L."."""
+    return initials_key(printed).replace("-", ""), printed.count(".")
+
+
+class WriterIndex:
+    """(volume, printed signature) -> the `Row` that names its writer, or None."""
+
+    def __init__(self, all_rows, rulings=()):
+        self.person = _person_keys(all_rows)
+        self._own = defaultdict(lambda: defaultdict(list))     # volume -> key -> rows
+        self._loose = defaultdict(lambda: defaultdict(list))   # the same, hyphens aside
+        by_name = defaultdict(list)
+        for r in all_rows:
+            self._own[r.volume][initials_key(r.initials)].append(r)
+            self._loose[r.volume][_stops_key(r.initials)].append(r)
+            by_name[r.name].append(r)
+        self._ruled = {}
+        for x in rulings:
+            named = by_name.get(x["name"])
+            if not named:
+                raise ValueError(f"writer_rulings.json: no list of writers prints {x['name']!r}")
+            self._ruled[(x["volume"], initials_key(x["signature"]))] = \
+                min(named, key=lambda r: abs(r.volume - x["volume"]))
+
+    def _the_one(self, candidates):
+        """The row, where the candidates are all one person; two people are none."""
+        return candidates[0] if len({self.person[r] for r in candidates}) == 1 else None
+
+    def find(self, volume: int, printed: str) -> Row | None:
+        k = initials_key(printed)
+        if (volume, k) in self._ruled:
+            return self._ruled[(volume, k)]
+        own = self._own[volume].get(k)
+        return self._the_one(own) if own else self._the_one(self._loose[volume].get(_stops_key(printed), ()))
 
 
 def _display_name(full_name: str) -> str:
-    """"Lee, Sidney" from "Sidney Lee"; titles stay in front of the forenames."""
-    parts = full_name.rsplit(None, 1)
-    return f"{parts[1]}, {parts[0]}" if len(parts) == 2 else full_name
+    """"Lee, Sidney" from "Sidney Lee"; titles stay in front of the forenames,
+    and an office after them: "Ward, Dr. A. W., Master of Peterhouse"."""
+    name, comma, office = re.sub(r"^The late\s+", "", full_name, flags=re.I).partition(",")
+    parts = name.rsplit(None, 1)
+    if len(parts) < 2 or " of " in name:                  # "The Rev. the President of Corpus Christi College"
+        return full_name
+    return f"{parts[1]}, {parts[0]}{comma}{office}"
 
 
 def bind_contributors(session, payloads: dict) -> bool:
     """Fill each payload's `contributors` and write `contributors.json`."""
     all_rows = [r for v in range(1, 71) for r in rows(v)]
-    by_volume = defaultdict(dict)
-    for r in all_rows:
-        by_volume[r.volume].setdefault(initials_key(r.initials), r)
-    person = _person_keys(all_rows)
+    rulings = json.loads(current_corpus().data("writer_rulings.json").read_text(encoding="utf-8"))["rulings"]
+    index = WriterIndex(all_rows, rulings)
+    person = index.person
 
     names = defaultdict(Counter)                     # person -> printed names
     sigs = defaultdict(Counter)                      # person -> printed signatures
     for r in all_rows:
-        names[person[(r.volume, initials_key(r.initials))]][split_credentials(r.name)[0]] += 1
+        names[person[r]][split_credentials(r.name)[0]] += 1
 
-    def slug_of(pk: tuple, initials: str) -> str:
+    printed_as = {}                                  # person -> the initials their key is made of
+    for r in all_rows:
+        if initials_key(r.initials) == person[r][0]:
+            printed_as.setdefault(person[r], r.initials)
+
+    def slug_of(pk: tuple) -> str:
         ik, sur, fn = pk
-        return "-".join(p for p in (contributor_slug(initials), sur.replace("'", ""), fn) if p)
+        return "-".join(p for p in (contributor_slug(printed_as[pk]), sur.replace("'", ""), fn) if p)
 
     roster = {}
     bound = signed = 0
@@ -130,14 +204,14 @@ def bind_contributors(session, payloads: dict) -> bool:
         found = []
         for printed in _SIGNATURE.findall(d.get("body", "")):
             printed = printed.strip()
-            row = by_volume.get(d.get("volume"), {}).get(initials_key(printed))
+            row = index.find(d.get("volume"), printed)
             signed += 1
             if row is None:
                 continue
             bound += 1
-            pk = person[(row.volume, initials_key(row.initials))]
+            pk = person[row]
             name, creds = split_credentials(row.name)
-            rec = {"initials": printed, "slug": slug_of(pk, row.initials), "full_name": name,
+            rec = {"initials": printed, "slug": slug_of(pk), "full_name": name,
                    "credentials": creds, "description": ""}
             if all(f["slug"] != rec["slug"] for f in found):
                 found.append(rec)

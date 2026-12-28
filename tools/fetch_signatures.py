@@ -21,6 +21,9 @@ signatures`, which renders each signature as `printed`) to:
 
 A name whose expansion is not a single linked signature is written with
 `author` null and listed at the end, never dropped.
+
+Entries with `raw` null are ours: signatures `corrections.json` writes that
+Wikisource has no template for ({{DNB PAB}}, "P. A. B.").  They are kept.
 """
 from __future__ import annotations
 
@@ -85,9 +88,12 @@ def main() -> int:
     counts = source_names()
     print(f"{sum(counts.values())} signatures in the source, {len(counts)} distinct names")
     rendered = expand(sorted(counts))
-    table, odd = {}, []
+    table = {k: v for k, v in json.loads(OUT.read_text(encoding="utf-8")).items() if v["raw"] is None}
+    odd = []
     for name in sorted(rendered):
         raw = rendered[name]
+        if f"DNB {name}" in table:
+            continue
         links = _LINKED.findall(raw)
         if len(links) == 1:
             author, printed = links[0]

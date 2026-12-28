@@ -28,6 +28,7 @@ def starts(stream, section_keys=()):
     "«B»McARTHUR«/B», JOHN (1755–1840), author",
     "[[Author:Thomas M'Crie (1772-1835)|«B»McCRIE«/B», THOMAS]]. D.D.",
     "«B»M'CRIE«/B», THOMAS (1772–1835)",
+    "«B»MacCUNN, HAMISH (JAMES)«/B» (1868–1916), musical composer",
 ])
 def test_a_headword_starts_an_entry(line):
     stream = "the end of the last entry.\n\n" + line + " and so on.\n"

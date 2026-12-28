@@ -1,0 +1,335 @@
+{
+ "_doc": "Signatures the volume's own printed LIST OF WRITERS does not settle: a writer it omits, prints under other initials, or gives the same initials as another. Each was ruled on the page. `name` is a name one of the book's lists prints (dnb.contributors refuses any other).",
+ "rulings": [
+  {
+   "volume": 3,
+   "signature": "E. S.",
+   "name": "Edward Smith",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person (vols 1, 2, 6)"
+  },
+  {
+   "volume": 4,
+   "signature": "T. W.",
+   "name": "Thomas Whittaker",
+   "why": "the list prints him \"T. W-r.\"; the life is signed without the tail (p. 461)"
+  },
+  {
+   "volume": 6,
+   "signature": "S. L.",
+   "name": "S. L. Lee",
+   "why": "the list prints him \"S. L. L.\", as do the pages; the transcription's template drops an initial"
+  },
+  {
+   "volume": 6,
+   "signature": "F. W.",
+   "name": "Francis Watt",
+   "why": "the list prints him \"F. W-t.\", and no other F. W.; the life is signed without the tail (p. 101)"
+  },
+  {
+   "volume": 12,
+   "signature": "R. K. D.",
+   "name": "Professor R. K. Douglas",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 14,
+   "signature": "G. J. G.",
+   "name": "G. J. Gray",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 15,
+   "signature": "L. C. S.",
+   "name": "Lloyd C. Sanders",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 17,
+   "signature": "J. T. G.",
+   "name": "J. T. Gilbert, F.S.A",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 18,
+   "signature": "S. L.",
+   "name": "S. L. Lee",
+   "why": "the list prints him \"S. L. L.\", and no other S. L."
+  },
+  {
+   "volume": 21,
+   "signature": "C. W.",
+   "name": "Charles Welch",
+   "why": "the list prints him \"C. W-h.\", and no other C. W."
+  },
+  {
+   "volume": 22,
+   "signature": "W. G. B.",
+   "name": "The Rev. Professor Blaikie, D.D",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart: W. G. Black signs \"W. G. B-k.\""
+  },
+  {
+   "volume": 22,
+   "signature": "W. G. B-k.",
+   "name": "W. G. Black",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart"
+  },
+  {
+   "volume": 24,
+   "signature": "W. H.",
+   "name": "The Rev. William Hunt",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart: W. Haines signs \"W. H.-s.\""
+  },
+  {
+   "volume": 24,
+   "signature": "W. H.-s.",
+   "name": "W. Haines",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart"
+  },
+  {
+   "volume": 25,
+   "signature": "G. J. G.",
+   "name": "G. J. Gray",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 25,
+   "signature": "W. C. S.",
+   "name": "W. C. Sydney",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 25,
+   "signature": "A. H.-e.",
+   "name": "Albert Hartshorne",
+   "why": "the list prints him \"A. H.\""
+  },
+  {
+   "volume": 27,
+   "signature": "W. R. W. S.",
+   "name": "The Rev. W. R. W. Stephens",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 28,
+   "signature": "W. J. H.",
+   "name": "W. J. Hardy",
+   "why": "the list prints him \"W. J. H-y.\", and no other W. J. H.; he signs the other Hungerfords (pp. 254-61)"
+  },
+  {
+   "volume": 29,
+   "signature": "J. T-t.",
+   "name": "James Tait, of Oxford",
+   "why": "the list prints him \"J. T.\""
+  },
+  {
+   "volume": 29,
+   "signature": "S. R. G.",
+   "name": "S. R. Gardiner, LL.D",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 38,
+   "signature": "J. C-n.",
+   "name": "James Cranstoun, LL.D",
+   "why": "the list prints him \"J. C.\""
+  },
+  {
+   "volume": 50,
+   "signature": "H. L. T.",
+   "name": "H. Thomson Lyon",
+   "why": "the list prints him \"H. T. L.\""
+  },
+  {
+   "volume": 51,
+   "signature": "H. L. T.",
+   "name": "H. Thomson Lyon",
+   "why": "the list prints him \"H. T. L.\""
+  },
+  {
+   "volume": 52,
+   "signature": "S. E. W.",
+   "name": "Stephen Wheeler",
+   "why": "the list prints him \"S. W.\"; vol 51's prints \"S. E. Wheeler\""
+  },
+  {
+   "volume": 52,
+   "signature": "A. M. C.-e.",
+   "name": "Miss A. M. Cooke",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 54,
+   "signature": "F. C. H. R.",
+   "name": "The Rev. Prebendary Hingeston-Randolph",
+   "why": "the list prints him \"F. C. H.-R.\""
+  },
+  {
+   "volume": 55,
+   "signature": "E. G.-P.",
+   "name": "E. Gambier Parry",
+   "why": "the list prints him \"E. G. P.\""
+  },
+  {
+   "volume": 55,
+   "signature": "D. L. T.",
+   "name": "D. Lleufer Thomas",
+   "why": "the list prints him \"D. Ll. T.\""
+  },
+  {
+   "volume": 56,
+   "signature": "W. A. J. A.",
+   "name": "W. A. J. Archbold",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person"
+  },
+  {
+   "volume": 62,
+   "signature": "S. L. L.",
+   "name": "Sidney Lee",
+   "why": "the list prints him \"S. L.\"; he signs both ways across the book"
+  },
+  {
+   "volume": 66,
+   "signature": "B. M. S.",
+   "name": "Mrs. Napier Sturt",
+   "why": "the list prints \"B. N. S.\""
+  },
+  {
+   "volume": 67,
+   "signature": "J. H. L.",
+   "name": "Professor J. H. Longford",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart: Major Leslie signs \"J. H. L-e.\""
+  },
+  {
+   "volume": 67,
+   "signature": "J. H. L-e.",
+   "name": "Major J. H. Leslie",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart"
+  },
+  {
+   "volume": 67,
+   "signature": "D. Ll. T.",
+   "name": "D. Lleufer Thomas",
+   "why": "the list prints him \"D. L. T.\""
+  },
+  {
+   "volume": 67,
+   "signature": "C. M-n.",
+   "name": "C. D. Maclean, Mus.Doc",
+   "why": "the list prints him \"C. D. M.\"; the lives are musicians'"
+  },
+  {
+   "volume": 67,
+   "signature": "H. L-b",
+   "name": "Professor Horace Lamb, LL.D., F.R.S",
+   "why": "the list prints him \"H. L.\""
+  },
+  {
+   "volume": 67,
+   "signature": "B. H. T.",
+   "name": "Basil Thomson",
+   "why": "the list prints him \"B. T.\"; the life cites its writer's own \"Diversions of a Prime Minister\" (p. 88)"
+  },
+  {
+   "volume": 67,
+   "signature": "J. M-t.",
+   "name": "The Rev. James Marchant",
+   "why": "the list prints him \"J. M.\""
+  },
+  {
+   "volume": 68,
+   "signature": "C. M-n.",
+   "name": "C. D. Maclean, Mus.Doc",
+   "why": "the list prints him \"C. D. M.\"; the lives are musicians'"
+  },
+  {
+   "volume": 68,
+   "signature": "L. G. R.",
+   "name": "Lionel Robinson",
+   "why": "the list prints him \"L. R.\""
+  },
+  {
+   "volume": 68,
+   "signature": "H. B. W.",
+   "name": "H. B. Woodward, F.R.S",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart: H. B. Wheatley signs \"H. B. W-y.\""
+  },
+  {
+   "volume": 68,
+   "signature": "H. B. W-y.",
+   "name": "H. B. Wheatley, F.S.A",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart"
+  },
+  {
+   "volume": 68,
+   "signature": "H. S.-n.",
+   "name": "Sir Herbert Stephen, Bart",
+   "why": "the list prints him \"H. S.\"; vol 70's prints \"H. S-n.\""
+  },
+  {
+   "volume": 69,
+   "signature": "C. M.",
+   "name": "C. D. Maclean, Mus.Doc",
+   "why": "the volume's own list omits this writer; the book's other lists print the initials for this one person's name as \"C. D. M.\" (vols 67, 68); an organ-builder's life (p. 682)"
+  },
+  {
+   "volume": 69,
+   "signature": "H. S.-n.",
+   "name": "Sir Herbert Stephen, Bart",
+   "why": "the list prints him \"H. S.\"; vol 70's prints \"H. S-n.\""
+  },
+  {
+   "volume": 69,
+   "signature": "E. M.",
+   "name": "Edward Moorhouse",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart: Everard Meynell signs \"E. M-l.\""
+  },
+  {
+   "volume": 69,
+   "signature": "E. M-l.",
+   "name": "Everard Meynell",
+   "why": "the volume's list prints these initials for two people; the signatures tell them apart"
+  },
+  {
+   "volume": 69,
+   "signature": "A. N. W.",
+   "name": "Sir Arthur Naylor Wollaston, K.C.I.E",
+   "why": "the list prints him \"A. W.\"; the life names its writer as Woods's son-in-law (p. 704)"
+  },
+  {
+   "volume": 69,
+   "signature": "C. R.",
+   "name": "Sir C. Hercules Read, LL.D",
+   "why": "the list prints him \"C. H. R.\"; a collector's life (p. 256)"
+  },
+  {
+   "volume": 69,
+   "signature": "D. W. T.",
+   "name": "Professor D'Arcy W. Thompson",
+   "why": "the list prints him \"D'A. W. T.\"; the life of his father"
+  },
+  {
+   "volume": 69,
+   "signature": "P. M. W.",
+   "name": "Percy W. Wallace",
+   "why": "the list prints \"P. W. W.\""
+  },
+  {
+   "volume": 69,
+   "signature": "W. G. McN.",
+   "name": "G. W. McNaught, Mus.Doc",
+   "why": "the list prints \"G. W. M.\""
+  },
+  {
+   "volume": 70,
+   "signature": "John Ossory.",
+   "name": "John Henry Bernard",
+   "why": "the list prints him \"J. H. B.\"; vols 67 and 69 name the bishop"
+  },
+  {
+   "volume": 70,
+   "signature": "P. H. H.",
+   "name": "Philip Hanson",
+   "why": "the list prints him \"P. H.\""
+  }
+ ]
+}

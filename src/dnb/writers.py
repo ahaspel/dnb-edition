@@ -26,13 +26,16 @@ _LINK = re.compile(r"\[\[[^|\]]*\|([^\]]*)\]\]|\[\[([^\]]*)\]\]")
 _TEMPLATE = re.compile(r"\{\{\s*[^{}|]+\|((?:[^{}|]*\|)*)([^{}|]*)\}\}")
 _BARE_TEMPLATE = re.compile(r"\{\{[^{}]*\}\}")
 _TAG = re.compile(r"<[^>]+>")
+#: Tags that set type inside a line: "W. J. H-<small>Y</small>." is "W. J. H-Y."
+_INLINE_TAG = re.compile(r"</?(?:small|big|b|i|u|span|sup|sub)\b[^>]*>", re.I)
 
 #: One initial: a capital and a full stop, or the book's distinguishing forms
 #: "B-e.", "C.-r.", "D'A.", "McC.", "M-T." — and OCR's "B."-for-"R." errors alike.
 _INITIAL = r"(?:(?:Mc|M['’‘])?[A-ZÆŒ][a-z]?['’‘]?[A-Z]?\.?-?[A-Za-z]{0,3}\.)"
 #: A name's particle, printed among the initials as in the name, without a
-#: stop: "G. Le G. N." (G. Le Grys Norgate), "J. E. G. de M.", "E. im T.".
-_PARTICLE = r"(?:[Ll]e|[Dd]e|[Dd]u|[Ll]a|im|[Vv]an|[Vv]on)"
+#: stop: "G. Le G. N." (G. Le Grys Norgate), "J. E. G. de M.", "E. im T." —
+#: or cut to its letter: "H. v. L." (Henri van Laun).
+_PARTICLE = r"(?:[Ll][eE]|[Dd]e|[Dd]u|[Ll]a|im|[Vv]an|[Vv]on|v\.)"
 _INI_TOKEN = rf"(?:{_INITIAL}|{_PARTICLE}(?=\s))"
 _LEADERS = re.compile(r"\s*(?:\.\s*){2,}|\s*…+\s*")
 _LEAD = " ⟫ "
@@ -78,16 +81,20 @@ def list_pages(volume: int) -> list[tuple[int, str]]:
 def flatten(text: str) -> list[str]:
     """A list page as lines of "INITIALS . . NAME" — markup, cells and wrappers
     flattened the same way for every shape."""
-    t = _NOINC.sub("\n", text)
+    # a table opened in a page's header can leave its first cell's bar there
+    t = _NOINC.sub(lambda m: "\n|" if re.search(r"\n\|\s*</noinclude>$", m.group(0)) else "\n", text)
     t = html.unescape(t).replace("\xa0", " ")          # "W.&nbsp;B.&nbsp;O." is "W. B. O."
     t = t.replace("–", "-")                        # a tail's dash, however set: "W–t." is "W-t."
+    t = re.sub(r"(?<=[A-Z])—(?=[a-z])", "-", t)
+    t = re.sub(r"(?<=\b[A-Z]) \.(?=[A-Z])", ". ", t)     # "T .G. B." is "T. G. B."
+    t = re.sub(r"\{\{\s*ts\|[^{}]*\}\}[ \t]*\|", "", t)   # a cell's style, "{{ts|it}}|"
     # spacing templates are space, not text: {{gap|1em}} unwrapped would read "1em"
     t = re.sub(r"\{\{\s*(?:gap|em|nop|nbsp|dhr|rule)\b[^{}]*\}\}", " ", t, flags=re.I)
     t = _LINK.sub(lambda m: m.group(1) if m.group(1) is not None else m.group(2), t)
     for _ in range(4):                                    # {{sc|x}}, {{left|x}} -> x
         t = _TEMPLATE.sub(lambda m: m.group(2), t)
     t = _BARE_TEMPLATE.sub(" ", t)
-    t = _TAG.sub("\n", t)
+    t = _TAG.sub("\n", _INLINE_TAG.sub("", t))
     lines = []
     for row in re.split(r"^\s*\|-.*$", t, flags=re.M):      # a table row, or plain lines
         if re.search(r"^\s*[|!]", row, re.M):
@@ -136,14 +143,28 @@ def _split_by_agreement(text: str) -> tuple[str, str] | None:
         (" ".join(t if t.endswith(".") else t + "." for t in tokens[:run]), " ".join(tokens[run:]))
 
 
+#: What the supplements' lists note of a writer since dead: "[Died 24 October
+#: 1911.]", or a dagger before the name.  Neither is his name.
+_SINCE_DEAD = re.compile(r"\[\s*Died\b[^\]]*\]?|^\W*†\s*")
+
+
 def _clean_name(name: str) -> str:
+    name = _SINCE_DEAD.sub("", name)
     return re.sub(r"\s+", " ", name).strip(" .,⟫")
+
+
+#: A bishop signs his name and see, "John Ossory": the list prints both, then
+#: who he is ("The Rt. Rev. John Henry Bernard, D.D., Bishop of Ossory").
+_BISHOP = re.compile(r"^(?P<sig>[A-Z][a-z]+ [A-Z][a-z]+)\.?\s*⟫\s*(?P<name>.*\bBishop of\b.*)$", re.I)
 
 
 def parse_line(line: str) -> list[tuple[str, str]]:
     """(initials, name) for each entry on a line — usually one, two where OCR
     ran the page's two columns together."""
     line = _LEADERS.sub(_LEAD, line.strip())
+    bishop = _BISHOP.match(line)
+    if bishop:
+        return [(bishop["sig"], _clean_name(bishop["name"]))]
     # an initial whose own stop the leaders swallowed gets it back:
     # "R. E. A . . " and "R. B-l. . . ." -> "R. E. A. ⟫", "R. B-l. ⟫"
     line = re.sub(r"(?<=[A-Za-z])\s*⟫", ". ⟫", line)

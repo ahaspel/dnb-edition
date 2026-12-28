@@ -38,6 +38,13 @@ def test_a_table_and_a_page_read_by_columns_read_the_same():
     columns = "J. G. A. .\nJ. A-N\nW. A. J, A.\nJ. G. ALGER.\nTHE REV. JOHN ANDERSON.\nW. A. J. ARCHBOLD."
     assert rows_of(columns) == [("J. G. A.", "J. G. ALGER"), ("J. A-N.", "THE REV. JOHN ANDERSON"),
                                 ("W. A. J. A.", "W. A. J. ARCHBOLD")]
+    # small type is set inside its line, and a cell's style is not its text
+    assert rows_of("{|\n|-\n|F. W-<small>T.</small>\n|{{ts|it}}|Francis Watt\n|}") == [("F. W-T.", "Francis Watt")]
+    # a table opened in the page's header leaves its first cell there
+    assert rows_of("<noinclude>{|\n|</noinclude>A. A.\n|The Rev. Canon Ainger.\n|}") == [("A. A.", "The Rev. Canon Ainger")]
+    # a bishop signs his see
+    assert rows_of("John Ossory . . The Rt. Rev. John Henry Bernard, D.D., Bishop of Ossory.") == \
+        [("John Ossory", "The Rt. Rev. John Henry Bernard, D.D., Bishop of Ossory")]
     # a hard space written as an entity is a space
     assert rows_of("W.&nbsp;B.&nbsp;O. . . W. B. Owen.") == [("W. B. O.", "W. B. Owen")]
 

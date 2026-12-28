@@ -47,10 +47,10 @@ def test_the_dnb_names_its_article_detector():
 
 
 def test_the_dnb_lives_under_a_path_of_its_host():
-    """reference.aaronhaspel.com/dnb (user, 2026-10-02): every address the
-    engine writes for this book starts with /dnb."""
-    assert DNB.need("site") == "https://reference.aaronhaspel.com/dnb"
-    assert DNB.root == "/dnb"
+    """dnb1900.org: a domain of its own, so every address the engine writes
+    for this book starts at the root."""
+    assert DNB.need("site") == "https://dnb1900.org"
+    assert DNB.root == ""
 
 
 def test_the_dnb_has_no_slug_yet():
@@ -61,7 +61,8 @@ def test_the_dnb_has_no_slug_yet():
 
 def test_every_file_the_dnb_declares_exists():
     """A declaration is a promise."""
-    assert DNB.data_files == {"corrections.json", "templates/scan_page.md", "signatures.json", "hyphen_map.json"}
+    assert DNB.data_files == {"corrections.json", "templates/scan_page.md", "signatures.json", "hyphen_map.json",
+                              "writer_rulings.json"}
     for name in DNB.data_files:
         assert DNB.data(name).is_file(), name
 

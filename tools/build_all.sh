@@ -9,13 +9,15 @@
 # is not walked here.
 #
 # Run from the repository root:
-#   nohup bash tools/build_all.sh > build_NAME.log 2>&1 &
+#   mkdir -p logs; nohup bash tools/build_all.sh > logs/build_NAME.log 2>&1 &
 set -euo pipefail
 
 # UTF-8 for every Python step's output: the log is a file, which Windows opens
 # as cp1252, and a "→" in a progress line (the xref pass prints one) raised
 # UnicodeEncodeError and stopped the build after 26 minutes.
 export PYTHONIOENCODING=utf-8
+# The environment as it stands: a server running from it would stop a sync.
+export UV_NO_SYNC=1
 
 START=$(date +%s)
 elapsed() { local s=$(( $(date +%s) - START )); printf "%d:%02d" $((s / 60)) $((s % 60)); }
@@ -46,5 +48,13 @@ uv run wikikit corpus-export
 # cross-references are resolved), and the viewer shows nothing without it.
 echo "=== Post-export: math · contributors · xrefs · render [$(elapsed)]"
 uv run python -m wikikit.pipeline.post_export
+
+echo "=== Site pages and the local search [$(elapsed)]"
+uv run python tools/site_pages.py
+uv run python -m wikikit.site.build
+# the search engine on this machine, and the key it was started with here
+MEILI_INDEX=dnb ARTICLES_DIR=data/derived/articles \
+  MEILI_MASTER_KEY="$(uv run python tools/local_search_key.py)" \
+  uv run python ../wikikit/src/wikikit/site/index_search.py | tail -1
 
 echo "=== DNB build finished [$(elapsed)] $(date '+%Y-%m-%d %H:%M:%S')"
