@@ -1,5 +1,5 @@
 {
- "_doc": "Who the writers were.  The book's lists print names only; what is said here is said by the DNB itself, in the writer's own life (`life`: volume-page and title, linked from the roster; `who` is its opening), or by the list of contributors in the Encyclopaedia Britannica of 1911 (`britannica`: the entry's slug on britannica11.org; an empty `who` only points there).  Each match was judged one by one, 2026-12-28, on the name, the dates, the subjects signed and, in 60-odd lives, the life's own word that its subject wrote for the Dictionary; a doubtful one is left out.  `writer` is the roster's slug.",
+ "_doc": "Who the writers were.  The book's lists print names only; what is said here is said by the DNB itself, in the writer's own life (`life`: volume-page and title, linked from the roster; `who` is its opening), or by the list of contributors in the Encyclopaedia Britannica of 1911 (`britannica`: the entry's slug on britannica11.org; an empty `who` only points there). A third kind, `wikipedia`, names the article there that says who the writer was (the words are ours); found 2026-12-29 through that site's list of the Dictionary's contributors, whose names lead astray in a dozen cases and were each held against what the writer wrote here.  Each match was judged one by one, 2026-12-28, on the name, the dates, the subjects signed and, in 60-odd lives, the life's own word that its subject wrote for the Dictionary; a doubtful one is left out.  `writer` is the roster's slug.",
  "writers": [
   {
    "writer": "t-c-cooper",
@@ -286,8 +286,8 @@
   {
    "writer": "a-w-w-ward",
    "name": "A. W. Ward",
-   "britannica": "a-w-w",
-   "who": ""
+   "who": "1837–1924. Historian and man of letters.",
+   "wikipedia": "Adolphus Ward"
   },
   {
    "writer": "w-e-a-a-axon",
@@ -472,8 +472,8 @@
   {
    "writer": "e-g-gosse",
    "name": "Edmund Gosse",
-   "britannica": "e-g",
-   "who": ""
+   "who": "1849–1928. Poet and critic.",
+   "wikipedia": "Edmund Gosse"
   },
   {
    "writer": "e-s-s-shuckburgh",
@@ -670,8 +670,8 @@
   {
    "writer": "l-b-binyon",
    "name": "Laurence Binyon",
-   "britannica": "l-b",
-   "who": ""
+   "who": "1869–1943. Poet and scholar of art.",
+   "wikipedia": "Laurence Binyon"
   },
   {
    "writer": "h-w-c-d-davis",
@@ -772,8 +772,8 @@
   {
    "writer": "s-c-colvin",
    "name": "Sidney Colvin",
-   "britannica": "s-c",
-   "who": ""
+   "who": "1845–1927. Critic of art and literature.",
+   "wikipedia": "Sidney Colvin"
   },
   {
    "writer": "f-w-g-gamble",
@@ -1072,8 +1072,8 @@
   {
    "writer": "w-r-n-nicoll",
    "name": "The Rev. W. Robertson Nicoll",
-   "britannica": "w-r-ni",
-   "who": ""
+   "who": "1851–1923. Minister, editor and man of letters.",
+   "wikipedia": "William Robertson Nicoll"
   },
   {
    "writer": "s-p-paget",
@@ -1364,7 +1364,7 @@
    "who": "1831–1899. Director of the Natural History Museum, London."
   },
   {
-   "writer": "t-f-fowler",
+   "writer": "t-f-oxford",
    "name": "The Rev. Professor Fowler",
    "life": "68-0068 FOWLER, THOMAS",
    "who": "1832–1904. President of Corpus Christi College, Oxford."
@@ -1390,14 +1390,8 @@
   {
    "writer": "a-g_e-geikie",
    "name": "Sir Archibald Geikie",
-   "britannica": "a-ge",
-   "who": ""
-  },
-  {
-   "writer": "e-w-g-gosse",
-   "name": "E. W. Gosse",
-   "britannica": "e-g",
-   "who": ""
+   "who": "1835–1924. Geologist.",
+   "wikipedia": "Archibald Geikie"
   },
   {
    "writer": "g-a-g_n-grierson",
@@ -1792,8 +1786,8 @@
   {
    "writer": "f-w-wedmore",
    "name": "Frederick Wedmore",
-   "britannica": "f-we",
-   "who": ""
+   "who": "1844–1921. Art critic and man of letters.",
+   "wikipedia": "Frederick Wedmore"
   },
   {
    "writer": "w-f-r-w-weldon",
@@ -1854,6 +1848,942 @@
    "name": "The Rev. Professor Sanday",
    "life": "70-0508 SANDAY, WILLIAM",
    "who": "1843–1920. Theological scholar."
+  },
+  {
+   "writer": "h-b_r-bonar",
+   "name": "Horatius Bonar",
+   "life": "64-0293 BONAR, HORATIUS",
+   "who": "1808–1889. Scottish divine and hymn-writer."
+  },
+  {
+   "writer": "o-b_t-blewitt",
+   "name": "The late Octavian Blewitt",
+   "life": "05-0224 BLEWITT, OCTAVIAN",
+   "who": "1810–1884. Secretary of the Royal Literary Fund."
+  },
+  {
+   "writer": "h-s_h-scott-holland",
+   "name": "The Rev. Canon Scott-Holland",
+   "life": "70-0286 HOLLAND, HENRY SCOTT",
+   "who": "1847–1918. Theologian and preacher."
+  },
+  {
+   "writer": "s-o-a-addy",
+   "name": "S. O. Addy",
+   "wikipedia": "Sidney Oldall Addy",
+   "who": "1848–1933. Writer on folklore and local history."
+  },
+  {
+   "writer": "g-a-a-aitken",
+   "name": "G. A. Aitken",
+   "wikipedia": "George Atherton Aitken",
+   "who": "1860–1917. Civil servant and literary biographer."
+  },
+  {
+   "writer": "p-j-a-anderson",
+   "name": "P. J. Anderson",
+   "wikipedia": "Peter John Anderson",
+   "who": "1853–1926. Librarian of the University of Aberdeen."
+  },
+  {
+   "writer": "g-e-p-a-arkwright",
+   "name": "G. E. P. Arkwright",
+   "wikipedia": "Godfrey Edward Pellew Arkwright",
+   "who": "1864–1944. Musicologist."
+  },
+  {
+   "writer": "p-a-b-barnett",
+   "name": "P. A. Barnett",
+   "wikipedia": "Percy Barnett",
+   "who": "1858–1941. Educationist."
+  },
+  {
+   "writer": "w-b_e-bayne",
+   "name": "William Bayne",
+   "wikipedia": "William Bayne (1858–1922)",
+   "who": "1858–1922. Writer and lecturer at Dundee Training College."
+  },
+  {
+   "writer": "e-i-b-bell",
+   "name": "E. Ingress Bell",
+   "wikipedia": "Ingress Bell",
+   "who": "1837–1914. Architect."
+  },
+  {
+   "writer": "g-t-b-bettany",
+   "name": "G. T. Bettany",
+   "wikipedia": "George Thomas Bettany",
+   "who": "1850–1891. Biologist and writer on science."
+  },
+  {
+   "writer": "h-b_e-beveridge",
+   "name": "H. Beveridge",
+   "wikipedia": "Henry Beveridge (orientalist)",
+   "who": "1837–1929. Indian civil servant and orientalist."
+  },
+  {
+   "writer": "a-c-b-bickley",
+   "name": "A. C. Bickley",
+   "wikipedia": "Augustus Charles Bickley",
+   "who": "1857–1902. Journalist and author."
+  },
+  {
+   "writer": "a-b_l-birrell",
+   "name": "Augustine Birrell",
+   "wikipedia": "Augustine Birrell",
+   "who": "1850–1933. Politician and essayist."
+  },
+  {
+   "writer": "w-g-b_k-black",
+   "name": "W. G. Black",
+   "wikipedia": "William George Black",
+   "who": "1857–1932. Antiquary and lawyer, of Glasgow."
+  },
+  {
+   "writer": "b-h-b-blacker",
+   "name": "The Rev. B. H. Blacker",
+   "wikipedia": "Beaver Henry Blacker",
+   "who": "1821–1890. Clergyman and antiquary."
+  },
+  {
+   "writer": "h-e-d-b-blakiston",
+   "name": "The Rev. H. E. D. Blakiston",
+   "wikipedia": "Herbert Edward Douglas Blakiston",
+   "who": "1862–1942. President of Trinity College, Oxford."
+  },
+  {
+   "writer": "g-s-b-boulger",
+   "name": "G. S. Boulger",
+   "wikipedia": "George Simonds Boulger",
+   "who": "1853–1922. Botanist."
+  },
+  {
+   "writer": "r-m-b-bradley",
+   "name": "Miss R. M. Bradley",
+   "wikipedia": "Rose Bradley",
+   "who": "1867–1948. Journalist and author."
+  },
+  {
+   "writer": "j-b-britten",
+   "name": "James Britten",
+   "wikipedia": "James Britten",
+   "who": "1846–1924. Botanist."
+  },
+  {
+   "writer": "a-a-b-brodribb",
+   "name": "A. A. Brodribb",
+   "wikipedia": "Arthur Aikin Brodribb",
+   "who": "1850–1927. Parliamentary reporter for The Times."
+  },
+  {
+   "writer": "o-b-browning",
+   "name": "Oscar Browning",
+   "wikipedia": "Oscar Browning",
+   "who": "1837–1923. Historian and educationist, of Cambridge."
+  },
+  {
+   "writer": "e-a-w-b-budge",
+   "name": "E. A. Wallis Budge",
+   "wikipedia": "E. A. Wallis Budge",
+   "who": "1857–1934. Egyptologist, of the British Museum."
+  },
+  {
+   "writer": "e-c_n-cannan",
+   "name": "Edwin Cannan",
+   "wikipedia": "Edwin Cannan",
+   "who": "1861–1935. Economist."
+  },
+  {
+   "writer": "j-l-c-caw",
+   "name": "J. L. Caw",
+   "wikipedia": "James Caw",
+   "who": "1864–1950. Art historian and gallery director."
+  },
+  {
+   "writer": "w-s-c-church",
+   "name": "W. S. Church",
+   "wikipedia": "Sir William Church, 1st Baronet",
+   "who": "1837–1928. Physician; president of the Royal College of Physicians."
+  },
+  {
+   "writer": "a-c_k-clark",
+   "name": "The Rev. Andrew Clark",
+   "wikipedia": "Andrew Clark (priest)",
+   "who": "1856–1922. Clergyman, and editor of historical texts."
+  },
+  {
+   "writer": "e-c-clarke",
+   "name": "Sir Ernest Clarke",
+   "wikipedia": "Ernest Clarke",
+   "who": "1856–1923. Secretary of the Royal Agricultural Society."
+  },
+  {
+   "writer": "e-m-c-clerke",
+   "name": "Miss E. M. Clerke",
+   "wikipedia": "Ellen Mary Clerke",
+   "who": "1840–1906. Poet, linguist and journalist."
+  },
+  {
+   "writer": "e-c-coleridge",
+   "name": "Miss Edith Coleridge",
+   "wikipedia": "Edith Coleridge",
+   "who": "1832–1911. Editor of her mother Sara Coleridge's letters."
+  },
+  {
+   "writer": "a-m-c_e-cooke",
+   "name": "Miss A. M. Cooke",
+   "wikipedia": "Alice Margaret Cooke",
+   "who": "1867–1940. Historian."
+  },
+  {
+   "writer": "j-c-cooper",
+   "name": "The Rev. James Cooper",
+   "wikipedia": "James Cooper (minister)",
+   "who": "1846–1922. Church of Scotland minister and church historian."
+  },
+  {
+   "writer": "w-p-c-courtney",
+   "name": "W. P. Courtney",
+   "wikipedia": "William Prideaux Courtney",
+   "who": "1845–1913. Biographer and civil servant."
+  },
+  {
+   "writer": "h-c-craik",
+   "name": "Henry Craik",
+   "wikipedia": "Sir Henry Craik, 1st Baronet",
+   "who": "1846–1927. Civil servant and politician."
+  },
+  {
+   "writer": "j-a-c-cramb",
+   "name": "J. A. Cramb",
+   "wikipedia": "John Adam Cramb",
+   "who": "1862–1913. Historian."
+  },
+  {
+   "writer": "w-h-c-cummings",
+   "name": "Professor W. H. Cummings",
+   "wikipedia": "William Hayman Cummings",
+   "who": "1831–1915. Musician, singer and organist."
+  },
+  {
+   "writer": "f-d-darwin",
+   "name": "Francis Darwin",
+   "wikipedia": "Francis Darwin",
+   "who": "1848–1925. Botanist; son of Charles Darwin."
+  },
+  {
+   "writer": "a-i-d-dasent",
+   "name": "Arthur Irwin Dasent",
+   "wikipedia": "Arthur Irwin Dasent",
+   "who": "1859–1939. Civil servant and biographer."
+  },
+  {
+   "writer": "c-e-d-dawkins",
+   "name": "C. E. Dawkins",
+   "wikipedia": "Clinton Edward Dawkins",
+   "who": "1859–1905. Civil servant and man of business."
+  },
+  {
+   "writer": "g-b-d-dibblee",
+   "name": "G. B. Dibblee",
+   "wikipedia": "George Binney Dibblee",
+   "who": "1868–1952. Manager of the Manchester Guardian."
+  },
+  {
+   "writer": "c-d-dodgson",
+   "name": "Campbell Dodgson",
+   "wikipedia": "Campbell Dodgson",
+   "who": "1867–1948. Keeper of Prints and Drawings, British Museum."
+  },
+  {
+   "writer": "r-l-d-douglas",
+   "name": "The Rev. R. Langton Douglas",
+   "wikipedia": "Robert Langton Douglas",
+   "who": "1864–1951. Art critic; director of the National Gallery of Ireland."
+  },
+  {
+   "writer": "e-g-d-duff",
+   "name": "E. Gordon Duff",
+   "wikipedia": "Edward Gordon Duff",
+   "who": "1863–1924. Bibliographer and librarian."
+  },
+  {
+   "writer": "j-d-d-duff",
+   "name": "J. D. Duff",
+   "wikipedia": "James Duff Duff",
+   "who": "1860–1940. Classical scholar."
+  },
+  {
+   "writer": "r-d-dunlop",
+   "name": "Robert Dunlop",
+   "wikipedia": "Robert Dunlop (historian)",
+   "who": "1861–1930. Historian of Ireland."
+  },
+  {
+   "writer": "t-f-t-d-dyer",
+   "name": "The Rev. T. F. Thiselton Dyer",
+   "wikipedia": "T. F. Thiselton-Dyer",
+   "who": "1848–1923. Clergyman and author."
+  },
+  {
+   "writer": "f-e-espinasse",
+   "name": "Francis Espinasse",
+   "wikipedia": "Francis Espinasse",
+   "who": "1823–1912. Journalist."
+  },
+  {
+   "writer": "j-f_n-ferguson",
+   "name": "Professor J. Ferguson",
+   "wikipedia": "John Ferguson (chemist)",
+   "who": "1837–1916. Chemist and bibliographer."
+  },
+  {
+   "writer": "c-h-f-firth",
+   "name": "C. H. Firth",
+   "wikipedia": "Charles Firth (historian)",
+   "who": "1857–1936. Historian."
+  },
+  {
+   "writer": "a-r-f-forsyth",
+   "name": "Professor A. R. Forsyth",
+   "wikipedia": "Andrew Forsyth",
+   "who": "1858–1942. Mathematician."
+  },
+  {
+   "writer": "w-f-foster",
+   "name": "William Foster",
+   "wikipedia": "William Foster (historiographer)",
+   "who": "1863–1951. Registrar and historian of the India Office."
+  },
+  {
+   "writer": "h-f-furneaux",
+   "name": "The Rev. Henry Furneaux",
+   "wikipedia": "Henry Furneaux",
+   "who": "1829–1900. Classical scholar; editor of Tacitus."
+  },
+  {
+   "writer": "r-t-g-glazebrook",
+   "name": "R. T. Glazebrook",
+   "wikipedia": "Richard Glazebrook",
+   "who": "1854–1935. Physicist."
+  },
+  {
+   "writer": "e-c-k-g-gonner",
+   "name": "E. C. K. Gonner",
+   "wikipedia": "Edward Gonner",
+   "who": "1862–1922. Economist."
+  },
+  {
+   "writer": "r-e-g-graves",
+   "name": "R. E. Graves",
+   "wikipedia": "Robert Edmund Graves",
+   "who": "1835–1922. Librarian."
+  },
+  {
+   "writer": "r-p-g-graves",
+   "name": "The Rev. R. P. Graves",
+   "wikipedia": "Robert Perceval Graves",
+   "who": "1810–1893. Clergyman and biographer."
+  },
+  {
+   "writer": "e-g-green",
+   "name": "Everard Green",
+   "wikipedia": "Everard Green",
+   "who": "1844–1926. Herald."
+  },
+  {
+   "writer": "h-r-g-grenfell",
+   "name": "H. R. Grenfell",
+   "wikipedia": "Henry Grenfell",
+   "who": "1824–1902. Banker and politician."
+  },
+  {
+   "writer": "j-c-h-hadden",
+   "name": "J. Cuthbert Hadden",
+   "wikipedia": "James Cuthbert Hadden",
+   "who": "1861–1914. Journalist, biographer and organist."
+  },
+  {
+   "writer": "a-c-h-haddon",
+   "name": "Professor A. C. Haddon",
+   "wikipedia": "Alfred Cort Haddon",
+   "who": "1855–1940. Anthropologist."
+  },
+  {
+   "writer": "a-e-h-hake",
+   "name": "A. Egmont Hake",
+   "wikipedia": "Alfred Egmont Hake",
+   "who": "1849–1916. Author; biographer of General Gordon."
+  },
+  {
+   "writer": "j-a-h-hamilton",
+   "name": "J. A. Hamilton",
+   "wikipedia": "John Hamilton, 1st Viscount Sumner",
+   "who": "1859–1934. Judge; afterwards Viscount Sumner."
+  },
+  {
+   "writer": "a-h_n-harden",
+   "name": "Arthur Harden",
+   "wikipedia": "Arthur Harden",
+   "who": "1865–1940. Biochemist."
+  },
+  {
+   "writer": "w-j-h_y-hardy",
+   "name": "W. J. Hardy",
+   "wikipedia": "William John Hardy",
+   "who": "1857–1919. Archivist and antiquary."
+  },
+  {
+   "writer": "c-a-h-harris",
+   "name": "C. Alexander Harris",
+   "wikipedia": "Charles Alexander Harris",
+   "who": "1855–1947. Colonial administrator."
+  },
+  {
+   "writer": "w-j-h-harrison",
+   "name": "Professor W. Jerome Harrison",
+   "wikipedia": "William Jerome Harrison",
+   "who": "1845–1908. Geologist and writer on science."
+  },
+  {
+   "writer": "d-b-h-hart",
+   "name": "D. Berry Hart",
+   "wikipedia": "David Berry Hart",
+   "who": "1851–1920. Gynæcologist."
+  },
+  {
+   "writer": "j-e-h-harting",
+   "name": "J. E. Harting",
+   "wikipedia": "James Edmund Harting",
+   "who": "1841–1928. Ornithologist."
+  },
+  {
+   "writer": "h-f-h-heath",
+   "name": "H. F. Heath",
+   "wikipedia": "Frank Heath (educationist)",
+   "who": "1863–1946. Educationist and civil servant."
+  },
+  {
+   "writer": "c-h-h-herford",
+   "name": "Professor C. H. Herford",
+   "wikipedia": "C. H. Herford",
+   "who": "1853–1931. Literary scholar and critic."
+  },
+  {
+   "writer": "e-h_a-heron-allen",
+   "name": "Edward Heron-Allen",
+   "wikipedia": "Edward Heron-Allen",
+   "who": "1861–1943. Man of letters and science."
+  },
+  {
+   "writer": "j-k-h-hewison",
+   "name": "The Rev. J. King Hewison",
+   "wikipedia": "James King Hewison",
+   "who": "Minister of the Church of Scotland, and historian."
+  },
+  {
+   "writer": "h-h_s-higgs",
+   "name": "Henry Higgs",
+   "wikipedia": "Henry Higgs",
+   "who": "1864–1940. Civil servant and economist."
+  },
+  {
+   "writer": "t-c-h-hope",
+   "name": "Sir Theodore C. Hope",
+   "wikipedia": "Theodore Hope",
+   "who": "1831–1915. Indian civil servant."
+  },
+  {
+   "writer": "j-h-humphreys",
+   "name": "Miss Jennett Humphreys",
+   "wikipedia": "Jennett Humphreys",
+   "who": "1829–1917. Author and poet."
+  },
+  {
+   "writer": "w-h-h-hutton",
+   "name": "The Rev. W. H. Hutton",
+   "wikipedia": "William Holden Hutton",
+   "who": "1860–1930. Clergyman and historian."
+  },
+  {
+   "writer": "h-i-ingleby",
+   "name": "Holcombe Ingleby",
+   "wikipedia": "Holcombe Ingleby",
+   "who": "1854–1926. Solicitor and politician."
+  },
+  {
+   "writer": "h-j-jenner",
+   "name": "Henry Jenner",
+   "wikipedia": "Henry Jenner",
+   "who": "1848–1934. Scholar of the Celtic languages."
+  },
+  {
+   "writer": "j-o-j-johnston",
+   "name": "The Rev. J. O. Johnston",
+   "wikipedia": "John Johnston (priest)",
+   "who": "1852–1923. Clergyman and theologian."
+  },
+  {
+   "writer": "p-w-j-joyce",
+   "name": "P. W. Joyce",
+   "wikipedia": "Patrick Weston Joyce",
+   "who": "1827–1914. Historian of Ireland."
+  },
+  {
+   "writer": "a-j-j_b-jukes-browne",
+   "name": "A. J. Jukes-Browne",
+   "wikipedia": "Alfred John Jukes-Browne",
+   "who": "1851–1914. Geologist."
+  },
+  {
+   "writer": "t-e-k-kebbel",
+   "name": "T. E. Kebbel",
+   "wikipedia": "T. E. Kebbel",
+   "who": "1826–1917. Journalist."
+  },
+  {
+   "writer": "h-g-k-keene",
+   "name": "H. G. Keene",
+   "wikipedia": "Henry George Keene (historian)",
+   "who": "1826–1915. Historian of India."
+  },
+  {
+   "writer": "e-l-lee",
+   "name": "Miss Elizabeth Lee",
+   "wikipedia": "Elizabeth Lee (writer)",
+   "who": "1857–1920. Biographer and translator."
+  },
+  {
+   "writer": "s-l-l-lee",
+   "name": "Sidney Lee",
+   "wikipedia": "Sidney Lee",
+   "who": "1859–1926. Second editor of this Dictionary; biographer of Shakespeare."
+  },
+  {
+   "writer": "w-s-l-lilly",
+   "name": "W. S. Lilly",
+   "wikipedia": "William Samuel Lilly",
+   "who": "1840–1919. Barrister and man of letters."
+  },
+  {
+   "writer": "a-g-l-little",
+   "name": "A. G. Little",
+   "wikipedia": "Andrew George Little",
+   "who": "1863–1945. Historian of the English Franciscans."
+  },
+  {
+   "writer": "e-m-l-lloyd",
+   "name": "Colonel E. M. Lloyd",
+   "wikipedia": "Ernest Marsh Lloyd",
+   "who": "1840–1922. Soldier and military historian."
+  },
+  {
+   "writer": "j-e-l-lloyd",
+   "name": "John Edward Lloyd",
+   "wikipedia": "John Edward Lloyd",
+   "who": "1861–1947. Historian of Wales."
+  },
+  {
+   "writer": "m-macd-macdonagh",
+   "name": "M. MacDonagh",
+   "wikipedia": "Michael MacDonagh (author)",
+   "who": "1860–1946. Author and journalist."
+  },
+  {
+   "writer": "j-r-m-macdonald",
+   "name": "J. R. Macdonald",
+   "wikipedia": "Ramsay MacDonald",
+   "who": "1866–1937. Politician; afterwards prime minister."
+  },
+  {
+   "writer": "j-w-m-mackail",
+   "name": "J. W. Mackail",
+   "wikipedia": "John William Mackail",
+   "who": "1859–1945. Classical scholar; biographer of William Morris."
+  },
+  {
+   "writer": "w-d-m-macray",
+   "name": "The Rev. W. D. Macray",
+   "wikipedia": "William Dunn Macray",
+   "who": "1826–1916. Clergyman, librarian and historian."
+  },
+  {
+   "writer": "f-m-madan",
+   "name": "Falconer Madan",
+   "wikipedia": "Falconer Madan",
+   "who": "1851–1935. Bodley's Librarian."
+  },
+  {
+   "writer": "a-j-m-mason",
+   "name": "Canon A. J. Mason",
+   "wikipedia": "Arthur James Mason",
+   "who": "1851–1928. Clergyman and theologian."
+  },
+  {
+   "writer": "p-e-m-matheson",
+   "name": "P. E. Matheson",
+   "wikipedia": "Percy Ewing Matheson",
+   "who": "1859–1946. Classical scholar."
+  },
+  {
+   "writer": "c-h-m-mayo",
+   "name": "The Rev. C. H. Mayo",
+   "wikipedia": "Charles Herbert Mayo",
+   "who": "1845–1929. Clergyman and antiquary."
+  },
+  {
+   "writer": "j-m-mew",
+   "name": "James Mew",
+   "wikipedia": "James Mew",
+   "who": "1837–1913. Barrister and man of letters."
+  },
+  {
+   "writer": "a-m_r-milner",
+   "name": "Sir Alfred Milner",
+   "wikipedia": "Alfred Milner, 1st Viscount Milner",
+   "who": "1854–1925. Statesman and colonial administrator."
+  },
+  {
+   "writer": "c-g-m-montefiore",
+   "name": "Claude G. Montefiore",
+   "wikipedia": "Claude Montefiore",
+   "who": "1858–1938. Jewish scholar."
+  },
+  {
+   "writer": "g-w-m-moon",
+   "name": "G. W. Moon",
+   "wikipedia": "George Washington Moon",
+   "who": "1823–1909. Poet and critic."
+  },
+  {
+   "writer": "n-m-moore",
+   "name": "Norman Moore",
+   "wikipedia": "Sir Norman Moore, 1st Baronet",
+   "who": "1847–1922. Physician and historian of medicine."
+  },
+  {
+   "writer": "g-h-m-murray",
+   "name": "G. H. Murray",
+   "wikipedia": "George Murray (civil servant)",
+   "who": "1849–1936. Civil servant."
+  },
+  {
+   "writer": "a-t-m-myers",
+   "name": "Arthur T. Myers",
+   "wikipedia": "Arthur Thomas Myers",
+   "who": "1851–1894. Physician."
+  },
+  {
+   "writer": "s-j-n-nicholl",
+   "name": "S. J. Nicholl",
+   "wikipedia": "Samuel Joseph Nicholl",
+   "who": "1826–1905. Architect."
+  },
+  {
+   "writer": "k-n-norgate",
+   "name": "Miss Kate Norgate",
+   "wikipedia": "Kate Norgate",
+   "who": "1853–1935. Historian."
+  },
+  {
+   "writer": "r-b-ob-obrien",
+   "name": "R. Barry O'Brien",
+   "wikipedia": "Richard Barry O'Brien",
+   "who": "1847–1918. Historian and journalist."
+  },
+  {
+   "writer": "d-j-od-odonoghue",
+   "name": "D. J. O'Donoghue",
+   "wikipedia": "David James O'Donoghue",
+   "who": "1866–1917. Biographer and editor."
+  },
+  {
+   "writer": "f-m-od-odonoghue",
+   "name": "F. M. O'Donoghue",
+   "wikipedia": "Freeman Marius O'Donoghue",
+   "who": "1849–1929. Art historian, of the British Museum."
+  },
+  {
+   "writer": "j-s-oh-ohalloran",
+   "name": "J. S. O'Halloran",
+   "wikipedia": "Joseph Sylvester O'Halloran",
+   "who": "1842–1920. Secretary of the Royal Colonial Institute."
+  },
+  {
+   "writer": "a-c-os-osullivan",
+   "name": "A. C. O'Sullivan",
+   "wikipedia": "Alexander Charles O'Sullivan",
+   "who": "1858–1924. Pathologist, of Trinity College, Dublin."
+  },
+  {
+   "writer": "g-w-t-o-omond",
+   "name": "G. W. T. Omond",
+   "wikipedia": "George William Thomson Omond",
+   "who": "1846–1929. Advocate and historian."
+  },
+  {
+   "writer": "t-e-p-page",
+   "name": "T. E. Page",
+   "wikipedia": "Thomas Ethelbert Page",
+   "who": "1850–1936. Classical scholar and schoolmaster."
+  },
+  {
+   "writer": "f-s-p-parry",
+   "name": "F. S. Parry",
+   "wikipedia": "Frederick Sydney Parry",
+   "who": "1861–1941. Civil servant."
+  },
+  {
+   "writer": "j-b-p-paul",
+   "name": "J. Balfour Paul",
+   "wikipedia": "James Balfour Paul",
+   "who": "1846–1931. Lord Lyon King of Arms."
+  },
+  {
+   "writer": "da-p-power",
+   "name": "D'Arcy Power",
+   "wikipedia": "D'Arcy Power",
+   "who": "1855–1941. Surgeon and historian of medicine."
+  },
+  {
+   "writer": "r-b-p-prosser",
+   "name": "R. B. Prosser",
+   "wikipedia": "Richard Bissell Prosser",
+   "who": "1838–1918. Patent examiner and biographer."
+  },
+  {
+   "writer": "r-e-p-prothero",
+   "name": "R. E. Prothero",
+   "wikipedia": "Rowland Prothero, 1st Baron Ernle",
+   "who": "1851–1937. Author and politician; afterwards Lord Ernle."
+  },
+  {
+   "writer": "e-r-radford",
+   "name": "Ernest Radford",
+   "wikipedia": "Ernest Radford",
+   "who": "1857–1919. Poet and critic."
+  },
+  {
+   "writer": "e-j-r-rapson",
+   "name": "E. J. Rapson",
+   "wikipedia": "E. J. Rapson",
+   "who": "1861–1937. Numismatist and Sanskrit scholar."
+  },
+  {
+   "writer": "h-r_l-rashdall",
+   "name": "The Rev. Hastings Rashdall",
+   "wikipedia": "Hastings Rashdall",
+   "who": "1858–1924. Philosopher, theologian and historian."
+  },
+  {
+   "writer": "w-e-r-rhodes",
+   "name": "W. E. Rhodes",
+   "wikipedia": "Walter Eustace Rhodes",
+   "who": "1872–1918. Historian and librarian."
+  },
+  {
+   "writer": "a-f-r-robbins",
+   "name": "A. F. Robbins",
+   "wikipedia": "Alfred Farthing Robbins",
+   "who": "1856–1931. Journalist and political biographer."
+  },
+  {
+   "writer": "g-w-e-r-russell",
+   "name": "G. W. E. Russell",
+   "wikipedia": "George W. E. Russell",
+   "who": "1853–1919. Politician and biographer."
+  },
+  {
+   "writer": "w-r-rye",
+   "name": "Walter Rye",
+   "wikipedia": "Walter Rye",
+   "who": "1843–1929. Solicitor and antiquary, of Norfolk."
+  },
+  {
+   "writer": "h-s-s-salt",
+   "name": "H. S. Salt",
+   "wikipedia": "Henry Stephens Salt",
+   "who": "1851–1939. Writer and social reformer."
+  },
+  {
+   "writer": "l-c-s-sanders",
+   "name": "Lloyd C. Sanders",
+   "wikipedia": "Lloyd Charles Sanders",
+   "who": "1857–1927. Biographer."
+  },
+  {
+   "writer": "w-a-s-shaw",
+   "name": "W. A. Shaw",
+   "wikipedia": "William Arthur Shaw",
+   "who": "1865–1943. Historian and archivist."
+  },
+  {
+   "writer": "h-f-s-sheppard",
+   "name": "The Rev. H. Fleetwood Sheppard",
+   "wikipedia": "Henry Fleetwood Sheppard",
+   "who": "1824–1901. Clergyman; collector of folk songs."
+  },
+  {
+   "writer": "g-r-s-sitwell",
+   "name": "Sir George R. Sitwell",
+   "wikipedia": "George Sitwell",
+   "who": "1860–1943. Antiquary and politician."
+  },
+  {
+   "writer": "e-s-smith",
+   "name": "Edward Smith",
+   "wikipedia": "Edward Smith (biographer)",
+   "who": "Biographer."
+  },
+  {
+   "writer": "c-f-s-smith",
+   "name": "Miss C. Fell Smith",
+   "wikipedia": "Charlotte Fell Smith",
+   "who": "1851–1937. Biographer and historian of Essex."
+  },
+  {
+   "writer": "h-m-s_r-spooner",
+   "name": "The Rev. Canon H. Maxwell Spooner",
+   "wikipedia": "Henry Spooner (priest)",
+   "who": "Archdeacon of Maidstone."
+  },
+  {
+   "writer": "r-s-steele",
+   "name": "Robert Steele",
+   "wikipedia": "Robert Steele (medievalist)",
+   "who": "Scholar; editor of Roger Bacon."
+  },
+  {
+   "writer": "d-a-s-stevenson",
+   "name": "D. A. Stevenson",
+   "wikipedia": "David Alan Stevenson",
+   "who": "1854–1938. Lighthouse engineer."
+  },
+  {
+   "writer": "j-h-s-stevenson",
+   "name": "J. H. Stevenson",
+   "wikipedia": "John Horne Stevenson",
+   "who": "1855–1939. Lawyer and herald."
+  },
+  {
+   "writer": "t-b-s-strong",
+   "name": "Thomas Banks Strong",
+   "wikipedia": "Thomas Strong (bishop)",
+   "who": "1861–1944. Theologian; bishop of Ripon and of Oxford."
+  },
+  {
+   "writer": "c-w-s-sutton",
+   "name": "C. W. Sutton",
+   "wikipedia": "Charles William Sutton",
+   "who": "1848–1920. Librarian, of Manchester."
+  },
+  {
+   "writer": "j-t-tait",
+   "name": "James Tait",
+   "wikipedia": "James Tait (historian)",
+   "who": "1863–1944. Medieval historian."
+  },
+  {
+   "writer": "o-w-t-tancock",
+   "name": "The Rev. O. W. Tancock",
+   "wikipedia": "Osborne William Tancock",
+   "who": "1839–1930. Clergyman and headmaster."
+  },
+  {
+   "writer": "j-r-t-tanner",
+   "name": "J. R. Tanner",
+   "wikipedia": "Joseph Robson Tanner",
+   "who": "1860–1931. Historian, and authority on Pepys."
+  },
+  {
+   "writer": "s-t-timmins",
+   "name": "Samuel Timmins",
+   "wikipedia": "Samuel Timmins",
+   "who": "1826–1902. Shakespearean scholar and antiquary."
+  },
+  {
+   "writer": "h-a-t-tipping",
+   "name": "H. A. Tipping",
+   "wikipedia": "Henry Avray Tipping",
+   "who": "1855–1933. Writer on country houses and gardens."
+  },
+  {
+   "writer": "c-t-trotter",
+   "name": "Coutts Trotter",
+   "wikipedia": "Coutts Trotter (writer)",
+   "who": "1831–1906. Author."
+  },
+  {
+   "writer": "c-e-v-vaughan",
+   "name": "Professor C. E. Vaughan",
+   "wikipedia": "Charles Edwyn Vaughan",
+   "who": "1854–1922. Scholar of literature and political philosophy."
+  },
+  {
+   "writer": "g-w-wallas",
+   "name": "Graham Wallas",
+   "wikipedia": "Graham Wallas",
+   "who": "1858–1932. Political scientist, and a leader of the Fabian Society."
+  },
+  {
+   "writer": "t-h-w-ward",
+   "name": "T. Humphry Ward",
+   "wikipedia": "Thomas Humphry Ward",
+   "who": "1845–1926. Author and journalist."
+  },
+  {
+   "writer": "g-f-w-warner",
+   "name": "G. F. Warner",
+   "wikipedia": "George Frederic Warner",
+   "who": "1845–1936. Keeper of Manuscripts, British Museum."
+  },
+  {
+   "writer": "p-w-waterhouse",
+   "name": "Paul Waterhouse",
+   "wikipedia": "Paul Waterhouse",
+   "who": "1861–1924. Architect."
+  },
+  {
+   "writer": "c-c-j-w-webb",
+   "name": "Clement C. J. Webb",
+   "wikipedia": "Clement Charles Julian Webb",
+   "who": "1865–1954. Theologian and philosopher."
+  },
+  {
+   "writer": "r-m-w-wenley",
+   "name": "R. M. Wenley",
+   "wikipedia": "Robert Mark Wenley",
+   "who": "1861–1929. Philosopher."
+  },
+  {
+   "writer": "w-h-w-wesley",
+   "name": "W. H. Wesley",
+   "wikipedia": "William Henry Wesley",
+   "who": "1841–1922. Astronomer and engraver."
+  },
+  {
+   "writer": "j-m-w-wheeler",
+   "name": "J. M. Wheeler",
+   "wikipedia": "Joseph Mazzini Wheeler",
+   "who": "1850–1898. Freethought writer."
+  },
+  {
+   "writer": "t-w_r-whittaker",
+   "name": "Thomas Whittaker",
+   "wikipedia": "Thomas Whittaker (metaphysician)",
+   "who": "1856–1935. Philosopher."
+  },
+  {
+   "writer": "b-b-w-woodward",
+   "name": "B. B. Woodward",
+   "wikipedia": "Bernard Barham Woodward",
+   "who": "1853–1930. Student of molluscs, and author."
+  },
+  {
+   "writer": "b-p-porter",
+   "name": "Miss Porter",
+   "wikipedia": "Bertha Porter",
+   "who": "1852–1941. Bibliographer of ancient Egypt."
   }
  ]
 }

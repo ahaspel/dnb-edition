@@ -14,7 +14,10 @@ people by what the book prints: the same initials and the same surname — split
 where printed forenames conflict ("G. S." is George Smith in one volume and
 Goldwin Smith in another).  A false split (Sidney Lee signs "S. L." and
 "S. L. L.") is harmless; a false merge would credit one person's entries to
-another, so nothing merges against the page.  A person's roster name is the
+another, so nothing merges against the page.  Where the book prints
+one person under two names ("The Rev. Professor Creighton", "The Bishop of
+Peterborough") the join is ruled by hand, `one_writer` in `writer_rulings.json`.
+A person's roster name is the
 form their rows print most often; each byline keeps its own volume's form.
 
 A SIGNATURE ITS VOLUME'S LIST DOES NOT SETTLE.  The lists omit people (vol 15's
@@ -33,6 +36,7 @@ import json
 import re
 import unicodedata
 from collections import Counter, defaultdict
+from urllib.parse import quote
 
 from dnb.writers import TITLES, Row, rows
 from wikikit.contributors.names import contributor_slug
@@ -185,8 +189,8 @@ def _volumes(articles: list[dict]) -> str:
 
 def add_lives(entries: list[dict], payloads: dict, lives: list[dict]) -> None:
     """Say who each writer was (`writer_lives.json`): the opening of their own
-    life in the DNB, linked, or Britannica's list of contributors, named as the
-    source.  A writer or a life the build no longer has stops it."""
+    life in the DNB, linked, or Britannica's list of contributors or an article
+    in Wikipedia, named as the source.  A writer or a life the build no longer has stops it."""
     by_slug = {e["slug"]: e for e in entries}
     filed = defaultdict(list)
     for d in payloads.values():
@@ -202,21 +206,37 @@ def add_lives(entries: list[dict], payloads: dict, lives: list[dict]) -> None:
             if len(found) != 1:
                 raise ValueError(f"writer_lives.json: {len(found)} lives are filed {x['life']!r}")
             e["bio_article_filename"] = f"{found[0]}.json"
+        elif "wikipedia" in x:
+            e["description_source"] = {"label": "Wikipedia",
+                                       "url": "https://en.wikipedia.org/wiki/" + quote(x["wikipedia"].replace(" ", "_"))}
         else:
             e["description_source"] = {"label": "Encyclopædia Britannica, 1911",
                                        "url": f"https://britannica11.org/contributors.html#{x['britannica']}"}
 
 
+def join_writers(person: dict[Row, tuple], slug_of, ruled: list[dict]) -> None:
+    """Fold together the entries ruled to be one writer (`one_writer` in
+    `writer_rulings.json`), in place.  A slug the lists no longer make stops the
+    build."""
+    by_slug = {slug_of(pk): pk for pk in set(person.values())}
+    to = {}
+    for x in ruled:
+        for slug in (x["writer"], x["also"]):
+            if slug not in by_slug:
+                raise ValueError(f"writer_rulings.json: no writer {slug!r} in the lists")
+        to[by_slug[x["also"]]] = by_slug[x["writer"]]
+    for r, pk in person.items():
+        person[r] = to.get(pk, pk)
+
+
 def bind_contributors(session, payloads: dict) -> bool:
     """Fill each payload's `contributors` and write `contributors.json`."""
     all_rows = [r for v in range(1, 71) for r in rows(v)]
-    rulings = json.loads(current_corpus().data("writer_rulings.json").read_text(encoding="utf-8"))["rulings"]
-    index = WriterIndex(all_rows, rulings)
+    ruled = json.loads(current_corpus().data("writer_rulings.json").read_text(encoding="utf-8"))
+    index = WriterIndex(all_rows, ruled["rulings"])
     person = index.person
-
-    names = defaultdict(Counter)                     # person -> printed names
-    sigs = defaultdict(Counter)                      # person -> printed signatures
-    for r in all_rows:
+    names = defaultdict(Counter)                     # person -> printed names, before any join: the
+    for r in all_rows:                               # entry joined to keeps its own ("MacArthur")
         names[person[r]][split_credentials(r.name)[0]] += 1
 
     printed_as = {}                                  # person -> the initials their key is made of
@@ -227,6 +247,9 @@ def bind_contributors(session, payloads: dict) -> bool:
     def slug_of(pk: tuple) -> str:
         ik, sur, fn = pk
         return "-".join(p for p in (contributor_slug(printed_as[pk]), sur.replace("'", ""), fn) if p)
+
+    join_writers(person, slug_of, ruled["one_writer"])
+    sigs = defaultdict(Counter)                      # person -> printed signatures
 
     roster = {}
     bound = signed = 0

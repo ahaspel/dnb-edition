@@ -331,5 +331,148 @@
    "name": "Philip Hanson",
    "why": "the list prints him \"P. H.\""
   }
+ ],
+ "_doc_one_writer": "`one_writer`: one person whom the lists print under two names, so that the initials and surname alone make two entries of them. `writer` and `also` are the roster's slugs; the second is folded into the first. Each byline keeps the name its own volume prints.",
+ "one_writer": [
+  {
+   "writer": "m-mackay-æneas",
+   "also": "m-mackay-sheriff",
+   "why": "Æneas J. G. Mackay was sheriff of Fife; the title is what the later lists print"
+  },
+  {
+   "writer": "m-c-creighton",
+   "also": "m-c-peterborough",
+   "why": "Mandell Creighton, bishop of Peterborough from 1891, when the lists begin to call him so"
+  },
+  {
+   "writer": "e-t-b-bradley",
+   "also": "e-t-s-smith",
+   "why": "Emily Tennyson Bradley became Mrs. A. Murray Smith"
+  },
+  {
+   "writer": "e-g-gosse",
+   "also": "e-w-g-gosse",
+   "why": "vol 1 prints his second initial"
+  },
+  {
+   "writer": "a-w-w-ward",
+   "also": "a-w-w-cambridge",
+   "why": "the supplement adds his office"
+  },
+  {
+   "writer": "p-b-a-austin",
+   "also": "p-b_a-bruce-austin",
+   "why": "the hyphen is vol 7's"
+  },
+  {
+   "writer": "w-g-b_k-black",
+   "also": "w-g-b-black",
+   "why": "the signature is the same"
+  },
+  {
+   "writer": "m-f-friedlander",
+   "also": "m-f_r-friedlander",
+   "why": "vol 36 lengthens the signature"
+  },
+  {
+   "writer": "j-a-h_t-herbert",
+   "also": "j-a-h-herbert",
+   "why": "the supplement shortens the signature"
+  },
+  {
+   "writer": "j-w_g-westby-gibson",
+   "also": "j-w-g-westby-gibson",
+   "why": "vol 15 sets the hyphen otherwise"
+  },
+  {
+   "writer": "a-n-w-wollaston",
+   "also": "a-w-wollaston",
+   "why": "knighted between the lists"
+  },
+  {
+   "writer": "s-p-t-thompson-silvanus",
+   "also": "s-p-t-thompson-sylvanus",
+   "why": "vol 60 misspells his name"
+  },
+  {
+   "writer": "v-r-rendall",
+   "also": "v-h-r-rendall",
+   "why": "vol 70 prints his second name"
+  },
+  {
+   "writer": "h-m-s_r-spooner",
+   "also": "h-m-s-spooner",
+   "why": "canon in vol 65, archdeacon in vol 69"
+  },
+  {
+   "writer": "j-g-a-alger",
+   "also": "j-g-a-alorr",
+   "why": "vol 17's list is misread"
+  },
+  {
+   "writer": "a-j-a-arbuthnot",
+   "also": "a-j-a-i",
+   "why": "the honours are read as part of the name"
+  },
+  {
+   "writer": "h-e-d-b-blakiston",
+   "also": "h-e-d-b-blak",
+   "why": "vol 43's list is cut short"
+  },
+  {
+   "writer": "t-g-b-bonney",
+   "also": "t-g-b-s",
+   "why": "the honours are read as part of the name"
+  },
+  {
+   "writer": "j-h-b-bernard",
+   "also": "john-ossory-ossory",
+   "why": "bishop of Ossory when the second supplement came out; signs with his see"
+  },
+  {
+   "writer": "c-t-m-martin",
+   "also": "c-t-m-a",
+   "why": "the honours are read as part of the name"
+  },
+  {
+   "writer": "t-f-oxford",
+   "also": "t-f-fowler",
+   "why": "professor of logic when vol 2 came out, president of Corpus after"
+  },
+  {
+   "writer": "w-h-f-ripon",
+   "also": "w-h-f-fremantle",
+   "why": "canon, then dean of Ripon"
+  },
+  {
+   "writer": "t-h-hamilton",
+   "also": "t-h-university",
+   "why": "the supplement adds his office"
+  },
+  {
+   "writer": "m-ma-macarthur",
+   "also": "m-ma-macauthur",
+   "why": "vol 4's list misspells her name"
+  },
+  {
+   "writer": "j-t-tait",
+   "also": "j-t_t-oxford",
+   "why": "vols 28-30 add his town"
+  },
+  {
+   "writer": "r-h-v-vetch",
+   "also": "r-h-v-veitch",
+   "why": "vol 22 misspells his name"
+  },
+  {
+   "writer": "t-b-s-strong",
+   "also": "t-b-s-oxford",
+   "why": "dean of Christ Church in vol 65"
+  },
+  {
+   "writer": "j-a-h-hamilton",
+   "also": "s-sumner",
+   "why": "raised to the peerage as Baron Sumner"
+  }
  ]
 }

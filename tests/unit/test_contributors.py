@@ -6,7 +6,7 @@ import json
 import pytest
 
 from dnb import DNB
-from dnb.contributors import (WriterIndex, _display_name, _person_keys, _volumes, add_lives,
+from dnb.contributors import (WriterIndex, _display_name, _person_keys, _volumes, add_lives, join_writers,
                               split_credentials)
 from dnb.writers import Row, parse_line
 
@@ -124,7 +124,37 @@ def test_a_writer_or_life_that_is_gone_stops_the_build(life, writer):
 def test_every_writer_is_said_once():
     who = json.loads(DNB.data("writer_lives.json").read_text(encoding="utf-8"))["writers"]
     assert len({x["writer"] for x in who}) == len(who)
-    assert all(("life" in x) != ("britannica" in x) and (x["who"] or "britannica" in x) for x in who)
+    assert all(len({"life", "britannica", "wikipedia"} & set(x)) == 1 and (x["who"] or "britannica" in x) for x in who)
+
+
+def test_wikipedia_s_article_is_named():
+    e = _entry("c-t-trotter")
+    add_lives([e], {}, [{"writer": "c-t-trotter", "wikipedia": "Coutts Trotter (writer)", "who": "Author."}])
+    assert e["description_source"] == {"label": "Wikipedia",
+                                       "url": "https://en.wikipedia.org/wiki/Coutts_Trotter_%28writer%29"}
+
+
+def _bradley():
+    return {Row(18, 9, "E. T. B.", "Miss Bradley", "surname"): ("etb", "bradley", ""),
+            Row(37, 7, "E. T. S.", "Mrs. A. Murray Smith", "surname"): ("ets", "smith", "")}
+
+
+def test_one_writer_under_two_names_is_one_person():
+    person = _bradley()
+    join_writers(person, lambda pk: pk[1], [{"writer": "bradley", "also": "smith"}])
+    assert set(person.values()) == {("etb", "bradley", "")}
+
+
+def test_a_join_of_nobody_stops_the_build():
+    with pytest.raises(ValueError, match="nobody"):
+        join_writers(_bradley(), lambda pk: pk[1], [{"writer": "bradley", "also": "nobody"}])
+
+
+def test_every_join_gives_its_reason_and_none_is_chained():
+    joins = json.loads(DNB.data("writer_rulings.json").read_text(encoding="utf-8"))["one_writer"]
+    also = [x["also"] for x in joins]
+    assert all(x["why"] for x in joins) and len(also) == len(set(also))
+    assert not {x["writer"] for x in joins} & set(also)
 
 
 def test_volumes_signed_in():
