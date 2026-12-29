@@ -12,7 +12,7 @@ from wikikit.xrefs.cues import after, before
 
 from dnb.boundaries import article_starts
 from dnb.headings import heading_end
-from dnb.links import settle_link
+from dnb.links import own_link, settle_link
 
 
 def _bind_contributors(session, payloads):
@@ -147,6 +147,7 @@ DNB = Corpus(
         *after("[see", "(see", small_caps=True)),
     articles_are_people=True,
     settle_link=settle_link,
+    own_link=own_link,
     # Pages the book transcribes itself: the Wikisource DjVu, or an Archive
     # leaf where that file is poor (dnb/scans.py).
     page_scan=_page_scan,
@@ -155,7 +156,8 @@ DNB = Corpus(
     page_layout=_page_layout,
     # Transcription faults, corrected before anything reads the source.
     data_files=frozenset({"corrections.json", "templates/scan_page.md", "signatures.json",
-                          "hyphen_map.json", "writer_rulings.json", "writer_lives.json"}),
+                          "hyphen_map.json", "writer_rulings.json", "writer_lives.json",
+                          "pages_read.json"}),
     # Under this repository's root — a book of its own, so no other book's
     # outputs can share them.
     derived_dir="data/derived",
@@ -172,10 +174,9 @@ DNB = Corpus(
     text_face='"Greek Didot", "Latin Modern", Georgia',  # its files and face.css are in site/
     site_dir="site",
     search_index="dnb",
-    # Not yet: no search key, no analytics site and no volume-scan address.
-    # Empty, not absent, so the local preview assembles; each needs its real
-    # value before the DNB is deployed.
-    search_key="",
+    # public: it can only search, and only this index
+    search_key="9011f9c79e27b49af797a121a48d55aaf31f32f035b93172bae622cec8dc3dd1",
+    # Not yet: no analytics site and no volume-scan address.  Empty, not absent.
     analytics_code="",
     volume_scans_url="",
 )

@@ -1,0 +1,10 @@
+{
+ "_doc": "Pages Wikisource has not proofread that this edition has read, whole, against the scan and corrected (corrections.json).  They carry no source quality warning.  Keys are 'vol:page' as in corrections.json: the page's place in the volume's file, not its printed number.  Never list a page unread: the warning is true of every other.",
+ "69:408": "p. 398, read 2026-12-28 (Sir Leslie Stephen's life)",
+ "69:409": "p. 399, read 2026-12-28 (Sir Leslie Stephen's life)",
+ "69:410": "p. 400, read 2026-12-28 (Sir Leslie Stephen's life)",
+ "69:411": "p. 401, read 2026-12-28 (Sir Leslie Stephen's life)",
+ "69:412": "p. 402, read 2026-12-28 (Sir Leslie Stephen's life)",
+ "69:414": "p. 404, read 2026-12-28 (Sir Leslie Stephen's life)",
+ "69:415": "p. 405, read 2026-12-28 (Sir Leslie Stephen's life)"
+}

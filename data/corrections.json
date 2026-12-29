@@ -99,6 +99,11 @@
    "from": "{{smaller block}[The exhaustive life of Surrey",
    "to": "{{smaller block|[The exhaustive life of Surrey",
    "why": "template typo: '}' typed for '|' — the engine's slot parser crashed on it"
+  },
+  {
+   "from": "(1557-1595)|{{SIC|Thomas Howard|Philip Howard}}}}, earl of ",
+   "to": "(1557-1595)|{{tooltip|Thomas Howard|Errata, 1904: Philip Howard}}}}, earl of ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
   }
  ],
  "8:171": [
@@ -657,6 +662,11 @@
    "from": "burton, who teUs Hurd (2 Jan",
    "to": "burton, who tells Hurd (2 Jan",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "system, dat«d 27",
+   "to": "system, dated 27",
+   "why": "a stray mark in Wikisource's text for a letter"
   }
  ],
  "9:73": [
@@ -1206,6 +1216,11 @@
    "from": "ous escape' (''Hotham MS''.} Inglefield m",
    "to": "ous escape' (''Hotham MS''.) Inglefield m",
    "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "advowson of {{SIC|St. Buryans|St. Buryan}} in Cornwall",
+   "to": "advowson of St. Buryan in Cornwall",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
   }
  ],
  "29:202": [
@@ -4186,6 +4201,11 @@
    "from": "ime, iv. 216-16), and",
    "to": "ime, iv. 215-16), and",
    "why": "scanning fault on an unproofread page; the scan has the number as corrected"
+  },
+  {
+   "from": "ii. »525-7",
+   "to": "ii. 525-7",
+   "why": "a stray mark in Wikisource's text for a letter"
   }
  ],
  "36:372": [
@@ -6793,6 +6813,11 @@
    "from": "31 Aug.; Ohuroh Times, 2",
    "to": "31 Aug.; Church Times, 2",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "two portrait«)j Newark",
+   "to": "two portraits); Newark",
+   "why": "a stray mark in Wikisource's text for a letter"
   }
  ],
  "68:306": [
@@ -9112,6 +9137,11 @@
    "from": " loft at Sheemess, but fin",
    "to": " loft at Sheerness, but fin",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "dockyard w«is chosen",
+   "to": "dockyard was chosen",
+   "why": "a stray mark in Wikisource's text for a letter"
   }
  ],
  "69:184": [
@@ -10186,6 +10216,56 @@
    "from": " Dudley, Worcastershire, on 20 J",
    "to": " Dudley, Worcestershire, on 20 J",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "Oscar Leslie Stephen (1819-1898)",
+   "to": "Oscar Leslie Stephen (1819–1898)",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "Sir James Stephen, (1789-1859) [q. v.]",
+   "to": "Sir James Stephen, (1789–1859) [q. v.]",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "more than a year (1865-6). Subsequently",
+   "to": "more than a year (1865–6). Subsequently",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "St. Petersburg. His 'aptitude in",
+   "to": "St. Petersburg. His aptitude in",
+   "why": "speck or worn type read as print; the scan"
+  },
+  {
+   "from": "consulate -general at Phihppopolls,",
+   "to": "consulate-general at Philippopolis,",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "Persian. In 1882-3 he was employed",
+   "to": "Persian. In 1882–3 he was employed",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "in the Anglo - Russian Commission",
+   "to": "in the Anglo-Russian Commission",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "Grove's Dictionary of Music personal knowledge.]",
+   "to": "Grove's Dictionary of Music; personal knowledge.]",
+   "why": "the semicolon has dropped out of the type; its space is there on the scan"
+  },
+  {
+   "from": "His grand-father, James Stephen, his father. Sir James Stephen, and his elder brother. Sir James Fitzjames",
+   "to": "His grandfather, James Stephen, his father, Sir James Stephen, and his elder brother, Sir James Fitzjames",
+   "why": "machine-read; the scan has commas, and the hyphen only breaks the line"
+  },
+  {
+   "from": "for the Organ' (1875) edited 'Church",
+   "to": "for the Organ' (1875), edited 'Church",
+   "why": "the book's own misprint, corrected"
   }
  ],
  "69:411": [
@@ -10193,6 +10273,26 @@
    "from": "h of his joumalism, but he ",
    "to": "h of his journalism, but he ",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "articles a week — a review and",
+   "to": "articles a week—a review and",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "employment elsewhere.\n \nHis brother, James Fitzjames",
+   "to": "employment elsewhere. His brother, James Fitzjames",
+   "why": "no new paragraph on the scan"
+  },
+  {
+   "from": "had meanwhile growth in importance",
+   "to": "had meanwhile grown in importance",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "under Stephen's auspices ; but",
+   "to": "under Stephen's auspices; but",
+   "why": "machine-read; the scan"
   }
  ],
  "69:414": [
@@ -10205,6 +10305,21 @@
    "from": "1905 the Leshe Stephen ",
    "to": "1905 the Leslie Stephen ",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "cremated at Golder's Green^ and",
+   "to": "cremated at Golder's Green, and",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "'a Phoebus Apollo turned",
+   "to": "'a Phœbus Apollo turned",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "Julius Thoby Stephen (1880-1906)",
+   "to": "Julius Thoby Stephen (1880–1906)",
+   "why": "machine-read; the scan"
   }
  ],
  "69:415": [
@@ -10217,6 +10332,36 @@
    "from": "lais and Hohnan Hunt, St",
    "to": "lais and Holman Hunt, St",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "Octavia Hill (1838-1912)",
+   "to": "Octavia Hill (1838–1912)",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "Alpine Journal, vol. xxii.. May 1904",
+   "to": "Alpine Journal, vol. xxii., May 1904",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "the Pre-Raphaehte organ",
+   "to": "the Pre-Raphaelite organ",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "notices for the ’Critic,'",
+   "to": "notices for the 'Critic,'",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "'Weldon's Register,' 'Ttian,' and",
+   "to": "'Weldon's Register,' 'Titian,' and",
+   "why": "the book's own misprint, corrected"
+  },
+  {
+   "from": "History of English Rationalism, in the Nineteenth",
+   "to": "History of English Rationalism in the Nineteenth",
+   "why": "the book's own misprint, corrected"
   }
  ],
  "69:416": [
@@ -15479,6 +15624,21 @@
    "from": " in G. E. C[okaync]'s Complete",
    "to": " in G. E. C[okayne]'s Complete",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "daughter of {{SIC|Edward|Michael}} Lister of B",
+   "to": "daughter of {{tooltip|Edward|Errata, 1904: Michael}} Lister of B",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "of Barwell, {{SIC|Leicestershire|Leicestershire and South Carlton, Lincolnshire}}. The latter",
+   "to": "of Barwell, {{tooltip|Leicestershire|Errata, 1904: Leicestershire and South Carlton, Lincolnshire}}. The latter",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "rn, he left {{SIC|a surviving son|a son}}, Charles (1",
+   "to": "rn, he left {{tooltip|a surviving son|Errata, 1904: a son}}, Charles (1",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
   }
  ],
  "31:297": [
@@ -15999,6 +16159,11 @@
    "from": "s completed ofter 1G55, was p",
    "to": "s completed after 1G55, was p",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": ". 266), and {{SIC|be|he}} computed in",
+   "to": ". 266), and he computed in",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
   }
  ],
  "35:138": [
@@ -16155,6 +16320,11 @@
    "from": "e never got bevond the partisa",
    "to": "e never got beyond the partisa",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "But »he soon",
+   "to": "But she soon",
+   "why": "a stray mark in Wikisource's text for a letter"
   }
  ],
  "36:150": [
@@ -18359,6 +18529,11 @@
    "from": "eorge Ill's) ho",
    "to": "eorge III's) ho",
    "why": "scanning fault in a numeral: letters for the figures printed"
+  },
+  {
+   "from": "ncy bill of 15 May 175{{sic}}<!--missing ",
+   "to": "ncy bill of 15 May 1751<!--missing ",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
   }
  ],
  "66:403": [
@@ -19790,6 +19965,11 @@
    "from": "||]]'''ELLIS''', ALEXANDER JOHN]]",
    "to": "|'''ELLIS''', ALEXANDER JOHN]]",
    "why": "markup slip on Wikisource: a closing bracket that closes nothing"
+  },
+  {
+   "from": "March 1860, {{SIC|bnt}} exchanged t",
+   "to": "March 1860, but exchanged t",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
   }
  ],
  "3:443": [
@@ -21069,6 +21249,11 @@
    "from": "{{SIC|This has an elaborate preface and annotations.|Replacement text in sidenote}}{{Right sidenote| This translation has been erroneously attributed to Huggins; it is the work of [[Croker, Temple Henry (DNB00)|Temple Henry Croker]] [q. v.]. Huggins only supplied the annotations.}}",
    "to": "This has an elaborate preface and annotations.",
    "why": "the page's own words; the note is the 1904 Errata's, laid over them"
+  },
+  {
+   "from": "696–1761), \n{{SIC|translator of Ariosto,|translator,}} son of John",
+   "to": "696–1761), \n{{tooltip|translator of Ariosto,|Errata, 1904: translator,}} son of John",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
   }
  ],
  "28:210": [
@@ -21076,6 +21261,11 @@
    "from": "[[{{hws|Humberston, Thomas Frederick Mackenzie Humberston|Humberston, Thomas Frederick Mackenzie}}",
    "to": "Thomas Frederick Mackenzie Humberston",
    "why": "a link broken over the page"
+  },
+  {
+   "from": "the \nage of {{SIC|ninety|eighty-nine}}, unmarried,",
+   "to": "the \nage of {{tooltip|ninety|Errata, 1904: eighty-nine}}, unmarried,",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
   }
  ],
  "28:211": [
@@ -21880,6 +22070,11 @@
    "from": "about 1619",
    "to": "about 1519",
    "why": "the figures as the page prints them"
+  },
+  {
+   "from": "hunters «ver go",
+   "to": "hunters ever go",
+   "why": "a stray mark in Wikisource's text for a letter"
   }
  ],
  "42:83": [
@@ -22153,6 +22348,11 @@
    "from": "re1ict",
    "to": "relict",
    "why": "the letters as the page prints them"
+  },
+  {
+   "from": "1663, 4t»o.",
+   "to": "1663, 4to.",
+   "why": "a stray mark in Wikisource's text for a letter"
   }
  ],
  "5:412": [
@@ -23097,6 +23297,11 @@
    "from": "17 July 1808",
    "to": "17 July 1803",
    "why": "the figures as the page prints them"
+  },
+  {
+   "from": "been found»»d on",
+   "to": "been founded on",
+   "why": "a stray mark in Wikisource's text for a letter"
   }
  ],
  "10:276": [
@@ -23580,6 +23785,1305 @@
    "from": "uried at sea in 36° 20߱ north latitude and 6° 42߱ west l",
    "to": "uried at sea in 36° 20′ north latitude and 6° 42′ west l",
    "why": "prime typed as an N'Ko letter; the scan prints ′"
+  }
+ ],
+ "69:409": [
+  {
+   "from": "scholarship in mathematics. To the university Stephen owed",
+   "to": "scholarship in mathematics.\n\nTo the university Stephen owed",
+   "why": "paragraph as printed on the scan"
+  },
+  {
+   "from": "intercourse with the manifest and most",
+   "to": "intercourse with the manliest and most",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "ardent Alpinist and distinguished; himself",
+   "to": "ardent Alpinist and distinguished himself",
+   "why": "speck or worn type read as print; the scan"
+  },
+  {
+   "from": "In 1860] he described",
+   "to": "In 1860 he described",
+   "why": "speck or worn type read as print; the scan"
+  },
+  {
+   "from": "dine in London — fifty miles — in twelve",
+   "to": "dine in London—fifty miles—in twelve",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "first Swiss ascent — the Col du Géant",
+   "to": "first Swiss ascent—the Col du Géant",
+   "why": "machine-read; the scan"
+  }
+ ],
+ "69:410": [
+  {
+   "from": "president of the Alpine Club (1865-8).",
+   "to": "president of the Alpine Club (1865–8).",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "M. Gabriel Loppe, the Trench Alpine artist. Stephen became",
+   "to": "M. Gabriel Loppé, the French Alpine artist.\n\nStephen became",
+   "why": "machine-read; the scan; paragraph as printed"
+  },
+  {
+   "from": "Berlepsch's 'The Alps : or Sketches",
+   "to": "Berlepsch's 'The Alps: or Sketches",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "Suppl. II] (2nd edit, revised, 1894, reissued",
+   "to": "Suppl. II] (2nd edit. revised, 1894, reissued",
+   "why": "machine-read; the scan"
+  }
+ ],
+ "69:412": [
+  {
+   "from": "Hyde Park Gate, where 'he remained",
+   "to": "Hyde Park Gate, where he remained",
+   "why": "speck or worn type read as print; the scan"
+  },
+  {
+   "from": "During 1876-1877 he wrote fourteen",
+   "to": "During 1876–1877 he wrote fourteen",
+   "why": "machine-read; the scan"
+  },
+  {
+   "from": "recognised that archaeological details within",
+   "to": "recognised that archæological details within",
+   "why": "machine-read; the scan"
+  }
+ ],
+ "1:86": [
+  {
+   "from": "milies.’ In {{SIC|1653|1663}} he was appr",
+   "to": "milies.’ In {{tooltip|1653|Errata, 1904: 1663}} he was appr",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "1:170": [
+  {
+   "from": "Bernicia or {{SIC|aBmburgh|Bamburgh}}. Its prince",
+   "to": "Bernicia or Bamburgh. Its prince",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "1:203": [
+  {
+   "from": "BERT (1730?–{{SIC|1804|1812}}), baronet, ",
+   "to": "BERT (1730?–{{tooltip|1804|Errata, 1904: 1812}}), baronet, ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "1:215": [
+  {
+   "from": " who always {{SIC|referrred}} to him in e",
+   "to": " who always referred to him in e",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "1:277": [
+  {
+   "from": "minded man, {{SIC|&nbsp;ustly|justly}} beloved by ",
+   "to": "minded man, justly beloved by ",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "1:496": [
+  {
+   "from": "(1653-1686)|{{SIC|32|325}}\n|Alley, Wil",
+   "to": "(1653-1686)|325\n|Alley, Wil",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "2:15": [
+  {
+   "from": "On 22 April {{SIC|1672|1673}} his service",
+   "to": "On 22 April {{tooltip|1672|Errata, 1904: 1673}} his service",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "lunket, and {{SIC|Strafford|Stafford}}, though con",
+   "to": "lunket, and Stafford, though con",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  },
+  {
+   "from": "sal of Lord {{SIC|Strafford’s|Stafford’s}} attainder, ",
+   "to": "sal of Lord Stafford’s attainder, ",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "2:16": [
+  {
+   "from": ". 1625. \nIn {{SIC|1613|1614}} county Arma",
+   "to": ". 1625. \nIn {{tooltip|1613|Errata, 1904: 1614}} county Arma",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "irect heir. {{SIC|In 1622|In 1625 he became M.P. for the county of Carmarthen in the English Parliament. In 1622}} Lord Falkla",
+   "to": "irect heir. {{tooltip|In 1622|Errata, 1904: In 1625 he became M.P. for the county of Carmarthen in the English Parliament. In 1622}} Lord Falkla",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "2:50": [
+  {
+   "from": " obtained a {{SIC|sholarship|scholarship}} in 1814. In",
+   "to": " obtained a scholarship in 1814. In",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "2:405": [
+  {
+   "from": "o apply the {{SIC|princiciples}} of 'natural",
+   "to": "o apply the principles of 'natural",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "3:235": [
+  {
+   "from": " singularis.{{SIC|'|\"}}'\n\nHis publi",
+   "to": " singularis.\"'\n\nHis publi",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  },
+  {
+   "from": "to which is {{SIC|addded|added}} the Resolut",
+   "to": "to which is added the Resolut",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "4:191": [
+  {
+   "from": ".’ This was {{SIC|the first version|one of the earliest versions}} of a Roman ",
+   "to": ".’ This was {{tooltip|the first version|Errata, 1904: one of the earliest versions}} of a Roman ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "4:193": [
+  {
+   "from": "otice until {{SIC|the Restoration|the Restoration (see Calendar of State Papers and Nicholas Papers, Camden Soc.)}}. On 10 June",
+   "to": "otice until {{tooltip|the Restoration|Errata, 1904: the Restoration (see Calendar of State Papers and Nicholas Papers, Camden Soc.)}}. On 10 June",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "6:16": [
+  {
+   "from": "with Robert {{SIC|Yeomans|Yeamans}}, who had be",
+   "to": "with Robert Yeamans, who had be",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  },
+  {
+   "from": "e was, with {{SIC|Yeomans|Yeamans}}, after elev",
+   "to": "e was, with Yeamans, after elev",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "6:25": [
+  {
+   "from": "evara's 'El {{SIC|redox|relox}} de Principe",
+   "to": "evara's 'El relox de Principe",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "6:237": [
+  {
+   "from": "nsurrection {{SIC|thoughout}} England. Ac",
+   "to": "nsurrection throughout England. Ac",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "8:292": [
+  {
+   "from": "and Duke of {{SIC|Saxe-Cobourg|Saxe-Coburg}} during a vi",
+   "to": "and Duke of Saxe-Coburg during a vi",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  },
+  {
+   "from": "til 17 Aug. {{SIC|1866|1865}}, when he wa",
+   "to": "til 17 Aug. {{tooltip|1866|Errata, 1904: 1865}}, when he wa",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "15:446": [
+  {
+   "from": "he words of {{SIC|an anonymous poet quoted by Prince (''Worthies of Devon'', p. 243),|the epitaph suggested by Richard Barnfield (Address prefixed to the ''Encomion of Lady Pecunia, 1598)—}}\n\n{{center b",
+   "to": "he words of {{tooltip|an anonymous poet quoted by Prince (''Worthies of Devon'', p. 243),|Errata, 1904: the epitaph suggested by Richard Barnfield (Address prefixed to the Encomion of Lady Pecunia, 1598)—}}\n\n{{center b",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "k/s}}<poem>\n{{SIC|The waves became his winding-sheet; the waters were his tomb;|England his hart, his corps the waters have,}}\n{{SIC|But f",
+   "to": "k/s}}<poem>\n{{tooltip|The waves became his winding-sheet; the waters were his tomb;|Errata, 1904: England his hart, his corps the waters have,}}\n{{SIC|But f",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "ers have,}}\n{{SIC|But for his fame, the ocean sea was not sufficient room.|And that which raysd his fame, his grave.}}\n</poem>{{fi",
+   "to": "ers have,}}\n{{tooltip|But for his fame, the ocean sea was not sufficient room.|Errata, 1904: And that which raysd his fame, his grave.}}\n</poem>{{fi",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "18:197": [
+  {
+   "from": " engaged by {{SIC|Devy|Davy}} at a weekly",
+   "to": " engaged by Davy at a weekly",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "28:10": [
+  {
+   "from": "ot, 27 Jan. {{SIC|1604–5|1605-6}}; to grant \n",
+   "to": "ot, 27 Jan. {{tooltip|1604–5|Errata, 1904: 1605-6}}; to grant \n",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:16": [
+  {
+   "from": "|Sir Edward {{SIC|Ponynges|Poynings}}}} [q. v.], ",
+   "to": "|Sir Edward Poynings}} [q. v.], ",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:32": [
+  {
+   "from": "Steyning of {{SIC|Woodford|Woodbridge}}, Suffolk, b",
+   "to": "Steyning of {{tooltip|Woodford|Errata, 1904: Woodbridge}}, Suffolk, b",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:38": [
+  {
+   "from": "''. 836 and {{SIC|1056;|1506; Sloane MS. 1432; Stowe MS. 95;}} ''Cott. MS'",
+   "to": "''. 836 and {{tooltip|1056;|Errata, 1904: 1506; Sloane MS. 1432; Stowe MS. 95;}} ''Cott. MS'",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "tle appears {{SIC|alone|by itself}} in ''Lambet",
+   "to": "tle appears {{tooltip|alone|Errata, 1904: by itself}} in ''Lambet",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "k Howard]], {{SIC|second earl|third earl}} of Arundel ",
+   "to": "k Howard]], {{tooltip|second earl|Errata, 1904: third earl}} of Arundel ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:39": [
+  {
+   "from": "of Norfolk. {{SIC|In 1678|Before 1678}} he married ",
+   "to": "of Norfolk. {{tooltip|In 1678|Errata, 1904: Before 1678}} he married ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:40": [
+  {
+   "from": "a friend of {{SIC|Monticucolli|Montecuculi}} and Marsigl",
+   "to": "a friend of Montecuculi and Marsigl",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:68": [
+  {
+   "from": "r Castle on {{SIC|22 July|14 July}} 1628, lieut",
+   "to": "r Castle on {{tooltip|22 July|Errata, 1904: 14 July}} 1628, lieut",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "ties in the {{SIC|text.]|text; Gardiner, Hist. of England, vi. 256.]}}}}\n{{DNB GG}",
+   "to": "ties in the {{tooltip|text.]|Errata, 1904: text; Gardiner, Hist. of England, vi. 256.]}}}}\n{{DNB GG}",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:70": [
+  {
+   "from": "8.  In 1511 {{SIC|he joined|he is said to have joined}} his younger",
+   "to": "8.  In 1511 {{tooltip|he joined|Errata, 1904: he is said to have joined}} his younger",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:79": [
+  {
+   "from": "d.'' 1611), {{SIC|and after Howard's death married as third husband|and}} Thomas Darc",
+   "to": "d.'' 1611), {{tooltip|and after Howard's death married as third husband|Errata, 1904: and}} Thomas Darc",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:80": [
+  {
+   "from": "daughter of {{SIC|Esmé Stuart|Esmé Stuart, third Duke of Lennox}}, for whom C",
+   "to": "daughter of {{tooltip|Esmé Stuart|Errata, 1904: Esmé Stuart, third Duke of Lennox}}, for whom C",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:81": [
+  {
+   "from": "ndel Castle {{SIC|was captured by the Roundheads,|which had been captured by the Royalists,}} but was ret",
+   "to": "ndel Castle {{tooltip|was captured by the Roundheads,|Errata, 1904: which had been captured by the Royalists,}} but was ret",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": " retaken by {{SIC|Waller.|Waller (6 Jan.).}} Arundel's m",
+   "to": " retaken by {{tooltip|Waller.|Errata, 1904: Waller (6 Jan.).}} Arundel's m",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:83": [
+  {
+   "from": " S. Causton {{SIC|(1867),|(1862),}} chiefly com",
+   "to": " S. Causton {{tooltip|(1867),|Errata, 1904: (1862),}} chiefly com",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:84": [
+  {
+   "from": "e treaty of {{SIC|Château \nCambresis|Château-Cambrésis}} in the earl",
+   "to": "e treaty of Château-Cambrésis in the earl",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:109": [
+  {
+   "from": " the end of {{SIC|March|May}} 1775. Howe ",
+   "to": " the end of {{tooltip|March|Errata, 1904: May}} 1775. Howe ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:118": [
+  {
+   "from": "mentary is \n{{SIC|to follow|issued}} in a second",
+   "to": "mentary is \n{{tooltip|to follow|Errata, 1904: issued}} in a second",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "cond volume {{SIC|(1891).|(1892).}}<section beg",
+   "to": "cond volume {{tooltip|(1891).|Errata, 1904: (1892).}}<section beg",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:119": [
+  {
+   "from": "are \nknown. {{SIC|A few letters|Two letters}} assigned to",
+   "to": "are \nknown. {{tooltip|A few letters|Errata, 1904: Two letters}} assigned to",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "m Madrid in {{SIC|1623,|1623 (not included in the 'Epistolæ'),}} belonged to",
+   "to": "m Madrid in {{tooltip|1623,|Errata, 1904: 1623 (not included in the 'Epistolæ'),}} belonged to",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "p. iv. 23), {{SIC|but these have since \nbeen sold, and have not been traced.|and were purchased by the British Museum in 1892.}} Some undoub",
+   "to": "p. iv. 23), {{tooltip|but these have since \nbeen sold, and have not been traced.|Errata, 1904: and were purchased by the British Museum in 1892.}} Some undoub",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:121": [
+  {
+   "from": "ing divine, {{SIC|born|born at Deptford}} about 1664,",
+   "to": "ing divine, {{tooltip|born|Errata, 1904: born at Deptford}} about 1664,",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "eceived his {{SIC|education|education at Lewisham Grammar School, where he was a foundation scholar, and}} at Jesus Co",
+   "to": "eceived his {{tooltip|education|Errata, 1904: education at Lewisham Grammar School, where he was a foundation scholar, and}} at Jesus Co",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:123": [
+  {
+   "from": "enty-first ({{SIC|1815|1814}}), the remai",
+   "to": "enty-first ({{tooltip|1815|Errata, 1904: 1814}}), the remai",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:125": [
+  {
+   "from": "ncher [i.e. {{SIC|Goldanger]|Goldhanger]}} in Essex.' ",
+   "to": "ncher [i.e. Goldhanger] in Essex.' ",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:131": [
+  {
+   "from": ", whence he {{SIC|migrated to St. John's College, where he|}} graduated B",
+   "to": ", whence he {{tooltip|migrated to St. John's College, where he|Errata, 1904: omit}} graduated B",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "duated B.A. {{SIC|1560-1.|1560-1. He is said to have migrated to St. John's College.}} He was elec",
+   "to": "duated B.A. {{tooltip|1560-1.|Errata, 1904: 1560-1. He is said to have migrated to St. John's College.}} He was elec",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:136": [
+  {
+   "from": "as long its {{SIC|headmaster.|second master.}}  John Saul ",
+   "to": "as long its {{tooltip|headmaster.|Errata, 1904: second master.}}  John Saul ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "e Liverpool {{SIC|Collegiate Institution,|College,}} as senior c",
+   "to": "e Liverpool {{tooltip|Collegiate Institution,|Errata, 1904: College,}} as senior c",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:139": [
+  {
+   "from": "), seventh ({{SIC|no copy known|1747}}). In the ei",
+   "to": "), seventh ({{tooltip|no copy known|Errata, 1904: 1747}}). In the ei",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:140": [
+  {
+   "from": "1743, 12mo ({{SIC|1st edit. no title; |}}2nd edit. 17",
+   "to": "1743, 12mo ({{tooltip|1st edit. no title;|Errata, 1904: omit}}2nd edit. 17",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:142": [
+  {
+   "from": ", 50''l.'', {{SIC|is believed to have been rescued|was rescued}} from the fl",
+   "to": ", 50''l.'', {{tooltip|is believed to have been rescued|Errata, 1904: was rescued}} from the fl",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "t 1765, and {{SIC|presented by Eliot's son John to the Massachusetts|was subsequently restored to the governor. It was sold to the British Museum by the latter's great-grandson Peter Orlando Hutchinson in 1884. A copy came into the possession of the Massachusetts}} Historical ",
+   "to": "t 1765, and {{tooltip|presented by Eliot's son John to the Massachusetts|Errata, 1904: was subsequently restored to the governor. It was sold to the British Museum by the latter's great-grandson Peter Orlando Hutchinson in 1884. A copy came into the possession of the Massachusetts}} Historical ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:155": [
+  {
+   "from": "was page to {{SIC|George III|George IV}} and William",
+   "to": "was page to {{tooltip|George III|Errata, 1904: George IV}} and William",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:159": [
+  {
+   "from": "yrtle.' The {{SIC|hymn tune|hymn tune 'Llandaff'}} is assigned",
+   "to": "yrtle.' The {{tooltip|hymn tune|Errata, 1904: hymn tune 'Llandaff'}} is assigned",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:162": [
+  {
+   "from": "entioned by {{SIC|[[Chapman, George (1559?-1634) (DNB00)|Thomas Chapman]]|George Chapman}} [q.v.] in t",
+   "to": "entioned by {{tooltip|[[Chapman, George (1559?-1634) (DNB00)|Thomas Chapman]]|Errata, 1904: George Chapman}} [q.v.] in t",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:169": [
+  {
+   "from": "awful pope. {{SIC|Henry II|Henry I}} had taken t",
+   "to": "awful pope. {{tooltip|Henry II|Errata, 1904: Henry I}} had taken t",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:170": [
+  {
+   "from": "1150 Henry, {{SIC|prince of Wales,|eldest son of Henry II,}} began to ru",
+   "to": "1150 Henry, {{tooltip|prince of Wales,|Errata, 1904: eldest son of Henry II,}} began to ru",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:171": [
+  {
+   "from": " (d.1181)\"/>{{SIC|years|days}} before the ",
+   "to": " (d.1181)\"/>{{tooltip|years|Errata, 1904: days}} before the ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:174": [
+  {
+   "from": "oprietor at {{SIC|Lanchester|Launcherley}}, two miles ",
+   "to": "oprietor at {{tooltip|Lanchester|Errata, 1904: Launcherley}}, two miles ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "miles south-{{SIC|west|east}} of Wells.  ",
+   "to": "miles south-{{tooltip|west|Errata, 1904: east}} of Wells.  ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:187": [
+  {
+   "from": "e became in {{SIC|1837|1832}} vicar of Ab",
+   "to": "e became in {{tooltip|1837|Errata, 1904: 1832}} vicar of Ab",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:191": [
+  {
+   "from": "f the Rhine|{{SIC|Princess Rupert|Prince Rupert}}]], has cont",
+   "to": "f the Rhine|Prince Rupert]], has cont",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:199": [
+  {
+   "from": "mmended for {{SIC|election|election to a fellowship}} by the foun",
+   "to": "mmended for {{tooltip|election|Errata, 1904: election to a fellowship}} by the foun",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:207": [
+  {
+   "from": "lp of a new {{SIC|Sliding Scale;'|Sliding Scale;' which he patented in 1753, together with a machine for weighing gold coins;}} he also wro",
+   "to": "lp of a new {{tooltip|Sliding Scale;'|Errata, 1904: Sliding Scale;' which he patented in 1753, together with a machine for weighing gold coins;}} he also wro",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:213": [
+  {
+   "from": "''HUMBY,''' {{SIC|{{sc|Mrs.}}|Mrs. Anne}} (''fl.'' 18",
+   "to": "''HUMBY,''' {{tooltip|{{sc|Mrs.}}|Errata, 1904: Mrs. Anne}} (''fl.'' 18",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:216": [
+  {
+   "from": "lesiastical {{SIC|forms.|forms. A copy, believed to be unique, of Hume's 'Ane treatise of Conscience,' Edinburgh, 1594, 12mo, is in Edinburgh University Library.}} Hume is als",
+   "to": "lesiastical {{tooltip|forms.|Errata, 1904: forms. A copy, believed to be unique, of Hume's 'Ane treatise of Conscience,' Edinburgh, 1594, 12mo, is in Edinburgh University Library.}} Hume is als",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:217": [
+  {
+   "from": "0?-1609)\" />{{SIC|{{hwe|ten|written}} 'Ane treatise of Conscience …' Edin. 1594, 12mo;|written}} 'Of the Fel",
+   "to": "0?-1609)\" />{{tooltip|{{hwe|ten|written}} 'Ane treatise of Conscience …' Edin. 1594, 12mo;|Errata, 1904: written}} 'Of the Fel",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:221": [
+  {
+   "from": "ed, 31 Jan. {{SIC|1761,|1701,}} entitled `A",
+   "to": "ed, 31 Jan. 1701, entitled `A",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:231": [
+  {
+   "from": "y Mr. Selby {{SIC|Brigge,|Bigge,}} with an exc",
+   "to": "y Mr. Selby Bigge, with an exc",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "28:236": [
+  {
+   "from": "d in Egypt, {{SIC|and he published in 1812 a translation in blank verse of the `Inferno' of Dante.|(He must be distinguished from another Joseph Hume (1767-1843), a clerk in Somerset House, at whose residence, Montpelier House, Notting Hill, Lamb, Hazlitt, Godwin, and other men of letters met. He published in 1812 a bad translation in blank verse of Dante's 'Inferno,' and in 1841 'A Search into the Old Testament.' One of his daughters, Julia, was mother of Mrs. Augusta Webster, the poetess; another daughter married Isaac Todhunter, the mathematician).}}  \n\nIn the s",
+   "to": "d in Egypt, {{tooltip|and he published in 1812 a translation in blank verse of the `Inferno' of Dante.|Errata, 1904: (He must be distinguished from another Joseph Hume (1767-1843), a clerk in Somerset House, at whose residence, Montpelier House, Notting Hill, Lamb, Hazlitt, Godwin, and other men of letters met. He published in 1812 a bad translation in blank verse of Dante's 'Inferno,' and in 1841 'A Search into the Old Testament.' One of his daughters, Julia, was mother of Mrs. Augusta Webster, the poetess; another daughter married Isaac Todhunter, the mathematician).}}  \n\nIn the s",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:248": [
+  {
+   "from": ", ix. 761). {{SIC|He attended Henry's marriage on Trinity Sunday, 1420, and fought at the siege of Melun. Later in that year he was sent home to replace Bedford as regent in England ({{sc|Walsingham}}, ''Hist. Angl.'' ii. 33). He held the December parliament in Henry's name, and on 30 Dec. was formally appointed|From Jan. 1420 to Feb. 1421 he replaced Bedford as regent of England (Walsingham, Hist. Angl. i. 331). He had been on 30 Sept. 1419 formally appointed}} lieutenant ",
+   "to": ", ix. 761). {{tooltip|He attended Henry's marriage on Trinity Sunday, 1420, and fought at the siege of Melun. Later in that year he was sent home to replace Bedford as regent in England ({{sc|Walsingham}}, ''Hist. Angl.'' ii. 33). He held the December parliament in Henry's name, and on 30 Dec. was formally appointed|Errata, 1904: From Jan. 1420 to Feb. 1421 he replaced Bedford as regent of England (Walsingham, Hist. Angl. i. 331). He had been on 30 Sept. 1419 formally appointed}} lieutenant ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:252": [
+  {
+   "from": "446 she was {{SIC|imprisoned|ordered to be imprisoned}} in the Isle",
+   "to": "446 she was {{tooltip|imprisoned|Errata, 1904: ordered to be imprisoned}} in the Isle",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "i. 51). She {{SIC|is said|is erroneously said}} to have bee",
+   "to": "i. 51). She {{tooltip|is said|Errata, 1904: is erroneously said}} to have bee",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:253": [
+  {
+   "from": "lleges, and {{SIC|six|seven}} \nare in the",
+   "to": "lleges, and {{tooltip|six|Errata, 1904: seven}} \nare in the",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:265": [
+  {
+   "from": "knighted by {{SIC|Henry VI after the battle of Verneuil|Henry VI}} on Whit-Sun",
+   "to": "knighted by {{tooltip|Henry VI after the battle of Verneuil|Errata, 1904: Henry VI}} on Whit-Sun",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "t}}]], 1431-{{SIC|1461|1464}}]. Her long ",
+   "to": "t}}]], 1431-{{tooltip|1461|Errata, 1904: 1464}}]. Her long ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:266": [
+  {
+   "from": "ntly by his {{SIC|second wife|third wife}}. The elder,",
+   "to": "ntly by his {{tooltip|second wife|Errata, 1904: third wife}}. The elder,",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:267": [
+  {
+   "from": "arry her to {{SIC|the Duke of Devonshire'|the Earl of Devonshire'}} ({{sc|Froud",
+   "to": "arry her to {{tooltip|the Duke of Devonshire'|Errata, 1904: the Earl of Devonshire'}} ({{sc|Froud",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:274": [
+  {
+   "from": "e in power. {{SIC|More than once|Thrice}} the brother",
+   "to": "e in power. {{tooltip|More than once|Errata, 1904: Thrice}} the brother",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "fences, but {{SIC|in each case|in two cases}} were acquit",
+   "to": "fences, but {{tooltip|in each case|Errata, 1904: in two cases}} were acquit",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:275": [
+  {
+   "from": "d at length {{SIC|at the close of June|on 1 July}}. They were ",
+   "to": "d at length {{tooltip|at the close of June|Errata, 1904: on 1 July}}. They were ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:283": [
+  {
+   "from": " developing {{SIC|agent|agent [see Mercer, John]}}. In 1840 he",
+   "to": " developing {{tooltip|agent|Errata, 1904: agent [see Mercer, John]}}. In 1840 he",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:284": [
+  {
+   "from": "anthea, the {{SIC|Sport|Spirit}} of Nature' ",
+   "to": "anthea, the Spirit of Nature' ",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "28:286": [
+  {
+   "from": "S FREDERICK {{SIC| (?)|}} (1791–1831)",
+   "to": "S FREDERICK {{tooltip|(?)|Errata, 1904: omit}} (1791–1831)",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:292": [
+  {
+   "from": "or first to {{SIC|Alexander Boswell|Claude rvine Boswell}}, afterwards",
+   "to": "or first to {{tooltip|Alexander Boswell|Errata, 1904: Claude Irvine Boswell}}, afterwards",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:298": [
+  {
+   "from": "., by Home, {{SIC|1809|1810}}.<section en",
+   "to": "., by Home, {{tooltip|1809|Errata, 1904: 1810}}.<section en",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:305": [
+  {
+   "from": " the age of {{SIC|90|89}}, he was sai",
+   "to": " the age of {{tooltip|90|Errata, 1904: 89}}, he was sai",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:319": [
+  {
+   "from": "taste under {{SIC|Louis XVI|Louis XV}} in furnitur",
+   "to": "taste under {{tooltip|Louis XVI|Errata, 1904: Louis XV}} in furnitur",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:322": [
+  {
+   "from": "educated at {{SIC|the grammar school|the prebendal school}} at Chichest",
+   "to": "educated at {{tooltip|the grammar school|Errata, 1904: the prebendal school}} at Chichest",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:325": [
+  {
+   "from": "on of James {{SIC|Husband,|Husband, shipbuilder and}} surveyor fo",
+   "to": "on of James {{tooltip|Husband,|Errata, 1904: Husband, shipbuilder and}} surveyor fo",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "who died in {{SIC|1857|1859}}. He was edu",
+   "to": "who died in {{tooltip|1857|Errata, 1904: 1859}}. He was edu",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": " his father {{SIC|desired, he ran away at the age of sixteen to Hayle, where|desired, where}} at his earn",
+   "to": " his father {{tooltip|desired, he ran away at the age of sixteen to Hayle, where|Errata, 1904: desired, where}} at his earn",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "rs and iron-{{SIC|founders|founders at Hayle}}. His steadi",
+   "to": "rs and iron-{{tooltip|founders|Errata, 1904: founders at Hayle}}. His steadi",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:326": [
+  {
+   "from": " in October {{SIC|1855|1885}}, where he r",
+   "to": " in October {{tooltip|1855|Errata, 1904: 1885}}, where he r",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:331": [
+  {
+   "from": "in fighting {{SIC|the county party|the country party}} single-hand",
+   "to": "in fighting the country party single-hand",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:349": [
+  {
+   "from": "here he was {{SIC|apppointed|appointed}} to a fellow",
+   "to": "here he was appointed to a fellow",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "28:355": [
+  {
+   "from": "le of Wight|{{SIC|Appley|Apley}} Towers]], R",
+   "to": "le of Wight|Apley Towers]], R",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:358": [
+  {
+   "from": "d Elizabeth {{SIC|Surkes|Surtees}}, subsequent",
+   "to": "d Elizabeth Surtees, subsequent",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  },
+  {
+   "from": "hancellor's {{SIC|first wife|wife}}.  Hutton al",
+   "to": "hancellor's {{tooltip|first wife|Errata, 1904: wife}}.  Hutton al",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "ce married. {{SIC|Two daughters|He had issue two daughters}} and a son (",
+   "to": "ce married. {{tooltip|Two daughters|Errata, 1904: He had issue two daughters}} and a son (",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": " a son (see {{SIC|below) survived him|below)}}. The second",
+   "to": " a son (see {{tooltip|below) survived him|Errata, 1904: below)}}. The second",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "nd with her {{SIC|husband and child|husband}} died of yel",
+   "to": "nd with her {{tooltip|husband and child|Errata, 1904: husband}} died of yel",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "oupe, where {{SIC|all|they}} were prison",
+   "to": "oupe, where {{tooltip|all|Errata, 1904: they}} were prison",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": " Mag. 1794, {{SIC|[[Vignoles, Charles Blacker (DNB00)|ii. 957)]]|ii. 957). Their son was C. B. Vignoles [q. v.].}}  In 1822 se",
+   "to": " Mag. 1794, {{tooltip|[[Vignoles, Charles Blacker (DNB00)|ii. 957)]]|Errata, 1904: ii. 957). Their son was C. B. Vignoles [q. v.].}}  In 1822 se",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:360": [
+  {
+   "from": "os Comenius|{{SIC|Cominius|Comenius}}]] and other",
+   "to": "os Comenius|Comenius]] and other",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:363": [
+  {
+   "from": "5, and B.D. {{SIC|1562|1561}}. In {{SIC|1",
+   "to": "5, and B.D. {{tooltip|1562|Errata, 1904: 1561}}. In {{SIC|1",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": ". In {{SIC|1562|1561}} he was elec",
+   "to": ". In {{tooltip|1562|Errata, 1904: 1561}} he was elec",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "f divinity, {{SIC|master|and next year master}} of Pembroke",
+   "to": "f divinity, {{tooltip|master|Errata, 1904: and next year master}} of Pembroke",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:364": [
+  {
+   "from": " Archbishop {{SIC|Blackbourne|Blackburne}} made him a ",
+   "to": " Archbishop Blackburne made him a ",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:366": [
+  {
+   "from": "n of Robert {{SIC|Hutton, who died 16 July 1887, was|Hutton, was}} born at Sou",
+   "to": "n of Robert {{tooltip|Hutton, who died 16 July 1887, was|Errata, 1904: Hutton, was}} born at Sou",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:371": [
+  {
+   "from": "675, and of {{SIC|[[Dolben, John (1625-1686) (DNB00)|John Dolben]],|John Dolben [q. v.], then}} bishop of R",
+   "to": "675, and of {{tooltip|[[Dolben, John (1625-1686) (DNB00)|John Dolben]],|Errata, 1904: John Dolben [q. v.], then}} bishop of R",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:373": [
+  {
+   "from": "Edgar, born {{SIC|13 July|12 July}} 1663 and 14",
+   "to": "Edgar, born {{tooltip|13 July|Errata, 1904: 12 July}} 1663 and 14",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:391": [
+  {
+   "from": "ian Library {{SIC|contained|contains}} over fifty ",
+   "to": "ian Library contains over fifty ",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "28:406": [
+  {
+   "from": ". Soc.), p. {{SIC|42|42 Gardiner's History of England, vii. 87, 109}}.]}}{{DNB JM",
+   "to": ". Soc.), p. {{tooltip|42|Errata, 1904: 42 Gardiner's History of England, vii. 87, 109}}.]}}{{DNB JM",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:420": [
+  {
+   "from": "His mother, {{SIC|Jane|Elizabeth}} (''b''. 166",
+   "to": "His mother, {{tooltip|Jane|Errata, 1904: Elizabeth}} (''b''. 166",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:425": [
+  {
+   "from": " scholar in {{SIC|1752; was second in the classical tripos, second|1752; second}} senior opti",
+   "to": " scholar in {{tooltip|1752; was second in the classical tripos, second|Errata, 1904: 1752; second}} senior opti",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "28:442": [
+  {
+   "from": "d to the bar{{SIC|. His is almost the only case in which a judge has resumed practice.|, which was not contrary to rule at the time.}} In April 16",
+   "to": "d to the bar{{tooltip|. His is almost the only case in which a judge has resumed practice.|Errata, 1904: , which was not contrary to rule at the time.}} In April 16",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "34:240": [
+  {
+   "from": "as strongly {{SIC|oppposed}} the scheme ",
+   "to": "as strongly opposed the scheme ",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "36:44": [
+  {
+   "from": "ley, Robert|{{SIC|Midgeley|Midgley}}, Robert}}}}",
+   "to": "ley, Robert|Midgley, Robert}}}}",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "36:236": [
+  {
+   "from": "was held at {{SIC|Bristol|Gloucester}} on 11 Nov.,",
+   "to": "was held at {{tooltip|Bristol|Errata, 1904: Gloucester}} on 11 Nov.,",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": " still some {{SIC|recalcitrant barons from whom homage had to be exacted, and early in 1218 Marshal himself besieged one of them, Robert de Gaugi|recalcitrants. In the autumn Marshal had to fight with Morgan Caerleon, and in early 1218 he beseiged Robert de Gaugi}}, at Newark.",
+   "to": " still some {{tooltip|recalcitrant barons from whom homage had to be exacted, and early in 1218 Marshal himself besieged one of them, Robert de Gaugi|Errata, 1904: recalcitrants. In the autumn Marshal had to fight with Morgan Caerleon, and in early 1218 he beseiged Robert de Gaugi}}, at Newark.",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "36:237": [
+  {
+   "from": " a storm by {{SIC|sea|sea in 1200}}; the priory",
+   "to": " a storm by {{tooltip|sea|Errata, 1904: sea in 1200}}; the priory",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "36:239": [
+  {
+   "from": "'. p. 175). {{SIC|It was perhaps he and not his father who during 1217|But in February 1217}} captured Ca",
+   "to": "'. p. 175). {{tooltip|It was perhaps he and not his father who during 1217|Errata, 1904: But in February 1217}} captured Ca",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "tyne Club). {{SIC|From this time he supported his father actively, and fought with him|In the following month he took part with his father in operations against Louis in Surrey and Hampshire and played a foremost part in the fight}} at Lincoln ",
+   "to": "tyne Club). {{tooltip|From this time he supported his father actively, and fought with him|Errata, 1904: In the following month he took part with his father in operations against Louis in Surrey and Hampshire and played a foremost part in the fight}} at Lincoln ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "39:303": [
+  {
+   "from": "85; Leyden, {{SIC|1615|1715}}.\n\n{{smaller",
+   "to": "85; Leyden, 1715.\n\n{{smaller",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "40:386": [
+  {
+   "from": "n forms the {{SIC|twelth|twelfth}} section of ",
+   "to": "n forms the twelfth section of ",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "42:370": [
+  {
+   "from": "ited above; {{SIC|Encylopædia|Encyclopædia}} Britannica,",
+   "to": "ited above; Encyclopædia Britannica,",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "43:272": [
+  {
+   "from": "Peter (1785–{{SIC|1804|1814}}), who are s",
+   "to": "Peter (1785–{{tooltip|1804|Errata, 1904: 1814}}), who are s",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "47:368": [
+  {
+   "from": " source was {{SIC|inacessible}} owing to na",
+   "to": " source was inaccessible owing to na",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "55:51": [
+  {
+   "from": "practice of {{SIC|achitecture|architecture}}—are appende",
+   "to": "practice of architecture—are appende",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "55:283": [
+  {
+   "from": " Shirley of {{SIC|Ellington|Ettington}} Hall, Warwi",
+   "to": " Shirley of Ettington Hall, Warwi",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "55:489": [
+  {
+   "from": "ees, Robert {{SIC|(1799–1834)|(1779–1834)}}\n|style=\"tex",
+   "to": "ees, Robert (1779–1834)\n|style=\"tex",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "56:64": [
+  {
+   "from": "h.  Tenison {{SIC|lihewise|likewise}} distributed",
+   "to": "h.  Tenison likewise distributed",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "57:44": [
+  {
+   "from": "d on 6 Dec. {{SIC|1235|1735}}.\n\nThe elder",
+   "to": "d on 6 Dec. 1735.\n\nThe elder",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "59:319": [
+  {
+   "from": "Ecclesia et {{SIC|Faction|Factio}}: a Dialogue",
+   "to": "Ecclesia et Factio: a Dialogue",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "60:152": [
+  {
+   "from": "ndon. It is {{SIC|belived|believed}} that a wax ",
+   "to": "ndon. It is believed that a wax ",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "60:257": [
+  {
+   "from": "rinted from {{SIC|447|1447}} onwards in ",
+   "to": "rinted from 1447 onwards in ",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "63:93": [
+  {
+   "from": "atislaw von {{SIC|Mitro-vitz|Mitrowitz}} (1788–1853)",
+   "to": "atislaw von Mitrowitz (1788–1853)",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "64:64": [
+  {
+   "from": "nsuccessful {{SIC|atack|attack}} on Jalgah, ",
+   "to": "nsuccessful attack on Jalgah, ",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "64:327": [
+  {
+   "from": "y, \nhe made {{SIC|in April 1859|on the death of Cobden in 1865}} a gallant b",
+   "to": "y, \nhe made {{tooltip|in April 1859|Errata, 1904: on the death of Cobden in 1865}} a gallant b",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  },
+  {
+   "from": "of Rochdale {{SIC|against Cobden. \nIn a subsequent contest (July 1865) \nfor the same borough he was worsted by \nThomas Bayley Potter [q. v. Suppl.]|against Cobden's friend Thomas Bayley Potter [q. v. Suppl.], but he was defeated.}} He \nnext tr",
+   "to": "of Rochdale {{tooltip|against Cobden. \nIn a subsequent contest (July 1865) \nfor the same borough he was worsted by \nThomas Bayley Potter [q. v. Suppl.]|Errata, 1904: against Cobden's friend Thomas Bayley Potter [q. v. Suppl.], but he was defeated.}} He \nnext tr",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "64:335": [
+  {
+   "from": "nity in the {{SIC|neighburing}} river Hodde",
+   "to": "nity in the neighbouring river Hodde",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "65:151": [
+  {
+   "from": ", under Dr. {{SIC|Giffard|Gifford}}, at King Ed",
+   "to": ", under Dr. Gifford, at King Ed",
+   "why": "a printing error, corrected as the Errata of 1904 has it"
+  }
+ ],
+ "65:237": [
+  {
+   "from": "ces he was \n{{SIC|made|made K.C.M.G. in 1885}} a G.C.M.G. ",
+   "to": "ces he was \n{{tooltip|made|Errata, 1904: made K.C.M.G. in 1885}} a G.C.M.G. ",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "65:341": [
+  {
+   "from": "l tripos of {{SIC|1839|1840}} came out se",
+   "to": "l tripos of {{tooltip|1839|Errata, 1904: 1840}} came out se",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "65:399": [
+  {
+   "from": "reer begins {{SIC|in 1672, when he|in 1661, when he was returned to the House of Commons for Clifton, Dartmouth, and Hardness borough. In 1672 he}}\nbecame secr",
+   "to": "reer begins {{tooltip|in 1672, when he|Errata, 1904: in 1661, when he was returned to the House of Commons for Clifton, Dartmouth, and Hardness borough. In 1672 he}}\nbecame secr",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "65:401": [
+  {
+   "from": "rifles as a {{SIC|colonel-commandant.|colonel-commandant. He was made colonel of the Coldstream Guards on 25 Feb. 1890.}}\n\nHe died on",
+   "to": "rifles as a {{tooltip|colonel-commandant.|Errata, 1904: colonel-commandant. He was made colonel of the Coldstream Guards on 25 Feb. 1890.}}\n\nHe died on",
+   "why": "a change of fact in the Errata of 1904: kept as a note, the text as printed"
+  }
+ ],
+ "66:60": [
+  {
+   "from": "ns numerous {{SIC|adecdotes}} of 'Cavendi",
+   "to": "ns numerous anecdotes of 'Cavendi",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "66:128": [
+  {
+   "from": "iographical {{SIC|sktech|sketch}}, by General",
+   "to": "iographical sketch, by General",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "66:230": [
+  {
+   "from": "lish Men of {{SIC|Leters}};' and after",
+   "to": "lish Men of Letters;' and after",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "67:242": [
+  {
+   "from": "ve place as {{SIC|professsor|professor}} of biology.",
+   "to": "ve place as professor of biology.",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "68:102": [
+  {
+   "from": "controversy {{SIC|repecting}} state aid t",
+   "to": "controversy respecting state aid t",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "68:197": [
+  {
+   "from": "f mind. One {{SIC|re-regrettable|regrettable}} incident lo",
+   "to": "f mind. One regrettable incident lo",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "69:137": [
+  {
+   "from": "in 1868, he {{SIC|unsucessfully}} contested B",
+   "to": "in 1868, he unsuccessfully contested B",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "69:332": [
+  {
+   "from": "d financial {{SIC|commisioner}} of Burma, a",
+   "to": "d financial commissioner of Burma, a",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "10:301": [
+  {
+   "from": "foundress's fellow hip{{sic}}, being subs",
+   "to": "foundress's fellowship, being subs",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "32:305": [
+  {
+   "from": "ivisions of Astromical{{sic}} Instruments",
+   "to": "ivisions of Astronomical Instruments",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "49:122": [
+  {
+   "from": "Sept. 1890, at the aged{{sic}} 65. Rogers mar",
+   "to": "Sept. 1890, at the age of 65. Rogers mar",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "58:323": [
+  {
+   "from": ". It is not suprising{{sic}}, therefore,",
+   "to": ". It is not surprising, therefore,",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "64:383": [
+  {
+   "from": " in Glasgow Universty{{sic}} for 1896-7,",
+   "to": " in Glasgow University for 1896-7,",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "65:410": [
+  {
+   "from": "he northern territorities{{sic}}; on his ret",
+   "to": "he northern territories; on his ret",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "69:292": [
+  {
+   "from": "he trustees acordingly{{sic}} received th",
+   "to": "he trustees accordingly received th",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "69:594": [
+  {
+   "from": "K.C.M.G. in Febuary{{sic}} 1895. \n\nWal",
+   "to": "K.C.M.G. in February 1895. \n\nWal",
+   "why": "the book's own misprint, corrected (marked by Wikisource)"
+  }
+ ],
+ "4:172": [
+  {
+   "from": "he found mean» of",
+   "to": "he found means of",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "7:312": [
+  {
+   "from": "Richard thi» First",
+   "to": "Richard the First",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "8:27": [
+  {
+   "from": "The dat« at",
+   "to": "The date at",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "10:49": [
+  {
+   "from": "from Zant« to",
+   "to": "from Zante to",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "10:77": [
+  {
+   "from": "advise th« step",
+   "to": "advise the step",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "10:333": [
+  {
+   "from": "of the «nemy",
+   "to": "of the enemy",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "10:347": [
+  {
+   "from": "them aft«rhis death",
+   "to": "them after his death",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "10:433": [
+  {
+   "from": "Wood's College« and",
+   "to": "Wood's Colleges and",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "13:178": [
+  {
+   "from": "touching the n»lief of",
+   "to": "touching the relief of",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "36:379": [
+  {
+   "from": "one of h«r devoted",
+   "to": "one of her devoted",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "39:200": [
+  {
+   "from": "first aft«r Gray",
+   "to": "first after Gray",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "68:139": [
+  {
+   "from": "spite of hi« devotion",
+   "to": "spite of his devotion",
+   "why": "a stray mark in Wikisource's text for a letter"
+  }
+ ],
+ "29:162": [
+  {
+   "from": "Johnnie Armstrong of Gilnockie [q. v.] A rising in the Orkneys, headed by the Earl of Caithness, was put down by the island]]ers",
+   "to": "Johnnie Armstrong of Gilnockie]] [q. v.] A rising in the Orkneys, headed by the Earl of Caithness, was put down by the islanders",
+   "why": "a transcriber's link closed a sentence late"
   }
  ]
 }
