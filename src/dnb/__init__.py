@@ -99,9 +99,10 @@ _ARTICLE_PAGES = {
 #      71  the 1904 Errata
 #
 # The errata volume is a source in its own right: 314 transcribed pages holding
-# 3,469 corrections, each already keyed to its article by a `<section begin=>`
-# its transcribers wrote.  We append it as apparatus exactly as Wikisource does
-# — the 1885 text stays as printed and the correction travels beside it.
+# some 9,000 corrections, each already keyed to its article by a `<section begin=>`
+# its transcribers wrote.  Those of fact are footnotes (`data/notes.json`)
+# — the first edition stays as printed and the correction travels beside it;
+# a mere slip of spelling is corrected in the text (`data/corrections.json`).
 # Rewriting the body would destroy the distinction between what the first
 # edition said and what its editors later corrected.
 
@@ -155,7 +156,7 @@ DNB = Corpus(
     # The lists of writers print two columns (dnb/scans.py).
     page_layout=_page_layout,
     # Transcription faults, corrected before anything reads the source.
-    data_files=frozenset({"corrections.json", "templates/scan_page.md", "signatures.json",
+    data_files=frozenset({"corrections.json", "notes.json", "templates/scan_page.md", "signatures.json",
                           "hyphen_map.json", "writer_rulings.json", "writer_lives.json",
                           "pages_read.json"}),
     # Under this repository's root — a book of its own, so no other book's

@@ -61,10 +61,28 @@ def test_the_dnb_has_no_slug_yet():
 
 def test_every_file_the_dnb_declares_exists():
     """A declaration is a promise."""
-    assert DNB.data_files == {"corrections.json", "templates/scan_page.md", "signatures.json", "hyphen_map.json",
+    assert DNB.data_files == {"corrections.json", "notes.json", "templates/scan_page.md", "signatures.json", "hyphen_map.json",
                               "writer_rulings.json", "writer_lives.json", "pages_read.json"}
     for name in DNB.data_files:
         assert DNB.data(name).is_file(), name
+
+
+def test_every_note_is_well_formed():
+    """A place with two sides, keyed 'vol:page', and a note that says whose it
+    is.  No hover note is left: the Errata are footnotes."""
+    import json
+    import re
+    notes = json.loads(DNB.data("notes.json").read_text(encoding="utf-8"))
+    for key, entries in notes.items():
+        if key.startswith("_"):
+            continue
+        assert re.fullmatch(r"\d+:\d+", key), key
+        for n in entries:
+            assert set(n) == {"before", "after", "note"} and all(n.values()), (key, n)
+            for one in n["note"].split("</ref><ref>"):
+                assert one.startswith(("Errata, 1904: ", "Later printing: ")), (key, one)
+                assert one.count("{{") == one.count("}}") and one.count("[[") == one.count("]]"), (key, one)
+                assert "\n" not in one, (key, one)
 
 
 def test_every_correction_is_well_formed():
