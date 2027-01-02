@@ -55,7 +55,7 @@ STYLE = """
     a:hover { text-decoration: underline; }
     table { display: block; max-width: 100%; overflow-x: auto; }
 """
-LINKS = [("Lives", "/index.html"), ("Contributors", "/contributors.html"), ("Ancillary", "/ancillary.html")]
+LINKS = [("Lives", "/index.html"), ("Contributors", "/contributors.html"), ("Topics", "/topics.html"), ("Ancillary", "/ancillary.html")]
 PAGE = """<!DOCTYPE html>
 <html lang="en">
 <!-- Written by tools/site_pages.py: edit that, not this. -->
@@ -132,6 +132,7 @@ HOME = """<!DOCTYPE html>
   <nav>
     <a href="/index.html">Lives</a>
     <a href="/contributors.html">Contributors</a>
+    <a href="/topics.html">Topics</a>
     <a href="/ancillary.html">Ancillary</a>
     <form action="/index.html" method="get" role="search">
       <input id="search" type="text" name="q" placeholder="Search lives&hellip;" autocomplete="off" />

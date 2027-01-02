@@ -1,0 +1,161 @@
+## The groups a life's description is filed under, for finding lives by occupation.
+## A line starting with # names a family; each group below it is
+##   name | words the description may end in | ~a pattern found anywhere in it
+## A group may be divided; each kind is a line below it, tried on the book's own words:
+##   - name | pattern          and "*" for whatever no other kind takes
+##   - country = see; see/other name; see!word      (bishops; not if the word is there too)
+## "Clergy and divines" is divided by church, in src/dnb/topics.py.
+## A life may be in several groups.  Read by src/dnb/lives.py.
+# Church
+Clergy and divines | divine divines minister preacher clergyman clergymen dean canon archdeacon rector vicar chaplain priest prebendary ecclesiastic pastor curate almoner churchman layman-preacher evangelist | ~^(canon|dean|archdeacon|rector|vicar|minister|chaplain|prebendary|precentor|curate|incumbent) of\b
+Bishops and archbishops | bishop archbishop bishop-elect archbishop-elect prelate primate cardinal bishops | ~^(?:\w+ )?(?:suffragan )?(?:arch)?bishop\b
+- Roman Catholic bishops | catholic|vicar[- ]apostolic|cardinal
+- England and Wales = Canterbury; York; London; Durham; Winchester; Bangor; Bath and Wells/Wells; Bristol; Carlisle; Chester; Chichester; Ely; Exeter; Gloucester; Hereford; Lichfield/Coventry; Lincoln; Lindisfarne; Llandaff; Norwich; Oxford; Peterborough; Rochester; St. Asaph; St. David’s/St. Davids; Salisbury; Sodor and Man/Sodor; Worcester
+- Ireland = Armagh; Dublin; Cashel; Tuam; Clogher; Clonfert; Cloyne; Cork; Derry; Down and Connor/Down; Dromore; Ferns/Leighlin; Kildare; Killaloe; Kilmore; Limerick; Meath; Ossory; Raphoe; Waterford/Lismore
+- Scotland = St. Andrews; Glasgow; Aberdeen; Brechin; Caithness; Dunblane; Dunkeld; Edinburgh; Galloway; Moray; Orkney; Ross!cork
+- Overseas | melbourne|sydney|adelaide|brisbane|tasmania|hobart|perth|newcastle, new|new zealand|wellington|auckland|nelson|melanesia|calcutta|madras|bombay|lahore|colombo|rangoon|quebec|montreal|toronto|ontario|huron|newfoundland|nova scotia|fredericton|saskatchewan|rupert’s|selkirk|barbados|jamaica|antigua|africa|cape ?town|grahamstown|natal\b|maritzburg|pretoria|zanzibar|uganda|niger\b|mauritius|sierra leone|mashonaland|china|tokyo|labuan|st\. john’s|gibraltar|jerusalem|victoria|missionary bishop
+- Other sees, or none given | *
+Abbots, monks, friars and nuns | abbot abbess prior prioress monk friar hermit benedictine franciscan dominican carmelite cistercian augustinian carthusian cluniac nun recluse anchorite anchoress schoolman premonstratensian capuchin | ~^(?:abbot|abbess|prior|prioress) of\b
+Jesuits | jesuit jesuits | ~\bjesuit\b
+Roman Catholics | recusant | ~\bcatholic\b
+- Clergy | divine|priest|missioner|prelate|bishop|cardinal|preacher|missionary|canon|chaplain|professor of theology
+- Writers and controversialists | controver|writer|author|historian|poet|translator
+- Other Roman Catholics | *
+Nonconformists | nonconformist baptist methodist wesleyan unitarian independent presbyterian congregationalist swedenborgian dissenter | ~\b(?:nonconformist|dissenting|presbyterian|baptist|independent (?:divine|minister|preacher)|congregational|congregationalist|unitarian|methodist|wesleyan|ejected|swedenborgian|calvinist|moravian|socinian|arian|seceding)\b
+- Presbyterians | presbyt
+- Independents and Congregationalists | \bindependent|congregation
+- Baptists | baptist
+- Methodists | methodis|wesley
+- Unitarians | unitarian|socinian
+- Other nonconformists | *
+Quakers | quaker quakeress | ~\bquaker|society of friends
+Puritans and sectaries | puritan sectary ranter familist brownist anabaptist separatist muggletonian fifth-monarchy-man fanatic antinomian seeker leveller | ~\bpuritan\b|fifth.monarchy
+Theologians and religious writers | theologian controversialist commentator hagiographer theosophist mystic apologist liturgiologist deist polemic canonist freethinker ecclesiologist | ~\b(?:theological|religious|devotional|biblical|controversial|ecclesiastical|patristic|scriptural) (?:writer|author|scholar|critic|historian|commentator)|writer on (?:theology|religion|divinity|prophecy)|heresiarch|heretic|secularist
+Saints and martyrs | saint martyr confessor apostle martyrs | ~\b(?:protestant|catholic) martyr
+Missionaries | missionary missionaries | ~\bmissionary\b
+Reformers of the church | lollard protestant covenanter nonjuror tractarian | ~\b(?:church|protestant|religious|scottish|ecclesiastical) reformer
+# State and law
+Peers and peeresses | - | ~^$
+- Dukes | \bduke\b
+- Marquises | \bmarq\w+s\b
+- Earls | \bearl\b
+- Viscounts | \bviscount\b
+- Barons and lords | (?<!chief )\bbaron\b(?! of the exch)|\blord\b(?! (?:chanc|chief|just|mayor|keeper|high|pres|priv|lieut|deputy|admiral|treas|advoc|provost|steward|chamb|clerk|great|of the))
+- Peeresses | duchess|countess|marchioness|baroness|\blady\b
+- Other titles | *
+Kings, queens and princes | king queen prince princess ealdorman regent viceroy chieftain chief overlord consort kings | ~^(?:king|queen|prince|princess|ruler|under-king) of\b
+Statesmen and politicians | statesman politician premier parliamentarian legislator m.p. whip demagogue republican chartist socialist nationalist agitator patriot | ~\b(?:minister of state|prime minister|secretary of state|member of parliament|speaker of the|chancellor of the (?:exchequer|duchy)|lord (?:high )?treasurer|lord privy seal|lord president of the council|lord keeper|home secretary|parliamentary)
+- Ireland | irish|ireland
+- Scotland | scot
+- Colonies and dominions | austral|canad|new zealand|africa|colonial|new south wales|victoria|queensland|natal|tasmania|\bcape\b|newfoundland|nova scotia
+- Speakers of the House of Commons | speaker
+- Chartists, socialists and agitators | chartist|socialis|agitator|radical|republican|demagogue
+- Other statesmen and politicians | *
+Judges | judge justice justiciar justices recorder master-of-the-rolls | ~\b(?:chief.justice|chief.baron|baron of the exchequer|master of the rolls|lord chancellor|lord of session|ordinary lord|lord president of (?:the court of )?session|lord president of the court|lord justice|vice-chancellor of england|justice of|lord justice.general|puisne)\b
+- Scotland | scot|of session|justice[- ]clerk
+- Ireland | irish|ireland|dublin
+- Colonies and India | coloni|india|bengal|calcutta|madras|bombay|ceylon|canad|austral|new south wales|new zealand|victoria|jamaica|africa|cape\b|massachusetts|supreme court
+- England, and where no country is named | *
+Lawyers | lawyer barrister serjeant-at-law solicitor attorney advocate jurist conveyancer barrister-at-law civilian attorney-general solicitor-general advocate-general lord-advocate pleader serjeant special-pleader sergeant-at-law | ~\b(?:king’s counsel|queen’s counsel|lord advocate|serjeant.at.law|legal (?:writer|author)|writer to the signet|law reporter|writer on law|legal antiquary)\b
+Diplomatists | diplomatist ambassador envoy diplomat consul consul-general plenipotentiary minister-plenipotentiary | ~\b(?:ambassador|envoy|diplomatic agent|british resident)\b
+Governors and colonial administrators | administrator governor-general lieutenant-governor deputy-governor | ~\b(?:colonial governor|governor[- ]general|governor of (?!the (?:bank|tower))|colonial administrator|indian administrator|indian civil servant|anglo-indian|colonial statesman|australian (?:statesman|politician)|canadian (?:statesman|politician)|indian (?:official|statesman)|chief commissioner)
+Officials and civil servants | official secretary under-secretary commissioner comptroller clerk treasurer servant inspector-general surveyor-general chamberlain steward sheriff constable registrar auditor herald king-of-arms magistrate mayor alderman postmaster inspector remembrancer keeper warden custos receiver teller paymaster police-magistrate seneschal | ~\b(?:civil servant|public servant|lord mayor|lord provost|lord[- ](?:high )?(?:chamberlain|steward|lieutenant)|king[- ]of[- ]arms|garter king|ulster king|clarenceux|norroy|heraldic)\b
+Courtiers and favourites | courtier favourite mistress page beauty courtesan maid-of-honour | ~\b(?:maid of honour|lady of the bedchamber|court (?:lady|beauty)|groom of the)\b
+Conspirators, rebels and outlaws | conspirator rebel insurgent traitor spy informer fenian assassin regicide murderer murderess highwayman criminal pirate buccaneer forger impostor freebooter outlaw robber thief smuggler housebreaker poisoner adventurer adventuress swindler pretender | ~\bjacobite|united irish|^(?:irish )?rebel\b
+Royalists and Jacobites | royalist jacobite cavalier loyalist | ~\b(?:royalist|jacobite)\b
+# War
+Soldiers | soldier general lieutenant-general major-general brigadier-general colonel lieutenant-colonel field-marshal major lieutenant warrior commander-in-chief brigadier officer gunner quartermaster-general adjutant-general crusader marshal artilleryman | ~\b(?:major-general|lieutenant-general|brigadier-general|military (?:commander|engineer|officer)|royal (?:engineers|artillery)|army officer|captain in the army|parliamentary (?:general|commander|officer|colonel)|soldier of fortune|(?<!-)general in|colonel in|lieutenant-colonel|master-general of the ordnance|commander of the)\b
+- Field-marshals and generals | field[- ]marshal|(?<!attorney[- ])(?<!governor[- ])\bgenerals?\b(?! at sea)
+- Colonels | colonel(?![- ]commandant)
+- Engineers and artillerymen | engineers?\b|artillery
+- India | india|bengal|madras|bombay
+- Other soldiers | *
+Sailors and naval officers | admiral vice-admiral rear-admiral commodore seaman sea-captain naval navigator mariner master-mariner circumnavigator hydrographer voyager sailor sea-commander master-gunner | ~\b(?:captain in the (?:royal )?navy|royal navy|naval (?:commander|officer|captain|administrator)|admiral of the|captain r\.?n|sea[- ]captain|lieutenant in the (?:royal )?navy|commander in the (?:royal )?navy|master in the (?:royal )?navy|navy)\b
+- Admirals | admiral
+- Other sailors and naval officers | *
+Airmen | airman aviator aeronaut balloonist | ~\b(?:air force|flying|aviation|aeronautic)
+# Letters
+Poets | poet poetess versifier verse-writer poetaster bard ballad-writer song-writer hymn-writer hymnologist epigrammatist rhymer sonneteer hymnist minstrel lyrist ballad-monger laureate | ~\b(?:poetical writer|writer of (?:verse|hymns|songs)|poet)\b
+- Scottish | scot|gaelic
+- Welsh | welsh|wales
+- Irish | irish|ireland
+- Latin | latin
+- Hymn-writers | hymn
+- Women | poetess|authoress
+- Other poets | *
+Dramatists | dramatist playwright dramatic-writer | ~\b(?:dramatic (?:writer|author)|writer of plays|farce|dramatist)\b
+Novelists and story-writers | novelist romancer story-writer fabulist romance-writer | ~\b(?:writer of (?:fiction|stories|tales|novels)|writer for (?:children|the young)|children’s|novelist)\b
+Essayists, critics and men of letters | essayist critic satirist humourist humorist wit diarist autobiographer letter-writer reviewer littérateur parodist belletrist | ~\b(?:m[ae]n of letters|woman of letters|literary critic|miscellaneous writer|miscellaneous author|dramatic critic)\b
+Writers, other | author authoress writer compiler editor litterateur pamphleteer | ~\b(?:writer|author|authoress|pamphleteer)\b
+Journalists and editors | journalist reporter publicist newspaper-proprietor war-correspondent pamphleteer stenographer shorthand-writer newswriter | ~\b(?:newspaper|war correspondent|journalist|editor of ‘)
+Translators | translator | ~\btranslator\b
+Historians and chroniclers | historian chronicler annalist historiographer chronologer chronologist biographer memoir-writer | ~\b(?:historical writer|biographical writer|writer on history|historian|biographer|chronicler)\b
+Antiquaries and genealogists | antiquary topographer genealogist archæologist archaeologist numismatist herald-painter archivist egyptologist assyriologist epigraphist palæographer ethnologist antiquarian virtuoso | ~\b(?:antiquarian|topographical writer|antiquary|county historian)\b
+- Topographers | topograph|county historian
+- Genealogists and heralds | genealog|herald
+- Archæologists and Egyptologists | arch(?:æ|ae)olog|egyptolog|assyriolog
+- Numismatists | numismat|medallist|\bcoins?\b
+- Archivists | archivist|records?\b
+- Other antiquaries | *
+Scholars and linguists | scholar philologist grammarian lexicographer orientalist hebraist linguist sinologist arabist sanskritist etymologist phonetician classic grecian humanist latinist | ~\b(?:scholar|orientalist|philologist|professor of (?:greek|latin|hebrew|arabic|sanskrit|chinese|humanity|anglo-saxon|poetry|english))\b
+- Classical scholars | classic|greek|latin
+- Orientalists | oriental|arab|persian|sanskrit|chinese|sinolog|semitic|syriac|telugu|hindu|turkish
+- Biblical and Hebrew scholars | bibl|hebr|testament
+- Celtic scholars | celtic|gaelic|welsh|irish|cornish|manx
+- English and Anglo-Saxon scholars | anglo-saxon|shakespear|english|philological
+- Grammarians and lexicographers | grammarian|lexicograph|dictionary
+- Other scholars | *
+Philosophers and economists | philosopher metaphysician logician economist statistician moralist ethicist sociologist psychologist actuary | ~\b(?:political economist|moral philosopher|philosophical writer|writer on (?:political economy|economics|finance|philosophy|logic)|economic writer)\b
+Teachers and heads of colleges | schoolmaster tutor professor teacher principal headmaster instructor head-master schoolmistress educationist writing-master lecturer vice-chancellor educationalist school-master governess drawing-master usher preceptor | ~\b(?:master of \S*(?: \S+){0,3} (?:school|college|hall|cambridge|oxford)|master of (?:balliol|university|pembroke|trinity|st\.|christ|corpus|caius|clare|emmanuel|jesus|magdalene|peterhouse|sidney|downing)|president of \S*(?: \S+){0,3} (?:college|oxford|cambridge)|warden of \S*(?: \S+){0,3} (?:college|oxford)|educational (?:writer|reformer)|rector of (?:lincoln|exeter) college|professor|principal of|(?<!lord )provost of (?!edinburgh|glasgow|aberdeen|dundee|perth)|(?:teacher|instructor) of)\b
+Librarians and bibliographers | librarian bibliographer bibliophile book-collector palaeographer | ~\b(?:librarian|book collector|collector of books)\b
+Printers, publishers and booksellers | printer publisher bookseller stationer printseller bookbinder type-founder typefounder print-seller music-publisher map-seller typographer | ~\b(?:printer|publisher|bookseller)\b
+# Science and medicine
+Physicians | physician doctor physicians empiric quack oculist homœopathist alienist pathologist physiologist physician-in-ordinary | ~\b(?:medical (?:writer|author|reformer|practitioner)|writer on medicine|quack doctor|professor of (?:medicine|physic))\b
+Surgeons and anatomists | surgeon anatomist surgeon-general dentist aurist oculist army-surgeon ophthalmologist | ~\b(?:surgeon|anatomist)\b
+Apothecaries, midwives and nurses | apothecary midwife man-midwife obstetrician nurse pharmacist druggist accoucheur pharmacologist veterinary-surgeon bone-setter | ~\b(?:veterinary|midwi|nurs(?:e|ing))
+Mathematicians | mathematician arithmetician geometer geometrician algebraist calculator | ~\b(?:mathematical|mathematician)\b
+Astronomers and meteorologists | astronomer meteorologist almanac-maker astronomer-royal dialler | ~\b(?:astronomer|almanac|astronomical)\b
+Astrologers and alchemists | astrologer alchemist magician conjuror necromancer conjurer witch prophet prophetess spiritualist visionary fortune-teller | ~\b(?:astrolog|alchem|hermetic|rosicrucian|reputed (?:witch|prophet))
+Physicists and chemists | physicist chemist metallurgist crystallographer electrician spectroscopist | ~\b(?:natural philosopher|chemical|natural philosophy|physicist|chemist)\b
+Botanists and gardeners | botanist gardener horticulturist herbalist florist arboriculturist mycologist algologist bryologist landscape-gardener nurseryman seedsman | ~\b(?:botan|horticultur|gardener|gardening)
+Zoologists and naturalists | naturalist zoologist entomologist ornithologist conchologist ichthyologist biologist naturalists lepidopterist malacologist | ~\b(?:naturalist|zoolog|entomolog|ornitholog)
+Geologists and mineralogists | geologist mineralogist palæontologist seismologist paleontologist | ~\b(?:geolog|mineralog|palæontolog)
+Men of science, other | anthropologist phrenologist mesmerist ethnographer | ~\b(?:scientific writer|m[ae]n of science|writer on science|scientific)\b
+Geographers and map-makers | geographer cartographer surveyor map-maker topographer-royal hydrographer chart-maker | ~\b(?:geograph|cosmograph|map[- ]maker|land surveyor)
+# Arts
+Painters | painter portrait-painter artist limner colourist painters illuminator miniaturist scene-painter draughtswoman pastellist | ~\b(?:painter|artist)\b
+- Portrait-painters | portrait
+- Landscape-painters | landscape
+- Miniature-painters | miniature|enamel|limner
+- Water-colour painters | water-?colour
+- Marine painters | marine|sea-piece|ship
+- Animal and flower painters | animal|flower|fruit|cattle|bird|sporting
+- Historical and subject painters | histor|subject|genre|figure|scriptur
+- Scene, glass and decorative painters | scene|glass|decorat|fresco|herald
+- Other painters | *
+Engravers and etchers | engraver etcher lithographer wood-engraver line-engraver mezzotinter medallist seal-engraver die-engraver aquatinter mezzotint | ~\b(?:engraver|etcher|lithograph)
+Illustrators and caricaturists | draughtsman illustrator caricaturist draftsman designer book-illustrator cartoonist calligrapher | ~\b(?:caricatur|book illustrat|humorous artist)
+Sculptors | sculptor statuary modeller carver wood-carver sculptress stone-carver | ~\b(?:sculptor|wood[- ]carver|modeller)
+Architects and builders | architect builder master-mason mason carpenter master-builder | ~\b(?:architect|architectural)
+Composers and musicians | composer musician organist violinist pianist lutenist vocalist singer harpist violoncellist conductor flautist harper bagpiper glee-composer contrabassist oboist madrigalist musicologist bandmaster choirmaster trumpeter tenor soprano contralto piper fiddler flute-player double-bass-player psalmodist clarionettist | ~\b(?:music(?:al|ian)?|composer|organist|singer|vocalist)\b
+- Composers | compos
+- Organists | organist
+- Singers | sing(?:er|ing)|vocalis|tenor|soprano|contralto|bass\b|countertenor
+- Instrumentalists | violi|pianis|luten|flaut|flut|harp|guitar|bagpip|piper|fiddler|trumpet|oboist|clarinet
+- Writers on music | writer on music|musical (?:writer|critic|theorist|antiquary|historian)
+- Other musicians | *
+Actors and entertainers | actor actress comedian tragedian pantomimist clown dancer conjuror-entertainer ventriloquist showman manager actor-manager mimic buffoon jester harlequin impresario comedienne equestrian acrobat juggler elocutionist dancing-master | ~\b(?:actor|actress|theatrical|theatre|stage|comedian|equestrian)\b
+Collectors, patrons and connoisseurs | collector connoisseur patron art-collector dilettante art-critic amateur art-patron art-dealer | ~\b(?:art (?:critic|collector|patron)|patron of|writer on art|collector of (?:pictures|works|coins|prints|antiquities)|picture[- ]dealer)\b
+# Trades, enterprise and travel
+Engineers | engineer engineers mechanician ironmaster shipbuilder mechanic lighthouse-builder contractor millwright machinist | ~\b(?:civil engineer|mechanical engineer|engineer|railway)\b
+Inventors | inventor projector discoverer | ~\binventor\b
+Instrument-makers and craftsmen | optician clockmaker watchmaker goldsmith potter maker organ-builder cabinet-maker gunsmith violin-maker glass-painter enameller bell-founder instrument-maker shoemaker tailor weaver silversmith upholsterer cutler bellfounder wood-turner printer-engraver swordsmith gunmaker horologist cook glass-stainer | ~\b(?:\w+-maker|maker of|instrument[- ]maker|watch and clock|porcelain|pottery)\b
+Merchants, bankers and manufacturers | merchant banker financier manufacturer shipowner trader speculator cotton-spinner brewer stockbroker draper wool-stapler ironfounder distiller auctioneer capitalist draper grocer merchant-adventurer colliery-owner goldsmith-banker warehouseman brassfounder clothier brewers director ship-owner mercer newsagent | ~\b(?:merchant|banker|manufacturer|man of business|east india director|governor of the bank)\b
+Agriculturists | agriculturist farmer cattle-breeder agricultural-writer stock-breeder grazier shepherd | ~\b(?:agricultur|cattle[- ]breeder|farmer|husbandry)
+Travellers and explorers | traveller explorer pilgrim mountaineer alpinist arctic-explorer traveler | ~\b(?:travell?er|explorer|arctic|african travel|alpine)\b
+Colonists and settlers | colonist settler coloniser colonizer planter emigrant | ~\b(?:colonist|settler|planter|founder of (?:the colony|new|pennsylvania|maryland|virginia|massachusetts|south|georgia))\b
+Sportsmen | sportsman cricketer pugilist jockey fencer oarsman swordsman pedestrian trainer chess-player huntsman angler prize-fighter swimmer racquet-player wrestler athlete boxer golfer yachtsman steeplechaser turfite billiard-player | ~\b(?:sport|cricket|chess|boxer|angling|race[- ]?horse|racing|horse-trainer|fencing|billiard|whist|master of foxhounds|turf)
+Philanthropists and social reformers | philanthropist benefactor benefactress temperance-advocate abolitionist suffragist co-operator socialist | ~\b(?:social reformer|philanthrop|prison reformer|temperance|slavery|(?:factory|political|educational|sanitary|medical|criminal|law|labour) reform)\b
+Founders and pioneers | founder foundress co-founder pioneer originator | ~\b(?:founder|foundress|pioneer)s?\b
+# Other lives
+Eccentrics, prodigies and centenarians | centenarian eccentric giant dwarf prodigy giantess miser fasting-woman character enthusiast | ~\b(?:eccentric|centenarian|calculating boy|infant prodigy|giant|dwarf|fasting|female soldier|idiot)\b

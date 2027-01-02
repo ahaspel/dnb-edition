@@ -54,6 +54,7 @@ uv run python -m wikikit.pipeline.post_export
 
 echo "=== Site pages and the local search [$(elapsed)]"
 uv run python tools/alphabet.py
+uv run python tools/lives.py
 uv run python tools/site_pages.py
 uv run python -m wikikit.site.build
 # the search engine on this machine, and the key it was started with here
