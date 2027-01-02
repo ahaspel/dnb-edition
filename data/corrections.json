@@ -3375,6 +3375,18 @@
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
   }
  ],
+ "22:317": [
+  {
+   "from": "press of Francois Regnault",
+   "to": "press of François Regnault",
+   "why": "accent lost in scanning; read on the scan"
+  },
+  {
+   "from": "'to be read in every church.'",
+   "to": "'to be read in euery church.'",
+   "why": "the old spelling is the book's; read on the scan"
+  }
+ ],
  "22:318": [
   {
    "from": " to the 'Stationers'Company.' Grafto",

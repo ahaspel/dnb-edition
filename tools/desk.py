@@ -94,6 +94,8 @@ HELP = """\
       it in the text. A flag is a pointer, not a verdict: our text may well be right.</p>
       <p><b>Leave as they are</b> the &lt;section …/&gt; marks, which show where a life begins and ends, and the code for
       a contributor's initials, such as {{DNB LS}}. They show nothing, or the initials, in the middle column.</p>
+      <p><b>Quotation marks</b> may be straight or curly: the edition sets them as the book prints them. Accents are easily
+      lost (François, Blücher): look for them.</p>
       <p><b>A plain misprint</b> of the printer's is corrected. Old spelling, and anything doubtful, stays as printed.</p>
 """
 

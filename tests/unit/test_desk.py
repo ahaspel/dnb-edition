@@ -4,7 +4,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from dnb.flags import differences, worth_a_look
+from dnb.flags import accented, differences, worth_a_look
 from wikikit.scan import supplied
 from wikikit.scan.desk_site import named_pages
 
@@ -25,6 +25,15 @@ def test_a_rare_word_against_a_common_one_is_flagged_and_a_name_s_spelling_is_no
     assert worth_a_look("hattle", "battle", BOOK)
     assert not worth_a_look("battle", "hattle", BOOK)
     assert not worth_a_look("Steuart", "Stewart", BOOK)
+
+
+def test_an_old_spelling_made_modern_is_flagged():
+    assert worth_a_look("every", "euery", Counter(every=9000, euery=5))
+    assert not worth_a_look("every", "euery", Counter(every=9000))          # the other reading's slip
+
+
+def test_a_word_the_book_oftener_prints_with_an_accent():
+    assert accented(Counter({"françois": 142, "francois": 18, "role": 50, "rôle": 4})) == {"francois": "françois"}
 
 
 def test_numbers_that_differ_are_flagged():

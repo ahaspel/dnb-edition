@@ -5,13 +5,17 @@ proofread: where the Internet Archive's own reading of the same leaf
 A flag is a pointer, not a verdict: either reading may be the wrong one.  Most
 differences are the Archive's slips, so a word is flagged only if the Archive's
 is a word this book prints often and ours one it hardly ever does; a number,
-which no book can vouch for, whenever the two differ.
+which no book can vouch for, whenever the two differ.  So is an old spelling
+the Archive kept and ours made modern (euery, every); and, whatever the Archive
+reads, a word the book oftener prints with an accent (Francois), which both
+readings lose (vol. 22 p. 311, 2027-01-02).
 """
 from __future__ import annotations
 
 import difflib
 import json
 import re
+import unicodedata
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
@@ -20,6 +24,8 @@ from wikikit.scan import supplied
 
 #: A word is common at this many pages of the book, rare at no more than that.
 COMMON, RARE = 25, 2
+#: An accented form or an old spelling counts as the book's own at this many.
+KNOWN = 3
 _WORD = re.compile(r"[^\W_]+(?:['’][^\W_]+)?")
 #: Markup, blanked out character for character, so places in the text hold.
 _MARKUP = re.compile(r"<[^<>]*>|\{\{[^{}|]*(?:\||\}\})|\[\[[^\[\]|]*\||''+|[{}\[\]]")
@@ -57,7 +63,33 @@ def worth_a_look(mine: str, other: str, book: Counter) -> bool:
         return mine.isdigit() and other.isdigit()
     if min(len(mine), len(other)) < 3 or mine.lower() == other.lower():
         return False
+    if _old_form(mine) == _old_form(other):
+        return book[other.lower()] >= KNOWN
     return book[mine.lower()] <= RARE and book[other.lower()] >= COMMON
+
+
+def _old_form(word: str) -> str:
+    """The word as spelt when u and v, and i, j and y, were one letter each."""
+    return word.lower().translate(str.maketrans("vjy", "uii"))
+
+
+def _bare(word: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", word) if not unicodedata.combining(c))
+
+
+@lru_cache(maxsize=1)
+def _accented() -> dict[str, str]:
+    """{a word without its accents: the accented form the book prints oftener}."""
+    return accented(_book_words())
+
+
+def accented(book: Counter) -> dict[str, str]:
+    best: dict[str, str] = {}
+    for word, n in book.items():
+        bare = _bare(word)
+        if bare != word and n >= KNOWN and n >= book[bare] and n > book.get(best.get(bare), 0):
+            best[bare] = word
+    return best
 
 
 def _leaf_text(volume: int, page: int) -> str | None:
@@ -75,6 +107,12 @@ def _ocr(read, volume: int) -> list[str]:
     return read(volume)
 
 
+def _place(body: str, start: int, end: int) -> str:
+    """Enough of the line to be found by: a number alone is anywhere."""
+    a = body.rfind(" ", 0, max(0, start - 12)) + 1
+    return body[a:end].split("\n")[-1].split("}}")[-1].split("''")[-1]
+
+
 def page_flags(payload: dict) -> dict[str, list[dict]]:
     theirs = _leaf_text(payload["volume"], payload["page_number"])
     if theirs is None:
@@ -82,8 +120,12 @@ def page_flags(payload: dict) -> dict[str, list[dict]]:
     body, book, flags = supplied.page_parts(payload["raw_text"])[1], _book_words(), []
     for start, end, other in differences(body, theirs):
         if worth_a_look(body[start:end], other, book):
-            # enough of the line to be found by: a number alone is anywhere
-            a = body.rfind(" ", 0, max(0, start - 12)) + 1
-            line = body[a:end].split("\n")[-1].split("}}")[-1].split("''")[-1]
-            flags.append({"text": line, "reason": f"Another reading of this scan has “{other}” here, not “{body[start:end]}”."})
+            flags.append({"text": _place(body, start, end),
+                          "reason": f"Another reading of this scan has “{other}” here, not “{body[start:end]}”."})
+    bare = _MARKUP.sub(lambda m: " " * len(m.group(0)), body)
+    for word, start, end in _words(bare):
+        usual = _accented().get(word.lower())
+        if usual:
+            flags.append({"text": _place(body, start, end),
+                          "reason": f"The Dictionary more often prints “{usual}”: look for an accent."})
     return {"page": flags}
