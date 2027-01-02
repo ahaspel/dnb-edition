@@ -252,6 +252,11 @@
    "from": "{{sc|Forbes},",
    "to": "{{sc|Forbes}},",
    "why": "renders broken on Wikisource itself (checked with its renderer, 2026-10-02): a small-capitals template closed with one brace"
+  },
+  {
+   "from": ", who Avas found",
+   "to": ", who was found",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "40:135": [
@@ -1096,6 +1101,16 @@
    "from": " 30-I Henry I is is found holding",
    "to": " 30-I Henry I is found holding",
    "why": "a word doubled"
+  },
+  {
+   "from": "o see bis dying",
+   "to": "o see his dying",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "iting bis favou",
+   "to": "iting his favou",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "11:183": [
@@ -1644,6 +1659,11 @@
    "from": "he Reformers {Maitland Club",
    "to": "he Reformers (Maitland Club",
    "why": "scanning fault: a brace read for a parenthesis"
+  },
+  {
+   "from": "as B.D,, and d",
+   "to": "as B.D., and d",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "31:395": [
@@ -2409,6 +2429,11 @@
    "from": "Conyention",
    "to": "Convention",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "; and tnat \nhe w",
+   "to": "; and that \nhe w",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "42:97": [
@@ -2893,6 +2918,11 @@
    "from": "Malberbe",
    "to": "Malherbe",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "on of bis fathe",
+   "to": "on of his fathe",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "64:101": [
@@ -2977,6 +3007,11 @@
    "from": "Eocky",
    "to": "Rocky",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": " life bis vigor",
+   "to": " life his vigor",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "64:169": [
@@ -7780,6 +7815,11 @@
    "from": " cxv., dated 10 Sept. 1404; ",
    "to": " cxv., dated 16 Sept. 1404; ",
    "why": "scanning fault on an unproofread page; the scan has the number as corrected"
+  },
+  {
+   "from": "ckingh,,' comp",
+   "to": "ckingh.,' comp",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "36:419": [
@@ -8100,6 +8140,11 @@
    "from": "d Plots, 1652, p. 183;",
    "to": "d Plots, 1662, p. 183;",
    "why": "scanning fault on an unproofread page; the scan has the number as corrected"
+  },
+  {
+   "from": "con,' &e,, 1864,",
+   "to": "con,' &c., 1864,",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "43:280": [
@@ -8991,6 +9036,11 @@
    "from": "riter as Trapam in Sicil",
    "to": "riter as Trapani in Sicil",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "ical \nAvith his o",
+   "to": "ical \nwith his o",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "67:310": [
@@ -12027,6 +12077,31 @@
    "from": " London, 1861-6, and wen",
    "to": " London, 1851-5, and wen",
    "why": "scanning fault on an unproofread page; the scan has the number as corrected"
+  },
+  {
+   "from": "igned bis alder",
+   "to": "igned his alder",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "'s''. 1''d'', in gross value",
+   "to": "'s''. 1''d''. in gross value",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "alue) be left over 15,00",
+   "to": "alue) he left over 15,00",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "'. to charitable institution. He marri",
+   "to": "'. to charitable institutions. He marri",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": " Oct. 1848 Elisabeth, daug",
+   "to": " Oct. 1848 Elizabeth, daug",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "68:515": [
@@ -12161,6 +12236,11 @@
    "from": " married Angehca, daughte",
    "to": " married Angelica, daughte",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": " Times,, 17 Ap",
+   "to": " Times, 17 Ap",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "68:546": [
@@ -12600,6 +12680,11 @@
    "from": "ded, and everjrthing that wou",
    "to": "ded, and everything that wou",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "mmonia,, which",
+   "to": "mmonia, which",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "68:655": [
@@ -13955,6 +14040,11 @@
    "from": "' and he pubMshed 'Darwini",
    "to": "' and he published 'Darwini",
    "why": "scanning fault on an unproofread page; the scan has the word as corrected"
+  },
+  {
+   "from": "e, D.D,, minis",
+   "to": "e, D.D., minis",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "69:226": [
@@ -16809,6 +16899,11 @@
    "from": "difiiculty",
    "to": "difficulty",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "lf so Avell that ",
+   "to": "lf so well that ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "2:347": [
@@ -17010,6 +17105,11 @@
    "from": "Rarneses",
    "to": "Rameses",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "on of hia great",
+   "to": "on of his great",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "4:210": [
@@ -17440,6 +17540,11 @@
    "from": "Britanniqne",
    "to": "Britannique",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "'d''. before 616, the daugh",
+   "to": "'d''. before 616), the daugh",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "4:411": [
@@ -17567,6 +17672,11 @@
    "from": "and rector of Belshanger from 23 Nov.",
    "to": "and rector of Betteshanger from 23 Nov.",
    "why": "a misprint corrected in the Errata of 1904"
+  },
+  {
+   "from": "cholas,, son o",
+   "to": "cholas, son o",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "5:46": [
@@ -17999,6 +18109,16 @@
    "from": "Moimtsorrel",
    "to": "Mountsorrel",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": " held bis at No",
+   "to": " held his at No",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "rt at Ghrist mas, whil",
+   "to": "rt at Christmas, whil",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "5:284": [
@@ -18130,6 +18250,11 @@
    "from": "', i. 334), haying resolved to",
    "to": "', i. 334), having resolved to",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "n Ward,, vicar",
+   "to": "n Ward, vicar",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "5:347": [
@@ -18823,6 +18948,16 @@
    "from": "Ciree",
    "to": "Circe",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "ouing aud worthy",
+   "to": "ouing and worthy",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "erows aud garden",
+   "to": "erows and garden",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "7:80": [
@@ -18857,6 +18992,11 @@
    "from": "Highgale",
    "to": "Highgate",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "ar, &c,, conta",
+   "to": "ar, &c., conta",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "7:111": [
@@ -19248,6 +19388,11 @@
    "from": "udent must he warne",
    "to": "udent must be warne",
    "why": "misread in Wikisource's text"
+  },
+  {
+   "from": "n may safely he cast aside",
+   "to": "n may safely be cast aside",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "7:303": [
@@ -19589,6 +19734,11 @@
    "from": "new edition,with alterations",
    "to": "new edition, with alterations",
    "why": "a space lost after the stop"
+  },
+  {
+   "from": "B., &c,, with ",
+   "to": "B., &c., with ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "7:382": [
@@ -20129,6 +20279,11 @@
    "from": "touchinq",
    "to": "touching",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "of B.D,, and h",
+   "to": "of B.D., and h",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "9:106": [
@@ -20570,6 +20725,11 @@
    "from": "Historigue",
    "to": "Historique",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "lgence,, annou",
+   "to": "lgence, annou",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "10:112": [
@@ -21621,6 +21781,11 @@
    "from": "Quincev",
    "to": "Quincey",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": " one, tnat the p",
+   "to": " one, that the p",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "10:404": [
@@ -21933,6 +22098,11 @@
    "from": "Avronches",
    "to": "Avranches",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "pe, &c,, 1833;",
+   "to": "pe, &c., 1833;",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "12:389": [
@@ -22475,6 +22645,11 @@
    "from": "il service, proeeeded to Madras i",
    "to": "il service, proceeded to Madras i",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "bull}},, p. 40",
+   "to": "bull}}, p. 40",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "17:222": [
@@ -22959,6 +23134,11 @@
    "from": ",' 1772, of whick an imperfec",
    "to": ",' 1772, of which an imperfec",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "ohnson,, thoug",
+   "to": "ohnson, thoug",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "21:203": [
@@ -23232,6 +23412,11 @@
    "from": "hted by the qneen and present",
    "to": "hted by the queen and present",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "ed to Vigo,,and there",
+   "to": "ed to Vigo, and there",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "24:413": [
@@ -23628,6 +23813,11 @@
    "from": "'d''. 1067, bisbop of Bayeux.]",
    "to": "'d''. 1067, bishop of Bayeux.]",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "|Burgh,, Huber",
+   "to": "|Burgh, Huber",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "31:31": [
@@ -23759,6 +23949,11 @@
    "from": "Iphgenia",
    "to": "Iphigenia",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "mbert (''d'' 1810),",
+   "to": "mbert (''d''. 1810),",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "32:22": [
@@ -23991,6 +24186,11 @@
    "from": "Expedition, 1862.]]}}",
    "to": "Expedition, 1862.]}}",
    "why": "markup slip on Wikisource: a closing bracket that closes nothing"
+  },
+  {
+   "from": "12 Nov,, prese",
+   "to": "12 Nov., prese",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "32:75": [
@@ -24228,6 +24428,11 @@
    "from": "estabishment",
    "to": "establishment",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "se of bis Majes",
+   "to": "se of his Majes",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "32:425": [
@@ -25494,6 +25699,11 @@
    "from": "Lutun",
    "to": "Luton",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "wift'',, p. 13",
+   "to": "wift'', p. 13",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "42:128": [
@@ -26965,6 +27175,11 @@
    "from": " gathered a largo congregatio",
    "to": " gathered a large congregatio",
    "why": "scanning fault: not a word, or not one that fits; read as the book has it"
+  },
+  {
+   "from": "rlotte,, daugh",
+   "to": "rlotte, daugh",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "68:260": [
@@ -27325,6 +27540,16 @@
    "from": "disciphne",
    "to": "discipline",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "me of bis most ",
+   "to": "me of his most ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "essay in wluch he gave ",
+   "to": "essay in which he gave ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "69:651": [
@@ -27983,6 +28208,11 @@
    "from": "With the people-",
    "to": "With the people",
    "why": "transcription fault where a word is broken over the page"
+  },
+  {
+   "from": "London,, and o",
+   "to": "London, and o",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "11:465": [
@@ -28105,6 +28335,11 @@
    "from": "{{hyphenated word end|bably|probably}}",
    "to": "bably",
    "why": "the word's first half ends the page before with a plain hyphen, unmarked, so its end is plain too"
+  },
+  {
+   "from": "nd of Avhom the e",
+   "to": "nd of whom the e",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "2:251": [
@@ -28668,6 +28903,11 @@
    "from": ". In {{hyphenated word start|Lon|London}}<sect",
    "to": ". In London<sect",
    "why": "the word is whole on this page's text: its end stands nowhere"
+  },
+  {
+   "from": " was 'at at Mr. Hulton'",
+   "to": " was 'at Mr. Hulton'",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "7:123": [
@@ -29325,6 +29565,11 @@
    "from": "copies of his letters}}",
    "to": "copies of his letters",
    "why": "markup slip on Wikisource: a closing brace pair that closes nothing"
+  },
+  {
+   "from": "inson (d 1722).",
+   "to": "inson (''d''. 1722).",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "59:31": [
@@ -30899,6 +31144,11 @@
    "from": "Mendelsohn",
    "to": "Mendelssohn",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "cademy,, \nand ",
+   "to": "cademy, \nand ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "7:354": [
@@ -31812,6 +32062,11 @@
    "from": "Engelbrocht",
    "to": "Engelbrecht",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "ALPH (''d'', 1361), arc",
+   "to": "ALPH (''d''. 1361), arc",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "42:254": [
@@ -36920,6 +37175,11 @@
    "from": "defore",
    "to": "before",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "UDUR (''fl'', 1480–1525)",
+   "to": "UDUR (''fl''. 1480–1525)",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "1:280": [
@@ -37562,6 +37822,11 @@
    "from": "deflated",
    "to": "defeated",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "isted tnat an am",
+   "to": "isted that an am",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "4:238": [
@@ -37679,6 +37944,11 @@
    "from": "called fortn lou",
    "to": "called forth lou",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "0''l'',, at th",
+   "to": "0''l''., at th",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "4:308": [
@@ -37864,6 +38134,11 @@
    "from": "Abingon",
    "to": "Abingdon",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "of}} (''fl'', 1376), cha",
+   "to": "of}} (''fl''. 1376), cha",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "4:417": [
@@ -38069,6 +38344,11 @@
    "from": "arney shall he consi",
    "to": "arney shall be consi",
    "why": "misread in Wikisource's text"
+  },
+  {
+   "from": "Byrd, M,A,, and f",
+   "to": "Byrd, M.A., and f",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "5:93": [
@@ -38599,6 +38879,11 @@
    "from": "physician, ‘Andreas Parforutus’ as he jocosely",
    "to": "physician, ‘Andreas Perforatus’ as he jocosely",
    "why": "a misprint corrected in the Errata of 1904"
+  },
+  {
+   "from": "., M.P,,’ 1848",
+   "to": "., M.P.,’ 1848",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "5:380": [
@@ -40872,6 +41157,11 @@
    "from": "ootain",
    "to": "obtain",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "on to bis havin",
+   "to": "on to his havin",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "10:396": [
@@ -41034,6 +41324,11 @@
    "from": "brougnt",
    "to": "brought",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "imes, tnat he mi",
+   "to": "imes, that he mi",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "12:11": [
@@ -42714,6 +43009,11 @@
    "from": "uubending",
    "to": "unbending",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "rsued bis gramm",
+   "to": "rsued his gramm",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "30:220": [
@@ -43406,6 +43706,11 @@
    "from": "/>North Uist,and is known",
    "to": "/>North Uist, and is known",
    "why": "a space lost after the stop"
+  },
+  {
+   "from": "hy II (d 1022).",
+   "to": "hy II (''d''. 1022).",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "35:14": [
@@ -43418,6 +43723,16 @@
    "from": "Conchohhar",
    "to": "Conchobhar",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": " John (''d'' 30 Oct",
+   "to": " John (''d''. 30 Oct",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "'d''. 30 Oct. 1607), \n\nB",
+   "to": "'d''. 30 Oct. 1507), \n\nB",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "35:19": [
@@ -43697,6 +44012,11 @@
    "from": "Virivilie",
    "to": "Viriville",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "70 to bis count",
+   "to": "70 to his count",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "36:154": [
@@ -43763,6 +44083,11 @@
    "from": "wheu",
    "to": "when",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "ed to bim to fo",
+   "to": "ed to him to fo",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "36:198": [
@@ -44888,6 +45213,11 @@
    "from": "manœœuvres",
    "to": "manœuvres",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "rkish Avar, and ",
+   "to": "rkish war, and ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "66:177": [
@@ -45613,6 +45943,16 @@
    "from": "seems to he suppo",
    "to": "seems to be suppo",
    "why": "misread in Wikisource's text"
+  },
+  {
+   "from": "y E. F,, 1645.",
+   "to": "y E. F., 1645.",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": " work is it series of di",
+   "to": " work is a series of di",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "6:228": [
@@ -45880,6 +46220,11 @@
    "from": "Bueer",
    "to": "Bucer",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "dwin (''fl'', 1547) [q. ",
+   "to": "dwin (''fl''. 1547) [q. ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "10:198": [
@@ -46414,6 +46759,11 @@
    "from": "Jonnnes",
    "to": "Joannes",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "nsura Angelorum,,'De Esse ",
+   "to": "nsura Angelorum,' 'De Esse ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "30:350": [
@@ -46903,6 +47253,11 @@
    "from": "/>'''OGBORNE''', DAVID (''fl''. 1740–1761), artist, married and",
    "to": "/>'''OGBORNE''', DAVID (''fl''. 1740–1764), artist, married and",
    "why": "misread by Wikisource; the scan has the other"
+  },
+  {
+   "from": "royed bis books",
+   "to": "royed his books",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "42:29": [
@@ -47878,6 +48233,11 @@
    "from": "Bellormini",
    "to": "Bellarmini",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "y, D.D,, somet",
+   "to": "y, D.D., somet",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "6:357": [
@@ -47944,6 +48304,11 @@
    "from": "Pryne",
    "to": "Pryme",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "ed M.D,, he pa",
+   "to": "ed M.D., he pa",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "8:281": [
@@ -47989,6 +48354,11 @@
    "from": "Willoughhy",
    "to": "Willoughby",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "NE''' (''d'' 1626).",
+   "to": "NE''' (''d''. 1626).",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "9:114": [
@@ -48815,6 +49185,11 @@
    "from": "Scotichronieon",
    "to": "Scotichronicon",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "ombard,, that ",
+   "to": "ombard, that ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "29:455": [
@@ -49556,6 +49931,11 @@
    "from": "Pedigress",
    "to": "Pedigrees",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "2 vols,, 1827-",
+   "to": "2 vols., 1827-",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "52:198": [
@@ -50407,6 +50787,16 @@
    "from": "staireases",
    "to": "staircases",
    "why": "misread in Wikisource's text; the scan's second reading"
+  },
+  {
+   "from": "laloe aud his ot",
+   "to": "laloe and his ot",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "g him to bold the archd",
+   "to": "g him to hold the archd",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "31:84": [
@@ -53462,6 +53852,11 @@
    "from": "aged (as was said) 81,",
    "to": "aged 81,",
    "why": "the first edition's wording, as the scan prints it; Wikisource's text here follows a later, revised printing"
+  },
+  {
+   "from": " John (d 1694),",
+   "to": " John (''d''. 1694),",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "36:242": [
@@ -57716,6 +58111,11 @@
    "from": "{{smaller block|[Libscomb's History of Buckinghamshire;",
    "to": "{{smaller block|[Lipscomb's History of Buckinghamshire;",
    "why": "a misprint corrected in the Errata of 1904"
+  },
+  {
+   "from": "e the Avife of Si",
+   "to": "e the wife of Si",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "2:376": [
@@ -57979,6 +58379,11 @@
    "from": "what of his,fortune he had",
    "to": "what of his, fortune he had",
    "why": "a space lost after the stop"
+  },
+  {
+   "from": "evices,, and, ",
+   "to": "evices, and, ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "4:10": [
@@ -57986,6 +58391,11 @@
    "from": "Stephens, of Easington, Gloucestershire.",
    "to": "Stephens, of Eastington, Gloucestershire.",
    "why": "a misprint corrected in the Errata of 1904"
+  },
+  {
+   "from": "monies,, the H",
+   "to": "monies, the H",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "4:84": [
@@ -58294,6 +58704,11 @@
    "from": "preparations to start,bought a post-chaise",
    "to": "preparations to start, bought a post-chaise",
    "why": "a space lost after the stop"
+  },
+  {
+   "from": "assage,, got t",
+   "to": "assage, got t",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "7:40": [
@@ -60271,6 +60686,11 @@
    "from": "Worship, and the Christian Festival,' 4to,",
    "to": "Worship, and the Christmas Festival,' 4to,",
    "why": "a misprint corrected in the Errata of 1904"
+  },
+  {
+   "from": "ντίδες,, or a ",
+   "to": "ντίδες, or a ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "24:335": [
@@ -61094,6 +61514,11 @@
    "from": "''Vit. S. Thom.'',in {{sc|Robertson}},",
    "to": "''Vit. S. Thom.'', in {{sc|Robertson}},",
    "why": "a space lost after the stop"
+  },
+  {
+   "from": "midt}},, p. 40",
+   "to": "midt}}, p. 40",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "29:409": [
@@ -61450,6 +61875,11 @@
    "from": "in co. Down,in May 1643,",
    "to": "in co. Down, in May 1643,",
    "why": "a space lost after the stop"
+  },
+  {
+   "from": "7. On bis retur",
+   "to": "7. On his retur",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "35:134": [
@@ -61647,6 +62077,11 @@
    "from": "Essex (Harl.Soc.).ii. 679;",
    "to": "Essex (Harl. Soc.).ii. 679;",
    "why": "a space lost after the stop"
+  },
+  {
+   "from": "reaty Avith his M",
+   "to": "reaty with his M",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "37:333": [
@@ -62154,6 +62589,11 @@
    "from": "(1835–7), St. Mary Belston, Staffordshire",
    "to": "(1835–7), St. Mary Bilston, Staffordshire",
    "why": "a misprint corrected in the Errata of 1904"
+  },
+  {
+   "from": "ughes (d 1688),",
+   "to": "ughes (''d''. 1688),",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "42:426": [
@@ -62962,6 +63402,11 @@
    "from": "Sutherland, who,like Froude,",
    "to": "Sutherland, who, like Froude,",
    "why": "a space lost after the stop"
+  },
+  {
+   "from": ", and Avas elect",
+   "to": ", and was elect",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "65:297": [
@@ -63633,6 +64078,11 @@
    "from": "ebellion; Webb s Compendium of ",
    "to": "ebellion; Webb's Compendium of ",
    "why": "a lost apostrophe"
+  },
+  {
+   "from": "arren (''d'' 15 Sep",
+   "to": "arren (''d''. 15 Sep",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "57:179": [
@@ -64671,6 +65121,11 @@
    "from": "hagen on lo Jan. 1863,",
    "to": "hagen on 15 Jan. 1863,",
    "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "burg. He at \nat once came ",
+   "to": "burg. He \nat once came ",
+   "why": "misread in Wikisource's text; as the scan prints it"
   }
  ],
  "66:470": [
@@ -64689,6 +65144,1343 @@
   {
    "from": "ondon improvement at the Thames Emban",
    "to": "ondon improvement as the Thames Emban",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "2:102": [
+  {
+   "from": " 1637 Avith the n",
+   "to": " 1637 with the n",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "2:279": [
+  {
+   "from": ". 'It Avill be re",
+   "to": ". 'It will be re",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "2:286": [
+  {
+   "from": "LL.D. (''d'' 1764),",
+   "to": "LL.D. (''d''. 1764),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "2:382": [
+  {
+   "from": "lemen Avere attac",
+   "to": "lemen were attac",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "5:102": [
+  {
+   "from": "n the Avest side ",
+   "to": "n the west side ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "6:145": [
+  {
+   "from": "Manby (d 1697),",
+   "to": "Manby (''d''. 1697),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "8:301": [
+  {
+   "from": "elson (d 20 Jun",
+   "to": "elson (''d''. 20 Jun",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "8:333": [
+  {
+   "from": "pbell (d 1744) ",
+   "to": "pbell (''d''. 1744) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "addie (d 1693),",
+   "to": "addie (''d''. 1693),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "10:299": [
+  {
+   "from": "ed by bis sons,",
+   "to": "ed by his sons,",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "11:187": [
+  {
+   "from": "rgely bis creat",
+   "to": "rgely his creat",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "11:299": [
+  {
+   "from": "rs of bis youth",
+   "to": "rs of his youth",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "11:355": [
+  {
+   "from": "em of bis own, ",
+   "to": "em of his own, ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "11:451": [
+  {
+   "from": "James Avith other",
+   "to": "James with other",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "13:128": [
+  {
+   "from": "nklin (d 1735),",
+   "to": "nklin (''d''. 1735),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "13:279": [
+  {
+   "from": "Cuffe (d 1821),",
+   "to": "Cuffe (''d''. 1821),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "15:105": [
+  {
+   "from": "ollis (d 2 Sept",
+   "to": "ollis (''d''. 2 Sept",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "18:315": [
+  {
+   "from": "otley (d 1506),",
+   "to": "otley (''d''. 1506),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "18:316": [
+  {
+   "from": "elton (d 1570) ",
+   "to": "elton (''d''. 1570) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "18:407": [
+  {
+   "from": "aylor (d 1839),",
+   "to": "aylor (''d''. 1839),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "20:192": [
+  {
+   "from": "Brook (d 1693),",
+   "to": "Brook (''d''. 1693),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "22:48": [
+  {
+   "from": "lphin (d 1613) ",
+   "to": "lphin (''d''. 1613) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "24:359": [
+  {
+   "from": "inion Avith perha",
+   "to": "inion with perha",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "24:416": [
+  {
+   "from": "usion Avhich follo",
+   "to": "usion which follo",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "25:325": [
+  {
+   "from": "croft (d 23 Mar",
+   "to": "croft (''d''. 23 Mar",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "26:69": [
+  {
+   "from": "broke (d 1469) ",
+   "to": "broke (''d''. 1469) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "29:74": [
+  {
+   "from": "stria (''d'' 1327),",
+   "to": "stria (''d''. 1327),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "ud VI (''d'' 1347) ",
+   "to": "ud VI (''d''. 1347) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "29:79": [
+  {
+   "from": " Mary (d 1750),",
+   "to": " Mary (''d''. 1750),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "29:146": [
+  {
+   "from": "f Mar (d 1479)]",
+   "to": "f Mar (d. 1479)]",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "lbany (d 1485)]",
+   "to": "lbany (d. 1485)]",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "29:451": [
+  {
+   "from": "ly by bis devot",
+   "to": "ly by his devot",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "32:40": [
+  {
+   "from": "varre (d 1274),",
+   "to": "varre (''d''. 1274),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "34:194": [
+  {
+   "from": "Alice (d 1649),",
+   "to": "Alice (''d''. 1649),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "34:335": [
+  {
+   "from": "rcing bis sente",
+   "to": "rcing his sente",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "35:34": [
+  {
+   "from": "onald (d 1715),",
+   "to": "onald (''d''. 1715),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "35:148": [
+  {
+   "from": "rried bis resen",
+   "to": "rried his resen",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "35:222": [
+  {
+   "from": "ed by bis broth",
+   "to": "ed by his broth",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "35:366": [
+  {
+   "from": "obert (d 1658),",
+   "to": "obert (''d''. 1658),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "36:57": [
+  {
+   "from": "nners (d 1623) ",
+   "to": "nners (''d''. 1623) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "37:136": [
+  {
+   "from": " feud Avith vario",
+   "to": " feud with vario",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "37:149": [
+  {
+   "from": "f the Avest march",
+   "to": "f the west march",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "38:289": [
+  {
+   "from": "r his Avife. seem",
+   "to": "r his wife. seem",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "r his wife. seems to ha",
+   "to": "r his wife, seems to ha",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "40:377": [
+  {
+   "from": "ewton (d 1641),",
+   "to": "ewton (''d''. 1641),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "42:108": [
+  {
+   "from": " Gell (d 1689) ",
+   "to": " Gell (''d''. 1689) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "42:358": [
+  {
+   "from": "dford (d 1585) ",
+   "to": "dford (''d''. 1585) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "44:267": [
+  {
+   "from": "erald (d 1579) ",
+   "to": "erald (''d''. 1579) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "45:358": [
+  {
+   "from": " Pitt (''d'' 1760),",
+   "to": " Pitt (''d''. 1760),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "50:132": [
+  {
+   "from": "worth (d 1811),",
+   "to": "worth (''d''. 1811),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "50:212": [
+  {
+   "from": "sbury (''d'' 1580) ",
+   "to": "sbury (''d''. 1580) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "50:243": [
+  {
+   "from": "mbert (d 1538) ",
+   "to": "mbert (''d''. 1538) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "50:374": [
+  {
+   "from": "rothy (d 20 Dec",
+   "to": "rothy (''d''. 20 Dec",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "50:398": [
+  {
+   "from": "Essex (d 1216).",
+   "to": "Essex (''d''. 1216).",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:33": [
+  {
+   "from": " Anne (d 1720),",
+   "to": " Anne (''d''. 1720),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:48": [
+  {
+   "from": "Scott (d 1685),",
+   "to": "Scott (''d''. 1685),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:115": [
+  {
+   "from": "inald (d 1599) ",
+   "to": "inald (''d''. 1599) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:146": [
+  {
+   "from": "rgery (d 29 May",
+   "to": "rgery (''d''. 29 May",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:160": [
+  {
+   "from": "ope}} (''d'' 1644),",
+   "to": "ope}} (''d''. 1644),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:177": [
+  {
+   "from": "ruman (d 667?) ",
+   "to": "ruman (''d''. 667?) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:256": [
+  {
+   "from": "theof (d 1159) ",
+   "to": "theof (''d''. 1159) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:275": [
+  {
+   "from": " lord (d 1507),",
+   "to": " lord (''d''. 1507),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:301": [
+  {
+   "from": "ert}} (d 616?) ",
+   "to": "ert}} (''d''. 616?) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:343": [
+  {
+   "from": "erset (d 26 Sep",
+   "to": "erset (''d''. 26 Sep",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "champ (d 1654),",
+   "to": "champ (''d''. 1654),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:444": [
+  {
+   "from": "Emily (d 1859),",
+   "to": "Emily (''d''. 1859),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "52:121": [
+  {
+   "from": "Maria (d 1803),",
+   "to": "Maria (''d''. 1803),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "52:148": [
+  {
+   "from": "erley (d 1510),",
+   "to": "erley (''d''. 1510),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": " Anne (d 1623),",
+   "to": " Anne (''d''. 1623),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "52:222": [
+  {
+   "from": "dolph (d 1566) ",
+   "to": "dolph (''d''. 1566) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "53:49": [
+  {
+   "from": "dosia (d 1866),",
+   "to": "dosia (''d''. 1866),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "53:65": [
+  {
+   "from": "Ewing (d 1855, ",
+   "to": "Ewing (''d''. 1855, ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "53:66": [
+  {
+   "from": " Mary (d 1847),",
+   "to": " Mary (''d''. 1847),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "54:108": [
+  {
+   "from": "lbert (d 1634),",
+   "to": "lbert (''d''. 1634),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "55:145": [
+  {
+   "from": "lle}} (d 1203) ",
+   "to": "lle}} (''d''. 1203) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "60:322": [
+  {
+   "from": "lison (d 1760),",
+   "to": "lison (''d''. 1760),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "61:435": [
+  {
+   "from": "titia (d 20 Mar",
+   "to": "titia (''d''. 20 Mar",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "61:460": [
+  {
+   "from": "wydir (''d'' 1580),",
+   "to": "wydir (''d''. 1580),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "63:100": [
+  {
+   "from": "Parry (d 1585) ",
+   "to": "Parry (''d''. 1585) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "63:142": [
+  {
+   "from": " Anne (d 1708),",
+   "to": " Anne (''d''. 1708),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:72": [
+  {
+   "from": " Mary (d 30 Jun",
+   "to": " Mary (''d''. 30 Jun",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:212": [
+  {
+   "from": " name Avill alway",
+   "to": " name will alway",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:250": [
+  {
+   "from": "o one Avould have ",
+   "to": "o one would have ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:270": [
+  {
+   "from": "ngton Avhich he co",
+   "to": "ngton which he co",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "ul of Blackm'ore's verse",
+   "to": "ul of Blackmore's verse",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:369": [
+  {
+   "from": "ut of Avhich art m",
+   "to": "ut of which art m",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "65:15": [
+  {
+   "from": "wich, bis libra",
+   "to": "wich, his libra",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "65:235": [
+  {
+   "from": "bell, Avho comma",
+   "to": "bell, who comma",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "r the Avar medal",
+   "to": "r the war medal",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "67:273": [
+  {
+   "from": "lotte (''d'' 1 Nov.",
+   "to": "lotte (''d''. 1 Nov.",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "67:466": [
+  {
+   "from": "tated bis recal",
+   "to": "tated his recal",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "67:532": [
+  {
+   "from": "on of bis livin",
+   "to": "on of his livin",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "68:262": [
+  {
+   "from": " Jane (''d'' 1901),",
+   "to": " Jane (''d''. 1901),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "68:440": [
+  {
+   "from": "e Ann (d 1895),",
+   "to": "e Ann (''d''. 1895),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "68:499": [
+  {
+   "from": "imple (''d'' 1889) ",
+   "to": "imple (''d''. 1889) ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "69:44": [
+  {
+   "from": "tland Avith other",
+   "to": "tland with other",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "69:448": [
+  {
+   "from": " with bis broth",
+   "to": " with his broth",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "69:637": [
+  {
+   "from": "Tracy (d 25 Feb",
+   "to": "Tracy (''d''. 25 Feb",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "69:672": [
+  {
+   "from": "rdson (d 1830).",
+   "to": "rdson (''d''. 1830).",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "69:717": [
+  {
+   "from": "sther (d 1894),",
+   "to": "sther (''d''. 1894),",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "70:207": [
+  {
+   "from": "t for bis faith",
+   "to": "t for his faith",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "2:320": [
+  {
+   "from": "atures,, secur",
+   "to": "atures, secur",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "igence,, his c",
+   "to": "igence, his c",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "2:400": [
+  {
+   "from": "aboard,, and a",
+   "to": "aboard, and a",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "2:438": [
+  {
+   "from": "n Hall,, and o",
+   "to": "n Hall, and o",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "4:364": [
+  {
+   "from": "iation,, almos",
+   "to": "iation, almos",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "4:444": [
+  {
+   "from": "speare,, acted",
+   "to": "speare, acted",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "5:169": [
+  {
+   "from": "nson'',, 24 Ma",
+   "to": "nson'', 24 Ma",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "5:424": [
+  {
+   "from": "ranted,, some ",
+   "to": "ranted, some ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "6:38": [
+  {
+   "from": "entish,, 1803)",
+   "to": "entish, 1803)",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "6:416": [
+  {
+   "from": " issue,, was a",
+   "to": " issue, was a",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "7:136": [
+  {
+   "from": "Stuart,, the p",
+   "to": "Stuart, the p",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "8:406": [
+  {
+   "from": "Oxon'',, ed. B",
+   "to": "Oxon''., ed. B",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "11:202": [
+  {
+   "from": " Ægina,, where",
+   "to": " Ægina, where",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "11:204": [
+  {
+   "from": " Ægina,, and o",
+   "to": " Ægina, and o",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "11:435": [
+  {
+   "from": "cation,, 1847;",
+   "to": "cation, 1847;",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "12:224": [
+  {
+   "from": "Sunday,, 11 No",
+   "to": "Sunday, 11 No",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "16:40": [
+  {
+   "from": "' 1839,, was d",
+   "to": "' 1839, was d",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "18:238": [
+  {
+   "from": " Ellen,, is a ",
+   "to": " Ellen, is a ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "18:286": [
+  {
+   "from": "lement,, pp. 4",
+   "to": "lement, pp. 4",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "4-50; Chalmers'a Biog. Dict",
+   "to": "4-50; Chalmers's Biog. Dict",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "20:105": [
+  {
+   "from": "a.m.}},, or up",
+   "to": "a.m.}}, or up",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "20:326": [
+  {
+   "from": "nett}},, ''Reg",
+   "to": "nett}}, ''Reg",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "24:70": [
+  {
+   "from": "London,, and g",
+   "to": "London, and g",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "24:263": [
+  {
+   "from": "i. 191,, 256, ",
+   "to": "i. 191, 256, ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "26:57": [
+  {
+   "from": "Remy}},, i. 34",
+   "to": "Remy}}, i. 34",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "28:250": [
+  {
+   "from": "ence'',, i. 27",
+   "to": "ence'', i. 27",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "29:323": [
+  {
+   "from": "e.' &c,, 1652-",
+   "to": "e.' &c., 1652-",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "31:139": [
+  {
+   "from": "}, D.D,, 1559?",
+   "to": "}, D.D., 1559?",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "31:191": [
+  {
+   "from": "TON''',, {{sc|",
+   "to": "TON''', {{sc|",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "32:391": [
+  {
+   "from": "n 1809,, was f",
+   "to": "n 1809, was f",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "32:438": [
+  {
+   "from": "h edit,, with ",
+   "to": "h edit., with ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "35:364": [
+  {
+   "from": "wood}},, iv. 6",
+   "to": "wood}}, iv. 6",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "wood}},, iv. 3",
+   "to": "wood}}, iv. 3",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "wood}},, iii. ",
+   "to": "wood}}, iii. ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "36:281": [
+  {
+   "from": "reland,, ii. 2",
+   "to": "reland, ii. 2",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "37:323": [
+  {
+   "from": "uthors,, iii. ",
+   "to": "uthors, iii. ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "38:107": [
+  {
+   "from": "g, 8vo,, 1875;",
+   "to": "g, 8vo, 1875;",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "38:153": [
+  {
+   "from": "sician,, gives",
+   "to": "sician, gives",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "38:204": [
+  {
+   "from": "crimes,, allud",
+   "to": "crimes, allud",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "38:257": [
+  {
+   "from": "ughton,, North",
+   "to": "ughton, North",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "38:259": [
+  {
+   "from": " after,, and o",
+   "to": " after, and o",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "41:206": [
+  {
+   "from": ", JOHN,, M.D. ",
+   "to": ", JOHN, M.D. ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "41:434": [
+  {
+   "from": "entona,, &c., ",
+   "to": "entona, &c., ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "42:124": [
+  {
+   "from": "ndon'',, 1795,",
+   "to": "ndon'', 1795,",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "42:328": [
+  {
+   "from": "Bæda}},, iii. ",
+   "to": "Bæda}}, iii. ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "42:334": [
+  {
+   "from": ", Leon,, and P",
+   "to": ", Leon, and P",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "46:362": [
+  {
+   "from": ", Eyre,, Lord ",
+   "to": ", Eyre, Lord ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "47:143": [
+  {
+   "from": "herein,, and f",
+   "to": "herein, and f",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "48:129": [
+  {
+   "from": "harles,, Earl ",
+   "to": "harles, Earl ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "50:163": [
+  {
+   "from": "xtinct,, while",
+   "to": "xtinct, while",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:9": [
+  {
+   "from": "y,' &c,, 1692,",
+   "to": "y,' &c., 1692,",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "51:86": [
+  {
+   "from": "tory'',, v. 95",
+   "to": "tory'', v. 95",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "54:170": [
+  {
+   "from": "Memory,, by Si",
+   "to": "Memory, by Si",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "54:272": [
+  {
+   "from": "c|Hume,, Sir A",
+   "to": "c|Hume, Sir A",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "55:17": [
+  {
+   "from": "thbert,, Lord}",
+   "to": "thbert, Lord}",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "57:370": [
+  {
+   "from": "rype}},, ''Par",
+   "to": "rype}}, ''Par",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "rype}},, ''Mem",
+   "to": "rype}}, ''Mem",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "59:340": [
+  {
+   "from": "d edit,, Londo",
+   "to": "d edit., Londo",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "62:216": [
+  {
+   "from": " 'W. W,, Gent.",
+   "to": " 'W. W., Gent.",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:237": [
+  {
+   "from": "orne, Sir E,, Webster, and ",
+   "to": "orne, Sir R. Webster, and ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:265": [
+  {
+   "from": "aining,, conti",
+   "to": "aining, conti",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:345": [
+  {
+   "from": "London,, at wh",
+   "to": "London, at wh",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "64:353": [
+  {
+   "from": "efield,, banke",
+   "to": "efield, banke",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "67:530": [
+  {
+   "from": "s wife,, Carol",
+   "to": "s wife, Carol",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "68:123": [
+  {
+   "from": ", LL.D,, and M",
+   "to": ", LL.D., and M",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "68:368": [
+  {
+   "from": "eton}},, ii. 3",
+   "to": "eton}}, ii. 3",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "68:620": [
+  {
+   "from": "Louisa,, secon",
+   "to": "Louisa, secon",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "69:427": [
+  {
+   "from": "te man,, a mem",
+   "to": "te man, a mem",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "69:497": [
+  {
+   "from": "r, D.D,, minis",
+   "to": "r, D.D., minis",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "69:527": [
+  {
+   "from": "reland,, and i",
+   "to": "reland, and i",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "4:196": [
+  {
+   "from": "LIAM (''fl'', 1761–1774)",
+   "to": "LIAM (''fl''. 1761–1774)",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "4:207": [
+  {
+   "from": "JOHN (''fl''. (1688), was ",
+   "to": "JOHN (''fl''. 1688), was ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "4:237": [
+  {
+   "from": "JOHN (''d'', 1627), ecc",
+   "to": "JOHN (''d''. 1627), ecc",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "4:418": [
+  {
+   "from": "SEPH (1683?1757), qua",
+   "to": "SEPH (1683?–1757), qua",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "6:77": [
+  {
+   "from": "LLIAM (18171860), 'Tim",
+   "to": "LLIAM (1817–1860), 'Tim",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "6:168": [
+  {
+   "from": "LIAM (''fl.''. 1615), an ",
+   "to": "LIAM (''fl''. 1615), an ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  },
+  {
+   "from": "hn's 'Bibliographic der Musik",
+   "to": "hn's 'Bibliographie der Musik",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "6:270": [
+  {
+   "from": "', – (''fl..'' 1756), is ",
+   "to": "', – (''fl''. 1756), is ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "7:391": [
+  {
+   "from": "ipts, or or information of ma",
+   "to": "ipts, or for information of ma",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "20:419": [
+  {
+   "from": "D.D. (1637––1705), bis",
+   "to": "D.D. (1637–1705), bis",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "23:101": [
+  {
+   "from": "708), astonomer, was ",
+   "to": "708), astronomer, was ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "23:250": [
+  {
+   "from": ", ANN (17801805), Wels",
+   "to": ", ANN (1780–1805), Wels",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "26:298": [
+  {
+   "from": "LIAM (''d'', 1567), Cla",
+   "to": "LIAM (''d''. 1567), Cla",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "66:88": [
+  {
+   "from": "MUND (1370?1455), bis",
+   "to": "MUND (1370?–1455), bis",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "67:304": [
+  {
+   "from": "863.' The work is is full ",
+   "to": "863.' The work is full ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "70:78": [
+  {
+   "from": "OUIS (1862~1919), Sou",
+   "to": "OUIS (1862–1919), Sou",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "70:117": [
+  {
+   "from": "of}} (1845~1921), pro",
+   "to": "of}} (1845–1921), pro",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "5:19": [
+  {
+   "from": "L''', M— 1695?–1723)",
+   "to": "L''', M— (1695?–1723)",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "5:17": [
+  {
+   "from": "as an industrious litterateur of th",
+   "to": "as an industrious littérateur of th",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "37:447": [
+  {
+   "from": " life interested in in archæ",
+   "to": " life interested in archæ",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "70:479": [
+  {
+   "from": "EORGE HOUSTOUN''' 1845–1918)",
+   "to": "EORGE HOUSTOUN''' (1845–1918)",
+   "why": "misread in Wikisource's text; as the scan prints it"
+  }
+ ],
+ "56:353": [
+  {
+   "from": "mmand as to to treat Lord ",
+   "to": "mmand as to treat Lord ",
+   "why": "a slip of the press; corrected"
+  }
+ ],
+ "65:261": [
+  {
+   "from": " 1886 he was was working at hi",
+   "to": " 1886 he was working at hi",
+   "why": "a slip of the press; corrected"
+  }
+ ],
+ "10:378": [
+  {
+   "from": "Donogh}}, ''fl'', 1688.]",
+   "to": "Donogh}}, ''fl''. 1688.]",
    "why": "misread in Wikisource's text; as the scan prints it"
   }
  ]
