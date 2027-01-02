@@ -179,7 +179,7 @@ DNB = Corpus(
     site_dir="site",
     search_index="dnb",
     # public: it can only search, and only this index
-    search_key="9011f9c79e27b49af797a121a48d55aaf31f32f035b93172bae622cec8dc3dd1",
+    search_key="9f7a2cb3213ec89193651370383e2389aca86001a9a23e98cdafde8668e476a6",
     # Not yet: no analytics site and no volume-scan address.  Empty, not absent.
     analytics_code="",
     volume_scans_url="",
