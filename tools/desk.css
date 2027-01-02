@@ -1,0 +1,17 @@
+/* The DNB's part of the desk (wikikit.scan.desk_site): Junicode, whole, from
+   the files beside this page (wikikit.scan.desk.DESK_FONTS). */
+@font-face { font-family: "Junicode"; src: url(fonts/Junicode-Regular.woff2) format("woff2"); }
+@font-face { font-family: "Junicode"; src: url(fonts/Junicode-Italic.woff2) format("woff2"); font-style: italic; }
+@font-face { font-family: "Junicode"; src: url(fonts/Junicode-Bold.woff2) format("woff2"); font-weight: 700; }
+@font-face { font-family: "Junicode"; src: url(fonts/Junicode-BoldItalic.woff2) format("woff2"); font-weight: 700; font-style: italic; }
+/* Two straight apostrophes are the italic's mark: told from a quotation mark
+   only in a typewriter face. */
+@font-face { font-family: "Straight Marks"; unicode-range: U+0022, U+0027;
+  src: local("Consolas"), local("Menlo"), local("DejaVu Sans Mono"), local("Courier New"); }
+:root {
+  --text: "Straight Marks", "Junicode", "Noto Serif", "Times New Roman", serif;
+  --reader: "Junicode", Cambria, "Times New Roman", serif;
+  --reader-size: 1.1rem;
+}
+/* Junicode's own figures are old-style, a 1 like a small capital I. */
+.render, textarea, .headrow input, select { font-variant-numeric: lining-nums; }

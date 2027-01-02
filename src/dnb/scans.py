@@ -74,3 +74,22 @@ def scan(volume: int, page: int) -> Image.Image:
         path.write_bytes(r.content)
         time.sleep(1)
     return Image.open(path)
+
+
+def desk_scan(volume: int, page: int) -> Image.Image:
+    """The page for the proofreading desk, from the copy the site's scans are
+    made from (tools/build_scans.py), at no more than 2400 pixels across."""
+    import zipfile
+    copies = json.loads(Path("data/scan_copies.json").read_text(encoding="utf-8"))["copies"]
+    runs = json.loads(Path("data/scan_pages.json").read_text(encoding="utf-8"))["volumes"][str(volume)]
+    step = next((s for a, b, s in runs if a <= page <= b), None)
+    if step is None:
+        raise ValueError(f"vol {volume} p{page}: the scan copy lacks it")
+    with zipfile.ZipFile(SCANS / "archive" / f"vol{volume:02d}_{copies[str(volume)]}.zip") as z:
+        leaves = sorted(n for n in z.namelist() if n.endswith(".jp2"))
+        with z.open(leaves[page + step]) as f:
+            im = Image.open(f)
+            if im.width > 2400:
+                im.reduce = 1                        # JPEG 2000 holds the half size within it
+            im.load()
+    return im

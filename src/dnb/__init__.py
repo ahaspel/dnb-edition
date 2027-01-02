@@ -7,6 +7,7 @@ its private ``.env``.
 """
 from __future__ import annotations
 
+from wikikit.scan.vocabulary import Construct
 from wikikit.corpora import Corpus
 from wikikit.xrefs.cues import after, before
 
@@ -120,6 +121,16 @@ def _dnb_scan(volume: int) -> str:
     raise ValueError(f"the DNB has volumes 1-71; got {volume}")
 
 
+#: What Wikisource's people wrote that the desk must show (`wikikit.scan.lift`):
+#: a link to a life, words broken over a page's end, Victoria's marginal heads.
+_FETCHED_MARKUP = (
+    Construct("dnb lkpl", "{{DNB lkpl|", "}}", "a link to a life", args=("Glover, George", "his brother"), fetched=True),
+    Construct("hws", "{{hws|", "}}", "a word begun on this page", args=("inti", "whole word"), fetched=True),
+    Construct("hwe", "{{hwe|", "}}", "a word ended on this page", args=("mate", "whole word"), fetched=True),
+    Construct("pt shoulder heading", "{{PT Shoulder Heading|", "}}", "a marginal heading", fetched=True),
+    Construct("small", "<small>", "</small>", "small type", fetched=True),
+)
+
 DNB = Corpus(
     key="dnb",
     title="Dictionary of National Biography",
@@ -154,6 +165,7 @@ DNB = Corpus(
     own_link=own_link,
     # Pages the book transcribes itself: the Wikisource DjVu, or an Archive
     # leaf where that file is poor (dnb/scans.py).
+    scan_constructs=_FETCHED_MARKUP,
     page_scan=_page_scan,
     page_scan_url=_page_scan_url,
     # The lists of writers print two columns (dnb/scans.py).
