@@ -39,7 +39,7 @@ def test_before_the_reformation_there_is_one_church():
     ("bishop of Chichester", {"England and Wales > Chichester"}),
     ("bishop of Cork, Cloyne, Ross", {"Ireland > Cork", "Ireland > Cloyne"}),
     ("bishop of Ross", {"Scotland > Ross"}),
-    ("Roman catholic archbishop of Dublin", {"Roman Catholic bishops"}),
+    ("Roman catholic archbishop of Dublin", {"Roman Catholic"}),
     ("first bishop of Melbourne", {"Overseas"}),
     ("bishop of Poitiers", {"Other sees, or none given"}),
 ])
@@ -50,7 +50,7 @@ def test_bishops_stand_under_each_see_they_held(description, sees):
 
 def test_a_life_stands_in_every_group_it_has():
     assert _places("portrait and landscape painter and poet") == {
-        "Arts > Painters > Portrait-painters", "Arts > Painters > Landscape-painters", "Letters > Poets > Other poets"}
+        "Arts > Painters > Portrait", "Arts > Painters > Landscape", "Letters > Poets > Other"}
     assert _places("") == {" > ".join(UNGROUPED)}
 
 
@@ -63,5 +63,7 @@ def test_the_index_keeps_the_order_of_the_file_and_of_the_lives():
     got = tree([(a, [("Arts", "Sculptors")]), (b, [("Church", "Quakers"), ("Arts", "Sculptors")])], standing(KNOWN, KINDS))
     assert [c["name"] for c in got["categories"]] == ["Church", "Arts"]
     assert [x["display"] for x in got["categories"][1]["subsections"][0]["articles"]] == ["A", "B"]
+    church = [p[1] for p in standing(KNOWN, KINDS) if p[0] == "Church"]
+    assert church[0] == ANGLICAN and church[-1] == OTHER
     with pytest.raises(ValueError):
         tree([(a, [("Arts", "Jugglers")])], standing(KNOWN, KINDS))

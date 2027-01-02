@@ -17,7 +17,7 @@ UNGROUPED = ("Other lives", "No occupation given")
 #: as well only if his description says so; a puritan may have had a living.
 CHURCHES = {"Nonconformists", "Roman Catholics", "Quakers", "Jesuits", "Abbots, monks, friars and nuns"}
 ANGLICAN, SCOTS, MEDIEVAL, OTHER = ("Anglican clergy", "Scottish and Irish presbyterian clergy",
-                                    "Clergy before the Reformation", "Clergy whose church is not stated")
+                                    "Clergy before the Reformation", "Other")
 REFORMATION = 1540
 
 _SCOTS = re.compile(r"church of scotland|general assembly|free church|presbytery of|covenanter|covenanting|secession church|licensed to preach|associate synod")
@@ -85,8 +85,8 @@ def places(row: dict, text: str, families: dict[str, str], kinds: dict[str, list
                 found.append((family, church(row["description"], "", dates[3] or dates[1])))
             continue
         mine = [k.path for k in kinds.get(group, ()) if k.pattern and k.pattern.search(words)]
-        if group == "Bishops and archbishops" and ("Roman Catholic bishops",) in mine:
-            mine = [("Roman Catholic bishops",)]
+        if group == "Bishops and archbishops" and ("Roman Catholic",) in mine:
+            mine = [("Roman Catholic",)]
         if not mine and group in kinds:
             mine = [k.path for k in kinds[group] if k.pattern is None]
         found += [(family, group, *path) for path in mine or [()]]
@@ -120,11 +120,15 @@ def tree(filed: list[tuple[dict, list[tuple[str, ...]]]], order: list[tuple[str,
 
 
 def standing(known: list[tuple], kinds: dict[str, list[Kind]]) -> list[tuple[str, ...]]:
-    """Every place in the index, in the order of data/occupations.txt."""
-    out = []
-    for family, group, *_ in known:
+    """Every place in the index, in the order of data/occupations.txt; the
+    clergy of no stated church close their family."""
+    out, clergy = [], next(family for family, group, *_ in known if group == CLERGY)
+    last = max(n for n, (family, *_) in enumerate(known) if family == clergy)
+    for n, (family, group, *_) in enumerate(known):
         if group == CLERGY:
-            out += [(family, name) for name in (ANGLICAN, SCOTS, MEDIEVAL, OTHER)]
+            out += [(family, name) for name in (ANGLICAN, SCOTS, MEDIEVAL)]
         else:
             out += [(family, group, *k.path) for k in kinds.get(group, ())] or [(family, group)]
+        if n == last:
+            out.append((clergy, OTHER))
     return [*out, UNGROUPED]

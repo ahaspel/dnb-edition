@@ -149,8 +149,7 @@ DNB = Corpus(
     articles_are_people=True,
     # An index of lives by occupation (dnb/topics.py, tools/lives.py).
     topics=True,
-    topics_note="The Dictionary printed no classified index. These groups are ours, drawn from the words each life "
-                "opens with, and a life may stand in several.",
+    topics_note="The Dictionary printed no classified index. These groups are ours, and a life may stand in several.",
     settle_link=settle_link,
     own_link=own_link,
     # Pages the book transcribes itself: the Wikisource DjVu, or an Archive
